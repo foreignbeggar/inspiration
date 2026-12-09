@@ -1,0 +1,20 @@
+{
+  "id": "lemat-revolver",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "LeMat Revolver",
+  "subtitle": "Jean Alexandre LeMat · New Orleans, 1856",
+  "type": "Production",
+  "studio": "LeMat (made in France and Belgium)",
+  "designer": "Jean Alexandre LeMat",
+  "year": 1856,
+  "tags": ["Revolver", "USA / France", "1850s"],
+  "story": ["Jean Alexandre LeMat, a doctor in New Orleans, patented a revolver in 1856 with a nine-shot cylinder that turned around a second, central barrel. That lower barrel fired a charge of buckshot, earning it the name 'grapeshot revolver'.", "About 2,900 were made, mainly in Paris and Liège, and many were shipped to the Confederacy during the American Civil War.", "Famous Confederate officers carried them, including J. E. B. Stuart and P. G. T. Beauregard. It also served in the Franco-Prussian War."],
+  "design": [{"title": "Two barrels", "text": "A rifled upper barrel and a short smoothbore lower barrel give the front a distinctive stacked look."}, {"title": "Nine shots", "text": "The large cylinder holds nine rounds, making the gun chunky and heavy."}, {"title": "Selectable hammer", "text": "A pivoting nose on the hammer chooses which barrel fires, a visible mechanical detail."}, {"title": "Old-world finish", "text": "European manufacture gives it fine engraving and a polished, almost decorative quality."}],
+  "specs": [["Inventor", "Jean Alexandre LeMat"], ["Patent", "1856 (US 15,925)"], ["Type", "Cap-and-ball revolver with shotgun barrel"], ["Cylinder", "9 shots, .42 or .36 calibre"], ["Shot barrel", "16–20 gauge (later 28)"], ["Made", "Paris and Liège"], ["Built", "≈2,900"]],
+  "why": "It is the definitive 'two guns in one' handgun and a favourite in games and fiction. The stacked barrels make it instantly readable as a silhouette.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/LeMat_revolver"}],
+  "photos": {"category": "LeMat revolver", "search": "LeMat revolver"},
+  "gallery": [{"title": "Google Images: LeMat revolver", "url": "https://www.google.com/search?tbm=isch&q=LeMat+revolver+grapeshot"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=LeMat"}],
+  "readMinutes": 7
+}

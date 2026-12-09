@@ -8,5 +8,11 @@
   {"id": "hk-xm8", "title": "Heckler & Koch XM8", "studio": "Heckler & Koch", "designer": "Heckler & Koch", "year": 2003, "type": "Limited production", "date": "2026-12-09"},
   {"id": "textron-ngsw-r", "title": "Textron NGSW-R", "studio": "Textron Systems", "designer": "Textron Systems (AAI) with Heckler & Koch", "year": 2022, "type": "Prototype", "date": "2026-12-09"},
   {"id": "an-94", "title": "AN-94 'Abakan'", "studio": "Izhmash", "designer": "Gennadiy Nikonov", "year": 1994, "type": "Limited production", "date": "2026-12-09"},
-  {"id": "kriss-vector", "title": "KRISS Vector", "studio": "KRISS USA", "designer": "Renaud Kerbrat", "year": 2009, "type": "Production", "date": "2026-12-09"}
+  {"id": "kriss-vector", "title": "KRISS Vector", "studio": "KRISS USA", "designer": "Renaud Kerbrat", "year": 2009, "type": "Production", "date": "2026-12-09"},
+  {"id": "puckle-gun", "title": "Puckle Gun", "studio": "James Puckle", "designer": "James Puckle", "year": 1718, "type": "Prototype", "date": "2026-12-10"},
+  {"id": "girandoni-air-rifle", "title": "Girandoni Air Rifle", "studio": "Austrian Army", "designer": "Bartolomeo Girardoni", "year": 1779, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "ferguson-rifle", "title": "Ferguson Rifle", "studio": "Durs Egg and others", "designer": "Patrick Ferguson", "year": 1776, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "nock-gun", "title": "Nock Volley Gun", "studio": "Henry Nock", "designer": "James Wilson", "year": 1780, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "jarre-harmonica-pistol", "title": "Harmonica Pistol (Jarre)", "studio": "Jarre, Paris", "designer": "P. J. Jarre / A. E. Jarre", "year": 1862, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "lemat-revolver", "title": "LeMat Revolver", "studio": "LeMat (made in France and Belgium)", "designer": "Jean Alexandre LeMat", "year": 1856, "type": "Production", "date": "2026-12-10"}
 ]

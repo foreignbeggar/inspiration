@@ -1,0 +1,20 @@
+{
+  "id": "ferguson-rifle",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Ferguson Rifle",
+  "subtitle": "Patrick Ferguson · Britain, 1776",
+  "type": "Limited production",
+  "studio": "Durs Egg and others",
+  "designer": "Patrick Ferguson",
+  "year": 1776,
+  "tags": ["Breech-loading rifle", "Britain", "1770s"],
+  "story": ["Major Patrick Ferguson, a British officer, improved an earlier breech-loading design and patented it in December 1776. Unlike muskets, it could be loaded from the breech, letting a soldier reload while lying down.", "Roughly 100 to 200 were made by London gunmakers, most famously Durs Egg, and issued to a small corps of riflemen during the American Revolutionary War. Ferguson was wounded at Brandywine in 1777 and his corps was broken up.", "Ferguson was killed at the Battle of Kings Mountain in 1780. The rifle was not adopted widely, but it was one of the first breech-loaders used by an army."],
+  "design": [{"title": "A breech that opens below", "text": "The breech is opened by turning the trigger guard, which lowers a plug. It is a clever piece of mechanical design hidden in the familiar shape of a long gun."}, {"title": "Classic flintlock lines", "text": "Outwardly it looks like a fine 18th-century rifle, with walnut stock and brass fittings."}, {"title": "Rifled barrel", "text": "A rifled barrel made it far more accurate than smoothbore muskets."}, {"title": "Rarity", "text": "Few survive, and each is a significant museum piece."}],
+  "specs": [["Designer", "Patrick Ferguson"], ["Patent", "December 1776 (No. 1139)"], ["Type", "Single-shot breech-loading rifle"], ["Makers", "Durs Egg and other London firms"], ["Built", "≈100–200 (sources vary)"], ["Service", "American Revolutionary War"]],
+  "why": "It shows a modern idea, breech-loading, arriving a lifetime too early. Its hidden mechanism inside a classic shape is a good lesson in disguised innovation.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ferguson_rifle"}],
+  "photos": {"category": "Ferguson rifle", "search": "Ferguson rifle breech loading"},
+  "gallery": [{"title": "Google Images: Ferguson rifle", "url": "https://www.google.com/search?tbm=isch&q=Ferguson+rifle+breech"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Ferguson"}],
+  "readMinutes": 7
+}

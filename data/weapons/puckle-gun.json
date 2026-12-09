@@ -1,0 +1,20 @@
+{
+  "id": "puckle-gun",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Puckle Gun",
+  "subtitle": "James Puckle · London, 1718",
+  "type": "Prototype",
+  "studio": "James Puckle",
+  "designer": "James Puckle",
+  "year": 1718,
+  "tags": ["Repeating gun", "Britain", "1710s"],
+  "story": ["James Puckle, a London lawyer, writer and inventor, patented his 'Defence' gun in 1718. It was a large flintlock gun on a tripod with a rotating cylinder of chambers, an early attempt at rapid fire decades before practical machine guns.", "At a public trial in 1722, in pouring rain, it fired 63 shots in seven minutes, far faster than a soldier with a musket of the time.", "It never found investors or military buyers, and only a few were made. Puckle's patent proposed round bullets for Christians and square bullets for Muslim Turks, an infamous detail that shows the prejudices of its era."],
+  "design": [{"title": "A gun on a tripod", "text": "It looks like a cross between a musket and a small cannon, mounted on a tall folding stand for use on ship decks or fortifications."}, {"title": "The cylinder", "text": "A big hand-turned cylinder holds the charges, giving it the look of an oversized revolver."}, {"title": "Brass and iron", "text": "Surviving examples include a polished brass version and an iron prototype, very different in character."}, {"title": "Too early", "text": "Flintlock ignition and hand-made parts limited it, but the core idea pointed straight at the future."}],
+  "specs": [["Inventor", "James Puckle"], ["Patent", "1718 (No. 418)"], ["Type", "Tripod-mounted flintlock repeater"], ["Bore", "≈32 mm (1.25 in)"], ["Barrel", "≈3 ft"], ["Cylinder", "6–11 chambers (sources vary)"], ["Rate of fire", "≈9 rounds/min (1722 trial)"], ["Built", "Very few"]],
+  "why": "It is one of the earliest attempts at a rapid-fire weapon and a striking 18th-century object. Its tripod and cylinder silhouette is a great reference for steampunk and early-industrial weapon design.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Puckle_gun"}],
+  "photos": {"category": "Puckle gun", "search": "Puckle gun"},
+  "gallery": [{"title": "Google Images: Puckle gun", "url": "https://www.google.com/search?tbm=isch&q=Puckle+gun+1718"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Puckle"}],
+  "readMinutes": 7
+}

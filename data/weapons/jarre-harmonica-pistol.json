@@ -1,0 +1,20 @@
+{
+  "id": "jarre-harmonica-pistol",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Harmonica Pistol (Jarre)",
+  "subtitle": "Pierre-Joseph and Alphonse Jarre · Paris, 1862",
+  "type": "Limited production",
+  "studio": "Jarre, Paris",
+  "designer": "P. J. Jarre / A. E. Jarre",
+  "year": 1862,
+  "tags": ["Pistol", "France", "1860s"],
+  "story": ["Before reliable revolvers with metallic cartridges, inventors tried all kinds of repeaters. In Paris, the Jarre family patented a 'harmonica' pistol in 1862, with an improved design in 1873.", "Instead of a cylinder, it used a flat bar of chambers that slides sideways through the frame. Each pull of the trigger moved the bar to the next chamber.", "Only small numbers were made, mostly for pinfire cartridges, and today they are prized collector's pieces."],
+  "design": [{"title": "A harmonica on the side", "text": "The long horizontal bar of chambers sticks out of the frame, looking exactly like a harmonica."}, {"title": "Asymmetry", "text": "With the bar sliding through, the pistol is wildly unbalanced visually, a rare example of an asymmetric handgun."}, {"title": "Pinfire cartridges", "text": "Each cartridge has a pin sticking out of its side, part of the period's look."}, {"title": "Second model", "text": "The 1873 version gave each chamber its own short barrel, turning the bar into a row of muzzles."}],
+  "specs": [["Makers", "Jarre family, Paris"], ["Patents", "1862 (first), 1873 (second model)"], ["Type", "Harmonica (sliding-bar) repeating pistol"], ["Cartridge", "7 mm and 9 mm pinfire"], ["Capacity", "Usually 10 shots (some 6)"], ["Built", "Small numbers"]],
+  "why": "It is one of the strangest handgun layouts ever made and a perfect example of how inventors explored alternatives to the revolver. Excellent for asymmetric, mechanical weapon concepts.",
+  "sources": [{"title": "Forgotten Weapons", "url": "https://www.forgottenweapons.com/two-pinfire-harmonica-pistols-at-ria/"}, {"title": "Rock Island Auction blog", "url": "https://rockislandauction.com/riac-blog/the-harmonica-gun-and-jonathan-brownings-legacy"}, {"title": "Google Patents US137927", "url": "https://patents.google.com/patent/US137927"}],
+  "photos": {"category": "Harmonica guns", "search": "Jarre harmonica pistol"},
+  "gallery": [{"title": "Forgotten Weapons: two Jarre harmonica pistols", "url": "https://www.forgottenweapons.com/two-pinfire-harmonica-pistols-at-ria/"}, {"title": "Rock Island Auction: 10-shot Jarre", "url": "https://www.rockislandauction.com/detail/4100/144/extremely-scarce-jarre-10shot-pinfire-harmonica-pistol"}, {"title": "Google Images", "url": "https://www.google.com/search?tbm=isch&q=Jarre+harmonica+pistol"}],
+  "readMinutes": 7
+}

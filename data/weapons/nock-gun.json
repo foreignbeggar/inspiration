@@ -1,0 +1,20 @@
+{
+  "id": "nock-gun",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Nock Volley Gun",
+  "subtitle": "James Wilson, made by Henry Nock · Royal Navy, 1780",
+  "type": "Limited production",
+  "studio": "Henry Nock",
+  "designer": "James Wilson",
+  "year": 1780,
+  "tags": ["Volley gun", "Britain", "1780s"],
+  "story": ["British engineer James Wilson designed a seven-barrel gun in 1779, and London gunmaker Henry Nock built it. The army rejected it, but the Royal Navy bought 500 in 1780.", "It was meant to be fired from the fighting tops of warships down onto crowded enemy decks, with all seven barrels firing at once.", "The recoil was brutal, often injuring the shooter, and sparks risked setting sails alight. The Navy withdrew it in 1804. Its fame lives on through The Alamo film and the Sharpe novels and TV series."],
+  "design": [{"title": "Seven barrels, one shot", "text": "Seven barrels are clustered into a tight bundle, giving the muzzle a honeycomb look."}, {"title": "Short and heavy", "text": "It is compact but very heavy, a stubby block of iron on a wooden stock."}, {"title": "A naval tool", "text": "Designed for ship rigging, not the battlefield, it reflects its very specific use."}, {"title": "Pop-culture icon", "text": "Its bundle of barrels made it a favourite for heroes in fiction."}],
+  "specs": [["Designer", "James Wilson"], ["Maker", "Henry Nock"], ["Type", "Seven-barrel flintlock volley gun"], ["Adopted", "Royal Navy, 1780"], ["Purchased", "655 of all models"], ["Retired", "1804"]],
+  "why": "It is a vivid example of an idea that looked great on paper and was brutal in practice. The honeycomb muzzle is a strong visual reference.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Nock_gun"}],
+  "photos": {"category": "Nock gun", "search": "Nock volley gun"},
+  "gallery": [{"title": "Google Images: Nock volley gun", "url": "https://www.google.com/search?tbm=isch&q=Nock+volley+gun+seven+barrel"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Nock"}],
+  "readMinutes": 7
+}

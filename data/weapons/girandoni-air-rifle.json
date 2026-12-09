@@ -1,0 +1,20 @@
+{
+  "id": "girandoni-air-rifle",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Girandoni Air Rifle",
+  "subtitle": "Bartolomeo Girardoni · Austria, c. 1779",
+  "type": "Limited production",
+  "studio": "Austrian Army",
+  "designer": "Bartolomeo Girardoni",
+  "year": 1779,
+  "tags": ["Air rifle", "Austria", "1770s"],
+  "story": ["Bartolomeo Girardoni, a Ladin watchmaker and gunsmith from the Tyrol, designed a repeating air rifle that Austria adopted around 1779. It held 20 or more balls in a tube magazine and was powered by compressed air in its stock.", "Around a thousand were made by 1788. It was quiet and could fire many shots quickly, but its air reservoirs were fragile and slow to refill, so it stayed a specialist weapon.", "Meriwether Lewis carried one on the Lewis and Clark expedition across North America in 1803–1806 and used it to impress the peoples they met."],
+  "design": [{"title": "Air in the butt", "text": "The club-shaped stock is actually a detachable air reservoir. It gives the rifle its unusual, heavy-butted silhouette."}, {"title": "Tube magazine", "text": "A tube along the barrel holds the balls, making it one of the first practical repeaters."}, {"title": "Clockmaker's precision", "text": "Its fine mechanism reflects Girardoni's background in watchmaking."}, {"title": "Quiet power", "text": "No smoke or loud bang, which made it eerie and special in an age of flintlocks."}],
+  "specs": [["Designer", "Bartolomeo Girardoni"], ["Adopted", "Austria, c. 1779"], ["Type", "Repeating air rifle"], ["Calibre", "≈.46–.51 in"], ["Magazine", "20–22 balls"], ["Range", "≈125 yd (full reservoir)"], ["Built", "≈1,000 by 1788"]],
+  "why": "It is a precise, clockwork-like weapon that predates practical cartridge repeaters by decades. Its reservoir stock is a lovely reference for unusual power sources in weapon design.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Girandoni_air_rifle"}],
+  "photos": {"category": "Girandoni air rifle", "search": "Girandoni air rifle"},
+  "gallery": [{"title": "Google Images: Girandoni air rifle", "url": "https://www.google.com/search?tbm=isch&q=Girandoni+air+rifle"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Girandoni"}],
+  "readMinutes": 7
+}
