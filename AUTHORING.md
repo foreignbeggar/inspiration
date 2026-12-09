@@ -85,15 +85,35 @@ Same schema, files under `data/weapons/`. Rules:
   "specs": [["Designer", "..."], ["Engine", "..."], ["Power", "≈..."], ["Weight", "..."], ["Height", "..."], ["Built", "..."]],
   "why": "Two or three sentences on why it matters and what it influenced.",
   "sources": [{"title": "Wikipedia", "url": "https://..."}, {"title": "...", "url": "https://..."}],
-  "photos": {"category": "Exact Wikimedia Commons category name, without 'Category:'", "search": "search words", "files": []}
+  "photos": {"category": "Exact Wikimedia Commons category name, without 'Category:'", "search": "search words", "files": ["File name.jpg", "..."]},
+  "videos": [{"id": "YouTubeID", "title": "...", "channel": "..."}],
+  "gallery": [{"title": "Site: what it shows", "url": "https://..."}]
 }
 ```
 
 Index summary item: `{"id","title","studio","designer","year","type","date"}`.
 
-## Photos
+## Photos, video and galleries (very important: the reader is a concept designer)
 
-The site tries, in order: `photos.files` (exact Commons file names), then `photos.category`,
-then a Commons search for `photos.search`. Set `category` to the car's Commons category when
-one exists (check `https://commons.wikimedia.org/wiki/Category:<name>`); otherwise leave it out
-and give good `search` words. Credits and licences are shown automatically.
+Visual reference matters more than text. Every entry needs all three:
+
+1. **Free photos shown on the site.** The site loads, in order: `photos.files` (exact Wikimedia
+   Commons file names), `photos.category`, a Commons search for `photos.search`, then Openverse
+   (Flickr and other Creative Commons sources). Open the Commons category
+   (`https://commons.wikimedia.org/wiki/Category:<name>`) and list in `photos.files` the best
+   6–12 real PHOTOGRAPHS, hero first: a clean three-quarter or side photo. Prefer close-ups,
+   details, interiors, cutaways and disassembled/internal views. Never put drawings, vector
+   graphics, renders or diagrams first. If no category exists, leave it out and give precise
+   `search` words.
+2. **`videos`**: 1–2 YouTube videos that show the object for real: for weapons prefer
+   Forgotten Weapons, The Armourer's Bench, InRange or museum channels with disassembly or
+   internals; for cars prefer walkarounds, museum or auction films. Only use an ID you have
+   seen in a real YouTube URL in search results. Format: `[{"id": "QGKcvM2Hh4g", "title": "...", "channel": "..."}]`.
+3. **`gallery`**: 2–4 links to pages with strong photo sets (museum, auction, Modern Firearms,
+   Forgotten Weapons, The Firearm Blog, Car Design News, conceptcarz...), especially pages with
+   internals, cutaways or interiors. Format: `[{"title": "Site: what it shows", "url": "https://..."}]`.
+   These are links only: never copy their photos into the repo.
+
+The site adds Google Images, Yandex Images and YouTube search links automatically.
+When free photos are thin (obscure prototypes), the `videos` and `gallery` fields are what
+make the entry useful, so put real effort into them.

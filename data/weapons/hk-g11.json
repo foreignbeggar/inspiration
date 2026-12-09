@@ -15,5 +15,7 @@
   "why": "It is the most complete attempt ever made at a caseless military rifle, and it worked well enough to be approved. Its ideas fed into later HK designs, and its sealed-box shape still defines what a 'future rifle' looks like in games and film.",
   "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Heckler_%26_Koch_G11"}, {"title": "Forgotten Weapons", "url": "https://forgottenweapons.com/kraut-space-magic-the-hk-g11"}, {"title": "Modern Firearms", "url": "https://modernfirearms.net/?p=6120"}, {"title": "The Firearm Blog", "url": "https://www.thefirearmblog.com/blog/2016/09/16/firearm-showcase-heckler-koch-g11k2-1989-caseless-hyperburst-wonder-high-res-pics/"}],
   "photos": {"category": "Heckler & Koch G11", "search": "Heckler Koch G11 caseless rifle"},
-  "readMinutes": 7
+  "readMinutes": 7,
+  "gallery": [{"title": "The Armourer's Bench: G11 stripped", "url": "https://armourersbench.com/tag/g11"}, {"title": "The Firearm Blog: G11K2 high-res photos", "url": "https://www.thefirearmblog.com/blog/2016/09/16/firearm-showcase-heckler-koch-g11k2-1989-caseless-hyperburst-wonder-high-res-pics/"}, {"title": "Forgotten Weapons", "url": "https://forgottenweapons.com/kraut-space-magic-the-hk-g11"}],
+  "videos": [{"id": "QGKcvM2Hh4g", "title": "Kraut Space Magic: the H&K G11", "channel": "Forgotten Weapons"}]
 }

@@ -15,5 +15,7 @@
   "why": "It was one of the first self-loading pistols to work reliably in real service, and its silhouette has become shorthand for 'early automatic pistol'. Its stocked-pistol idea and stripper-clip feed influenced later machine pistols, and it remains a favourite in film and games.",
   "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Mauser_C96"}, {"title": "American Rifleman", "url": "https://www.americanrifleman.org/articles/2020/2/28/the-mauser-c96-a-look-back"}, {"title": "Rock Island Auction", "url": "https://www.rockislandauction.com/riac-blog/the-mauser-c96"}, {"title": "HistoryNet", "url": "https://historynet.com/mauser-c96-the-broomhandle-with-a-box-magazine/"}],
   "photos": {"category": "Mauser C96", "search": "Mauser C96 pistol"},
-  "readMinutes": 7
+  "readMinutes": 7,
+  "gallery": [{"title": "Forgotten Weapons: C96 photo series", "url": "https://www.forgottenweapons.com/c96-broomhandle-mauser/"}, {"title": "Rock Island Auction", "url": "https://www.rockislandauction.com/riac-blog/the-mauser-c96"}, {"title": "American Rifleman", "url": "https://www.americanrifleman.org/articles/2020/2/28/the-mauser-c96-a-look-back"}],
+  "videos": [{"id": "wW2p9gkmHxM", "title": "Mauser Showdown at the Range: C96, Carbine and Schnellfeuer", "channel": "Forgotten Weapons"}]
 }

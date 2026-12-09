@@ -15,5 +15,7 @@
   "why": "It is the most famous attempt to replace the bullet with a miniature rocket, and a lesson in how a brilliant principle can fail on practical details. Its look still feeds sci-fi weapon design, and the problem it tried to solve, recoil-free firing, keeps resurfacing.",
   "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Gyrojet"}, {"title": "Hackaday", "url": "https://hackaday.com/2018/07/09/rocket-bullets-the-flame-and-fizzle-of-the-gyrojet"}, {"title": "Collectors Firearms (Mel Carpenter)", "url": "https://collectorsfirearms.com/2025/07/17/mba-gyrojet-pistols"}, {"title": "Shooting Illustrated", "url": "https://www.shootingillustrated.com/content/the-classics-the-gyrojet/"}],
   "photos": {"category": "Gyrojet", "search": "Gyrojet rocket pistol"},
-  "readMinutes": 7
+  "readMinutes": 7,
+  "gallery": [{"title": "Forgotten Weapons: Gyrojet pistol", "url": "https://www.forgottenweapons.com/gyrojet-pistol-at-ria/"}, {"title": "Forgotten Weapons: Gyrojet carbine", "url": "https://forgottenweapons.com/ria-gyrojet-carbine"}, {"title": "Recoil: Gyrojet at the Cody museum", "url": "https://www.recoilweb.com/the-gyrojet-in-this-case-it-is-rocket-science-169153.html"}],
+  "videos": [{"id": "kl6zcB83xng", "title": "Gyrojet rocket pistol", "channel": "YouTube"}]
 }
