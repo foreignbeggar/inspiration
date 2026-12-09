@@ -1,0 +1,306 @@
+/* Inspiration — a daily design library.
+   Content lives in data/: libraries.json lists the libraries, data/<library>/index.json lists
+   entries (oldest first, newest last), data/<library>/<id>.json holds one entry.
+   Photos are loaded live from Wikimedia Commons with their credits. */
+(() => {
+  'use strict';
+
+  const $ = (s) => document.querySelector(s);
+  const view = $('#view');
+  const COMMONS = 'https://commons.wikimedia.org/w/api.php';
+
+  // ---------- small helpers ----------
+  const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const safeUrl = (u) => (typeof u === 'string' && /^https:\/\//.test(u) ? u : '#');
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode */ } },
+  };
+  const getJSON = async (url) => {
+    const r = await fetch(url, { cache: 'no-cache' });
+    if (!r.ok) throw new Error(`${url}: ${r.status}`);
+    return r.json();
+  };
+  const heart = (filled) => `<svg width="18" height="18" viewBox="0 0 24 24" fill="${filled ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3.1 4.5 6.8 4.5c2.1 0 3.6 1.1 5.2 3 1.6-1.9 3.1-3 5.2-3 3.7 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"/></svg>`;
+
+  // ---------- state ----------
+  let libraries = [];
+  let lib = null;          // current library object
+  let index = [];          // current library's entries (summaries)
+  const entryCache = new Map();
+  const filters = { q: '', chip: 'All' };
+
+  const seenKey = () => `seen:${lib.id}`;
+  const saved = () => store.get('saved', []);           // ["automotive/ferrari-512s-modulo", ...]
+  const isSaved = (id) => saved().includes(`${lib.id}/${id}`);
+  const toggleSaved = (id) => {
+    const key = `${lib.id}/${id}`;
+    const s = saved();
+    const i = s.indexOf(key);
+    if (i >= 0) s.splice(i, 1); else s.push(key);
+    store.set('saved', s);
+    return i < 0;
+  };
+  const markSeen = (id) => { const s = store.get(seenKey(), []); if (!s.includes(id)) { s.push(id); store.set(seenKey(), s); } };
+
+  // ---------- Wikimedia Commons photos ----------
+  const stripTags = (html) => { const d = document.createElement('div'); d.innerHTML = html || ''; return (d.textContent || '').replace(/\s+/g, ' ').trim(); };
+
+  async function commonsQuery(params, width) {
+    const p = new URLSearchParams({
+      action: 'query', format: 'json', origin: '*', prop: 'imageinfo',
+      iiprop: 'url|extmetadata|mime|size', iiurlwidth: String(width), ...params,
+    });
+    const data = await getJSON(`${COMMONS}?${p}`);
+    const pages = Object.values(data?.query?.pages || {});
+    pages.sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
+    return pages.map((pg) => {
+      const ii = pg.imageinfo && pg.imageinfo[0];
+      if (!ii || !/^image\/(jpeg|png|webp)$/.test(ii.mime) || (ii.width || 0) < 640) return null;
+      const m = ii.extmetadata || {};
+      return {
+        title: pg.title,
+        src: ii.thumburl || ii.url,
+        page: ii.descriptionurl,
+        artist: stripTags(m.Artist && m.Artist.value) || 'Unknown author',
+        license: stripTags(m.LicenseShortName && m.LicenseShortName.value) || 'see file page',
+      };
+    }).filter(Boolean);
+  }
+
+  async function photosFor(entry, width = 1200, max = 8) {
+    const key = `ph:${lib.id}:${entry.id}:${width}`;
+    try { const c = sessionStorage.getItem(key); if (c) return JSON.parse(c); } catch { /* ignore */ }
+    const spec = entry.photos || {};
+    let list = [];
+    try {
+      if (Array.isArray(spec.files) && spec.files.length) {
+        list = await commonsQuery({ titles: spec.files.slice(0, 20).map((f) => (f.startsWith('File:') ? f : `File:${f}`)).join('|') }, width);
+      }
+      if (list.length < 3 && spec.category) {
+        const more = await commonsQuery({ generator: 'categorymembers', gcmtitle: `Category:${spec.category}`, gcmtype: 'file', gcmlimit: '30' }, width);
+        list = list.concat(more);
+      }
+      if (list.length < 3 && (spec.search || entry.title)) {
+        const more = await commonsQuery({ generator: 'search', gsrsearch: `${spec.search || entry.title} filetype:bitmap`, gsrnamespace: '6', gsrlimit: '20' }, width);
+        list = list.concat(more);
+      }
+    } catch (e) { console.warn('Photos unavailable', e); }
+    const seen = new Set();
+    list = list.filter((p) => !seen.has(p.title) && seen.add(p.title)).slice(0, max);
+    try { sessionStorage.setItem(key, JSON.stringify(list)); } catch { /* ignore */ }
+    return list;
+  }
+
+  const creditHtml = (p) => `${esc(p.artist)} · ${esc(p.license)} · <a href="${esc(safeUrl(p.page))}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
+
+  function fillPhoto(slot, p, alt) {
+    if (!slot) return;
+    if (!p) { slot.closest('figure, .photo-block')?.setAttribute('hidden', ''); return; }
+    slot.innerHTML = `<button type="button" aria-label="Open photo: ${esc(alt)}"><img alt="${esc(alt)}" loading="lazy" src="${esc(safeUrl(p.src))}"></button>`;
+    const img = slot.querySelector('img');
+    img.addEventListener('load', () => img.classList.add('on'));
+    img.addEventListener('error', () => slot.closest('figure, .photo-block')?.setAttribute('hidden', ''));
+    slot.querySelector('button').addEventListener('click', () => openLightbox(p, alt));
+    const cap = slot.parentElement.querySelector('.credit');
+    if (cap) cap.innerHTML = creditHtml(p);
+  }
+
+  function openLightbox(p, alt) {
+    $('#lbImg').src = safeUrl(p.src); $('#lbImg').alt = alt;
+    $('#lbCap').innerHTML = creditHtml(p);
+    $('#lightbox').hidden = false; $('#lbClose').focus();
+  }
+  $('#lbClose').addEventListener('click', () => { $('#lightbox').hidden = true; });
+  $('#lightbox').addEventListener('click', (e) => { if (e.target.id === 'lightbox') $('#lightbox').hidden = true; });
+
+  // ---------- data ----------
+  async function loadEntry(id) {
+    const k = `${lib.id}/${id}`;
+    if (!entryCache.has(k)) entryCache.set(k, getJSON(`data/${encodeURIComponent(lib.id)}/${encodeURIComponent(id)}.json`));
+    return entryCache.get(k);
+  }
+
+  async function useLibrary(id) {
+    lib = libraries.find((l) => l.id === id && l.status === 'active') || libraries.find((l) => l.status === 'active');
+    store.set('library', lib.id);
+    $('#libName').textContent = lib.name;
+    index = await getJSON(`data/${encodeURIComponent(lib.id)}/index.json`);
+  }
+
+  // ---------- views ----------
+  function setTab(tab) {
+    document.querySelectorAll('.tabs a').forEach((a) => {
+      if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+  }
+
+  async function renderEntry(id, { isToday = false } = {}) {
+    setTab(isToday ? 'today' : '');
+    let e;
+    try { e = await loadEntry(id); } catch { view.innerHTML = '<p class="empty">Could not load this entry.</p>'; return; }
+    markSeen(e.id);
+    const dayNo = index.findIndex((x) => x.id === e.id) + 1;
+    const fields = lib.fields || {};
+    const tags = [
+      `<span class="tag hot">${esc(e.type)}</span>`,
+      ...(e.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`),
+      `<span class="tag plain">${isToday ? 'Today' : `No. ${dayNo}`} · ${esc(e.readMinutes || 5)} min read</span>`,
+    ].join('');
+    const on = isSaved(e.id);
+    view.innerHTML = `
+      <article>
+        <div class="photo-block"><div class="ph hero" data-slot="0"></div><p class="credit hero-credit"></p></div>
+        <div class="pad">
+          <div class="tags">${tags}</div>
+          <h1>${esc(e.title)}</h1>
+          <p class="sub">${esc(e.subtitle)}</p>
+          <div class="actions">
+            <button class="btn save" id="saveBtn" aria-pressed="${on}">${heart(on)}<span>${on ? 'Saved' : 'Save'}</span></button>
+            <a class="btn" href="#library" id="moreBtn">More from ${esc(e.studio)}</a>
+          </div>
+        </div>
+        <section><h2>${esc(fields.story || 'The story')}</h2>${(e.story || []).map((p) => `<p>${esc(p)}</p>`).join('')}</section>
+        <div class="strip">${[1, 2, 3, 4].map((i) => `<figure><div class="ph" data-slot="${i}"></div><figcaption class="credit"></figcaption></figure>`).join('')}</div>
+        <section><h2>${esc(fields.design || 'The design')}</h2>
+          <div class="moves">${(e.design || []).map((d) => `<div><h3>${esc(d.title)}</h3><p>${esc(d.text)}</p></div>`).join('')}</div>
+        </section>
+        <div class="pair">${[5, 6].map((i) => `<figure><div class="ph" data-slot="${i}"></div><figcaption class="credit"></figcaption></figure>`).join('')}</div>
+        <section><h2>Specs</h2>
+          <table><tbody>${(e.specs || []).map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table>
+        </section>
+        ${e.why ? `<div class="why"><h2>Why it matters</h2><p>${esc(e.why)}</p></div>` : ''}
+        <div class="sources">Sources: ${(e.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(' · ')}<br>Photos: Wikimedia Commons, credited under each image.</div>
+      </article>`;
+    window.scrollTo(0, 0);
+
+    $('#saveBtn').addEventListener('click', (ev) => {
+      const now = toggleSaved(e.id);
+      const b = ev.currentTarget;
+      b.setAttribute('aria-pressed', String(now));
+      b.innerHTML = `${heart(now)}<span>${now ? 'Saved' : 'Save'}</span>`;
+    });
+    $('#moreBtn').addEventListener('click', () => { filters.chip = e.studio; filters.q = ''; });
+
+    const photos = await photosFor(e);
+    if (!view.contains(document.querySelector('[data-slot="0"]'))) return;
+    for (let i = 0; i <= 6; i++) fillPhoto(view.querySelector(`[data-slot="${i}"]`), photos[i], `${e.title}, photo ${i + 1}`);
+  }
+
+  function cardHtml(x) {
+    return `<a class="card" href="#car/${encodeURIComponent(x.id)}">
+      <div class="ph" data-thumb="${esc(x.id)}"></div>
+      <b>${esc(x.title)}</b>
+      <small>${esc(x.studio)} · ${esc(x.year)}${isSaved(x.id) ? ' · <span class="dot">♥</span>' : ''}</small></a>`;
+  }
+
+  async function fillThumbs() {
+    for (const el of view.querySelectorAll('[data-thumb]')) {
+      const id = el.dataset.thumb;
+      loadEntry(id).then((e) => photosFor(e, 480, 1)).then((ps) => {
+        if (!ps[0] || !document.body.contains(el)) return;
+        el.innerHTML = `<img alt="" loading="lazy" src="${esc(safeUrl(ps[0].src))}">`;
+        const img = el.querySelector('img');
+        img.addEventListener('load', () => img.classList.add('on'));
+      }).catch(() => {});
+    }
+  }
+
+  function renderLibrary() {
+    setTab('library');
+    const seen = store.get(seenKey(), []);
+    const studios = [...new Set(index.map((x) => x.studio))].sort();
+    const chips = ['All', 'Concept', 'Production', ...studios];
+    if (!chips.includes(filters.chip)) filters.chip = 'All';
+    view.innerHTML = `
+      <div class="page-head">
+        <h1>Library</h1>
+        <p class="count">${index.length} in the library · ${seen.length} seen · ${saved().filter((k) => k.startsWith(lib.id + '/')).length} saved</p>
+        <label for="q" class="sr" hidden>Search</label>
+        <input id="q" class="search" type="search" placeholder="Search names, designers, studios" value="${esc(filters.q)}" aria-label="Search the library">
+      </div>
+      <div class="chips" role="group" aria-label="Filter">${chips.map((c) => `<button class="chip" aria-pressed="${c === filters.chip}">${esc(c)}</button>`).join('')}</div>
+      <div class="grid" id="grid"></div>`;
+    const draw = () => {
+      const q = filters.q.toLowerCase();
+      const list = index.slice().reverse().filter((x) => {
+        const chipOk = filters.chip === 'All' || x.type === filters.chip || x.studio === filters.chip;
+        const hay = `${x.title} ${x.studio} ${x.designer || ''} ${x.year}`.toLowerCase();
+        return chipOk && (!q || hay.includes(q));
+      });
+      $('#grid').innerHTML = list.length ? list.map(cardHtml).join('') : '<p class="empty">Nothing matches.</p>';
+      fillThumbs();
+    };
+    $('#q').addEventListener('input', (e) => { filters.q = e.target.value; draw(); });
+    view.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => {
+      filters.chip = b.textContent;
+      view.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === b)));
+      draw();
+    }));
+    draw();
+  }
+
+  function renderSaved() {
+    setTab('saved');
+    const ids = saved().filter((k) => k.startsWith(lib.id + '/')).map((k) => k.slice(lib.id.length + 1));
+    const list = index.filter((x) => ids.includes(x.id)).reverse();
+    view.innerHTML = `
+      <div class="page-head"><h1>Saved</h1><p class="count">${list.length} saved in ${esc(lib.name)}</p></div>
+      <div class="grid">${list.length ? list.map(cardHtml).join('') : '<p class="empty">Tap Save on any piece and it lands here.</p>'}</div>`;
+    fillThumbs();
+  }
+
+  // ---------- library switcher ----------
+  function openSheet() {
+    $('#libList').innerHTML = libraries.map((l) => {
+      const active = l.id === lib.id;
+      const badge = active ? 'Active' : l.status === 'active' ? 'Open' : 'Coming later';
+      return `<button class="lib${active ? ' active' : ''}" data-lib="${esc(l.id)}" ${l.status === 'active' ? '' : 'disabled'}>
+        <span class="row"><span class="name">${esc(l.name)}</span><span class="badge">${badge}</span></span>
+        <p>${esc(l.description)}</p></button>`;
+    }).join('');
+    $('#libList').querySelectorAll('button[data-lib]:not([disabled])').forEach((b) => b.addEventListener('click', async () => {
+      await useLibrary(b.dataset.lib); closeSheet(); location.hash = ''; route();
+    }));
+    $('#sheet').hidden = false; $('#sheetClose').focus();
+  }
+  const closeSheet = () => { $('#sheet').hidden = true; };
+  $('#libBtn').addEventListener('click', openSheet);
+  $('#sheetClose').addEventListener('click', closeSheet);
+  $('#sheet').addEventListener('click', (e) => { if (e.target.id === 'sheet') closeSheet(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeSheet(); $('#lightbox').hidden = true; } });
+
+  // ---------- surprise ----------
+  $('#surpriseBtn').addEventListener('click', () => {
+    const seen = store.get(seenKey(), []);
+    const current = decodeURIComponent((location.hash.match(/^#car\/(.+)$/) || [])[1] || '');
+    let pool = index.filter((x) => !seen.includes(x.id) && x.id !== current);
+    if (!pool.length) pool = index.filter((x) => x.id !== current);
+    if (!pool.length) return;
+    location.hash = `car/${encodeURIComponent(pool[Math.floor(Math.random() * pool.length)].id)}`;
+  });
+
+  // ---------- routing ----------
+  function route() {
+    const h = location.hash.replace(/^#/, '');
+    if (h === 'library') return renderLibrary();
+    if (h === 'saved') return renderSaved();
+    const m = h.match(/^car\/(.+)$/);
+    if (m) return renderEntry(decodeURIComponent(m[1]));
+    if (!index.length) { view.innerHTML = '<p class="empty">No entries yet — the first one arrives tomorrow morning.</p>'; return; }
+    return renderEntry(index[index.length - 1].id, { isToday: true });
+  }
+  window.addEventListener('hashchange', route);
+
+  // ---------- start ----------
+  (async () => {
+    try {
+      libraries = await getJSON('data/libraries.json');
+      await useLibrary(store.get('library', 'automotive'));
+      route();
+    } catch (e) {
+      console.error(e);
+      view.innerHTML = '<p class="empty">Could not load the library. Try again in a moment.</p>';
+    }
+  })();
+})();
