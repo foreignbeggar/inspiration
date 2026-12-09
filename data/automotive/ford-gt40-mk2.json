@@ -1,0 +1,20 @@
+{
+  "id": "ford-gt40-mk2",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Ford GT40 Mk II",
+  "subtitle": "Ford and Shelby American, from Roy Lunn's GT40 · Le Mans, 1966",
+  "type": "Race car",
+  "studio": "Ford / Shelby American",
+  "designer": "Roy Lunn (GT40), Carroll Shelby's team (Mk II)",
+  "year": 1966,
+  "tags": ["Ford", "USA / UK", "1960s"],
+  "story": ["The GT40 grew out of Henry Ford II's failed attempt to buy Ferrari. Ford engineer Roy Lunn led the original car, built at Slough in England with help from Lola's Eric Broadley, and Carroll Shelby took over the programme after early failures.", "Shelby American and Holman-Moody squeezed the 7.0-litre 427 'big block' V8 from Ford's NASCAR and Galaxie world into the car, with a new Kar Kraft four-speed gearbox. That car became the Mk II.", "In 1966 Ford fielded eight Mk IIs at Le Mans and finished 1-2-3, ending Ferrari's streak. Bruce McLaren and Chris Amon were declared winners after a staged formation finish robbed Ken Miles and Denny Hulme, a story later told in the film Le Mans '66 (Ford v Ferrari)."],
+  "design": [{"title": "Forty inches", "text": "The name comes from the car's height: 40 inches at the top of the windscreen. The whole shape is low and wide to make the most of that limit."}, {"title": "Doors cut into the roof", "text": "The doors wrap up into the roof so drivers can climb into such a low car. It became a GT40 signature that the modern Ford GT still echoes."}, {"title": "A big engine in a small car", "text": "Fitting the 427 meant reworking the rear structure and cooling, visible in the scoops and ducts behind the doors. The car looks muscular rather than delicate."}, {"title": "Team colours", "text": "At Le Mans 1966 the cars ran in bold solid colours with contrasting stripes, including the black-and-silver winner and the light-blue Miles/Hulme car. Gulf blue-and-orange came later, on the Mk I."}],
+  "specs": [["Programme lead", "Roy Lunn; run by Shelby American and Holman-Moody"], ["Engine", "7.0 L (427 cu in) Ford FE V8"], ["Gearbox", "Kar Kraft four-speed"], ["Height", "≈40 in (1,029 mm) at the windscreen"], ["Le Mans 1966", "1-2-3 finish"], ["Winners", "Bruce McLaren / Chris Amon"], ["GT40s built (all marks)", "≈105 (1964–69)"]],
+  "why": "It is the car that broke Ferrari's grip on Le Mans and made a big American V8 a winner in Europe. Its low, wide stance and roof-cut doors are still a reference for endurance-racer proportions.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ford_GT40"}, {"title": "The Henry Ford: 1966 Le Mans photos", "url": "https://www.thehenryford.org/collections-and-research/digital-collections/artifact/536741"}, {"title": "Supercar Nostalgia", "url": "https://supercarnostalgia.com/blog/ford-gt40-mk2-66"}],
+  "photos": {"category": "Ford GT40 Mk II", "search": "Ford GT40 Mk II 1966"},
+  "gallery": [{"title": "The Henry Ford: 1966 Le Mans race photos", "url": "https://www.thehenryford.org/collections-and-research/digital-collections/artifact/536741"}, {"title": "The Henry Ford: the winning #2 car", "url": "https://thehenryford.org/artifact/423240"}, {"title": "Supercar Nostalgia: technical appraisal", "url": "https://supercarnostalgia.com/blog/ford-gt40-mk2-66"}],
+  "readMinutes": 7
+}

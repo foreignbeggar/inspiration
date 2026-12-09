@@ -1,0 +1,20 @@
+{
+  "id": "jaguar-xjr-9",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Jaguar XJR-9",
+  "subtitle": "Tony Southgate for TWR · Le Mans, 1988",
+  "type": "Race car",
+  "studio": "Tom Walkinshaw Racing",
+  "designer": "Tony Southgate",
+  "year": 1988,
+  "tags": ["Jaguar", "UK", "1980s"],
+  "story": ["Jaguar returned to top-level sportscar racing through Tom Walkinshaw Racing, and Tony Southgate designed the XJR series around a big naturally aspirated V12 derived from the road-going XJS.", "The XJR-9 debuted with a win at the 1988 Daytona 24 Hours in American Castrol colours. In Europe it raced in Silk Cut colours and won six championship rounds.", "At Le Mans 1988 the car of Jan Lammers, Johnny Dumfries and Andy Wallace won, ending Porsche's run of victories since 1981 and giving Jaguar its first Le Mans win since 1957."],
+  "design": [{"title": "Covered rear wheels", "text": "Spats over the rear wheels and a smooth tail cut drag on the Mulsanne straight. They give the car a sleek, almost streamliner look."}, {"title": "A V12 instead of turbos", "text": "While rivals used turbos, Jaguar kept a 7.0-litre V12. The long engine shapes the long rear deck."}, {"title": "Composite tub", "text": "The chassis is a carbon fibre and Kevlar monocoque under a carbon body, advanced for its time."}, {"title": "Purple and white", "text": "The Silk Cut livery, white with purple and gold, is one of the defining racing schemes of the 1980s. The American Castrol cars wore white, green and red."}],
+  "specs": [["Designer", "Tony Southgate"], ["Builder", "Tom Walkinshaw Racing"], ["Engine", "7.0 L V12 (6.0 L in IMSA)"], ["Power", "≈750 hp"], ["Weight", "≈880 kg"], ["Chassis", "Carbon fibre / Kevlar monocoque"], ["Le Mans", "Overall win 1988"], ["1988 season", "Teams and drivers' titles (Martin Brundle)"]],
+  "why": "It brought Jaguar back to the top of Le Mans and broke Porsche's dominance. Its covered wheels and Silk Cut livery make it one of the most recognisable Group C shapes.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Jaguar_XJR-9"}, {"title": "Supercars.net: A Cut Above", "url": "https://www.supercars.net/blog/a-cut-above/"}, {"title": "Petrolicious", "url": "https://petrolicious.com/blogs/articles/jaguar-s-greatest-victory-and-the-end-of-a-line"}],
+  "photos": {"category": "Jaguar XJR-9", "search": "Jaguar XJR-9 Silk Cut"},
+  "gallery": [{"title": "Jalopnik: a closer look at the Le Mans winner", "url": "https://jalopnik.com/take-a-closer-look-at-the-le-mans-winning-silk-cut-jagu-1825605865"}, {"title": "Supercars.net: XJR-9 and XJR-12 photos", "url": "https://www.supercars.net/blog/a-cut-above/"}, {"title": "evo: XJR-9 pictures", "url": "https://www.evo.co.uk/jaguar/xjr/1449/jaguar-xjr-9-pictures"}],
+  "readMinutes": 7
+}

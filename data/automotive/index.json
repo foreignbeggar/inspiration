@@ -9,5 +9,10 @@
   {"id": "lexus-lfa", "title": "Lexus LFA", "studio": "Lexus", "designer": "Lexus design team (with Leonardo Fioravanti)", "year": 2010, "type": "Production", "date": "2026-12-09"},
   {"id": "mercedes-vision-avtr", "title": "Mercedes-Benz Vision AVTR", "studio": "Mercedes-Benz", "designer": "Gorden Wagener (chief design officer)", "year": 2020, "type": "Concept", "date": "2026-12-09"},
   {"id": "koenigsegg-jesko", "title": "Koenigsegg Jesko", "studio": "Koenigsegg", "designer": "Koenigsegg design team (Christian von Koenigsegg)", "year": 2019, "type": "Production", "date": "2026-12-09"},
-  {"id": "pagani-utopia", "title": "Pagani Utopia", "studio": "Pagani", "designer": "Horacio Pagani", "year": 2022, "type": "Production", "date": "2026-12-09"}
+  {"id": "pagani-utopia", "title": "Pagani Utopia", "studio": "Pagani", "designer": "Horacio Pagani", "year": 2022, "type": "Production", "date": "2026-12-09"},
+  {"id": "porsche-917k", "title": "Porsche 917K", "studio": "Porsche", "designer": "Helmuth Bott (chassis), Hans Mezger (engine)", "year": 1970, "type": "Race car", "date": "2026-12-10"},
+  {"id": "ford-gt40-mk2", "title": "Ford GT40 Mk II", "studio": "Ford / Shelby American", "designer": "Roy Lunn (GT40), Carroll Shelby's team (Mk II)", "year": 1966, "type": "Race car", "date": "2026-12-10"},
+  {"id": "porsche-956", "title": "Porsche 956", "studio": "Porsche", "designer": "Norbert Singer", "year": 1982, "type": "Race car", "date": "2026-12-10"},
+  {"id": "jaguar-xjr-9", "title": "Jaguar XJR-9", "studio": "Tom Walkinshaw Racing", "designer": "Tony Southgate", "year": 1988, "type": "Race car", "date": "2026-12-10"},
+  {"id": "sauber-mercedes-c9", "title": "Sauber-Mercedes C9", "studio": "Sauber", "designer": "Peter Sauber, Heini Mader, Leo Ress", "year": 1989, "type": "Race car", "date": "2026-12-10"}
 ]

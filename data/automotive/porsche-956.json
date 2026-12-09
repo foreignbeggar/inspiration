@@ -1,0 +1,21 @@
+{
+  "id": "porsche-956",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Porsche 956",
+  "subtitle": "Norbert Singer · Group C, 1982",
+  "type": "Race car",
+  "studio": "Porsche",
+  "designer": "Norbert Singer",
+  "year": 1982,
+  "tags": ["Porsche", "Germany", "1980s"],
+  "story": ["When Group C arrived in 1982, with fuel limits instead of engine limits, Porsche's Norbert Singer designed the 956 from a clean sheet. It was Porsche's first car with an aluminium monocoque and its first to use ground effect.", "It won at the first attempt: factory cars finished 1-2-3 at Le Mans in 1982, led by Jacky Ickx and Derek Bell, and 956s won Le Mans every year until 1985. Around 28 were built and sold to privateers, who filled the grids.", "In 1983 Stefan Bellof lapped the Nürburgring Nordschleife in 6:11.13 in a 956 during qualifying, a record that stood for 35 years. The longer 962 replaced it from 1985."],
+  "design": [{"title": "Air under the car", "text": "Two big venturi tunnels under the body suck the car to the road. The bodywork above is smooth and calm because the work happens underneath."}, {"title": "Aluminium tub", "text": "An aluminium monocoque replaced Porsche's old tube frames, helping the car reach the 800 kg minimum weight with a stiff structure."}, {"title": "Long and low", "text": "The cab-forward cockpit, long tail and full-width rear wing set the template for every Group C car that followed."}, {"title": "Rothmans and the privateers", "text": "The factory cars wore Rothmans white, blue and gold, while private teams painted 956s in dozens of sponsor schemes. It is one of the richest cars for livery reference."}],
+  "specs": [["Designer", "Norbert Singer"], ["Category", "Group C"], ["Engine", "2.65 L twin-turbo flat-six"], ["Power", "≈635 hp"], ["Chassis", "Aluminium monocoque (first for Porsche)"], ["Le Mans", "Wins 1982–1985 (with 962 era overlap)"], ["Lap record", "Nordschleife 6:11.13, Stefan Bellof, 1983"], ["Built", "28 factory cars (1982–84)"]],
+  "why": "It defined Group C and made ground effect mainstream in sportscar racing. Its proportions are the archetype of the 1980s endurance prototype.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Porsche_956"}, {"title": "Porsche: how the 956 became a legend", "url": "https://porsche.com/stories/innovation/how-the-porsche-956-became-an-endurance-racing-legend"}],
+  "photos": {"category": "Porsche 956", "search": "Porsche 956 Rothmans"},
+  "videos": [{"id": "4MbSn5rOv38", "title": "Stefan Bellof's 6:11.13 Nordschleife lap", "channel": "YouTube"}],
+  "gallery": [{"title": "Porsche: the 956 story", "url": "https://porsche.com/stories/innovation/how-the-porsche-956-became-an-endurance-racing-legend"}, {"title": "Goodwood: Derek Bell's 956 onboard", "url": "https://goodwood.com/grr/race/historic/video-driving-a-porsche-956-round-the-old-nurburgring-nordschleife-looks-terrifying"}, {"title": "Google Images: privateer 956 liveries", "url": "https://www.google.com/search?tbm=isch&q=Porsche+956+Joest+Kremer+livery"}],
+  "readMinutes": 7
+}

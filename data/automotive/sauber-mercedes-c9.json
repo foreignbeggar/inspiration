@@ -1,0 +1,20 @@
+{
+  "id": "sauber-mercedes-c9",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Sauber-Mercedes C9",
+  "subtitle": "Peter Sauber, Heini Mader and Leo Ress · Le Mans, 1989",
+  "type": "Race car",
+  "studio": "Sauber",
+  "designer": "Peter Sauber, Heini Mader, Leo Ress",
+  "year": 1989,
+  "tags": ["Sauber-Mercedes", "Switzerland / Germany", "1980s"],
+  "story": ["Swiss constructor Peter Sauber had been building Group C cars with Mercedes engines, and Mercedes-Benz gradually came back to racing through his team. The C9 appeared in 1987, run under the Kouros fragrance name.", "By 1989 Mercedes was fully involved, and the cars switched to plain silver, reviving the 'Silver Arrows' name. The C9 won every championship round that year except one, and Jean-Louis Schlesser took the drivers' title.", "At Le Mans 1989 C9s finished first and second. In qualifying one car reached about 400 km/h on the Mulsanne Straight."],
+  "design": [{"title": "A bar of soap", "text": "The body is smooth and rounded with very few edges, shaped for low drag at Le Mans. Its simplicity makes it feel modern even today."}, {"title": "Twin-turbo V8", "text": "A 5.0-litre twin-turbo Mercedes V8 sits behind the driver; output varied with boost from about 720 to over 800 hp."}, {"title": "Black to silver", "text": "Early cars were black (Kouros, then AEG), but the 1989 cars wore unpainted-looking silver, a deliberate nod to the pre-war Silver Arrows."}, {"title": "Built for the straight", "text": "Low wings and long bodywork were tuned for Le Mans top speed, a reminder of how long straights shaped car design."}],
+  "specs": [["Designers", "Peter Sauber, Heini Mader, Leo Ress"], ["Engine", "5.0 L twin-turbo V8 (M117, then M119)"], ["Power", "≈720–820 hp (with boost)"], ["Weight", "≈905 kg"], ["Top speed", "≈400 km/h at Le Mans, 1989"], ["Le Mans", "1-2 finish, 1989"], ["Built", "6 chassis"]],
+  "why": "It marked Mercedes' return to top-level racing and the rebirth of the Silver Arrows image. Its smooth, low-drag body is a classic of Group C design.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Sauber_C9"}, {"title": "Classic Driver", "url": "https://www.classicdriver.com/en/article/sponsored-content/how-sauber-mercedes-c9-took-racing-world-storm"}, {"title": "Petrolicious", "url": "https://petrolicious.com/blogs/articles/the-incredible-story-of-the-mercedes-sauber-c9"}],
+  "photos": {"category": "Sauber C9", "search": "Sauber Mercedes C9"},
+  "gallery": [{"title": "Classic Driver: C9 photo set", "url": "https://www.classicdriver.com/en/article/sponsored-content/how-sauber-mercedes-c9-took-racing-world-storm"}, {"title": "Petrolicious: the C9 story", "url": "https://petrolicious.com/blogs/articles/the-incredible-story-of-the-mercedes-sauber-c9"}, {"title": "Google Images: Kouros black C9", "url": "https://www.google.com/search?tbm=isch&q=Kouros+Sauber+C9"}],
+  "readMinutes": 7
+}

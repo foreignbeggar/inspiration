@@ -1,0 +1,21 @@
+{
+  "id": "porsche-917k",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Porsche 917K",
+  "subtitle": "Helmuth Bott and Hans Mezger under Ferdinand Piëch · Le Mans, 1970",
+  "type": "Race car",
+  "studio": "Porsche",
+  "designer": "Helmuth Bott (chassis), Hans Mezger (engine)",
+  "year": 1970,
+  "tags": ["Porsche", "Germany", "1970s"],
+  "story": ["Porsche started the 917 in July 1968 with one goal: an overall win at Le Mans. Under motorsport chief Ferdinand Piëch, Helmuth Bott took the chassis and Hans Mezger the engine, and 25 cars had to be built just to make the car legal to race.", "The first long-tail cars were frightening at speed. At the Österreichring in late 1969 the team, with John Wyer's Gulf-backed squad, taped and riveted a shorter, upswept tail onto the car, and the 917K ('Kurzheck', short tail) was born.", "In June 1970 the red-and-white Porsche Salzburg car of Hans Herrmann and Richard Attwood gave Porsche its first overall Le Mans win, and a 917K won again in 1971. Later turbo versions crushed the Can-Am series with over 1,000 hp."],
+  "design": [{"title": "A short tail made in a garage", "text": "The K's upswept tail was improvised with aluminium sheet and tape during testing to cure lift at the rear. That quick fix became one of the most famous silhouettes in racing."}, {"title": "Flat-12 at the centre", "text": "The air-cooled flat-12 is so wide and low that the body is essentially wrapped around it. A big cooling fan sits flat on top of the engine, visible through the rear deck."}, {"title": "Driver far forward", "text": "The cockpit is pushed so far forward that the driver's feet sit ahead of the front axle line. It gives the car its long rear deck and stubby nose."}, {"title": "Liveries that became icons", "text": "Gulf powder blue and orange (the JW cars and the film Le Mans), Salzburg red and white (the 1970 winner) and Martini's blue-green 'Hippie' psychedelic swirls on the long-tail. The 917/20 'Pink Pig' was painted pink and marked up like a butcher's diagram."}, {"title": "Fins and tails", "text": "The 1971 cars added small vertical fins to the K tail, while the long-tail 917L ran much longer, smoother bodywork for the Mulsanne straight."}],
+  "specs": [["Chassis", "Helmuth Bott"], ["Engine designer", "Hans Mezger"], ["Engine", "Air-cooled flat-12, 4.5 L growing to 5.0 L"], ["Power", "≈520 hp (1969) to ≈630 hp (5.0 L)"], ["Weight", "≈820 kg+ (sources vary by year)"], ["Le Mans", "Overall wins 1970 and 1971"], ["Homologation run", "25 cars (1969)"], ["Built", "≈59 cars, 1969–71 (sources vary)"]],
+  "why": "It turned Porsche from a class winner into the outright king of Le Mans, and its liveries are some of the most copied in motorsport. As a design object it shows how a single aerodynamic fix can define a car's whole identity.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Porsche_917"}, {"title": "Grassroots Motorsports (Hurley Haywood video)", "url": "https://grassrootsmotorsports.com/video/exclusive-hurley-haywood-on-the-history-of-the-porsche-917"}],
+  "photos": {"category": "Porsche 917", "search": "Porsche 917K Gulf Salzburg"},
+  "videos": [{"id": "2iFtSRtf8Vc", "title": "The car that beat the rule book: Porsche 917", "channel": "Grassroots Motorsports"}],
+  "gallery": [{"title": "Google Images: 917 Gulf livery", "url": "https://www.google.com/search?tbm=isch&q=Porsche+917K+Gulf+livery"}, {"title": "Google Images: 917 Martini 'Hippie'", "url": "https://www.google.com/search?tbm=isch&q=Porsche+917+Martini+hippie+livery"}, {"title": "Google Images: 917/20 Pink Pig", "url": "https://www.google.com/search?tbm=isch&q=Porsche+917%2F20+Pink+Pig"}],
+  "readMinutes": 7
+}
