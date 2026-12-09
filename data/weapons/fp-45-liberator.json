@@ -1,0 +1,20 @@
+{
+  "id": "fp-45-liberator",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "FP-45 Liberator",
+  "subtitle": "George Hyde, General Motors · USA, 1942",
+  "type": "Production",
+  "studio": "General Motors (Guide Lamp)",
+  "designer": "George Hyde",
+  "year": 1942,
+  "tags": ["Single-shot pistol", "USA", "1940s"],
+  "story": ["In 1942 the United States planned to drop cheap pistols to resistance fighters in occupied countries. George Hyde of General Motors designed the Liberator, and GM's Guide Lamp division built about a million in roughly 11 weeks.", "It was a single-shot .45 pistol made from about 23 mostly stamped parts, costing $2.10 each. To hide the programme it was called a 'Flare Projector Caliber .45'.", "Its main purpose was psychological: to make occupying troops fear that any civilian might be armed. Distribution was patchy, and many were later dumped at sea or scrapped."],
+  "design": [{"title": "Sheet-metal object", "text": "Pressed steel and simple shapes make it look more like a tool or toy than a firearm."}, {"title": "Minimum parts", "text": "With only about 23 parts, it is a study in reducing a design to the bare minimum."}, {"title": "Comic instructions", "text": "It shipped with wordless picture instructions so anyone, in any language, could understand it."}, {"title": "Disposable by design", "text": "It was made to be cheap and expendable, an extreme example of design for mass production."}],
+  "specs": [["Designer", "George Hyde (GM Inland Division)"], ["Maker", "GM Guide Lamp Division"], ["Type", "Single-shot pistol"], ["Cartridge", ".45 ACP"], ["Parts", "≈23"], ["Cost", "$2.10 (1942)"], ["Built", "≈1,000,000 in about 11 weeks"]],
+  "why": "It is the ultimate 'cheap and fast' weapon, a fascinating lesson in designing for speed of manufacture and psychological effect.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/FP-45_Liberator"}],
+  "photos": {"category": "FP-45 Liberator", "search": "FP-45 Liberator pistol"},
+  "gallery": [{"title": "Google Images: FP-45 Liberator", "url": "https://www.google.com/search?tbm=isch&q=FP-45+Liberator+pistol"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Liberator"}],
+  "readMinutes": 7
+}

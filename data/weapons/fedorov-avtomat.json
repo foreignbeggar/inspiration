@@ -1,0 +1,20 @@
+{
+  "id": "fedorov-avtomat",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Fedorov Avtomat",
+  "subtitle": "Vladimir Fedorov with Vasily Degtyaryov · Russia, 1916",
+  "type": "Limited production",
+  "studio": "Kovrov factory",
+  "designer": "Vladimir Fedorov",
+  "year": 1916,
+  "tags": ["Automatic rifle", "Russia", "1910s"],
+  "story": ["Vladimir Fedorov began a semi-automatic rifle in 1906, helped by Vasily Degtyaryov, who later became a famous designer himself. After seeing the French Chauchat in 1915, he turned it into a select-fire weapon between a rifle and a machine gun.", "His own 6.5 mm round couldn't be produced, so the rifle used the Japanese 6.5×50 mm Arisaka cartridge, which Russia was importing in large numbers.", "About 3,200 were made at Kovrov from 1915 to 1925. It saw limited action in the First World War, more in the Russian Civil War, and was reissued during the Winter War. It is often called one of the first assault rifles."],
+  "design": [{"title": "A rifle with a magazine", "text": "A curved 25-round box magazine under a wooden rifle body was new for 1916."}, {"title": "Short and handy", "text": "Shorter than standard rifles of the time, with a front grip on some versions."}, {"title": "Early hybrid", "text": "It sits between the classic wooden rifle and the modern assault rifle, both in function and in look."}, {"title": "Foreign cartridge", "text": "Using a Japanese round was a practical choice that eventually doomed it."}],
+  "specs": [["Designer", "Vladimir Fedorov"], ["Assistant", "Vasily Degtyaryov"], ["Cartridge", "6.5×50 mm Arisaka"], ["Magazine", "25-round curved box"], ["Weight", "≈4.4 kg"], ["Built", "≈3,200 (1915–25)"], ["Service", "WWI, Russian Civil War, Winter War"]],
+  "why": "It is one of the first rifles to look and work like an assault rifle, 30 years before the StG 44. A great reference for transitional, early-modern weapon forms.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Fedorov_Avtomat"}],
+  "photos": {"category": "Fedorov Avtomat", "search": "Fedorov Avtomat"},
+  "gallery": [{"title": "Google Images: Fedorov Avtomat", "url": "https://www.google.com/search?tbm=isch&q=Fedorov+Avtomat+rifle"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Fedorov"}],
+  "readMinutes": 7
+}

@@ -1,0 +1,20 @@
+{
+  "id": "fg-42",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "FG 42",
+  "subtitle": "Louis Stange at Rheinmetall-Borsig · Germany, 1942",
+  "type": "Limited production",
+  "studio": "Rheinmetall-Borsig / Krieghoff",
+  "designer": "Louis Stange",
+  "year": 1942,
+  "tags": ["Battle rifle", "Germany", "1940s"],
+  "story": ["After heavy losses on Crete, where paratroopers dropped without their rifles, the Luftwaffe wanted a single weapon a paratrooper could carry that could act as both rifle and light machine gun.", "Louis Stange of Rheinmetall-Borsig designed the FG 42, which passed trials in 1942. It used the full-power 7.92×57 mm rifle cartridge.", "Only about 7,000 were built, later by Krieghoff. It was used in the 1943 Gran Sasso raid and on the Western Front, and some of its ideas were later studied for the American M60 machine gun."],
+  "design": [{"title": "Magazine on the side", "text": "The box magazine sticks out horizontally from the left side, a striking asymmetric silhouette."}, {"title": "Straight-line stock", "text": "The stock is in line with the barrel to reduce muzzle climb, giving it a futuristic profile for 1942."}, {"title": "Raked grip", "text": "Early versions had a sharply angled pistol grip; later ones had a near-vertical grip and wooden stock."}, {"title": "Bipod and compact body", "text": "An integrated bipod and compact layout made it a rifle and light machine gun in one."}],
+  "specs": [["Designer", "Louis Stange"], ["Makers", "Rheinmetall-Borsig, then Krieghoff"], ["Cartridge", "7.92×57 mm Mauser"], ["Magazine", "Side-mounted box"], ["Action", "Gas-operated (closed bolt semi, open bolt auto)"], ["Built", "≈7,000 (1943–45)"], ["Users", "Luftwaffe paratroopers"]],
+  "why": "It was decades ahead in layout and is one of the most futuristic-looking WWII weapons. Its side magazine and straight-line stock are excellent references for asymmetric rifles.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/FG_42"}],
+  "photos": {"category": "FG 42", "search": "FG 42 rifle"},
+  "gallery": [{"title": "Google Images: FG 42 early and late models", "url": "https://www.google.com/search?tbm=isch&q=FG+42+Type+I+Type+II"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=FG42"}],
+  "readMinutes": 7
+}

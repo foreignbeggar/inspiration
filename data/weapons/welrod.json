@@ -1,0 +1,20 @@
+{
+  "id": "welrod",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Welrod",
+  "subtitle": "Major Hugh Reeves, Station IX · Britain, 1942",
+  "type": "Limited production",
+  "studio": "SOE Station IX (Welwyn)",
+  "designer": "Hugh Reeves",
+  "year": 1942,
+  "tags": ["Covert pistol", "Britain", "1940s"],
+  "story": ["The Welrod was created in 1942 by Major Hugh Reeves at a secret British research station in Welwyn, known as Station IX, for the Special Operations Executive (SOE).", "Its name follows the station's naming habit: 'Wel' for Welwyn gadgets and 'rod', old gangster slang for a gun.", "About 2,800 were made during the war for SOE, the American OSS and resistance groups, and around 14,000 in all including later production. Reported use continued into the Cold War."],
+  "design": [{"title": "A tube, not a pistol", "text": "It looks like a plain metal tube with a grip, designed to look harmless and not obviously like a gun."}, {"title": "The magazine is the grip", "text": "The grip doubles as the magazine, removing anything that looks like a pistol frame."}, {"title": "Unmarked", "text": "Many examples carry no maker's marks, part of their covert role."}, {"title": "Spy-world aesthetic", "text": "Its industrial, utilitarian shape is the opposite of glamorous spy-film guns, and more convincing for it."}],
+  "specs": [["Designer", "Major Hugh Reeves"], ["Developed at", "Station IX, Welwyn"], ["Type", "Integrally suppressed bolt-action pistol"], ["Calibres", ".32 ACP, 9×19 mm"], ["Built", "≈2,800 wartime; ≈14,000 total"], ["Users", "SOE, OSS, resistance groups"]],
+  "why": "It is a classic of covert design, shaped to look like anything but a gun. Ideal reference for stealth or disguised weapons.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Welrod"}],
+  "photos": {"category": "Welrod", "search": "Welrod pistol"},
+  "gallery": [{"title": "Google Images: Welrod", "url": "https://www.google.com/search?tbm=isch&q=Welrod+Mk+II"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Welrod"}],
+  "readMinutes": 7
+}

@@ -20,5 +20,11 @@
   {"id": "pedersen-device", "title": "Pedersen Device", "studio": "Remington Arms", "designer": "John Pedersen", "year": 1918, "type": "Limited production", "date": "2026-12-10"},
   {"id": "chauchat", "title": "Chauchat (CSRG Mle 1915)", "studio": "Gladiator / SIDARME", "designer": "Louis Chauchat, Charles Sutter, Paul Ribeyrolles", "year": 1915, "type": "Production", "date": "2026-12-10"},
   {"id": "lewis-gun", "title": "Lewis Gun", "studio": "BSA (Birmingham Small Arms)", "designer": "Isaac Newton Lewis", "year": 1911, "type": "Production", "date": "2026-12-10"},
-  {"id": "thompson-m1921", "title": "Thompson M1921", "studio": "Auto-Ordnance", "designer": "John T. Thompson", "year": 1921, "type": "Production", "date": "2026-12-10"}
+  {"id": "thompson-m1921", "title": "Thompson M1921", "studio": "Auto-Ordnance", "designer": "John T. Thompson", "year": 1921, "type": "Production", "date": "2026-12-10"},
+  {"id": "krummlauf", "title": "Krummlauf (Curved Barrel)", "studio": "German Army ordnance", "designer": "German Army ordnance", "year": 1944, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "stg-44", "title": "Sturmgewehr 44", "studio": "C.G. Haenel", "designer": "Hugo Schmeisser", "year": 1943, "type": "Production", "date": "2026-12-10"},
+  {"id": "fg-42", "title": "FG 42", "studio": "Rheinmetall-Borsig / Krieghoff", "designer": "Louis Stange", "year": 1942, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "welrod", "title": "Welrod", "studio": "SOE Station IX (Welwyn)", "designer": "Hugh Reeves", "year": 1942, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "fp-45-liberator", "title": "FP-45 Liberator", "studio": "General Motors (Guide Lamp)", "designer": "George Hyde", "year": 1942, "type": "Production", "date": "2026-12-10"},
+  {"id": "fedorov-avtomat", "title": "Fedorov Avtomat", "studio": "Kovrov factory", "designer": "Vladimir Fedorov", "year": 1916, "type": "Limited production", "date": "2026-12-10"}
 ]

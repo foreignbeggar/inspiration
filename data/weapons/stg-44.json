@@ -1,0 +1,20 @@
+{
+  "id": "stg-44",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Sturmgewehr 44",
+  "subtitle": "Hugo Schmeisser at C.G. Haenel · Germany, 1943",
+  "type": "Production",
+  "studio": "C.G. Haenel",
+  "designer": "Hugo Schmeisser",
+  "year": 1943,
+  "tags": ["Assault rifle", "Germany", "1940s"],
+  "story": ["Hugo Schmeisser's team at C.G. Haenel in Suhl developed the rifle from 1938 to 1943, evolving from the MKb 42(H). It fired a new, shortened cartridge, the 7.92×33 mm Kurz, which made automatic fire controllable at real combat distances.", "It was called MP 43, then MP 44, and finally StG 44 ('assault rifle 44') in late 1944. That name became the generic term for this whole class of weapon.", "About 426,000 were made from 1943 to 1945 using stamped steel. It is often called the first successful assault rifle and influenced the Soviet AK-47."],
+  "design": [{"title": "The assault rifle layout", "text": "Curved box magazine, pistol grip, gas tube over the barrel and a fixed stock: the template for most rifles that followed."}, {"title": "Stamped steel", "text": "Much of the body is pressed sheet metal, giving it ribbed, industrial surfaces quite unlike older machined rifles."}, {"title": "Long curved magazine", "text": "The 30-round magazine curves forward, a strong part of its profile."}, {"title": "Heavy for its role", "text": "At about 4.6 kg empty it is heavier than later assault rifles, and looks solid and blocky."}],
+  "specs": [["Designer", "Hugo Schmeisser"], ["Maker", "C.G. Haenel (and others)"], ["Cartridge", "7.92×33 mm Kurz"], ["Magazine", "30 rounds"], ["Weight", "≈4.6 kg empty"], ["Built", "≈426,000 (1943–45)"], ["Names", "MP 43 → MP 44 → StG 44"]],
+  "why": "It created the assault rifle as a category, so almost every modern rifle traces back to it. Its stamped-steel look is a key reference for gritty, industrial weapon designs.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/StG_44"}],
+  "photos": {"category": "StG 44", "search": "Sturmgewehr 44"},
+  "gallery": [{"title": "Google Images: StG 44", "url": "https://www.google.com/search?tbm=isch&q=Sturmgewehr+44+museum"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=StG+44"}],
+  "readMinutes": 7
+}

@@ -1,0 +1,20 @@
+{
+  "id": "krummlauf",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Krummlauf (Curved Barrel)",
+  "subtitle": "German Army · World War II",
+  "type": "Limited production",
+  "studio": "German Army ordnance",
+  "designer": "German Army ordnance",
+  "year": 1944,
+  "tags": ["Rifle attachment", "Germany", "1940s"],
+  "story": ["The Krummlauf was a German wartime experiment: a bent barrel attachment for the StG 44 assault rifle, with a periscope sight so a soldier could shoot around a corner without exposing himself.", "Versions were made with 30°, 45°, 60° and 90° bends. A 'P' version was meant for tanks, to cover blind spots close to the vehicle, and some Panzer IV/70 tank destroyers had a roof mount for it.", "Only the 30° infantry version was made in quantity. Barrel life was very short, a few hundred rounds, and bullets sometimes broke up in the bend."],
+  "design": [{"title": "A rifle that bends", "text": "The curved barrel is one of the most surreal shapes in firearms history, almost cartoon-like."}, {"title": "Periscope sight", "text": "A mirror-and-prism sight sits on the curved section, giving the user a view around the corner."}, {"title": "Add-on, not a new gun", "text": "It clips onto an existing rifle, an early example of a mission-specific attachment."}, {"title": "Tank version", "text": "The tank variant turns a rifle into a fixed defensive weapon on a vehicle roof."}],
+  "specs": [["Base weapon", "StG 44"], ["Bends", "30°, 45°, 60°, 90° (30° most produced)"], ["Sight", "Periscope / prism sight"], ["Barrel life", "≈300 rounds (30°), ≈160 (45°)"], ["Versions", "'I' (infantry), 'P' (tanks)"], ["Era", "World War II"]],
+  "why": "It is the definitive 'strange but real' weapon and a perfect reference for exotic attachments in game design. Few objects show so clearly how a single problem can produce a bizarre form.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Krummlauf"}],
+  "photos": {"category": "Krummlauf", "search": "Krummlauf curved barrel StG 44"},
+  "gallery": [{"title": "Google Images: Krummlauf", "url": "https://www.google.com/search?tbm=isch&q=Krummlauf+StG+44+curved+barrel"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Krummlauf"}],
+  "readMinutes": 7
+}
