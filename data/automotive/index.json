@@ -4,5 +4,10 @@
   {"id": "alfa-romeo-carabo", "title": "Alfa Romeo Carabo", "studio": "Bertone", "designer": "Marcello Gandini", "year": 1968, "type": "Concept", "date": "2026-12-09"},
   {"id": "aston-martin-db4-gt-zagato", "title": "Aston Martin DB4 GT Zagato", "studio": "Zagato", "designer": "Ercole Spada", "year": 1960, "type": "Production", "date": "2026-12-09"},
   {"id": "maserati-boomerang", "title": "Maserati Boomerang", "studio": "Italdesign Giugiaro", "designer": "Giorgetto Giugiaro", "year": 1972, "type": "Concept", "date": "2026-12-09"},
-  {"id": "de-tomaso-mangusta", "title": "De Tomaso Mangusta", "studio": "Ghia", "designer": "Giorgetto Giugiaro", "year": 1967, "type": "Production", "date": "2026-12-09"}
+  {"id": "de-tomaso-mangusta", "title": "De Tomaso Mangusta", "studio": "Ghia", "designer": "Giorgetto Giugiaro", "year": 1967, "type": "Production", "date": "2026-12-09"},
+  {"id": "peugeot-onyx", "title": "Peugeot Onyx", "studio": "Peugeot", "designer": "Gilles Vidal / Sandeep Bhambra", "year": 2012, "type": "Concept", "date": "2026-12-09"},
+  {"id": "lexus-lfa", "title": "Lexus LFA", "studio": "Lexus", "designer": "Lexus design team (with Leonardo Fioravanti)", "year": 2010, "type": "Production", "date": "2026-12-09"},
+  {"id": "mercedes-vision-avtr", "title": "Mercedes-Benz Vision AVTR", "studio": "Mercedes-Benz", "designer": "Gorden Wagener (chief design officer)", "year": 2020, "type": "Concept", "date": "2026-12-09"},
+  {"id": "koenigsegg-jesko", "title": "Koenigsegg Jesko", "studio": "Koenigsegg", "designer": "Koenigsegg design team (Christian von Koenigsegg)", "year": 2019, "type": "Production", "date": "2026-12-09"},
+  {"id": "pagani-utopia", "title": "Pagani Utopia", "studio": "Pagani", "designer": "Horacio Pagani", "year": 2022, "type": "Production", "date": "2026-12-09"}
 ]

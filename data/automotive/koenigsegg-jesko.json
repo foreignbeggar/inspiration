@@ -1,0 +1,21 @@
+{
+  "id": "koenigsegg-jesko",
+  "library": "automotive",
+  "date": "2026-12-09",
+  "title": "Koenigsegg Jesko",
+  "subtitle": "Koenigsegg design team · Geneva, 2019",
+  "type": "Production",
+  "studio": "Koenigsegg",
+  "designer": "Koenigsegg design team (Christian von Koenigsegg)",
+  "year": 2019,
+  "tags": ["Koenigsegg", "Sweden", "2010s"],
+  "story": ["The Jesko replaced the record-breaking Agera and was revealed at the 2019 Geneva show. It is named after Jesko von Koenigsegg, the father of company founder Christian von Koenigsegg.", "Koenigsegg could not find a gearbox light and fast enough, so it designed its own: the Light Speed Transmission, a nine-speed multi-clutch unit that can jump between any gears almost instantly. The 5.0-litre twin-turbo V8 was reworked with a flat-plane crank.", "The car comes in two versions: the Attack, built for downforce and the track, and the Absolut, shaped for the lowest possible drag and top speed. Both stay recognisably Koenigsegg in shape."],
+  "design": [{"title": "Two bodies, one car", "text": "The Attack wears a deep front splitter and a huge wing, while the Absolut drops the wing for two tail fins and a smoother tail. Comparing them shows how much aero goals change a silhouette."}, {"title": "A transmission as a design story", "text": "The Light Speed Transmission uses several wet clutches instead of synchro rings and weighs about 90 kg. Making it in-house was as much a statement of identity as an engineering decision."}, {"title": "Koenigsegg doors", "text": "The signature dihedral doors swing out and up in one motion. They define the side view and the brand as much as any surface line."}, {"title": "Drag measured to the last detail", "text": "The Absolut's CFD team refined every detail to reach a drag coefficient of 0.278. Smoothed wheel covers, a long tail and fins replace the wing."}, {"title": "Carbon everything", "text": "The body, chassis and even the wheels are carbon fibre. The exposed weave on many cars is part of the aesthetic."}],
+  "specs": [["Maker", "Koenigsegg"], ["Debut", "Geneva Motor Show, 2019"], ["Engine", "5.0 L twin-turbo V8, flat-plane crank"], ["Power", "≈1,280 hp (petrol), ≈1,600 hp (E85)"], ["Torque", "≈1,500 Nm"], ["Gearbox", "9-speed Light Speed Transmission"], ["Downforce", "Up to ≈1,400 kg (Attack)"], ["Drag", "0.278 Cd (Absolut)"], ["Length / wheelbase", "4,610 / 2,700 mm"]],
+  "why": "It shows a small Swedish maker out-engineering the industry giants, down to building its own gearbox. Its two versions are a perfect study in how downforce and low drag pull a design in opposite directions.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Koenigsegg_Jesko"}, {"title": "Koenigsegg: Jesko Attack", "url": "https://www.koenigsegg.com/model/jesko-attack"}, {"title": "Koenigsegg: Jesko Absolut", "url": "https://www.koenigsegg.com/model/jesko-absolut"}, {"title": "Carscoops: Light Speed Transmission", "url": "https://www.carscoops.com/2019/03/christian-von-koenigsegg-details-the-jeskos-innovative-light-speed-transmission/"}],
+  "photos": {"category": "Koenigsegg Jesko", "search": "Koenigsegg Jesko"},
+  "videos": [{"id": "E8fYy_5gXDg", "title": "Jesko: Full Walkthrough", "channel": "Koenigsegg"}, {"id": "TvVnSzFbv3c", "title": "Walkthrough of Jesko Propulsion", "channel": "Koenigsegg"}],
+  "gallery": [{"title": "Koenigsegg: Jesko Attack", "url": "https://www.koenigsegg.com/model/jesko-attack"}, {"title": "Koenigsegg: Light Speed Transmission", "url": "https://www.koenigsegg.com/lst"}, {"title": "Ultimatecarpage: Jesko gallery", "url": "https://www.ultimatecarpage.com/txt/7584/2/Koenigsegg-Jesko.html"}],
+  "readMinutes": 7
+}

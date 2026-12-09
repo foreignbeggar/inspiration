@@ -1,0 +1,21 @@
+{
+  "id": "lexus-lfa",
+  "library": "automotive",
+  "date": "2026-12-09",
+  "title": "Lexus LFA",
+  "subtitle": "Toyota design team with Leonardo Fioravanti · Tokyo, 2009",
+  "type": "Production",
+  "studio": "Lexus",
+  "designer": "Lexus design team (with Leonardo Fioravanti)",
+  "year": 2010,
+  "tags": ["Lexus", "Japan", "2010s"],
+  "story": ["The LFA began as the LF-A concept at the 2005 Detroit show, a design study with no production plan. Toyota developed it slowly as a technology testbed, with Italian designer Leonardo Fioravanti contributing to the design and Haruhiko Tanahashi as chief engineer.", "Late in development the team made a drastic call: switch the structure from aluminium to carbon fibre-reinforced plastic. Engineers reportedly bought a Porsche Carrera GT and cut it apart to study how carbon could work in a road car, and Toyota built its own carbon production process.", "The finished car was launched at the 2009 Tokyo Motor Show and built from late 2010 for about two years, capped at 500 cars. Its Yamaha-developed V10 and its sound made it a legend, and its design language still shows in the Lexus LC."],
+  "design": [{"title": "Carbon structure", "text": "About 65 per cent of the body is carbon fibre-reinforced plastic, including the passenger cell. The panels are pulled tight over the structure with very little overhang."}, {"title": "Front-mid engine, rear gearbox", "text": "The V10 sits behind the front axle and the six-speed sequential gearbox is at the rear, for balance. The long bonnet and cab-back proportions follow directly from that layout."}, {"title": "Breathing through the hips", "text": "The cooling radiators are mounted at the rear, fed by large vents in the flanks behind the doors. It frees the nose to be low and clean."}, {"title": "A triangle of exhausts", "text": "Three exhaust outlets are stacked in a triangle in the middle of the tail, framed by the diffuser. It is a strong, simple graphic that makes the rear instantly recognisable."}, {"title": "A moving instrument", "text": "The digital tachometer has a ring that physically slides across the display to reveal extra information, an interface idea built around the engine's very fast revs."}],
+  "specs": [["Chief engineer", "Haruhiko Tanahashi"], ["Debut", "Tokyo Motor Show, 2009"], ["Engine", "4.8 L V10 (1LR-GUE), co-developed with Yamaha"], ["Power", "≈553 hp @ 8,700 rpm"], ["Torque", "≈480 Nm"], ["Gearbox", "6-speed sequential, rear-mounted"], ["0–62 mph", "≈3.7 s"], ["Top speed", "≈325 km/h"], ["Built", "500 (2010–2012)"]],
+  "why": "It proved a Japanese maker could build a world-class supercar, and it pioneered carbon-fibre mass production at Toyota. Its proportions and graphic rear still influence Lexus design, and its engine is often called one of the best ever made.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lexus_LFA"}, {"title": "Lexus UK media", "url": "https://media.lexus.co.uk/lexus-lfa/"}, {"title": "evo", "url": "https://www.evo.co.uk/lexus/lfa"}, {"title": "carsales (carbon switch story)", "url": "https://www.carsales.com.au/editorial/details/lexus-lf-a-first-drive-26364"}],
+  "photos": {"category": "Lexus LFA", "search": "Lexus LFA"},
+  "videos": [{"id": "iu84tIZ7hjo", "title": "LFA Product Highlights", "channel": "Lexus USA"}],
+  "gallery": [{"title": "Lexus UK media: LFA", "url": "https://media.lexus.co.uk/lexus-lfa/"}, {"title": "Lexus magazine: LFA timeline", "url": "https://mag.lexus.co.uk/lexus-lfa-timeline/"}, {"title": "Supercar Nostalgia: technical appraisal", "url": "https://supercarnostalgia.com/blog/lexus-lfa"}],
+  "readMinutes": 7
+}

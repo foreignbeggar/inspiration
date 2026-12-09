@@ -1,0 +1,21 @@
+{
+  "id": "peugeot-onyx",
+  "library": "automotive",
+  "date": "2026-12-09",
+  "title": "Peugeot Onyx",
+  "subtitle": "Gilles Vidal's studio, Sandeep Bhambra exterior · Paris, 2012",
+  "type": "Concept",
+  "studio": "Peugeot",
+  "designer": "Gilles Vidal / Sandeep Bhambra",
+  "year": 2012,
+  "tags": ["Peugeot", "France", "2010s"],
+  "story": ["Peugeot has a long habit of showing wild supercar concepts it never builds: the Quasar, Proxima, Oxia and 907 came before. For the 2012 Paris Motor Show, the design team under style director Gilles Vidal set out to make the next one from materials 'processed as little as possible'.", "Exterior designer Sandeep Bhambra and colour and materials designer Sophie Gazeau paired high-tech carbon fibre with raw, almost craft materials: hand-shaped copper, felt, paper and acrylic. Peugeot even launched a matching concept bike and scooter under the same name.", "It was a working car with a mid-mounted diesel-hybrid V8, and Top Gear drove it on a test track. Bhambra called it a one-off that would nevertheless influence all future Peugeot design."],
+  "design": [{"title": "Copper that ages", "text": "The front wings and doors are polished copper, shaped by hand and left untreated. Over time they will darken and develop a patina, so the car's colour changes with age."}, {"title": "Matte carbon contrast", "text": "The rest of the body is matte black carbon fibre, which makes the warm copper read as a separate, sculpted layer. The split between the two materials is the main graphic of the side view."}, {"title": "A felt cabin", "text": "The interior is a one-piece pod of compressed felt with no stitching or joins. Seats are just padded zones of the same surface."}, {"title": "Newspaper dashboard", "text": "The dashboard is made from compressed recycled newspaper, a deliberate contrast to the race-car engineering underneath."}, {"title": "Racing details", "text": "A double-bubble roof with NACA ducts, an active rear wing and three-claw tail lamps tie it to Peugeot's motorsport and its later production cars."}],
+  "specs": [["Design lead", "Gilles Vidal (style director)"], ["Exterior", "Sandeep Bhambra"], ["Debut", "Paris Motor Show, 2012"], ["Powertrain", "3.7 L V8 HDi diesel hybrid, mid-mounted"], ["Power", "≈600–680 hp (sources vary)"], ["Weight", "≈1,100 kg"], ["Length / width / height", "4,650 / 2,200 / 1,130 mm"], ["Built", "1, one-off"]],
+  "why": "It is one of the boldest material studies ever put on a show-car stand, proving that raw, honest materials can sit next to carbon fibre on a supercar. Its feline face and claw lamps fed straight into Peugeot's design language of the following decade.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Peugeot_Onyx"}, {"title": "What Car?", "url": "https://www.whatcar.com/news/peugeot-onyx-concept-car-revealed/n9429"}, {"title": "Autocar", "url": "https://autocar.co.uk/node/47295"}, {"title": "Top Gear", "url": "https://www.topgear.com/car-news/concept/archives-a-closer-look-peugeot-onyx"}],
+  "photos": {"category": "Peugeot Onyx", "search": "Peugeot Onyx concept"},
+  "videos": [{"id": "fvHZXI_VUAM", "title": "Peugeot Onyx concept film", "channel": "YouTube"}],
+  "gallery": [{"title": "netcarshow: Onyx gallery (side, top, interior)", "url": "https://www.netcarshow.com/peugeot/2012-onyx_concept"}, {"title": "Top Gear: a day with the Onyx", "url": "https://www.topgear.com/car-news/review/day-crazy-peugeot-onyx"}, {"title": "Car Enthusiast: photo gallery", "url": "https://www.carenthusiast.com/news/article/7686/-/2012-Peugeot-Onyx+concept/Stunning+Peugeot+concept.html"}],
+  "readMinutes": 7
+}

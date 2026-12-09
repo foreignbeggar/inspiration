@@ -1,0 +1,21 @@
+{
+  "id": "pagani-utopia",
+  "library": "automotive",
+  "date": "2026-12-09",
+  "title": "Pagani Utopia",
+  "subtitle": "Horacio Pagani · Milan, 2022",
+  "type": "Production",
+  "studio": "Pagani",
+  "designer": "Horacio Pagani",
+  "year": 2022,
+  "tags": ["Pagani", "Italy", "2020s"],
+  "story": ["The Utopia, developed under the code name C10, is only the third all-new Pagani after the Zonda and Huayra. Horacio Pagani began sketching it more than six years before its reveal, and asked his customers what they wanted: they answered simplicity, lightness and driving pleasure.", "It was unveiled on 12 September 2022 at the Teatro Lirico in Milan, with an orchestra on stage. Twelve scale models were made during design, ten at one-fifth scale and two at full size.", "Against the industry trend, it keeps a non-hybrid V12 and offers a true manual gearbox, which many customers had asked for. Pagani planned 99 coupés, and a roadster followed in 2024."],
+  "design": [{"title": "No add-on aero", "text": "Instead of visible spoilers, the downforce and drag work is built into the overall shape. The goal was a 'timeless' object rather than one that follows fashion."}, {"title": "Mechanism as jewellery", "text": "With the manual gearbox, the shifter rises from the tunnel on an exposed, machined linkage. It turns a functional part into the centrepiece of the cabin."}, {"title": "Machined from solid", "text": "The steering wheel and the individual pedals are each milled from a single block of aluminium. The instruments have skeleton elements that show the movement inside, like a watch."}, {"title": "Pagani signatures", "text": "The four-pipe exhaust cluster and the headlamp shape carry over from earlier Paganis. The car looks new while staying recognisable."}, {"title": "Art and science", "text": "Horacio Pagani cites Leonardo da Vinci's idea that art and science are one. That philosophy shows in how every functional piece is also styled."}],
+  "specs": [["Designer", "Horacio Pagani"], ["Debut", "Teatro Lirico, Milan, 2022"], ["Engine", "6.0 L twin-turbo V12, built by Mercedes-AMG"], ["Power", "≈852–864 hp (sources vary)"], ["Torque", "≈1,100 Nm"], ["Gearbox", "7-speed Xtrac manual or automated manual"], ["Dry weight", "≈1,280 kg"], ["Chassis", "Carbon-titanium monocoque"], ["Built", "99 coupés planned"]],
+  "why": "It is a defiant hypercar: V12, manual gearbox and hand-made details at a time when the industry moves to electric drive. For designers it is a masterclass in making mechanical parts beautiful.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Pagani_Utopia"}, {"title": "Autocar", "url": "https://www.autocar.co.uk/node/120567"}, {"title": "evo", "url": "https://www.evo.co.uk/pagani/utopia"}, {"title": "Hagerty", "url": "https://hagerty.co.uk/articles/news-articles/864bhp-pagani-utopia-joins-the-manual-supercar-club"}],
+  "photos": {"category": "Pagani Utopia", "search": "Pagani Utopia"},
+  "videos": [{"id": "WU8R7cR-gKA", "title": "First Drive: Pagani Utopia", "channel": "Top Gear"}],
+  "gallery": [{"title": "GearJunkie: detail photos", "url": "https://gearjunkie.com/motors/pagani-utopia"}, {"title": "carsales: reveal gallery", "url": "https://www.carsales.com.au/editorial/details/pagani-utopia-revealed-137445/?isModal=true"}, {"title": "Goodwood: Festival of Speed debut", "url": "https://static.goodwood.com/grr/event-coverage/festival-of-speed/pagani-utopia-debuts-at-the-2023-festival-of-speed"}],
+  "readMinutes": 7
+}
