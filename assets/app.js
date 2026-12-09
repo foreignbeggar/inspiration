@@ -29,8 +29,10 @@
   let index = [];          // current library's entries (summaries)
   const entryCache = new Map();
   const filters = { q: '', chip: 'All' };
+  const SORTS = { added_desc: 'Recently added', added_asc: 'Oldest added', year_desc: 'Year: newest first', year_asc: 'Year: oldest first' };
 
   const seenKey = () => `seen:${lib.id}`;
+  const sortBy = () => { const s = store.get('sort', 'added_desc'); return SORTS[s] ? s : 'added_desc'; };
   const saved = () => store.get('saved', []);           // ["automotive/ferrari-512s-modulo", ...]
   const isSaved = (id) => saved().includes(`${lib.id}/${id}`);
   const toggleSaved = (id) => {
@@ -281,13 +283,26 @@
         <h1>Library</h1>
         <p class="count">${index.length} in the library · ${seen.length} seen · ${saved().filter((k) => k.startsWith(lib.id + '/')).length} saved</p>
         <label for="q" class="sr" hidden>Search</label>
-        <input id="q" class="search" type="search" placeholder="Search names, designers, studios" value="${esc(filters.q)}" aria-label="Search the library">
+        <div class="search-row">
+          <input id="q" class="search" type="search" placeholder="Search names, designers, studios" value="${esc(filters.q)}" aria-label="Search the library">
+          <label class="sort"><span class="sr">Sort</span>
+            <select id="sort" aria-label="Sort">${Object.entries(SORTS).map(([k, v]) => `<option value="${k}"${k === sortBy() ? ' selected' : ''}>${v}</option>`).join('')}</select>
+          </label>
+        </div>
       </div>
       <div class="chips" role="group" aria-label="Filter">${chips.map((c) => `<button class="chip" aria-pressed="${c === filters.chip}">${esc(c)}</button>`).join('')}</div>
       <div class="grid" id="grid"></div>`;
     const draw = () => {
       const q = filters.q.toLowerCase();
-      const list = index.slice().reverse().filter((x) => {
+      const s = sortBy();
+      const ordered = index.map((x, i) => ({ x, i }));
+      ordered.sort((a, b) => {
+        if (s === 'added_asc') return a.i - b.i;
+        if (s === 'year_desc') return (Number(b.x.year) || 0) - (Number(a.x.year) || 0) || b.i - a.i;
+        if (s === 'year_asc') return (Number(a.x.year) || 0) - (Number(b.x.year) || 0) || b.i - a.i;
+        return b.i - a.i;
+      });
+      const list = ordered.map((o) => o.x).filter((x) => {
         const chipOk = filters.chip === 'All' || x.type === filters.chip || x.studio === filters.chip;
         const hay = `${x.title} ${x.studio} ${x.designer || ''} ${x.year}`.toLowerCase();
         return chipOk && (!q || hay.includes(q));
@@ -296,6 +311,7 @@
       fillThumbs();
     };
     $('#q').addEventListener('input', (e) => { filters.q = e.target.value; draw(); });
+    $('#sort').addEventListener('change', (e) => { store.set('sort', e.target.value); draw(); });
     view.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => {
       filters.chip = b.textContent;
       view.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === b)));
