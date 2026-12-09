@@ -1,0 +1,9 @@
+{
+  "name": "Inspiration",
+  "short_name": "Inspiration",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f1ec",
+  "theme_color": "#f3f1ec",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
