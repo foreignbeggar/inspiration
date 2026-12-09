@@ -1,0 +1,20 @@
+{
+  "id": "vector-w8",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Vector W8",
+  "subtitle": "Jerry Wiegert, engineering by David Kostka · Los Angeles, 1989",
+  "type": "Production",
+  "studio": "Vector Aeromotive",
+  "designer": "Jerry Wiegert (design), David Kostka (engineering)",
+  "year": 1989,
+  "tags": ["Vector", "USA", "1980s"],
+  "story": ["Jerry Wiegert spent years trying to build an American supercar with aerospace technology. His W2 prototype was shown in 1976, and the production W8 finally arrived in 1989.", "Head of engineering David Kostka refined the design. The car used aircraft-grade rivets, an aluminium honeycomb floor and a carbon and Kevlar body, with a twin-turbo V8 advertised at 625 hp.", "Fewer than two dozen were built before production ended in 1993. Tennis star Andre Agassi famously returned his after the rear carpet burned from an overheated exhaust."],
+  "design": [{"title": "Extreme wedge", "text": "Inspired partly by the Alfa Romeo Carabo, the W8 is a long, flat wedge with almost no curves."}, {"title": "Fighter-jet cockpit", "text": "The dashboard was modelled on 1980s fighter jets, with screens that switch between four display modes."}, {"title": "Aerospace build", "text": "Thousands of aircraft rivets and a honeycomb floor make the structure look like a plane's."}, {"title": "Pure 1980s", "text": "Sharp edges, pop-up details and huge side intakes make it a perfect time capsule of the era's idea of the future."}],
+  "specs": [["Designer", "Jerry Wiegert"], ["Engineering", "David Kostka"], ["Engine", "6.0 L twin-turbo Rodeck V8"], ["Power", "625 hp (advertised)"], ["Top speed", "242 mph claimed (≈218 mph estimated)"], ["Body", "Carbon fibre and Kevlar"], ["Built", "≈17–22 (1989–93)"]],
+  "why": "It is America's most outrageous attempt at a 'fighter jet for the road'. For retro-futurist vehicle design, few cars capture the 1980s vision of tomorrow so completely.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Vector_W8"}],
+  "photos": {"category": "Vector W8", "search": "Vector W8 supercar"},
+  "gallery": [{"title": "Google Images: W8 cockpit", "url": "https://www.google.com/search?tbm=isch&q=Vector+W8+cockpit+dashboard"}, {"title": "Google Images: W2 prototype", "url": "https://www.google.com/search?tbm=isch&q=Vector+W2+prototype"}],
+  "readMinutes": 7
+}

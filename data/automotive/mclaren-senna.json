@@ -1,0 +1,20 @@
+{
+  "id": "mclaren-senna",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "McLaren Senna",
+  "subtitle": "Rob Melville · Geneva, 2018",
+  "type": "Production",
+  "studio": "McLaren",
+  "designer": "Rob Melville",
+  "year": 2018,
+  "tags": ["McLaren", "UK", "2010s"],
+  "story": ["Named after Ayrton Senna, who won three world titles with McLaren, the Senna was built with one goal: the fastest possible lap time on a road-legal car. It was revealed online in December 2017 and at Geneva in 2018.", "Designer Rob Melville let aerodynamics lead almost every surface. A 4.0-litre twin-turbo V8 gives about 800 PS, and the car weighs under 1,200 kg dry.", "All 500 road cars sold out. A track-only Senna GTR followed in a run of 75, generating about 1,000 kg of downforce."],
+  "design": [{"title": "Aero first", "text": "Layers of channels, vanes and openings make the body look almost unfinished. Every surface is there for airflow."}, {"title": "Glass in the doors", "text": "Optional glass panels in the lower doors let you see the road beside you, a striking detail."}, {"title": "The wing", "text": "A huge, active rear wing on tall supports adjusts itself and acts as an air brake."}, {"title": "Deliberately ugly?", "text": "The car divided opinion, and that is part of its value: it shows what happens when beauty is not the goal."}],
+  "specs": [["Designer", "Rob Melville"], ["Reveal", "December 2017; Geneva 2018"], ["Engine", "4.0 L twin-turbo V8 (M840TR)"], ["Power", "799 PS"], ["Weight", "1,198 kg dry"], ["Production", "500 road cars; 75 GTR"], ["GTR downforce", "≈1,000 kg"]],
+  "why": "It is the clearest example of a road car shaped almost purely by aerodynamics. A great study in layered, functional surfaces for vehicle concepts.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/McLaren_Senna"}],
+  "photos": {"category": "McLaren Senna", "search": "McLaren Senna"},
+  "gallery": [{"title": "Google Images: Senna rear wing", "url": "https://www.google.com/search?tbm=isch&q=McLaren+Senna+rear+wing"}, {"title": "Google Images: Senna GTR", "url": "https://www.google.com/search?tbm=isch&q=McLaren+Senna+GTR"}],
+  "readMinutes": 7
+}

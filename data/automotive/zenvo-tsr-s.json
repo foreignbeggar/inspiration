@@ -1,0 +1,20 @@
+{
+  "id": "zenvo-tsr-s",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Zenvo TSR-S",
+  "subtitle": "Christian Brandt · Præstø, Denmark, 2018",
+  "type": "Production",
+  "studio": "Zenvo Automotive",
+  "designer": "Christian Brandt",
+  "year": 2018,
+  "tags": ["Zenvo", "Denmark", "2010s"],
+  "story": ["Zenvo is a tiny Danish maker from Præstø on Zealand. After its first car, the ST1, it developed the TS1 GT and then the track-focused TSR, shown with road equipment as the TSR-S at Geneva in 2018.", "Power comes from a twin-supercharged 5.8-litre V8 with around 1,177 hp, but the car is best known for its wing.", "The rear wing doesn't just tilt up and down: it rotates on two axes, leaning into corners to push down on the inside wheel and acting as an air brake."],
+  "design": [{"title": "A wing that leans", "text": "In corners the wing tilts sideways to help keep the car flat. It looks almost alive in motion."}, {"title": "Scandinavian edges", "text": "Sharp, layered panels and a split headlight graphic give the car a hard, angular identity."}, {"title": "Small maker, bold ideas", "text": "Without a big brand to protect, Zenvo could experiment with unusual solutions."}, {"title": "Exposed carbon", "text": "Large areas of carbon fibre show the construction and save weight."}],
+  "specs": [["Designer", "Christian Brandt"], ["Maker", "Zenvo Automotive, Præstø, Denmark"], ["Engine", "5.8 L twin-supercharged V8"], ["Power", "≈1,177 hp"], ["Weight", "≈1,495 kg"], ["Debut", "Geneva Motor Show, 2018"], ["Signature", "Two-axis tilting rear wing"]],
+  "why": "Its leaning wing is one of the most memorable moving parts on any car. A good example of a single mechanical gimmick becoming a design identity.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Zenvo_TSR-S"}],
+  "photos": {"category": "Zenvo TSR-S", "search": "Zenvo TSR-S"},
+  "gallery": [{"title": "Google Images: TSR-S wing tilted", "url": "https://www.google.com/search?tbm=isch&q=Zenvo+TSR-S+wing+tilt"}, {"title": "Google Images: Zenvo TSR-S", "url": "https://www.google.com/search?tbm=isch&q=Zenvo+TSR-S"}],
+  "readMinutes": 7
+}

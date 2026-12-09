@@ -34,5 +34,10 @@
   {"id": "porsche-959", "title": "Porsche 959", "studio": "Porsche", "designer": "Helmuth Bott (chief engineer)", "year": 1986, "type": "Production", "date": "2026-12-10"},
   {"id": "rimac-nevera", "title": "Rimac Nevera", "studio": "Rimac", "designer": "Adriano Mudri", "year": 2021, "type": "Production", "date": "2026-12-10"},
   {"id": "mercedes-amg-one", "title": "Mercedes-AMG One", "studio": "Mercedes-AMG", "designer": "Gorden Wagener (design), Hartmut Sinkwitz (interior)", "year": 2022, "type": "Production", "date": "2026-12-10"},
-  {"id": "apollo-intensa-emozione", "title": "Apollo Intensa Emozione", "studio": "Apollo Automobil", "designer": "Jowyn Wong", "year": 2017, "type": "Production", "date": "2026-12-10"}
+  {"id": "apollo-intensa-emozione", "title": "Apollo Intensa Emozione", "studio": "Apollo Automobil", "designer": "Jowyn Wong", "year": 2017, "type": "Production", "date": "2026-12-10"},
+  {"id": "vector-w8", "title": "Vector W8", "studio": "Vector Aeromotive", "designer": "Jerry Wiegert (design), David Kostka (engineering)", "year": 1989, "type": "Production", "date": "2026-12-10"},
+  {"id": "lamborghini-egoista", "title": "Lamborghini Egoista", "studio": "Lamborghini / Volkswagen Group Design", "designer": "Walter de Silva", "year": 2013, "type": "Concept", "date": "2026-12-10"},
+  {"id": "ferrari-enzo", "title": "Ferrari Enzo", "studio": "Pininfarina", "designer": "Ken Okuyama", "year": 2002, "type": "Production", "date": "2026-12-10"},
+  {"id": "zenvo-tsr-s", "title": "Zenvo TSR-S", "studio": "Zenvo Automotive", "designer": "Christian Brandt", "year": 2018, "type": "Production", "date": "2026-12-10"},
+  {"id": "mclaren-senna", "title": "McLaren Senna", "studio": "McLaren", "designer": "Rob Melville", "year": 2018, "type": "Production", "date": "2026-12-10"}
 ]

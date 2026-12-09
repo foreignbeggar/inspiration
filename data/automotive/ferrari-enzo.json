@@ -1,0 +1,20 @@
+{
+  "id": "ferrari-enzo",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Ferrari Enzo",
+  "subtitle": "Ken Okuyama for Pininfarina · Paris, 2002",
+  "type": "Production",
+  "studio": "Pininfarina",
+  "designer": "Ken Okuyama",
+  "year": 2002,
+  "tags": ["Ferrari", "Italy", "2000s"],
+  "story": ["Named after the company's founder, the Enzo was shown at the 2002 Paris Motor Show. It was designed at Pininfarina by Ken Okuyama, then the studio's head of design.", "It brought Formula One technology to the road: a carbon body, an automated manual gearbox, ceramic brakes and a new 6.0-litre V12 with 660 PS.", "Ferrari first planned 399 cars and built 498 in the end, with one donated to the Vatican for charity. Its track-only spin-off, the FXX, started Ferrari's client track-car programme."],
+  "design": [{"title": "F1 nose", "text": "The raised central nose and separate front wings echo a Formula One car, a theme that runs through the whole body."}, {"title": "Engine on view", "text": "The V12 sits under glass, framed by the rear bodywork."}, {"title": "Downforce without big wings", "text": "The underbody and small moving flaps generate downforce, keeping the rear deck clean."}, {"title": "Racing interior", "text": "Carbon everywhere and a steering wheel with racing-style controls and shift lights."}],
+  "specs": [["Designer", "Ken Okuyama (Pininfarina)"], ["Debut", "Paris Motor Show, 2002"], ["Engine", "6.0 L F140 V12"], ["Power", "660 PS"], ["Weight", "≈1,255 kg dry"], ["Top speed", "≈355 km/h"], ["Built", "498"]],
+  "why": "It is the hypercar that bridged the F50 and LaFerrari, and its F1-style nose influenced a generation of supercars. A key reference for how racing language enters road car design.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ferrari_Enzo"}],
+  "photos": {"category": "Ferrari Enzo", "search": "Ferrari Enzo"},
+  "gallery": [{"title": "Google Images: Enzo", "url": "https://www.google.com/search?tbm=isch&q=Ferrari+Enzo"}, {"title": "Google Images: Ferrari FXX", "url": "https://www.google.com/search?tbm=isch&q=Ferrari+FXX+track+car"}],
+  "readMinutes": 7
+}

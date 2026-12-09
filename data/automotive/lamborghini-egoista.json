@@ -1,0 +1,20 @@
+{
+  "id": "lamborghini-egoista",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Lamborghini Egoista",
+  "subtitle": "Walter De Silva · Sant'Agata, 2013",
+  "type": "Concept",
+  "studio": "Lamborghini / Volkswagen Group Design",
+  "designer": "Walter de Silva",
+  "year": 2013,
+  "tags": ["Lamborghini", "Italy", "2010s"],
+  "story": ["For Lamborghini's 50th anniversary in 2013, Volkswagen Group design chief Walter de Silva created a car with only one seat, a gift, Lamborghini said, from the brand to itself.", "The Egoista ('selfish' in Italian) uses a Gallardo V10, but its body is unlike anything else: the driver sits in a canopy cockpit inspired by fighter jets and the Apache attack helicopter.", "It was never for sale and lives in the Lamborghini Museum at Sant'Agata Bolognese."],
+  "design": [{"title": "A helicopter cockpit", "text": "The canopy hinges forward like an aircraft's, and the cockpit can reportedly be removed. The driver is enclosed like a pilot."}, {"title": "Stealth surfaces", "text": "Faceted surfaces and anti-radar coatings on the body and wheels reference stealth aircraft."}, {"title": "Aviation lighting", "text": "LED lights are placed like aircraft navigation lights, part of the military-aviation theme."}, {"title": "Active aero", "text": "Panels move to adjust downforce, adding to the machine-like character."}],
+  "specs": [["Designer", "Walter de Silva"], ["Occasion", "Lamborghini 50th anniversary, 2013"], ["Engine", "5.2 L V10 (Gallardo)"], ["Power", "600 hp"], ["Seats", "1"], ["Materials", "Carbon fibre, aluminium, anti-radar coatings"], ["Built", "One-off"]],
+  "why": "It is a near-literal translation of military aircraft design into a car, and one of the boldest show cars of its decade. Ideal reference for vehicle concepts that cross into aviation.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lamborghini_Egoista"}],
+  "photos": {"category": "Lamborghini Egoista", "search": "Lamborghini Egoista"},
+  "gallery": [{"title": "Google Images: Egoista canopy", "url": "https://www.google.com/search?tbm=isch&q=Lamborghini+Egoista+canopy+open"}, {"title": "Google Images: Egoista rear", "url": "https://www.google.com/search?tbm=isch&q=Lamborghini+Egoista+rear"}],
+  "readMinutes": 7
+}
