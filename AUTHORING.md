@@ -104,7 +104,11 @@ Visual reference matters more than text. Every entry needs all three:
    6–12 real PHOTOGRAPHS, hero first: a clean three-quarter or side photo. Prefer close-ups,
    details, interiors, cutaways and disassembled/internal views. Never put drawings, vector
    graphics, renders or diagrams first. If no category exists, leave it out and give precise
-   `search` words.
+   `search` words. Use `photos.exclude` (file names) to drop wrong or weak files that a
+   category or search would pull in. **Never leave an entry without photos**: if fewer than
+   3 free photos of the object itself exist, add `photos.related: {"label": "Related: …",
+   "files": [...]}` with Commons photos of the closest relative (predecessor, rival,
+   ammunition, the same museum display). The label is shown on every related photo.
 2. **`videos`**: 1–2 YouTube videos that show the object for real: for weapons prefer
    Forgotten Weapons, The Armourer's Bench, InRange or museum channels with disassembly or
    internals; for cars prefer walkarounds, museum or auction films. Only use an ID you have

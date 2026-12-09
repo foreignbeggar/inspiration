@@ -14,7 +14,7 @@
   "specs": [["Designer", "German A. Korobov"], ["Bureau", "TsKIB SOO, Tula"], ["Type", "Bullpup assault rifle"], ["Cartridge", "7.62×39mm (5.6×39mm on PM5)"], ["Length", "525 mm"], ["Barrel", "415 mm"], ["Weight", "≈2.3–2.8 kg"], ["Rate of fire", "≈560 rounds/min"], ["Built", "A few prototypes (1962–1968)"]],
   "why": "It anticipated plastic-bodied bullpups like the Steyr AUG and FAMAS by more than a decade. For a designer it is a masterclass in packaging: a full-power rifle shrunk into a sleek, organic shell.",
   "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/TKB-022PM"}, {"title": "Modern Firearms", "url": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/korobov-tkb-022-eng/"}, {"title": "IMFDB", "url": "https://imfdb.org/wiki/TKB-022"}],
-  "photos": {"category": "TKB-022PM", "search": "TKB-022 Korobov"},
+  "photos": {"files": ["TulaStateArmsMuseum2013-09.jpg", "ТКБ-022.jpg"], "category": "TKB-022PM", "search": "TKB-022 Korobov", "related": {"label": "Related: other Korobov rifles at the Tula Arms Museum", "files": ["TulaStateArmsMuseum2013-08.jpg", "ТКБ-059.jpg", "TKB-011-2M at Tula State Museum of Weapons.jpg"]}},
   "readMinutes": 7,
   "gallery": [{"title": "Modern Firearms (Tula museum photos)", "url": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/korobov-tkb-022-eng/"}, {"title": "Russia Beyond: photo story", "url": "https://www.rbth.com/science-and-tech/334548-everything-about-soviet-bullpup/amp"}, {"title": "IMFDB", "url": "https://imfdb.org/wiki/TKB-022"}, {"title": "The Firearm Blog: Korobov's guns", "url": "https://www.thefirearmblog.com/blog/2017/11/16/korobov-mts-260-shotgun-example-impractical-simplicity/"}]
 }

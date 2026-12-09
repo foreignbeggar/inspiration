@@ -14,7 +14,7 @@
   "specs": [["Designer", "German A. Korobov"], ["Maker", "Tula Arms Plant"], ["Type", "Three-barrel bullpup assault rifle"], ["Cartridge", "7.62×39mm"], ["Length", "≈690 mm"], ["Barrel", "≈430 mm"], ["Weight", "≈3.9–4.3 kg (sources vary)"], ["Rate of fire", "≈1,400–1,800 rounds/min (combined)"], ["Built", "Prototype only (1966)"]],
   "why": "It is the boldest take on the Cold War obsession with hit probability: three bullets for every pull of the trigger. Its blunt, wide front and bullpup body make it a great reference for unconventional weapon silhouettes.",
   "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/TKB-059"}, {"title": "Modern Firearms", "url": "https://modernfirearms.net/en/assault-rifles/device-3b-tkb-059/"}, {"title": "IMFDB", "url": "https://imfdb.org/wiki/TKB-059"}],
-  "photos": {"category": "TKB-059", "search": "TKB-059 Korobov rifle"},
+  "photos": {"files": ["ТКБ-059.jpg", "TulaStateArmsMuseum2013-08.jpg"], "category": "TKB-059", "search": "TKB-059 Korobov rifle", "exclude": ["TKB-059.jpg"]},
   "readMinutes": 7,
   "gallery": [{"title": "Modern Firearms (museum photos)", "url": "https://modernfirearms.net/en/assault-rifles/device-3b-tkb-059/"}, {"title": "IMFDB", "url": "https://imfdb.org/wiki/TKB-059"}, {"title": "The Firearm Blog: Korobov's guns", "url": "https://www.thefirearmblog.com/blog/2017/11/16/korobov-mts-260-shotgun-example-impractical-simplicity/"}]
 }

@@ -55,7 +55,15 @@
     });
     const data = await getJSON(`${COMMONS}?${p}`);
     const pages = Object.values(data?.query?.pages || {});
-    pages.sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
+    if (params.titles) {
+      // keep the order the entry lists its files in, so its first file is the hero
+      const norm = Object.fromEntries((data?.query?.normalized || []).map((n) => [n.from, n.to]));
+      const order = params.titles.split('|').map((t) => norm[t] || t);
+      const pos = (t) => { const i = order.indexOf(t); return i < 0 ? order.length : i; };
+      pages.sort((a, b) => pos(a.title) - pos(b.title));
+    } else {
+      pages.sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
+    }
     return pages.map((pg) => {
       const ii = pg.imageinfo && pg.imageinfo[0];
       if (!ii || !/^image\/(jpeg|png|webp)$/.test(ii.mime) || (ii.width || 0) < 640) return null;
@@ -70,7 +78,7 @@
     }).filter(Boolean);
   }
 
-  const NOT_PHOTO = /(drawing|diagram|schem|svg|vector|patent|blueprint|line[ _-]?art|icon|logo|render|illustration|silhouette|cartoon|sketch|map)/i;
+  const NOT_PHOTO = /(drawing|diagram|schem|svg|patent|blueprint|line[ _-]?art|icon|logo|render|illustration|silhouette|cartoon|sketch|map|zombie)/i;
   const photoScore = (p) => (NOT_PHOTO.test(p.title) ? 2 : 0) + (/\.png$/i.test(p.title) ? 1 : 0);
 
   async function openverseQuery(q) {
@@ -92,7 +100,7 @@
   }
 
   async function photosFor(entry, width = 1200, max = 16) {
-    const key = `ph:${lib.id}:${entry.id}:${width}`;
+    const key = `ph2:${lib.id}:${entry.id}:${width}`;
     try { const c = sessionStorage.getItem(key); if (c) return JSON.parse(c); } catch { /* ignore */ }
     const spec = entry.photos || {};
     let list = [];
@@ -119,14 +127,22 @@
         list = list.concat((await openverseQuery(spec.search || entry.title)).filter(ok));
       } catch (e) { console.warn('Openverse unavailable', e); }
     }
+    if (list.length < 3 && spec.related && Array.isArray(spec.related.files)) {
+      // no free photos of the object itself: show clearly labelled related ones
+      try {
+        const rel = await commonsQuery({ titles: spec.related.files.slice(0, 20).map((f) => (f.startsWith('File:') ? f : `File:${f}`)).join('|') }, width);
+        list = list.concat(rel.map((p) => ({ ...p, note: spec.related.label || 'Related' })));
+      } catch (e) { console.warn('Related photos unavailable', e); }
+    }
+    const skip = new Set((spec.exclude || []).map((f) => (f.startsWith('File:') ? f : `File:${f}`)));
     const seen = new Set();
-    list = list.filter((p) => !seen.has(p.src) && seen.add(p.src));
+    list = list.filter((p) => !skip.has(p.title) && !seen.has(p.src) && seen.add(p.src));
     list = list.map((p, i) => ({ p, i })).sort((a, b) => photoScore(a.p) - photoScore(b.p) || a.i - b.i).map((x) => x.p).slice(0, max);
     if (list.length) { try { sessionStorage.setItem(key, JSON.stringify(list)); } catch { /* ignore */ } }
     return list;
   }
 
-  const creditHtml = (p) => `${esc(p.artist)} · ${esc(p.license)} · <a href="${esc(safeUrl(p.page))}" target="_blank" rel="noopener">${esc(p.via || 'Wikimedia Commons')}</a>`;
+  const creditHtml = (p) => `${p.note ? `<b>${esc(p.note)}</b> · ` : ''}${esc(p.artist)} · ${esc(p.license)} · <a href="${esc(safeUrl(p.page))}" target="_blank" rel="noopener">${esc(p.via || 'Wikimedia Commons')}</a>`;
 
   function fillPhoto(slot, p, alt) {
     if (!slot) return;
