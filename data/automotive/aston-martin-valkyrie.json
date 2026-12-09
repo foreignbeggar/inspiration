@@ -1,0 +1,20 @@
+{
+  "id": "aston-martin-valkyrie",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Aston Martin Valkyrie",
+  "subtitle": "Adrian Newey with Miles Nurnberger · Aston Martin and Red Bull, 2016",
+  "type": "Production",
+  "studio": "Aston Martin / Red Bull Advanced Technologies",
+  "designer": "Adrian Newey, Miles Nurnberger",
+  "year": 2021,
+  "tags": ["Aston Martin", "UK", "2020s"],
+  "story": ["The Valkyrie began as a collaboration between Aston Martin and Red Bull Racing, code-named Nebula and then AM-RB 001. Formula One designer Adrian Newey shaped its concept and aerodynamics, while Miles Nurnberger led much of the exterior design.", "It is close to a road-legal race car: a Cosworth V12 revving to over 11,000 rpm, a small hybrid boost from Rimac and Integral Powertrain, and a body built around air flowing under the car.", "Aston Martin built 275 cars between 2021 and 2024: coupés, Spiders and AMR Pro track cars. A racing Valkyrie entered the World Endurance Championship's Hypercar class in 2025."],
+  "design": [{"title": "Air through the car", "text": "Huge tunnels run under the body and up through the rear, so you can see daylight through parts of the car. The body is shaped around airflow more than around people."}, {"title": "A teardrop cockpit", "text": "The cabin is a narrow teardrop between the wheels, with seats moulded to each owner's body and a removable steering wheel."}, {"title": "Separate wheels", "text": "The front wheels sit almost outside the body in open fairings, like a Le Mans prototype."}, {"title": "Screaming V12", "text": "The 6.5-litre Cosworth V12 is part of the structure and makes about 1,000 hp on its own."}],
+  "specs": [["Concept & aero", "Adrian Newey (Red Bull Advanced Technologies)"], ["Exterior", "Miles Nurnberger"], ["Engine", "6.5 L Cosworth V12, ≈1,000 hp, 11,100 rpm redline"], ["Hybrid", "Integral Powertrain motor + Rimac battery"], ["Total power", "1,160 hp"], ["Downforce", "Up to ≈18 kN"], ["Production", "275 (150 coupé, 85 Spider, 40 AMR Pro)"]],
+  "why": "It is the closest thing to an F1 designer's road car, and it shows how aerodynamics can dictate every surface. Its tunnels and floating wheel fairings are pure sci-fi reference.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie"}],
+  "photos": {"category": "Aston Martin Valkyrie", "search": "Aston Martin Valkyrie"},
+  "gallery": [{"title": "Google Images: Valkyrie underbody tunnels", "url": "https://www.google.com/search?tbm=isch&q=Aston+Martin+Valkyrie+rear+venturi+tunnels"}, {"title": "Google Images: Valkyrie AMR-LMH race car", "url": "https://www.google.com/search?tbm=isch&q=Aston+Martin+Valkyrie+AMR-LMH"}],
+  "readMinutes": 7
+}

@@ -1,0 +1,20 @@
+{
+  "id": "bugatti-tourbillon",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Bugatti Tourbillon",
+  "subtitle": "Frank Heyl · Molsheim, 2024",
+  "type": "Production",
+  "studio": "Bugatti",
+  "designer": "Frank Heyl",
+  "year": 2024,
+  "tags": ["Bugatti", "France", "2020s"],
+  "story": ["The Tourbillon replaced the Chiron and was unveiled online on 20 June 2024. It is named after the tourbillon, a mechanism in fine mechanical watches, and the car leans heavily on that watchmaking theme.", "Instead of the Chiron's quad-turbo W16, it uses a naturally aspirated 8.4-litre V16 developed with Cosworth, combined with three electric motors for about 1,800 PS.", "Bugatti plans 250 cars at around €3.8 million each, with a top speed limited to 380 km/h, or 445 km/h with a special key."],
+  "design": [{"title": "A watch on the dashboard", "text": "The instrument cluster is fully mechanical, made of titanium by a Swiss watchmaker, and stays fixed while the wheel rim moves around it."}, {"title": "The Bugatti line", "text": "The C-shaped side line and horseshoe grille carry on from the Chiron, so the car is instantly recognisable."}, {"title": "Printed suspension", "text": "Suspension parts are 3D-printed in organic shapes developed with Divergent, said to be much lighter than the Chiron's."}, {"title": "Engine on display", "text": "The V16 is shown under glass at the rear, treated like jewellery."}],
+  "specs": [["Designer", "Frank Heyl"], ["Reveal", "20 June 2024"], ["Engine", "8.4 L naturally aspirated V16 (Cosworth) + 3 e-motors"], ["Power", "≈1,800 PS combined"], ["Torque", "2,300 Nm"], ["Top speed", "380 km/h (445 km/h with speed key)"], ["Weight", "≈1,995 kg"], ["Production", "250"]],
+  "why": "It mixes old-world craft, a mechanical watch dashboard, with printed, AI-assisted engineering. It is a great reference for luxury that is both mechanical and futuristic.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Bugatti_Tourbillon"}],
+  "photos": {"category": "Bugatti Tourbillon", "search": "Bugatti Tourbillon"},
+  "gallery": [{"title": "Google Images: Tourbillon instrument cluster", "url": "https://www.google.com/search?tbm=isch&q=Bugatti+Tourbillon+instrument+cluster"}, {"title": "Google Images: Tourbillon exterior", "url": "https://www.google.com/search?tbm=isch&q=Bugatti+Tourbillon"}],
+  "readMinutes": 7
+}

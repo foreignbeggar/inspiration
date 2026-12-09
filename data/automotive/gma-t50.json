@@ -1,0 +1,20 @@
+{
+  "id": "gma-t50",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Gordon Murray Automotive T.50",
+  "subtitle": "Gordon Murray · Surrey, 2020",
+  "type": "Production",
+  "studio": "Gordon Murray Automotive",
+  "designer": "Gordon Murray",
+  "year": 2020,
+  "tags": ["GMA", "UK", "2020s"],
+  "story": ["Gordon Murray, the designer of the McLaren F1, created the T.50 as the purest possible driver's car: light, manual and naturally aspirated. It was revealed in 2020 and all 100 road cars sold within 48 hours.", "Its most famous feature is a 40 cm fan at the back, inspired by Murray's own Brabham BT46B 'fan car' from Formula One in 1978. The fan pulls air from under the car to create downforce without big wings.", "A Cosworth V12 revs to 12,100 rpm, and the car weighs under a tonne. A track-only T.50s, named after Niki Lauda, followed in a run of 25."],
+  "design": [{"title": "The fan", "text": "A large fan in the tail sucks air from under the car and works with six aero modes, from high downforce to low drag."}, {"title": "Central seat", "text": "Like the McLaren F1, the driver sits in the middle with a passenger on each side, slightly behind."}, {"title": "Small and light", "text": "Under 1,000 kg and compact, it rejects the trend toward huge, heavy hypercars."}, {"title": "Clean surfaces", "text": "With the fan doing the aero work, the body can stay smooth and simple, with no big wings."}],
+  "specs": [["Designer", "Gordon Murray"], ["Engine", "3.9 L Cosworth V12, 663 PS"], ["Redline", "12,100 rpm"], ["Weight", "≈997 kg (dry)"], ["Gearbox", "6-speed manual"], ["Seating", "Central driver, 1+2"], ["Production", "100 road cars; 25 T.50s Niki Lauda"]],
+  "why": "It brings a banned Formula One idea to the road and shows that a hypercar can be about lightness rather than horsepower. Its fan is a great example of a functional element becoming the design's signature.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Gordon_Murray_Automotive_T.50"}],
+  "photos": {"category": "Gordon Murray Automotive T.50", "search": "Gordon Murray T.50"},
+  "gallery": [{"title": "Google Images: T.50 rear fan", "url": "https://www.google.com/search?tbm=isch&q=Gordon+Murray+T.50+rear+fan"}, {"title": "Google Images: T.50s Niki Lauda", "url": "https://www.google.com/search?tbm=isch&q=T.50s+Niki+Lauda"}],
+  "readMinutes": 7
+}

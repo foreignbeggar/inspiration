@@ -1,0 +1,20 @@
+{
+  "id": "lamborghini-countach-lp400",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Lamborghini Countach LP400",
+  "subtitle": "Marcello Gandini for Bertone · Geneva, 1971",
+  "type": "Production",
+  "studio": "Bertone",
+  "designer": "Marcello Gandini",
+  "year": 1974,
+  "tags": ["Lamborghini", "Italy", "1970s"],
+  "story": ["The Countach was drawn by Marcello Gandini at Bertone and first shown as the yellow LP500 prototype at the 1971 Geneva show. Engineering was led by Paolo Stanzani, with Bob Wallace as test driver.", "Production LP400s followed from 1974, with 157 built until 1978. The name comes from a Piedmontese exclamation of astonishment that Gandini's team used as a joke.", "The design was stretched and decorated with wings and arches over the years, and almost 2,000 Countaches were built in all. The clean early LP400 'Periscopio' remains the purest form."],
+  "design": [{"title": "A wedge", "text": "The Countach is a flat, sharp wedge with almost no curves, one of the defining shapes of car design."}, {"title": "Scissor doors", "text": "The doors swing upward on gas struts, a feature that became a Lamborghini signature."}, {"title": "Periscope", "text": "Early cars had a periscope-style rear-view through a channel in the roof, because rear visibility was so poor."}, {"title": "Engine back to front", "text": "The V12 sits lengthwise with the gearbox in front of it, between the seats, keeping the car short."}],
+  "specs": [["Designer", "Marcello Gandini (Bertone)"], ["Chief engineer", "Paolo Stanzani"], ["Prototype", "LP500, Geneva 1971"], ["Engine", "3.9 L V12, 375 PS"], ["LP400 built", "157 (1974–78)"], ["All versions", "1,983"], ["Signature", "Scissor doors, NACA ducts, periscope roof"]],
+  "why": "It defined what a supercar looks like for generations, from posters to video games. Its wedge and scissor doors are still the shorthand for 'exotic'.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lamborghini_Countach"}],
+  "photos": {"category": "Lamborghini Countach LP400", "search": "Lamborghini Countach LP400 Periscopio"},
+  "gallery": [{"title": "Google Images: LP400 Periscopio", "url": "https://www.google.com/search?tbm=isch&q=Lamborghini+Countach+LP400+Periscopio"}, {"title": "Google Images: LP500 prototype", "url": "https://www.google.com/search?tbm=isch&q=Lamborghini+Countach+LP500+prototype+1971"}],
+  "readMinutes": 7
+}

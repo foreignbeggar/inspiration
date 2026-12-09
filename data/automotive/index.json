@@ -24,5 +24,10 @@
   {"id": "alfa-romeo-155-v6-ti", "title": "Alfa Romeo 155 V6 TI", "studio": "Alfa Corse", "designer": "Alfa Corse engineering team", "year": 1993, "type": "Race car", "date": "2026-12-10"},
   {"id": "bmw-m3-e30-group-a", "title": "BMW M3 (E30) Group A", "studio": "BMW Motorsport", "designer": "BMW Motorsport GmbH", "year": 1987, "type": "Race car", "date": "2026-12-10"},
   {"id": "audi-sport-quattro-s1-e2", "title": "Audi Sport quattro S1 E2", "studio": "Audi Sport", "designer": "Audi Sport engineering team", "year": 1985, "type": "Race car", "date": "2026-12-10"},
-  {"id": "lancia-delta-s4", "title": "Lancia Delta S4", "studio": "Lancia / Abarth", "designer": "Pier Paolo Messori (technical director), Sergio Limone", "year": 1985, "type": "Race car", "date": "2026-12-10"}
+  {"id": "lancia-delta-s4", "title": "Lancia Delta S4", "studio": "Lancia / Abarth", "designer": "Pier Paolo Messori (technical director), Sergio Limone", "year": 1985, "type": "Race car", "date": "2026-12-10"},
+  {"id": "czinger-21c", "title": "Czinger 21C", "studio": "Czinger", "designer": "David O'Connell, Kevin Czinger, Lukas Czinger", "year": 2020, "type": "Production", "date": "2026-12-10"},
+  {"id": "aston-martin-valkyrie", "title": "Aston Martin Valkyrie", "studio": "Aston Martin / Red Bull Advanced Technologies", "designer": "Adrian Newey, Miles Nurnberger", "year": 2021, "type": "Production", "date": "2026-12-10"},
+  {"id": "bugatti-tourbillon", "title": "Bugatti Tourbillon", "studio": "Bugatti", "designer": "Frank Heyl", "year": 2024, "type": "Production", "date": "2026-12-10"},
+  {"id": "gma-t50", "title": "Gordon Murray Automotive T.50", "studio": "Gordon Murray Automotive", "designer": "Gordon Murray", "year": 2020, "type": "Production", "date": "2026-12-10"},
+  {"id": "lamborghini-countach-lp400", "title": "Lamborghini Countach LP400", "studio": "Bertone", "designer": "Marcello Gandini", "year": 1974, "type": "Production", "date": "2026-12-10"}
 ]
