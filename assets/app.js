@@ -88,7 +88,7 @@
     } catch (e) { console.warn('Photos unavailable', e); }
     const seen = new Set();
     list = list.filter((p) => !seen.has(p.title) && seen.add(p.title)).slice(0, max);
-    try { sessionStorage.setItem(key, JSON.stringify(list)); } catch { /* ignore */ }
+    if (list.length) { try { sessionStorage.setItem(key, JSON.stringify(list)); } catch { /* ignore */ } }
     return list;
   }
 
@@ -117,7 +117,11 @@
   // ---------- data ----------
   async function loadEntry(id) {
     const k = `${lib.id}/${id}`;
-    if (!entryCache.has(k)) entryCache.set(k, getJSON(`data/${encodeURIComponent(lib.id)}/${encodeURIComponent(id)}.json`));
+    if (!entryCache.has(k)) {
+      const p = getJSON(`data/${encodeURIComponent(lib.id)}/${encodeURIComponent(id)}.json`);
+      p.catch(() => entryCache.delete(k)); // don't remember failures: retry next time
+      entryCache.set(k, p);
+    }
     return entryCache.get(k);
   }
 
@@ -138,7 +142,11 @@
   async function renderEntry(id, { isToday = false } = {}) {
     setTab(isToday ? 'today' : '');
     let e;
-    try { e = await loadEntry(id); } catch { view.innerHTML = '<p class="empty">Could not load this entry.</p>'; return; }
+    try { e = await loadEntry(id); } catch (err) {
+      console.error(err);
+      view.innerHTML = '<p class="empty">Could not load this entry. <a href="javascript:location.reload()">Try again</a></p>';
+      return;
+    }
     markSeen(e.id);
     const dayNo = index.findIndex((x) => x.id === e.id) + 1;
     const fields = lib.fields || {};
