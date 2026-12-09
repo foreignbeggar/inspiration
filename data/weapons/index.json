@@ -3,5 +3,10 @@
   {"id": "mba-gyrojet", "title": "MBA Gyrojet", "studio": "MBAssociates", "designer": "Robert Mainhardt, Art Biehl", "year": 1965, "type": "Limited production", "date": "2026-12-09"},
   {"id": "hk-g11", "title": "Heckler & Koch G11", "studio": "Heckler & Koch", "designer": "Heckler & Koch / Dynamit Nobel", "year": 1990, "type": "Prototype", "date": "2026-12-09"},
   {"id": "tkb-022pm", "title": "Korobov TKB-022PM", "studio": "TsKIB SOO, Tula", "designer": "German A. Korobov", "year": 1962, "type": "Prototype", "date": "2026-12-09"},
-  {"id": "tkb-059", "title": "Korobov TKB-059", "studio": "Tula Arms Plant", "designer": "German A. Korobov", "year": 1966, "type": "Prototype", "date": "2026-12-09"}
+  {"id": "tkb-059", "title": "Korobov TKB-059", "studio": "Tula Arms Plant", "designer": "German A. Korobov", "year": 1966, "type": "Prototype", "date": "2026-12-09"},
+  {"id": "xm29-oicw", "title": "XM29 OICW", "studio": "Alliant Techsystems / Heckler & Koch", "designer": "ATK with Heckler & Koch", "year": 2004, "type": "Prototype", "date": "2026-12-09"},
+  {"id": "hk-xm8", "title": "Heckler & Koch XM8", "studio": "Heckler & Koch", "designer": "Heckler & Koch", "year": 2003, "type": "Limited production", "date": "2026-12-09"},
+  {"id": "textron-ngsw-r", "title": "Textron NGSW-R", "studio": "Textron Systems", "designer": "Textron Systems (AAI) with Heckler & Koch", "year": 2022, "type": "Prototype", "date": "2026-12-09"},
+  {"id": "an-94", "title": "AN-94 'Abakan'", "studio": "Izhmash", "designer": "Gennadiy Nikonov", "year": 1994, "type": "Limited production", "date": "2026-12-09"},
+  {"id": "kriss-vector", "title": "KRISS Vector", "studio": "KRISS USA", "designer": "Renaud Kerbrat", "year": 2009, "type": "Production", "date": "2026-12-09"}
 ]

@@ -1,0 +1,21 @@
+{
+  "id": "an-94",
+  "library": "weapons",
+  "date": "2026-12-09",
+  "title": "AN-94 'Abakan'",
+  "subtitle": "Gennadiy Nikonov for Izhmash · Russia, 1994",
+  "type": "Limited production",
+  "studio": "Izhmash",
+  "designer": "Gennadiy Nikonov",
+  "year": 1994,
+  "tags": ["Rifle", "Russia", "1990s"],
+  "story": ["In the late 1970s the Soviet army launched a competition, code-named Abakan, for a rifle with one-and-a-half to two times the hit probability of the AK-74. Around a dozen design teams took part, including one led by Mikhail Kalashnikov's son Victor.", "Gennadiy Nikonov's team at Izhmash won after long trials, and in 1995 the Russian Ministry of Defence announced that the rifle, by then called the AN-94, had passed troop trials.", "It never replaced the AK-74. Its mechanism was complex and expensive, so it went only to limited special-purpose use, and production ended around 2006."],
+  "design": [{"title": "Two shots before the recoil", "text": "In two-round burst mode the barrel and receiver recoil inside the stock while both shots are fired, at about 1,800 rounds per minute. The shooter feels the kick only after the second bullet has left."}, {"title": "A gun inside a gun", "text": "The moving barrel-and-receiver group slides within a fixed outer housing and stock. That 'floating' layout is what makes the burst possible."}, {"title": "The canted magazine", "text": "The magazine is tilted several degrees to the right. It is the easiest way to recognise the rifle, and it comes from the unusual feed system."}, {"title": "Pulley and cable", "text": "A pulley-and-cable arrangement helps drive the fast double feed. Inside, it looks more like a machine than a rifle action."}],
+  "specs": [["Designer", "Gennadiy Nikonov"], ["Maker", "Izhmash (now Kalashnikov Concern)"], ["Cartridge", "5.45×39mm"], ["Action", "'Blowback shifted pulse': gas then recoil"], ["Rate of fire", "≈1,800 rpm (2-round burst), ≈600 rpm (auto)"], ["Weight", "≈3.85 kg"], ["Built", "Limited numbers (1994–2006)"]],
+  "why": "It is a rare case of a highly complex experimental mechanism actually entering service, even in small numbers. Its 'hyperburst' and canted magazine have made it a cult object in games, and a great study in mechanism-driven form.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/AN-94"}, {"title": "Armament Research Services", "url": "https://armamentresearch.com/?p=3091"}, {"title": "Shooting Illustrated", "url": "https://www.shootingillustrated.com/content/nikonov-an-94/"}, {"title": "Forgotten Weapons", "url": "https://www.forgottenweapons.com/rocket-surgery-inside-the-russian-nikonov-an94-video/"}],
+  "photos": {"category": "AN-94", "search": "AN-94 Nikonov rifle"},
+  "videos": [{"id": "gtMssTSnRHU", "title": "Rocket Surgery: Inside the Russian Nikonov AN94", "channel": "Forgotten Weapons"}],
+  "gallery": [{"title": "ARES: high-quality reference photos", "url": "https://armamentresearch.com/?p=3091"}, {"title": "Forgotten Weapons: Rocket Surgery", "url": "https://www.forgottenweapons.com/rocket-surgery-inside-the-russian-nikonov-an94-video/"}, {"title": "Shooting Illustrated: AN-94", "url": "https://www.shootingillustrated.com/content/nikonov-an-94/"}],
+  "readMinutes": 7
+}

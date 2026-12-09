@@ -1,0 +1,20 @@
+{
+  "id": "textron-ngsw-r",
+  "library": "weapons",
+  "date": "2026-12-09",
+  "title": "Textron NGSW-R",
+  "subtitle": "Textron Systems (AAI) with Heckler & Koch · USA, 2019–2022",
+  "type": "Prototype",
+  "studio": "Textron Systems",
+  "designer": "Textron Systems (AAI) with Heckler & Koch",
+  "year": 2022,
+  "tags": ["Rifle", "USA", "2020s"],
+  "story": ["The US Army's Next Generation Squad Weapon programme set out to replace the M4 carbine and the M249 with new 6.8 mm weapons. Textron Systems entered with a rifle and an automatic rifle built around a radically different cartridge.", "Textron drew on around 15 years of work with cased-telescoped ammunition, going back to the LSAT programme. Under its contract it was to deliver 53 rifles, 43 automatic rifles and 845,000 rounds for testing, and it later teamed up with Heckler & Koch to refine the ergonomics.", "In April 2022 the Army chose SIG Sauer's conventional design, which became the XM7. Textron's rifle remains the most serious attempt yet to field cased-telescoped ammunition in an infantry rifle."],
+  "design": [{"title": "The bullet inside the case", "text": "In a cased-telescoped round, the bullet is buried inside a polymer case and surrounded by propellant, instead of sitting on top. The round is short and cylindrical, which changes the whole action around it."}, {"title": "Lighter load", "text": "Textron claims the ammunition is roughly 30–40 per cent lighter than brass-cased rounds. For a soldier carrying hundreds of rounds, that is a big change."}, {"title": "Familiar controls", "text": "Despite the unusual internals, the controls follow the AR pattern: bolt catch, top charging handle, thumb selector. The novelty stays inside."}, {"title": "From bulky to streamlined", "text": "Early prototypes looked bulky, with a battery pack under the handguard. Later versions slimmed down the area in front of the magazine."}],
+  "specs": [["Maker", "Textron Systems (AAI), with Heckler & Koch"], ["Cartridge", "6.8 mm cased-telescoped"], ["Magazine", "20 rounds"], ["Ammo weight saving", "≈30–40% (claimed)"], ["Programme", "US Army Next Generation Squad Weapon"], ["Built", "Trials batch (53 rifles contracted)"], ["Outcome", "Lost to SIG Sauer (XM7), April 2022"]],
+  "why": "It is the latest chapter in the long search for something better than the brass cartridge, after caseless experiments like the G11. Its compact cylindrical rounds and redesigned action are great reference for near-future weapons.",
+  "sources": [{"title": "Wikipedia: NGSW", "url": "https://en.wikipedia.org/wiki/Next_Generation_Squad_Weapon"}, {"title": "Breaking Defense", "url": "https://breakingdefense.com/2019/09/textron-readies-for-mass-production-of-new-army-rifle/"}, {"title": "Military Times", "url": "https://www.militarytimes.com/off-duty/2019/09/20/the-army-just-got-a-peek-at-textrons-entry-for-the-ngsw-program/?query-11-page=4"}, {"title": "Defense News", "url": "https://www.defensenews.com/?p=31189"}],
+  "photos": {"search": "Textron NGSW cased telescoped rifle"},
+  "gallery": [{"title": "Military Times: Army photos of the prototypes", "url": "https://www.militarytimes.com/off-duty/2019/09/20/the-army-just-got-a-peek-at-textrons-entry-for-the-ngsw-program/?query-11-page=4"}, {"title": "The War Zone: CT ammunition explained", "url": "https://www.twz.com/27159/this-gun-paired-with-new-6-8mm-ammunition-could-be-the-armys-next-standard-issue-rifle"}, {"title": "Soldier Systems: NGSW update", "url": "https://soldiersystems.net/2020/10/13/textron-systems-next-generation-squad-weapon-update/"}],
+  "readMinutes": 7
+}

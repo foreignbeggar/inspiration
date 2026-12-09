@@ -1,0 +1,21 @@
+{
+  "id": "hk-xm8",
+  "library": "weapons",
+  "date": "2026-12-09",
+  "title": "Heckler & Koch XM8",
+  "subtitle": "Heckler & Koch · Germany / USA, 2002–2005",
+  "type": "Limited production",
+  "studio": "Heckler & Koch",
+  "designer": "Heckler & Koch",
+  "year": 2003,
+  "tags": ["Rifle", "Germany / USA", "2000s"],
+  "story": ["The XM8 started life as the rifle half of the XM29 OICW. When that programme was split up, Heckler & Koch developed it from 2002 as a lightweight, modular family that could replace the M4 carbine and M16 across the US Army.", "Built on the G36 mechanism, it was designed to be reconfigured as a compact carbine, carbine, designated marksman rifle or automatic rifle by swapping modules. In Army testing it impressed, but the programme was put on hold in April 2005 and formally cancelled on 31 October 2005.", "Pressure from other makers for an open competition, and doubts about adopting another 5.56 mm rifle, ended it. Ideas from the XM8 lived on in the HK416, and Malaysia's naval special forces adopted a version in 2010."],
+  "design": [{"title": "A smooth polymer shell", "text": "The receiver and handguard are one smooth, rounded polymer form with very few visible fasteners. It looked so futuristic that it was nicknamed the 'Starship Troopers rifle'."}, {"title": "Modular by hand", "text": "Barrels, stocks and handguards change without tools, using pins you pull out by hand. One core rifle becomes a whole family."}, {"title": "Integrated sight", "text": "An unmagnified reflex sight is built into the top of the body rather than mounted on a rail. It keeps the silhouette clean."}, {"title": "Colour as identity", "text": "Early prototypes came in a pale green-tan with a 'duckbill' flash hider, unusual for a military rifle. Later versions added rails and darker finishes."}],
+  "specs": [["Maker", "Heckler & Koch (with Alliant Techsystems)"], ["Cartridge", "5.56×45mm NATO"], ["Action", "Gas-operated, rotating bolt (G36-derived)"], ["Weight", "≈3.4 kg (carbine, later spec)"], ["Barrel", "≈318 mm (carbine)"], ["Rate of fire", "≈750 rounds/min"], ["Magazine", "30 rounds; 100-round C-Mag drum"], ["Built", "Trials batches; small number for Malaysia (2010)"]],
+  "why": "It was within reach of becoming the US Army's rifle and is still a benchmark for clean, modular weapon design. Its look became a staple of 2000s games, and its engineering fed into the widely used HK416.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Heckler_%26_Koch_XM8"}, {"title": "American Rifleman", "url": "https://americanrifleman.org/content/the-heckler-koch-xm8-a-look-back"}, {"title": "The War Zone", "url": "https://www.twz.com/33228/the-armys-aborted-xm8-starship-troopers-rifle-lived-on-in-the-hands-of-malaysian-frogmen"}],
+  "photos": {"category": "Heckler & Koch XM8", "search": "Heckler Koch XM8 rifle"},
+  "videos": [{"id": "BZyNxHe__uM", "title": "XM8 footage (via The War Zone)", "channel": "YouTube"}],
+  "gallery": [{"title": "American Rifleman: XM8 look back (photos)", "url": "https://americanrifleman.org/content/the-heckler-koch-xm8-a-look-back"}, {"title": "The War Zone: Malaysian XM8s", "url": "https://www.twz.com/33228/the-armys-aborted-xm8-starship-troopers-rifle-lived-on-in-the-hands-of-malaysian-frogmen"}, {"title": "IMFDB: XM8 variants", "url": "https://www.imfdb.org/wiki/H%26K_XM8_Rifle"}],
+  "readMinutes": 7
+}

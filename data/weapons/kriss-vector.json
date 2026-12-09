@@ -1,0 +1,20 @@
+{
+  "id": "kriss-vector",
+  "library": "weapons",
+  "date": "2026-12-09",
+  "title": "KRISS Vector",
+  "subtitle": "Renaud Kerbrat for KRISS (TDI) · USA, 2009",
+  "type": "Production",
+  "studio": "KRISS USA",
+  "designer": "Renaud Kerbrat",
+  "year": 2009,
+  "tags": ["Submachine gun", "USA / France", "2000s"],
+  "story": ["French engineer Renaud Kerbrat, born in Brittany and based in Switzerland, patented a new way to tame recoil together with financier Jan Henrik Jebsen. Their company, TDI (later KRISS), set out to build a submachine gun around it.", "From a clean-sheet start in late 2005, the design reached first sales in a little over two years, and production models shipped from 2009. The name Kriss comes from the Indonesian blade with a flame-shaped edge.", "It became one of the most recognisable modern firearms, offered as a select-fire submachine gun for official users and as semi-automatic carbines and pistols for civilians, in .45 ACP and later other calibres."],
+  "design": [{"title": "Recoil sent downward", "text": "In the 'Super V' system, the bolt and an inertia block move down and back into a recess behind the magazine well. Redirecting that mass downwards counteracts the muzzle's tendency to rise."}, {"title": "Shape follows the mechanism", "text": "The deep, angular lower receiver exists to house the downward-moving parts. The unusual mechanism is directly readable from the outside."}, {"title": "Low bore line", "text": "The barrel sits low, close to the shooter's hand. Combined with the Super V action, it gives very little muzzle climb."}, {"title": "Sci-fi silhouette", "text": "Steep angles, a forward magazine and a compact stock gave it a look that game and film designers adopted almost immediately."}],
+  "specs": [["Designer", "Renaud Kerbrat"], ["Maker", "KRISS USA (formerly TDI)"], ["Type", "Submachine gun / pistol-calibre carbine"], ["Cartridge", ".45 ACP (later 9 mm and others)"], ["Action", "Delayed blowback, 'Super V'"], ["Rate of fire", "≈1,000–1,200 rpm (sources vary)"], ["Built", "In production since 2009"]],
+  "why": "It is a modern example of a new mechanism producing a completely new silhouette. Its form has become shorthand for 'futuristic SMG' in games and film.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/KRISS_Vector"}, {"title": "Wikipedia: Renaud Kerbrat", "url": "https://en.wikipedia.org/wiki/Renaud_Kerbrat"}, {"title": "Small Arms Review", "url": "https://smallarmsreview.com/transformational-defense-industries-inc-home-of-the-kriss-super-v-system"}, {"title": "all4shooters", "url": "https://www.all4shooters.com/en/shooting/pistols/kriss-vector-g2-crb-and-g22-crb-in-three-calibers-under-test/"}],
+  "photos": {"category": "KRISS Vector", "search": "KRISS Vector"},
+  "gallery": [{"title": "Modern Firearms: prototype, disassembled and patent drawing", "url": "https://modernfirearms.net/?p=6418"}, {"title": "all4shooters: test with disassembly photos", "url": "https://www.all4shooters.com/en/shooting/pistols/kriss-vector-g2-crb-and-g22-crb-in-three-calibers-under-test/"}, {"title": "Small Arms Review: the Super V story", "url": "https://smallarmsreview.com/transformational-defense-industries-inc-home-of-the-kriss-super-v-system"}],
+  "readMinutes": 7
+}
