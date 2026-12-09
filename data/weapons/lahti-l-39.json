@@ -1,0 +1,20 @@
+{
+  "id": "lahti-l-39",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Lahti L-39 'Norsupyssy'",
+  "subtitle": "Aimo Lahti · Finland, 1939",
+  "type": "Production",
+  "studio": "VKT (State Rifle Factory)",
+  "designer": "Aimo Lahti",
+  "year": 1939,
+  "tags": ["Anti-tank rifle", "Finland", "1930s"],
+  "story": ["Finnish designer Aimo Lahti created a 20 mm anti-tank rifle in 1939 after tests showed it penetrated armour better than a heavy machine gun.", "It fought in the Winter War, Continuation War and Lapland War. At about 50 kg it was usually towed by a horse or carried in pieces by several men, earning it the nickname 'Norsupyssy', the elephant gun.", "As tanks got thicker armour, it was used for long-range sniping, attacking bunker openings and even aircraft. About 1,900 were made, and many later went to collectors in the United States."],
+  "design": [{"title": "Enormous", "text": "It is closer in size to a small cannon than a rifle, with a long barrel and a huge muzzle brake."}, {"title": "Skis on the bipod", "text": "The bipod has both spikes and ski-like skids for snow, a detail that ties it to Finland's winter wars."}, {"title": "Box magazine on top", "text": "A tall magazine sits on top of the receiver, adding to its towering profile."}, {"title": "Carried in pieces", "text": "It could be broken down into sections, giving it a modular, field-equipment feel."}],
+  "specs": [["Designer", "Aimo Lahti"], ["Maker", "VKT"], ["Type", "Semi-automatic 20 mm anti-tank rifle"], ["Weight", "≈50 kg"], ["Bipod", "Spikes and snow skids"], ["Built", "≈1,900 (1939–44)"], ["Nickname", "'Norsupyssy' (elephant gun)"]],
+  "why": "It is one of the most extreme 'rifles' ever made and full of details shaped by climate and terrain. A great reference for heavy, environment-specific weapon design.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lahti_L-39"}],
+  "photos": {"category": "Lahti L-39", "search": "Lahti L-39 anti-tank rifle"},
+  "gallery": [{"title": "Google Images: Lahti L-39", "url": "https://www.google.com/search?tbm=isch&q=Lahti+L-39+anti-tank+rifle"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Lahti+L-39"}],
+  "readMinutes": 7
+}

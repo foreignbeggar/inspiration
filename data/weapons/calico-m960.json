@@ -1,0 +1,20 @@
+{
+  "id": "calico-m960",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Calico M960",
+  "subtitle": "Calico Light Weapons Systems · California, 1980s",
+  "type": "Production",
+  "studio": "Calico Light Weapons Systems",
+  "designer": "Calico Light Weapons Systems",
+  "year": 1985,
+  "tags": ["Submachine gun", "USA", "1980s"],
+  "story": ["Calico Light Weapons Systems was founded in Bakersfield, California, in 1982, and its first gun appeared in 1985. Its designs were built around one striking idea: a large helical magazine on top of the gun holding 50 or 100 rounds.", "The M960 was the military and police submachine gun, with civilian carbines and pistols built on the same idea.", "The company moved several times, to Nevada and then Oregon, and finally went out of business in 2024. Its guns became familiar in sci-fi films because they already looked futuristic."],
+  "design": [{"title": "A tube on top", "text": "The long cylindrical magazine lies along the top of the gun, making it look like a sci-fi blaster."}, {"title": "High capacity", "text": "The helical design packs 50 or 100 rounds into a compact tube."}, {"title": "Polymer and aluminium", "text": "The 1980s materials and smooth forms add to its futuristic feel."}, {"title": "Ejection downward", "text": "Cases drop out of the bottom, leaving the sides clean."}],
+  "specs": [["Maker", "Calico Light Weapons Systems"], ["Type", "Submachine gun"], ["Cartridge", "9 mm"], ["Magazine", "50 or 100-round helical, top-mounted"], ["Action", "Roller-delayed blowback"], ["Company", "1982–2024"]],
+  "why": "It is one of the few real guns that already looks like a movie prop, and its top magazine is a strong silhouette idea.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Calico_Light_Weapons_Systems"}],
+  "photos": {"category": "Calico M960", "search": "Calico M960"},
+  "gallery": [{"title": "Google Images: Calico M960", "url": "https://www.google.com/search?tbm=isch&q=Calico+M960"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Calico"}],
+  "readMinutes": 7
+}

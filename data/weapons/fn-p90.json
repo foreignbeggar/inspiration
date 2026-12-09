@@ -1,0 +1,20 @@
+{
+  "id": "fn-p90",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "FN P90",
+  "subtitle": "René Predazzer at FN Herstal · Belgium, 1990",
+  "type": "Production",
+  "studio": "FN Herstal",
+  "designer": "René Predazzer",
+  "year": 1990,
+  "tags": ["Personal defence weapon", "Belgium", "1990s"],
+  "story": ["In the late 1980s NATO looked for a new 'personal defence weapon' for soldiers who don't usually carry rifles, such as vehicle crews and support troops. FN Herstal began work in 1986 together with a new small, fast 5.7×28 mm cartridge.", "Its working name was 'Project 9.0', which gave the P90 its name. Production began in 1990, and René Predazzer is named as its designer.", "It is now used by military and police in more than 40 countries, and NATO finally standardised its cartridge in 2021."],
+  "design": [{"title": "Magazine on top", "text": "A 50-round translucent magazine lies flat along the top of the gun, so you can see how many rounds are left."}, {"title": "Organic shape", "text": "The body is a smooth polymer form with an integrated thumb hole grip, unlike any traditional gun."}, {"title": "Ejection downward", "text": "Spent cases drop out of the bottom, so it works for left- and right-handed users."}, {"title": "Compact bullpup", "text": "The action sits behind the grip, keeping it very short."}],
+  "specs": [["Designer", "René Predazzer"], ["Maker", "FN Herstal"], ["Type", "Personal defence weapon (bullpup)"], ["Cartridge", "5.7×28 mm"], ["Magazine", "50-round translucent, top-mounted"], ["Weight", "≈2.6 kg"], ["Users", "40+ countries"]],
+  "why": "It looks more like a piece of sci-fi equipment than a firearm, and has become a design icon. Excellent reference for organic, ergonomic weapon forms.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/FN_P90"}],
+  "photos": {"category": "FN P90", "search": "FN P90"},
+  "gallery": [{"title": "Google Images: P90", "url": "https://www.google.com/search?tbm=isch&q=FN+P90"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=P90"}],
+  "readMinutes": 7
+}

@@ -32,5 +32,11 @@
   {"id": "spiw", "title": "SPIW (Special Purpose Individual Weapon)", "studio": "AAI / Springfield Armory / Winchester / H&R", "designer": "Several competing teams", "year": 1962, "type": "Prototype", "date": "2026-12-10"},
   {"id": "johnson-m1941", "title": "Johnson M1941 Rifle", "studio": "Johnson Automatics", "designer": "Melvin Johnson", "year": 1941, "type": "Limited production", "date": "2026-12-10"},
   {"id": "mars-pistol", "title": "Mars Automatic Pistol", "studio": "Webley & Scott / Mars Syndicate", "designer": "Hugh Gabbett-Fairfax", "year": 1900, "type": "Limited production", "date": "2026-12-10"},
-  {"id": "pancor-jackhammer", "title": "Pancor Jackhammer", "studio": "Pancor Corporation", "designer": "John A. Anderson", "year": 1984, "type": "Prototype", "date": "2026-12-10"}
+  {"id": "pancor-jackhammer", "title": "Pancor Jackhammer", "studio": "Pancor Corporation", "designer": "John A. Anderson", "year": 1984, "type": "Prototype", "date": "2026-12-10"},
+  {"id": "webley-fosbery", "title": "Webley–Fosbery Automatic Revolver", "studio": "Webley & Scott", "designer": "George Vincent Fosbery", "year": 1901, "type": "Production", "date": "2026-12-10"},
+  {"id": "lahti-l-39", "title": "Lahti L-39 'Norsupyssy'", "studio": "VKT (State Rifle Factory)", "designer": "Aimo Lahti", "year": 1939, "type": "Production", "date": "2026-12-10"},
+  {"id": "fn-p90", "title": "FN P90", "studio": "FN Herstal", "designer": "René Predazzer", "year": 1990, "type": "Production", "date": "2026-12-10"},
+  {"id": "steyr-acr", "title": "Steyr ACR", "studio": "Steyr Mannlicher", "designer": "Steyr Mannlicher", "year": 1989, "type": "Prototype", "date": "2026-12-10"},
+  {"id": "calico-m960", "title": "Calico M960", "studio": "Calico Light Weapons Systems", "designer": "Calico Light Weapons Systems", "year": 1985, "type": "Production", "date": "2026-12-10"},
+  {"id": "metal-storm", "title": "Metal Storm", "studio": "Metal Storm Ltd", "designer": "Mike O'Dwyer", "year": 1997, "type": "Prototype", "date": "2026-12-10"}
 ]

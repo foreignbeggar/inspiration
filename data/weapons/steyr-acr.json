@@ -1,0 +1,20 @@
+{
+  "id": "steyr-acr",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Steyr ACR",
+  "subtitle": "Steyr Mannlicher · US Advanced Combat Rifle trials, 1989",
+  "type": "Prototype",
+  "studio": "Steyr Mannlicher",
+  "designer": "Steyr Mannlicher",
+  "year": 1989,
+  "tags": ["Flechette rifle", "Austria", "1980s"],
+  "story": ["The US Army's Advanced Combat Rifle programme of 1989–90 asked for a rifle twice as effective as the M16A2. Steyr's entry was one of the most radical: it fired steel darts in translucent plastic cases.", "These 'synthetic cased flechettes' weighed about half as much as normal rounds. The rifle was a bullpup with a chamber that moved up and down instead of a normal bolt.", "It performed well, but none of the entrants, including the H&K G11, met the goal, and the programme ended."],
+  "design": [{"title": "Smooth bullpup", "text": "A sleek, rounded body with the magazine behind the grip gives a clean, futuristic shape."}, {"title": "See-through ammunition", "text": "Its plastic-cased flechettes are translucent, an unusual visual detail."}, {"title": "Vertical chamber", "text": "The chamber moves vertically, so the internal layout is completely different from a normal rifle."}, {"title": "A rival to the G11", "text": "It is a fascinating companion to the G11 in the story of the ACR trials."}],
+  "specs": [["Maker", "Steyr Mannlicher"], ["Programme", "US Advanced Combat Rifle (1989–90)"], ["Ammunition", "5.56 mm synthetic cased flechette"], ["Magazine", "24 rounds"], ["Weight", "≈3.2 kg"], ["Rate of fire", "≈1,200 rpm"], ["Outcome", "Programme ended; not adopted"]],
+  "why": "It is one of the most elegant 'future rifle' prototypes ever built. A great companion to the G11 for anyone designing near-future infantry weapons.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Steyr_ACR"}],
+  "photos": {"category": "Steyr ACR", "search": "Steyr ACR flechette rifle"},
+  "gallery": [{"title": "Google Images: Steyr ACR", "url": "https://www.google.com/search?tbm=isch&q=Steyr+ACR+rifle"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Steyr+ACR"}],
+  "readMinutes": 7
+}

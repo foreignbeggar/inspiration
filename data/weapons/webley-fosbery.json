@@ -1,0 +1,20 @@
+{
+  "id": "webley-fosbery",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Webley–Fosbery Automatic Revolver",
+  "subtitle": "George Vincent Fosbery, made by Webley & Scott · Britain, 1901",
+  "type": "Production",
+  "studio": "Webley & Scott",
+  "designer": "George Vincent Fosbery",
+  "year": 1901,
+  "tags": ["Automatic revolver", "Britain", "1900s"],
+  "story": ["Colonel George Fosbery, a Victoria Cross recipient, patented an unusual idea in 1895: a revolver that used its own recoil to turn the cylinder and cock the hammer.", "Webley & Scott built it from 1901 to 1924 after a debut at Bisley in 1900. About 4,750 were made in .455 Webley and .38 ACP.", "It was never an official service pistol, but some British officers bought them privately for the Boer War and the First World War. It also has a cameo in the 1941 film The Maltese Falcon."],
+  "design": [{"title": "Zig-zag cylinder", "text": "Diagonal zig-zag grooves cut into the cylinder are its signature, and the clearest clue to how it works."}, {"title": "Sliding top", "text": "The upper half of the gun slides back on the frame when it fires, a hidden motion in a revolver shape."}, {"title": "Webley lines", "text": "Its break-top frame and squared grip are pure Edwardian Webley."}, {"title": "Between two worlds", "text": "It is a revolver trying to be an automatic pistol, a great example of a transitional design."}],
+  "specs": [["Designer", "George Vincent Fosbery"], ["Maker", "Webley & Scott"], ["Type", "Recoil-operated automatic revolver"], ["Calibres", ".455 Webley, .38 ACP"], ["Built", "≈4,750 (1901–24)"], ["Service", "Private purchase; Boer War, WWI"]],
+  "why": "It is one of the most unusual revolvers ever made, and its zig-zag cylinder is an instantly memorable detail. Perfect for steampunk and alternative-history weapon designs.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Webley%E2%80%93Fosbery_Automatic_Revolver"}],
+  "photos": {"category": "Webley-Fosbery Automatic Revolver", "search": "Webley Fosbery automatic revolver"},
+  "gallery": [{"title": "Google Images: Webley–Fosbery", "url": "https://www.google.com/search?tbm=isch&q=Webley+Fosbery+automatic+revolver+cylinder"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Webley+Fosbery"}],
+  "readMinutes": 7
+}

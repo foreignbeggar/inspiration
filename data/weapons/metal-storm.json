@@ -1,0 +1,20 @@
+{
+  "id": "metal-storm",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Metal Storm",
+  "subtitle": "Mike O'Dwyer · Brisbane, 1994–2012",
+  "type": "Prototype",
+  "studio": "Metal Storm Ltd",
+  "designer": "Mike O'Dwyer",
+  "year": 1997,
+  "tags": ["Electronic weapon", "Australia", "1990s"],
+  "story": ["Australian inventor Mike O'Dwyer came up with a radically different idea: instead of a magazine and moving parts, stack several projectiles nose to tail inside one barrel and fire them one after another electronically.", "His company, Metal Storm, was founded in Brisbane in 1994. In 1997 it showed a 36-barrel prototype claimed to fire at over a million rounds per minute in a short burst.", "It developed grenade launchers and a 12-gauge launcher called MAUL and won some military contracts, but entered administration in 2012. Its patents were later bought by DefendTex."],
+  "design": [{"title": "No moving parts", "text": "With everything fired electronically, there is no bolt or feed mechanism, a completely different internal logic."}, {"title": "Barrels as magazines", "text": "Each barrel is pre-loaded with a stack of rounds, so reloading means swapping whole barrels."}, {"title": "Pod and cluster forms", "text": "Multi-barrel versions look like honeycombs or rocket pods."}, {"title": "Electronic control", "text": "The weapon is as much electronics as mechanics, a clear step toward future weapons."}],
+  "specs": [["Inventor", "Mike O'Dwyer"], ["Company", "Metal Storm Ltd (Brisbane, 1994–2012)"], ["Concept", "Stacked projectiles, electronic ignition"], ["Products", "MAUL 12-gauge launcher, 3GL grenade launcher"], ["Claim", "Over 1 million rounds/min (36-barrel demo, 1997)"], ["Outcome", "Administration 2012; IP sold 2015"]],
+  "why": "It is a real-world technology that sounds like science fiction. Perfect inspiration for weapons that break with traditional mechanical layouts.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Metal_Storm"}],
+  "photos": {"category": "Metal Storm", "search": "Metal Storm weapon MAUL"},
+  "gallery": [{"title": "Google Images: Metal Storm", "url": "https://www.google.com/search?tbm=isch&q=Metal+Storm+stacked+projectile+weapon"}, {"title": "Google Images: MAUL launcher", "url": "https://www.google.com/search?tbm=isch&q=Metal+Storm+MAUL"}],
+  "readMinutes": 7
+}
