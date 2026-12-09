@@ -290,12 +290,27 @@
   });
 
   // ---------- routing ----------
-  function route() {
+  async function libraryOf(id) {
+    if (index.some((x) => x.id === id)) return lib.id;
+    for (const l of libraries.filter((x) => x.status === 'active' && x.id !== lib.id)) {
+      try { if ((await getJSON(`data/${encodeURIComponent(l.id)}/index.json`)).some((x) => x.id === id)) return l.id; } catch { /* skip */ }
+    }
+    return lib.id;
+  }
+
+  async function route() {
     const h = location.hash.replace(/^#/, '');
     if (h === 'library') return renderLibrary();
     if (h === 'saved') return renderSaved();
+    const asLib = libraries.find((l) => l.id === h && l.status === 'active');
+    if (asLib) { if (asLib.id !== lib.id) await useLibrary(asLib.id); return renderEntry(index[index.length - 1].id, { isToday: true }); }
     const m = h.match(/^car\/(.+)$/);
-    if (m) return renderEntry(decodeURIComponent(m[1]));
+    if (m) {
+      const id = decodeURIComponent(m[1]);
+      const lid = await libraryOf(id);
+      if (lid !== lib.id) await useLibrary(lid);
+      return renderEntry(id);
+    }
     if (!index.length) { view.innerHTML = '<p class="empty">No entries yet — the first one arrives tomorrow morning.</p>'; return; }
     return renderEntry(index[index.length - 1].id, { isToday: true });
   }
