@@ -1,0 +1,19 @@
+{
+  "id": "mauser-c96",
+  "library": "weapons",
+  "date": "2026-12-09",
+  "title": "Mauser C96 'Broomhandle'",
+  "subtitle": "Feederle brothers for Mauser · Oberndorf, 1896",
+  "type": "Production",
+  "studio": "Mauser",
+  "designer": "Fidel, Friedrich & Josef Feederle",
+  "year": 1896,
+  "tags": ["Pistol", "Germany", "1890s"],
+  "story": ["In the early 1890s three brothers working in Mauser's experimental workshop, Fidel, Friedrich and Josef Feederle, set out to build a self-loading pistol to compete with Hugo Borchardt's design. Paul Mauser himself disliked the big pistol and at first tried to stop the project, so the brothers advanced it largely on their own.", "A working prototype existed by March 1895. Mauser was won over, patented the design in his own name and sold it as the 'Mauser Military Pistol', with series production starting soon after. The English-speaking world nicknamed it the 'Broomhandle' after its round wooden grip.", "No major army officially adopted it, yet it ended up everywhere: bought privately by British officers, ordered by the German army in 9 mm during the First World War, and used in huge numbers in China, where it became a primary service pistol. Mauser built roughly a million before production ended in the late 1930s, and Spanish and Chinese copies added many more."],
+  "design": [{"title": "Magazine in front of the trigger", "text": "The 10-round magazine sits ahead of the trigger guard and is loaded from the top with stripper clips. It gives the pistol its unmistakable profile and frees the grip to be slim."}, {"title": "The broomhandle grip", "text": "A narrow, round wooden grip hangs below a long, flat-sided frame. It is awkward by modern standards, but it became the gun's visual signature."}, {"title": "Holster that becomes a stock", "text": "A hollow wooden holster clips onto the back of the grip as a shoulder stock, turning the pistol into a small carbine. Function and carrying case are one object."}, {"title": "Machined without screws", "text": "The lockwork sits in a removable module and the gun is famously assembled with almost no pins or screws, the parts interlocking instead. It is a showcase of 19th-century machining."}, {"title": "The 'Red 9'", "text": "Wartime 9 mm guns had a large red '9' cut into the grip so soldiers would not load the wrong ammunition. A purely functional mark that became iconic."}],
+  "specs": [["Designers", "Feederle brothers"], ["Maker", "Mauser, Oberndorf"], ["Action", "Short recoil, semi-automatic"], ["Cartridge", "7.63×25mm Mauser (also 9mm)"], ["Magazine", "10 rounds, fixed, stripper-clip fed"], ["Barrel", "≈140 mm (early pattern)"], ["Built", "≈1 million by Mauser (1896–1937)"]],
+  "why": "It was one of the first self-loading pistols to work reliably in real service, and its silhouette has become shorthand for 'early automatic pistol'. Its stocked-pistol idea and stripper-clip feed influenced later machine pistols, and it remains a favourite in film and games.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Mauser_C96"}, {"title": "American Rifleman", "url": "https://www.americanrifleman.org/articles/2020/2/28/the-mauser-c96-a-look-back"}, {"title": "Rock Island Auction", "url": "https://www.rockislandauction.com/riac-blog/the-mauser-c96"}, {"title": "HistoryNet", "url": "https://historynet.com/mauser-c96-the-broomhandle-with-a-box-magazine/"}],
+  "photos": {"category": "Mauser C96", "search": "Mauser C96 pistol"},
+  "readMinutes": 7
+}

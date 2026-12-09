@@ -1,0 +1,19 @@
+{
+  "id": "mba-gyrojet",
+  "library": "weapons",
+  "date": "2026-12-09",
+  "title": "MBA Gyrojet",
+  "subtitle": "Robert Mainhardt & Art Biehl for MBAssociates · California, 1960s",
+  "type": "Limited production",
+  "studio": "MBAssociates",
+  "designer": "Robert Mainhardt, Art Biehl",
+  "year": 1965,
+  "tags": ["Rocket pistol", "USA", "1960s"],
+  "story": ["Robert Mainhardt and Art Biehl were engineers with backgrounds in nuclear research when they founded MBAssociates in California in 1960. Their idea was to scale down the rocket weapon to something that could be fired from a handgun.", "The result was the Gyrojet: a small solid-fuel rocket whose angled exhaust ports spin it in flight, stabilising it like a rifled bullet. Biehl reportedly suggested making the round look like a .45 ACP cartridge, and the pistol itself borrowed the general shape of a 1911. MBA built pistols and carbines through the 1960s.", "It found a small niche with special operations units in Vietnam and in 1960s spy films, and Gene Roddenberry even considered it for Star Trek. But accuracy was poor and the rocket was weak at close range, where it had not yet built up speed. A rule change on large-calibre weapons forced a smaller .49-calibre Mark II, and production faded by around 1970."],
+  "design": [{"title": "No case, no recoil to speak of", "text": "The whole rocket leaves the muzzle, so there is no case to eject and very little recoil. The pistol can therefore be light and simple."}, {"title": "Reversed hammer", "text": "Instead of a hammer striking from behind, the hammer sits in front and pushes the round back onto a fixed firing pin; the departing rocket then re-cocks it. It is a mechanism that only makes sense for a self-propelled projectile."}, {"title": "Zamac body", "text": "Because chamber pressures are tiny, the frame is cast from Zamac, a zinc-aluminium alloy, rather than steel. The material shows in the smooth, almost toy-like surfaces."}, {"title": "Space-age styling", "text": "Smooth slab sides, a vented barrel and a retro-futurist outline made it look like a prop even when it was real. It is a direct snapshot of 1960s jet-age design."}, {"title": "Spin from the nozzle", "text": "Angled ports in the rocket's base give it spin without rifling, so the barrel is a smooth tube. Stabilisation moves from the gun into the ammunition."}],
+  "specs": [["Makers", "MBAssociates (MBA)"], ["Designers", "Robert Mainhardt, Art Biehl"], ["Type", "Rocket-firing pistol and carbine"], ["Calibre", "13 mm (Mark I), .49 in (Mark II)"], ["Capacity", "6 rounds in the grip"], ["Frame", "Zamac zinc alloy"], ["Built", "Small numbers, 1960s"]],
+  "why": "It is the most famous attempt to replace the bullet with a miniature rocket, and a lesson in how a brilliant principle can fail on practical details. Its look still feeds sci-fi weapon design, and the problem it tried to solve, recoil-free firing, keeps resurfacing.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Gyrojet"}, {"title": "Hackaday", "url": "https://hackaday.com/2018/07/09/rocket-bullets-the-flame-and-fizzle-of-the-gyrojet"}, {"title": "Collectors Firearms (Mel Carpenter)", "url": "https://collectorsfirearms.com/2025/07/17/mba-gyrojet-pistols"}, {"title": "Shooting Illustrated", "url": "https://www.shootingillustrated.com/content/the-classics-the-gyrojet/"}],
+  "photos": {"category": "Gyrojet", "search": "Gyrojet rocket pistol"},
+  "readMinutes": 7
+}

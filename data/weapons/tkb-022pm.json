@@ -1,0 +1,19 @@
+{
+  "id": "tkb-022pm",
+  "library": "weapons",
+  "date": "2026-12-09",
+  "title": "Korobov TKB-022PM",
+  "subtitle": "German Korobov at TsKIB SOO · Tula, 1962–1968",
+  "type": "Prototype",
+  "studio": "TsKIB SOO, Tula",
+  "designer": "German A. Korobov",
+  "year": 1962,
+  "tags": ["Bullpup rifle", "USSR", "1960s"],
+  "story": ["German Korobov was one of the most inventive Soviet small-arms designers, working at the TsKIB SOO bureau in Tula. After an earlier bullpup had been turned down, he returned to the idea in the early 1960s with the TKB-022 family.", "His first attempt, the TKB-022P, was judged too awkward to handle. He started again almost from scratch, and the TKB-022PM appeared in 1962, followed by a lighter No. 2 in 1965 and a version in a smaller 5.6 mm calibre in 1968.", "The army tested them but never adopted them. Reports point to worries about the rear-heavy balance and whether the plastic body would survive hard use and long storage; the conservative AK family stayed in service instead."],
+  "design": [{"title": "A plastic shell", "text": "The body is two clamshell halves of reddish-brown glass-fibre plastic, with the metal structure hidden inside. In the early 1960s that made it look decades ahead of its time."}, {"title": "Extremely short", "text": "At about 52 cm long with a 41 cm barrel, it had one of the best barrel-to-length ratios of any rifle of its era. The bullpup layout puts almost the whole length to use."}, {"title": "Vertical bolt", "text": "A bolt that moves up and down instead of back and forth keeps the receiver tiny. It is the key trick that made such a short gun possible."}, {"title": "Ambidextrous by design", "text": "Spent cases are carried forward and thrown out near the front rather than past the shooter's face, a common bullpup problem. That lets it be fired from either shoulder."}, {"title": "Familiar magazine", "text": "It feeds from standard AK-type magazines. Radical outside, pragmatic where logistics mattered."}],
+  "specs": [["Designer", "German A. Korobov"], ["Bureau", "TsKIB SOO, Tula"], ["Type", "Bullpup assault rifle"], ["Cartridge", "7.62×39mm (5.6×39mm on PM5)"], ["Length", "525 mm"], ["Barrel", "415 mm"], ["Weight", "≈2.3–2.8 kg"], ["Rate of fire", "≈560 rounds/min"], ["Built", "A few prototypes (1962–1968)"]],
+  "why": "It anticipated plastic-bodied bullpups like the Steyr AUG and FAMAS by more than a decade. For a designer it is a masterclass in packaging: a full-power rifle shrunk into a sleek, organic shell.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/TKB-022PM"}, {"title": "Modern Firearms", "url": "https://modernfirearms.net/en/assault-rifles/russia-assault-rifles/korobov-tkb-022-eng/"}, {"title": "IMFDB", "url": "https://imfdb.org/wiki/TKB-022"}],
+  "photos": {"category": "TKB-022PM", "search": "Korobov TKB-022 bullpup"},
+  "readMinutes": 7
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hk-g11",
+  "library": "weapons",
+  "date": "2026-12-09",
+  "title": "Heckler & Koch G11",
+  "subtitle": "Heckler & Koch with Dynamit Nobel · West Germany, 1968–1990",
+  "type": "Prototype",
+  "studio": "Heckler & Koch",
+  "designer": "Heckler & Koch / Dynamit Nobel",
+  "year": 1990,
+  "tags": ["Rifle", "Germany", "1980s"],
+  "story": ["In 1968–69 West Germany asked industry for a rifle with a much higher chance of hitting the target than the G3. Heckler & Koch teamed up with Dynamit Nobel, which developed the ammunition, and chose a radical answer: caseless cartridges, where the propellant itself is a solid block with the bullet buried inside.", "Without brass cases to extract and eject, the mechanism could cycle extremely fast. The G11 fires three-round bursts so quickly that all three leave the barrel before the recoil reaches the shooter. Development took two decades, solving problems like cook-offs from heated propellant, and the rifle was also tested in the US Advanced Combat Rifle programme.", "The final G11K2 was approved by the Bundeswehr, and around a thousand were made. But German reunification redirected the defence budget, NATO standardised on conventional 5.56 mm ammunition, and the order was cancelled in the early 1990s. The G36 took its place."],
+  "design": [{"title": "A sealed box", "text": "The entire rifle is wrapped in a smooth polymer shell with almost nothing sticking out, not even an ejection port. It looks more like a piece of lab equipment than a rifle."}, {"title": "Magazine above the barrel", "text": "The long magazine lies flat on top, parallel to the barrel, feeding rounds downward. It keeps the profile compact and is one of the most recognisable silhouettes in firearms."}, {"title": "Rotating chamber", "text": "Instead of a sliding bolt, a cylindrical chamber rotates 90 degrees to take a round from the magazine and swing it in line with the barrel. The motion is part of why the mechanism could run so fast."}, {"title": "Recoiling inner module", "text": "The whole mechanism floats inside the outer shell and recoils as a unit. During a burst the shooter only feels the push once the shots are already gone."}, {"title": "Built-in optic as carry handle", "text": "A simple optical sight is integrated into the top of the housing and doubles as the carrying handle. Sight and structure share one form."}],
+  "specs": [["Makers", "Heckler & Koch, Dynamit Nobel"], ["Cartridge", "4.73×33mm caseless"], ["Action", "Rotating chamber, select-fire"], ["Burst rate", "≈2,000 rounds/min (3-round burst)"], ["Auto rate", "≈600 rounds/min"], ["Length", "750 mm"], ["Barrel", "540 mm"], ["Weight", "≈3.6 kg"], ["Magazine", "45 rounds"], ["Built", "≈1,000 (G11K2), cancelled ~1992–93"]],
+  "why": "It is the most complete attempt ever made at a caseless military rifle, and it worked well enough to be approved. Its ideas fed into later HK designs, and its sealed-box shape still defines what a 'future rifle' looks like in games and film.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Heckler_%26_Koch_G11"}, {"title": "Forgotten Weapons", "url": "https://forgottenweapons.com/kraut-space-magic-the-hk-g11"}, {"title": "Modern Firearms", "url": "https://modernfirearms.net/?p=6120"}, {"title": "The Firearm Blog", "url": "https://www.thefirearmblog.com/blog/2016/09/16/firearm-showcase-heckler-koch-g11k2-1989-caseless-hyperburst-wonder-high-res-pics/"}],
+  "photos": {"category": "Heckler & Koch G11", "search": "Heckler Koch G11 caseless rifle"},
+  "readMinutes": 7
+}

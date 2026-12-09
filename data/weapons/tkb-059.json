@@ -1,0 +1,19 @@
+{
+  "id": "tkb-059",
+  "library": "weapons",
+  "date": "2026-12-09",
+  "title": "Korobov TKB-059",
+  "subtitle": "German Korobov · Tula Arms Plant, 1962–1966",
+  "type": "Prototype",
+  "studio": "Tula Arms Plant",
+  "designer": "German A. Korobov",
+  "year": 1966,
+  "tags": ["Three-barrel rifle", "USSR", "1960s"],
+  "story": ["In the 1960s Soviet designers were hunting for ways to raise a soldier's chance of hitting a target with each trigger pull, since aimed fire under stress tends to scatter. Korobov's answer, first tried in 1962 as the 'Device 3B' (three barrels), was to fire a salvo of three rounds at once.", "Early trials suggested it really did improve hit probability compared with the AKM, so Korobov refined the idea into the lighter, more practical TKB-059, made at the Tula Arms Plant in 1966.", "It remained a prototype. The extra weight, ammunition consumption and complexity counted against it, and the concept of salvo fire went on to be pursued in other ways, such as the AN-94's two-round burst."],
+  "design": [{"title": "Three barrels side by side", "text": "Three 7.62 mm barrels sit in a horizontal row, like a miniature volley gun. From the front it is unlike any other rifle."}, {"title": "One bolt for three chambers", "text": "A single breechblock moving vertically opens and locks all three chambers at once. The vertical movement keeps the action short despite its width."}, {"title": "Triple magazine", "text": "The magazine holds three columns of cartridges, each feeding its own barrel. The magazine is effectively three stacked side by side."}, {"title": "Bullpup to save length", "text": "The action sits behind the grip, keeping the gun about 69 cm long even with three full-length barrels. Without the bullpup layout the concept would be unwieldy."}, {"title": "Ejection downward", "text": "Empty cases drop out downward behind the magazine, so the rifle can be fired from either shoulder."}],
+  "specs": [["Designer", "German A. Korobov"], ["Maker", "Tula Arms Plant"], ["Type", "Three-barrel bullpup assault rifle"], ["Cartridge", "7.62×39mm"], ["Length", "≈690 mm"], ["Barrel", "≈430 mm"], ["Weight", "≈3.9–4.3 kg (sources vary)"], ["Rate of fire", "≈1,400–1,800 rounds/min (combined)"], ["Built", "Prototype only (1966)"]],
+  "why": "It is the boldest take on the Cold War obsession with hit probability: three bullets for every pull of the trigger. Its blunt, wide front and bullpup body make it a great reference for unconventional weapon silhouettes.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/TKB-059"}, {"title": "Modern Firearms", "url": "https://modernfirearms.net/en/assault-rifles/device-3b-tkb-059/"}, {"title": "IMFDB", "url": "https://imfdb.org/wiki/TKB-059"}],
+  "photos": {"category": "TKB-059", "search": "TKB-059 Korobov three barrel"},
+  "readMinutes": 7
+}

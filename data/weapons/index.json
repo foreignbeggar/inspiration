@@ -1,0 +1,7 @@
+[
+  {"id": "mauser-c96", "title": "Mauser C96 'Broomhandle'", "studio": "Mauser", "designer": "Fidel, Friedrich & Josef Feederle", "year": 1896, "type": "Production", "date": "2026-12-09"},
+  {"id": "mba-gyrojet", "title": "MBA Gyrojet", "studio": "MBAssociates", "designer": "Robert Mainhardt, Art Biehl", "year": 1965, "type": "Limited production", "date": "2026-12-09"},
+  {"id": "hk-g11", "title": "Heckler & Koch G11", "studio": "Heckler & Koch", "designer": "Heckler & Koch / Dynamit Nobel", "year": 1990, "type": "Prototype", "date": "2026-12-09"},
+  {"id": "tkb-022pm", "title": "Korobov TKB-022PM", "studio": "TsKIB SOO, Tula", "designer": "German A. Korobov", "year": 1962, "type": "Prototype", "date": "2026-12-09"},
+  {"id": "tkb-059", "title": "Korobov TKB-059", "studio": "Tula Arms Plant", "designer": "German A. Korobov", "year": 1966, "type": "Prototype", "date": "2026-12-09"}
+]
