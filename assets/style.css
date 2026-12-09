@@ -80,7 +80,9 @@ td{text-align:right}
 .more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .more figure{margin:0}.more .ph{aspect-ratio:4/3;border-radius:6px}
 .links{display:flex;flex-wrap:wrap;gap:8px}
-.chip.link{display:inline-flex;align-items:center;height:36px;text-decoration:none}
+.chip.link{display:inline-flex;align-items:center;flex:0 1 auto;max-width:100%;height:auto;min-height:36px;padding:8px 12px;line-height:1.3;white-space:normal;text-decoration:none;box-sizing:border-box}
+#view{overflow-x:clip}
+.credit,td{overflow-wrap:anywhere}
 
 /* library + saved */
 .page-head{padding:12px 20px 0}
