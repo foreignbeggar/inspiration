@@ -1,0 +1,8 @@
+[
+  {"id": "lancia-stratos-zero", "title": "Lancia Stratos Zero", "studio": "Bertone", "designer": "Marcello Gandini", "year": 1970, "type": "Concept", "date": "2026-12-09"},
+  {"id": "ferrari-512s-modulo", "title": "Ferrari 512 S Modulo", "studio": "Pininfarina", "designer": "Paolo Martin", "year": 1970, "type": "Concept", "date": "2026-12-09"},
+  {"id": "alfa-romeo-carabo", "title": "Alfa Romeo Carabo", "studio": "Bertone", "designer": "Marcello Gandini", "year": 1968, "type": "Concept", "date": "2026-12-09"},
+  {"id": "aston-martin-db4-gt-zagato", "title": "Aston Martin DB4 GT Zagato", "studio": "Zagato", "designer": "Ercole Spada", "year": 1960, "type": "Production", "date": "2026-12-09"},
+  {"id": "maserati-boomerang", "title": "Maserati Boomerang", "studio": "Italdesign Giugiaro", "designer": "Giorgetto Giugiaro", "year": 1972, "type": "Concept", "date": "2026-12-09"},
+  {"id": "de-tomaso-mangusta", "title": "De Tomaso Mangusta", "studio": "Ghia", "designer": "Giorgetto Giugiaro", "year": 1967, "type": "Production", "date": "2026-12-09"}
+]

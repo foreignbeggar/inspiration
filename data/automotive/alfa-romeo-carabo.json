@@ -1,0 +1,20 @@
+{
+  "id": "alfa-romeo-carabo", "library": "automotive", "date": "2026-12-09",
+  "title": "Alfa Romeo Carabo",
+  "subtitle": "Marcello Gandini for Bertone · Paris, 1968",
+  "type": "Concept", "studio": "Bertone", "designer": "Marcello Gandini", "year": 1968,
+  "tags": ["Bertone", "1960s"], "readMinutes": 5,
+  "story": [
+    "Alfa Romeo's 33 Stradale was one of the most curvaceous cars of the 1960s. Gandini, then about 30, took one of its race-bred chassis and did the opposite: flat planes, hard edges and a sharp nose.",
+    "Shown at the 1968 Paris Motor Show and named after a metallic green beetle, it now lives in Alfa Romeo's own museum."
+  ],
+  "design": [
+    {"title": "Beetle colours", "text": "Iridescent green paint with orange accents up front gives the car its insect look and its name."},
+    {"title": "Doors that open upward", "text": "The scissor doors swing up like wing cases, an idea Gandini carried into the Lamborghini Countach."},
+    {"title": "Louvred glass", "text": "Slatted panels over the rear glass and headlamps keep the surface flat and graphic."}
+  ],
+  "specs": [["Designer", "Marcello Gandini"], ["Engine", "2.0 L V8, mid-mounted"], ["Power", "≈230 hp"], ["Weight", "≈700 kg"], ["Wheelbase", "2,350 mm"], ["Built", "1, one-off"]],
+  "why": "Often called the first true wedge, it pointed straight at the Countach and the shapes of the decade that followed.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Carabo"}, {"title": "Stellantis Heritage", "url": "https://stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-carabo"}],
+  "photos": {"category": "Alfa Romeo Carabo", "search": "Alfa Romeo Carabo Bertone"}
+}

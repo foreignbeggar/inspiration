@@ -1,0 +1,20 @@
+{
+  "id": "aston-martin-db4-gt-zagato", "library": "automotive", "date": "2026-12-09",
+  "title": "Aston Martin DB4 GT Zagato",
+  "subtitle": "Ercole Spada for Zagato · London, 1960",
+  "type": "Production", "studio": "Zagato", "designer": "Ercole Spada", "year": 1960,
+  "tags": ["Zagato", "1960s"], "readMinutes": 5,
+  "story": [
+    "Aston Martin wanted a lighter DB4 GT to take on Ferrari's 250 GT in racing. Rolling chassis were shipped to Zagato in Milan, where a 23-year-old newcomer, Ercole Spada, drew the body.",
+    "It was unveiled at the 1960 London Motor Show. Only 19 were completed, which is why it is one of the most valuable Astons ever made."
+  ],
+  "design": [
+    {"title": "Everything extra removed", "text": "Bumpers and other non-essentials were dropped and much of the steel swapped for aluminium."},
+    {"title": "Tighter and rounder", "text": "Spada made the car shorter and more compact than the factory GT, with muscular rounded haunches."},
+    {"title": "Function you can see", "text": "A big bonnet scoop feeds the triple-carburettor engine and covered headlamps help the airflow."}
+  ],
+  "specs": [["Designer", "Ercole Spada"], ["Engine", "3.7 L straight-six, twin-spark"], ["Power", "≈314 bhp"], ["Top speed", "≈248 km/h"], ["Built", "19 (original run)"]],
+  "why": "A rare case of a coachbuilt racing special that is also regarded as one of the most beautiful GT cars ever drawn.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB4_GT_Zagato"}, {"title": "Aston Martin", "url": "https://www.astonmartin.com/en-gb/models/past-models/db4gt-db4gt-zagato"}],
+  "photos": {"category": "Aston Martin DB4 GT Zagato", "search": "Aston Martin DB4 GT Zagato"}
+}

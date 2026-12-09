@@ -1,0 +1,20 @@
+{
+  "id": "de-tomaso-mangusta", "library": "automotive", "date": "2026-12-09",
+  "title": "De Tomaso Mangusta",
+  "subtitle": "Giorgetto Giugiaro at Ghia · Turin, 1966",
+  "type": "Production", "studio": "Ghia", "designer": "Giorgetto Giugiaro", "year": 1967,
+  "tags": ["Ghia", "1960s"], "readMinutes": 5,
+  "story": [
+    "Alejandro de Tomaso wanted a mid-engined car to rival the Lamborghini Miura at a lower price. Giugiaro, then chief designer at Ghia, gave it a low, muscular body, shown at Turin in late 1966.",
+    "Production started in 1967, the same year De Tomaso took control of Ghia. 401 were built before the Pantera replaced it in 1971."
+  ],
+  "design": [
+    {"title": "Gullwing engine covers", "text": "Two rear panels hinge up from the spine like wings, exposing the V8 and the luggage space."},
+    {"title": "Long, low nose", "text": "The bonnet wraps over the front, giving a sloping, predatory face."},
+    {"title": "A mongoose name", "text": "Mangusta means mongoose, the animal that eats cobras: a dig at Shelby's Cobra."}
+  ],
+  "specs": [["Designer", "Giorgetto Giugiaro"], ["Engine", "4.7–5.0 L Ford V8, mid-mounted"], ["Power", "≈305 hp"], ["Gearbox", "ZF 5-speed"], ["Built", "401 (1967–1971)"]],
+  "why": "A Giugiaro production car with concept-car drama, and De Tomaso's first car built in real numbers.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/De_Tomaso_Mangusta"}, {"title": "RM Sotheby's", "url": "https://rmsothebys.com/auctions/mi25/lots/r0094-1969-de-tomaso-mangusta-by-ghia/"}],
+  "photos": {"category": "De Tomaso Mangusta", "search": "De Tomaso Mangusta"}
+}

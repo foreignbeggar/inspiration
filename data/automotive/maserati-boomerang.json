@@ -1,0 +1,20 @@
+{
+  "id": "maserati-boomerang", "library": "automotive", "date": "2026-12-09",
+  "title": "Maserati Boomerang",
+  "subtitle": "Giorgetto Giugiaro for Italdesign · Geneva, 1972",
+  "type": "Concept", "studio": "Italdesign Giugiaro", "designer": "Giorgetto Giugiaro", "year": 1972,
+  "tags": ["Giugiaro", "1970s"], "readMinutes": 5,
+  "story": [
+    "A static mock-up appeared briefly at the 1971 Turin show. By Geneva in March 1972 it had become a fully running one-off on Maserati Bora mechanicals, and was even registered for the road.",
+    "Giugiaro himself called it perhaps the most irrational car Italdesign ever built, yet its lines echo through his later production work."
+  ],
+  "design": [
+    {"title": "A flat blade", "text": "The whole car is a thin wedge with a very steeply raked windscreen, shallow even by concept standards."},
+    {"title": "Gauges in the wheel hub", "text": "The instruments sit inside the steering wheel's hub while the rim turns around them."},
+    {"title": "A future production language", "text": "The sharp planes reappear in the Lotus Esprit and, later, the DeLorean."}
+  ],
+  "specs": [["Designer", "Giorgetto Giugiaro"], ["Engine", "4.7 L V8, mid-mounted"], ["Power", "≈310 hp"], ["Weight", "≈1,400 kg"], ["Height", "1,070 mm"], ["Built", "1, one-off"]],
+  "why": "It showed how far the wedge could be pushed, and fed straight into Giugiaro's production designs of the 1970s and 80s.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Maserati_Boomerang"}, {"title": "Maserati", "url": "https://www.maserati.com/hk/zh/news/maserati-boomerang-turns-50"}],
+  "photos": {"category": "Maserati Boomerang", "search": "Maserati Boomerang Italdesign"}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ferrari-512s-modulo", "library": "automotive", "date": "2026-12-09",
+  "title": "Ferrari 512 S Modulo",
+  "subtitle": "Paolo Martin for Pininfarina · Geneva, 1970",
+  "type": "Concept", "studio": "Pininfarina", "designer": "Paolo Martin", "year": 1970,
+  "tags": ["Pininfarina", "1970s"], "readMinutes": 5,
+  "story": [
+    "Ferrari built 25 of its 512 S racers for homologation and could not sell them all, so one chassis went to Pininfarina. Paolo Martin had been sketching saucer-like shapes for years and finally had a racing chassis to put them on.",
+    "The car stole the 1970 Geneva show. Pininfarina kept it for decades until collector James Glickenhaus bought it in 2014 and had it made into a running car."
+  ],
+  "design": [
+    {"title": "Two shells and a line", "text": "The body is an upper and a lower shell meeting at a single waistline, so the whole car reads as one sliced form."},
+    {"title": "A canopy, not doors", "text": "The glass roof and windscreen slide forward as one piece to let you in."},
+    {"title": "Hidden wheels, visible engine", "text": "The wheels are almost fully covered, while 24 round holes in the rear deck show off the V12 below."}
+  ],
+  "specs": [["Designer", "Paolo Martin"], ["Engine", "5.0 L V12, mid-mounted"], ["Power", "≈550 hp"], ["Weight", "≈900 kg"], ["Height", "935 mm"], ["Wheelbase", "2,405 mm"], ["Built", "1, one-off"]],
+  "why": "It won 22 design awards and, together with the Stratos Zero, defined the wedge as the shape of the 1970s.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ferrari_Modulo"}, {"title": "Carrozzieri Italiani", "url": "https://carrozzieri-italiani.com/?p=53293"}],
+  "photos": {"category": "Ferrari Modulo", "search": "Ferrari 512 S Modulo Pininfarina"}
+}
