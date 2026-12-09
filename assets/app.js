@@ -121,8 +121,12 @@
       try {
         // keep only results that name this object (model numbers like 059, G11, C96, or the key words)
         const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-        const words = entry.title.split(/[\s'"()]+/).filter((w) => /\d/.test(w) || w.length > 4).map(norm).filter(Boolean);
-        const keys = [...words.filter((w) => /\d/.test(w) && /[a-z]/.test(w)), words[words.length - 1]].filter(Boolean);
+        const words = entry.title.split(/[\s'"()]+/).filter((w) => /\d/.test(w) || w.length > 3).map(norm).filter(Boolean);
+        // generic words ('rifle', 'pistol'...) would let unrelated photos through, so match on the distinctive ones
+        const GENERIC = /^(rifle|rifles|pistol|pistols|revolver|carbine|shotgun|machine|submachine|automatic|special|purpose|individual|weapon|curved|barrel|volley|harmonica)$/;
+        const distinct = words.filter((w) => !GENERIC.test(w));
+        const numbered = words.filter((w) => /\d/.test(w) && /[a-z]/.test(w));
+        const keys = numbered.length ? numbered : [distinct[distinct.length - 1] || words[words.length - 1]].filter(Boolean);
         const ok = (p) => { const h = norm(p.hay || p.title); return keys.some((w) => h.includes(w)); };
         list = list.concat((await openverseQuery(spec.search || entry.title)).filter(ok));
       } catch (e) { console.warn('Openverse unavailable', e); }
