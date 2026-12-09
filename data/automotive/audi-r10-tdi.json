@@ -1,0 +1,20 @@
+{
+  "id": "audi-r10-tdi",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Audi R10 TDI",
+  "subtitle": "Wolfgang Appel (chassis), Ralf Jüttner, Wolfgang Ullrich · Le Mans, 2006",
+  "type": "Race car",
+  "studio": "Audi Sport",
+  "designer": "Wolfgang Appel (chassis design)",
+  "year": 2006,
+  "tags": ["Audi", "Germany", "2000s"],
+  "story": ["Audi had dominated Le Mans with the petrol R8, and for 2006 it took a big risk: a racing prototype powered by a diesel. Audi Motorsport was led by Wolfgang Ullrich, with Ralf Jüttner as technical director and Wolfgang Appel heading chassis design.", "Only 200 days after it was unveiled, the R10 became the first diesel to win the 24 Hours of Le Mans. It won again in 2007 and 2008.", "Across 48 races it won 36, including Sebring and several American Le Mans Series titles. It changed what people thought a diesel could do."],
+  "design": [{"title": "A whisper, not a scream", "text": "Diesel particulate filters made the R10 noticeably quieter than its petrol predecessor. Spectators were struck by how silently it went past."}, {"title": "Long engine, long car", "text": "The big V12 diesel is heavy and long, pushing the car's proportions and weight distribution."}, {"title": "Clean prototype shape", "text": "Open cockpit, high front fenders and a wide rear wing follow the LMP1 rules of the time with Audi's crisp surfacing."}, {"title": "Torque over revs", "text": "Over 1,100 Nm of torque let drivers short-shift and save fuel, which changed how the car was raced."}],
+  "specs": [["Head of Audi Motorsport", "Wolfgang Ullrich"], ["Technical director", "Ralf Jüttner"], ["Chassis design", "Wolfgang Appel"], ["Engine", "5.5 L twin-turbo V12 TDI diesel"], ["Power / torque", "650+ PS / 1,100+ Nm"], ["Weight", "925 kg"], ["Le Mans", "Wins 2006, 2007, 2008"], ["Record", "36 wins from 48 races"]],
+  "why": "It proved that a diesel could win the hardest race in the world and set off a decade of diesel and hybrid prototypes. It is a landmark in how technology rules shape race cars.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Audi_R10_TDI"}],
+  "photos": {"category": "Audi R10 TDI", "search": "Audi R10 TDI Le Mans"},
+  "gallery": [{"title": "Google Images: R10 at Le Mans", "url": "https://www.google.com/search?tbm=isch&q=Audi+R10+TDI+Le+Mans+2006"}, {"title": "Google Images: R10 engine", "url": "https://www.google.com/search?tbm=isch&q=Audi+R10+TDI+V12+engine"}],
+  "readMinutes": 7
+}

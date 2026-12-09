@@ -1,0 +1,20 @@
+{
+  "id": "mazda-787b",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Mazda 787B",
+  "subtitle": "Nigel Stroud for Mazdaspeed · Le Mans, 1991",
+  "type": "Race car",
+  "studio": "Mazdaspeed",
+  "designer": "Nigel Stroud",
+  "year": 1991,
+  "tags": ["Mazda", "Japan", "1990s"],
+  "story": ["Mazda had raced rotary-engined cars at Le Mans for years. For 1991, the last year rotaries would be allowed, British designer Nigel Stroud developed the 787B around a four-rotor engine.", "Rules let the car run at 830 kg, well below many rivals. In a race of attrition, the No. 55 car of Johnny Herbert, Volker Weidler and Bertrand Gachot won outright.", "It was the first Le Mans win by a Japanese maker and remains the only win by a car without a piston engine. Rotaries were banned from the next season."],
+  "design": [{"title": "Four rotors", "text": "The R26B four-rotor engine revs extremely high and produces a famous shrieking sound, still loved by fans."}, {"title": "Renown orange and green", "text": "The winning car's bright orange and green livery honours Renown, a Japanese clothing company. It is one of the most recognisable schemes in racing."}, {"title": "Light and compact", "text": "A small, light engine let the car be compact and nimble compared to the big turbo rivals."}, {"title": "A classic Group C shape", "text": "Long tail, low nose and enclosed cockpit make it a textbook Group C prototype."}],
+  "specs": [["Designer", "Nigel Stroud"], ["Engine", "R26B 2.6 L four-rotor Wankel"], ["Power", "≈700 hp (up to 900 hp claimed)"], ["Torque", "≈608 Nm"], ["Weight", "830 kg"], ["Le Mans", "Overall win 1991"], ["Built", "3 cars (1991)"]],
+  "why": "It is the only rotary-powered car to win Le Mans and the first Japanese winner. Its livery and sound have made it a cult icon in games and car culture.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Mazda_787B"}],
+  "photos": {"category": "Mazda 787B", "search": "Mazda 787B Renown"},
+  "gallery": [{"title": "Google Images: Renown livery", "url": "https://www.google.com/search?tbm=isch&q=Mazda+787B+Renown+55"}, {"title": "Google Images: R26B engine", "url": "https://www.google.com/search?tbm=isch&q=Mazda+R26B+four+rotor+engine"}],
+  "readMinutes": 7
+}

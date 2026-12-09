@@ -1,0 +1,20 @@
+{
+  "id": "mercedes-clk-gtr",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Mercedes-Benz CLK GTR",
+  "subtitle": "Mercedes-Benz and AMG, Gerhard Ungar · FIA GT, 1997",
+  "type": "Race car",
+  "studio": "Mercedes-Benz / AMG",
+  "designer": "Gerhard Ungar",
+  "year": 1997,
+  "tags": ["Mercedes-Benz", "Germany", "1990s"],
+  "story": ["When the new FIA GT Championship opened in 1997, Mercedes-Benz and AMG wanted to beat the McLaren F1 GTR and Porsche 911 GT1. They built the CLK GTR in about 128 days, speeding things up by buying a McLaren F1 GTR to study.", "It debuted at Hockenheim in 1997 and took over the second half of the season. Bernd Schneider won the 1997 drivers' title, and Mercedes won the team and driver titles in both 1997 and 1998.", "GT1 rules demanded road versions, so 28 street cars were built with AMG and HWA, including six roadsters. Its descendants were the CLK LM and the CLR, the car famous for flipping at Le Mans in 1999."],
+  "design": [{"title": "A race car wearing a road-car face", "text": "The headlights and grille echo the CLK coupé, but everything else is a mid-engined racing prototype. That contrast is the car's whole visual story."}, {"title": "V12 behind the driver", "text": "A six-litre Mercedes V12 sits in the middle of the car, with huge intakes in the flanks and roof to feed and cool it."}, {"title": "Lola composite chassis", "text": "The carbon chassis was built by Lola Composites, part of the speed of the programme."}, {"title": "Homologation road cars", "text": "Only 28 street versions were made to satisfy the rules, which makes them among the rarest Mercedes ever sold."}],
+  "specs": [["Designer", "Gerhard Ungar"], ["Builders", "Mercedes-Benz, AMG; chassis by Lola Composites"], ["Engine", "6.0 L naturally aspirated V12"], ["Power", "≈600 PS"], ["Gearbox", "6-speed sequential"], ["Weight", "≈1,000 kg"], ["Record", "FIA GT titles 1997 and 1998"], ["Road cars", "28 (1998–99)"]],
+  "why": "It is the extreme of the 1990s GT1 era, when 'GT cars' became prototypes with road-car faces. It shows how racing rules can create strange and beautiful hybrids.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLK_GTR"}],
+  "photos": {"category": "Mercedes-Benz CLK GTR", "search": "Mercedes CLK GTR 1997"},
+  "gallery": [{"title": "Google Images: CLK GTR race cars", "url": "https://www.google.com/search?tbm=isch&q=Mercedes+CLK+GTR+1997+FIA+GT+race"}, {"title": "Google Images: CLK LM at Le Mans", "url": "https://www.google.com/search?tbm=isch&q=Mercedes+CLK+LM+1998+Le+Mans"}, {"title": "Google Images: CLK GTR road car", "url": "https://www.google.com/search?tbm=isch&q=Mercedes+CLK+GTR+Strassenversion"}],
+  "readMinutes": 7
+}

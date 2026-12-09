@@ -14,5 +14,10 @@
   {"id": "ford-gt40-mk2", "title": "Ford GT40 Mk II", "studio": "Ford / Shelby American", "designer": "Roy Lunn (GT40), Carroll Shelby's team (Mk II)", "year": 1966, "type": "Race car", "date": "2026-12-10"},
   {"id": "porsche-956", "title": "Porsche 956", "studio": "Porsche", "designer": "Norbert Singer", "year": 1982, "type": "Race car", "date": "2026-12-10"},
   {"id": "jaguar-xjr-9", "title": "Jaguar XJR-9", "studio": "Tom Walkinshaw Racing", "designer": "Tony Southgate", "year": 1988, "type": "Race car", "date": "2026-12-10"},
-  {"id": "sauber-mercedes-c9", "title": "Sauber-Mercedes C9", "studio": "Sauber", "designer": "Peter Sauber, Heini Mader, Leo Ress", "year": 1989, "type": "Race car", "date": "2026-12-10"}
+  {"id": "sauber-mercedes-c9", "title": "Sauber-Mercedes C9", "studio": "Sauber", "designer": "Peter Sauber, Heini Mader, Leo Ress", "year": 1989, "type": "Race car", "date": "2026-12-10"},
+  {"id": "mercedes-clk-gtr", "title": "Mercedes-Benz CLK GTR", "studio": "Mercedes-Benz / AMG", "designer": "Gerhard Ungar", "year": 1997, "type": "Race car", "date": "2026-12-10"},
+  {"id": "mclaren-f1-gtr", "title": "McLaren F1 GTR", "studio": "McLaren", "designer": "Gordon Murray (engine: Paul Rosche, BMW)", "year": 1995, "type": "Race car", "date": "2026-12-10"},
+  {"id": "audi-r10-tdi", "title": "Audi R10 TDI", "studio": "Audi Sport", "designer": "Wolfgang Appel (chassis design)", "year": 2006, "type": "Race car", "date": "2026-12-10"},
+  {"id": "peugeot-9x8", "title": "Peugeot 9X8", "studio": "Peugeot Sport", "designer": "Matthias Hossann (design director), Vadim Gilca (exterior)", "year": 2022, "type": "Race car", "date": "2026-12-10"},
+  {"id": "mazda-787b", "title": "Mazda 787B", "studio": "Mazdaspeed", "designer": "Nigel Stroud", "year": 1991, "type": "Race car", "date": "2026-12-10"}
 ]

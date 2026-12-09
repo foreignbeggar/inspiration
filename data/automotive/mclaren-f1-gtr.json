@@ -1,0 +1,20 @@
+{
+  "id": "mclaren-f1-gtr",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "McLaren F1 GTR",
+  "subtitle": "Gordon Murray, BMW engine by Paul Rosche · Le Mans, 1995",
+  "type": "Race car",
+  "studio": "McLaren",
+  "designer": "Gordon Murray (engine: Paul Rosche, BMW)",
+  "year": 1995,
+  "tags": ["McLaren", "UK", "1990s"],
+  "story": ["Gordon Murray designed the McLaren F1 purely as a road car and never meant it to race. Customers wanted to compete in the new BPR Global GT Series, so McLaren built racing GTRs for 1995.", "At its first attempt at Le Mans in 1995, in heavy rain, the Kokusai Kaihatsu car of JJ Lehto, Yannick Dalmas and Masanori Sekiya won outright against faster purpose-built prototypes, with other F1 GTRs close behind.", "McLaren built 28 GTR chassis across three generations, ending with the 1997 'Long Tail', which had longer bodywork to fight the new Mercedes and Porsche GT1 cars."],
+  "design": [{"title": "A road car with a racing body kit", "text": "The GTR keeps the road car's carbon tub and central driving position but adds a big rear wing, wider arches and racing intakes."}, {"title": "BMW V12", "text": "Paul Rosche's BMW S70 V12 sits behind the cockpit; racing restrictors held it to about 600 PS."}, {"title": "The Long Tail", "text": "The 1997 cars stretched the nose and tail for downforce and top speed, a dramatic change in silhouette."}, {"title": "Liveries", "text": "The black Ueno Clinic Le Mans winner, Harrods' green and gold, Gulf blue and orange and BMW's West colours made the F1 GTR one of the most colourful cars of the decade."}],
+  "specs": [["Designer", "Gordon Murray"], ["Engine designer", "Paul Rosche (BMW)"], ["Engine", "BMW S70 6.1 L V12 (6.0 L from 1997)"], ["Power", "≈600 PS (restricted)"], ["Le Mans", "Overall win 1995"], ["Versions", "1995, 1996, 1997 Long Tail"], ["Built", "28 chassis"]],
+  "why": "A road car that won Le Mans outright at its first try is almost unheard of. Its many liveries make it a favourite reference for race-car graphics.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/McLaren_F1_GTR"}],
+  "photos": {"category": "McLaren F1 GTR", "search": "McLaren F1 GTR"},
+  "gallery": [{"title": "Google Images: Ueno Clinic Le Mans winner", "url": "https://www.google.com/search?tbm=isch&q=McLaren+F1+GTR+Ueno+Clinic+1995"}, {"title": "Google Images: Gulf Long Tail", "url": "https://www.google.com/search?tbm=isch&q=McLaren+F1+GTR+Longtail+Gulf"}, {"title": "Google Images: Harrods livery", "url": "https://www.google.com/search?tbm=isch&q=McLaren+F1+GTR+Harrods"}],
+  "readMinutes": 7
+}

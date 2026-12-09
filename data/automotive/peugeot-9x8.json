@@ -1,0 +1,20 @@
+{
+  "id": "peugeot-9x8",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Peugeot 9X8",
+  "subtitle": "Matthias Hossann, Vadim Gilca, Olivier Jansonnie · WEC, 2022",
+  "type": "Race car",
+  "studio": "Peugeot Sport",
+  "designer": "Matthias Hossann (design director), Vadim Gilca (exterior)",
+  "year": 2022,
+  "tags": ["Peugeot", "France", "2020s"],
+  "story": ["The new Le Mans Hypercar rules gave designers more freedom, and Peugeot used it in the most striking way possible: the 9X8 was designed without a rear wing. The rules allowed only one adjustable aero device, and Peugeot chose to make the body itself do the work.", "Design director Matthias Hossann, exterior designer Vadim Gilca and technical director Olivier Jansonnie led the car, which debuted at Monza in 2022, Peugeot's first prototype in 11 years.", "The wingless idea struggled on bumpy tracks, and in 2024 Peugeot gave in and added a rear wing. The car has scored podiums but, so far, no wins."],
+  "design": [{"title": "No wing", "text": "The original car has no rear wing at all; downforce comes from the floor and body. It is the most radical silhouette in modern endurance racing."}, {"title": "Lion claws", "text": "Three-slash lighting, a hallmark of Peugeot road cars, is carried onto the race car's nose and tail."}, {"title": "Hybrid all-wheel drive", "text": "A twin-turbo V6 drives the rear wheels, while a 200 kW electric motor drives the front."}, {"title": "The 2024 compromise", "text": "The evolution added a wing and changed the tyres, a rare chance to compare a bold idea with its practical revision."}],
+  "specs": [["Design director", "Matthias Hossann"], ["Exterior designer", "Vadim Gilca"], ["Technical director", "Olivier Jansonnie"], ["Engine", "2.6 L twin-turbo V6 + 200 kW front e-motor"], ["Power", "≈500 kW (≈671 bhp) combustion"], ["Length / width / height", "5,000 / 2,080 / 1,180 mm"], ["Debut", "6 Hours of Monza, 2022"]],
+  "why": "It is the boldest aero statement in modern racing and a living case study in form versus function. Few cars show so clearly how a design idea meets reality.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Peugeot_9X8"}],
+  "photos": {"category": "Peugeot 9X8", "search": "Peugeot 9X8"},
+  "gallery": [{"title": "Google Images: wingless 9X8", "url": "https://www.google.com/search?tbm=isch&q=Peugeot+9X8+2022+wingless"}, {"title": "Google Images: 2024 9X8 with wing", "url": "https://www.google.com/search?tbm=isch&q=Peugeot+9X8+2024+rear+wing"}],
+  "readMinutes": 7
+}
