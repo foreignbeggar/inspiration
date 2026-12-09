@@ -1,20 +1,19 @@
 {
-  "id": "maserati-boomerang", "library": "automotive", "date": "2026-12-09",
+  "id": "maserati-boomerang",
+  "library": "automotive",
+  "date": "2026-12-09",
   "title": "Maserati Boomerang",
   "subtitle": "Giorgetto Giugiaro for Italdesign · Geneva, 1972",
-  "type": "Concept", "studio": "Italdesign Giugiaro", "designer": "Giorgetto Giugiaro", "year": 1972,
-  "tags": ["Giugiaro", "1970s"], "readMinutes": 5,
-  "story": [
-    "A static mock-up appeared briefly at the 1971 Turin show. By Geneva in March 1972 it had become a fully running one-off on Maserati Bora mechanicals, and was even registered for the road.",
-    "Giugiaro himself called it perhaps the most irrational car Italdesign ever built, yet its lines echo through his later production work."
-  ],
-  "design": [
-    {"title": "A flat blade", "text": "The whole car is a thin wedge with a very steeply raked windscreen, shallow even by concept standards."},
-    {"title": "Gauges in the wheel hub", "text": "The instruments sit inside the steering wheel's hub while the rim turns around them."},
-    {"title": "A future production language", "text": "The sharp planes reappear in the Lotus Esprit and, later, the DeLorean."}
-  ],
-  "specs": [["Designer", "Giorgetto Giugiaro"], ["Engine", "4.7 L V8, mid-mounted"], ["Power", "≈310 hp"], ["Weight", "≈1,400 kg"], ["Height", "1,070 mm"], ["Built", "1, one-off"]],
-  "why": "It showed how far the wedge could be pushed, and fed straight into Giugiaro's production designs of the 1970s and 80s.",
-  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Maserati_Boomerang"}, {"title": "Maserati", "url": "https://www.maserati.com/hk/zh/news/maserati-boomerang-turns-50"}],
+  "type": "Concept",
+  "studio": "Italdesign Giugiaro",
+  "designer": "Giorgetto Giugiaro",
+  "year": 1972,
+  "tags": ["Giugiaro", "Italy", "1970s"],
+  "readMinutes": 7,
+  "story": ["Giorgetto Giugiaro founded Italdesign in 1968 after leaving Ghia, and within a few years he was producing some of the boldest show cars of the era. A static mock-up of the Boomerang made a brief appearance at the 1971 Turin show.", "By the Geneva show in March 1972 it had become a fully running one-off, built on the mechanicals of the Maserati Bora, a car Giugiaro had also designed. Giugiaro later called it perhaps the most irrational car Italdesign ever built.", "It toured motor shows until 1974 and was then sold to a private collector. It was even approved for road use in Germany, and in 2015 it sold at auction for over €3.3 million."],
+  "design": [{"title": "A flat blade", "text": "The whole car is a thin wedge with an extremely raked windscreen. When Giugiaro designed the production Lotus Esprit a few years later, regulations forced him to settle for a less extreme screen angle."}, {"title": "Gauges inside the wheel", "text": "The instruments sit in the hub of the steering wheel, while the rim turns around them. It leaves the dashboard almost bare, a bold concept-interior idea."}, {"title": "Glass as structure", "text": "Large glass areas wrap the cabin, making the upper body feel like a transparent canopy on a solid base. The split between glass and body is a strong horizontal line."}, {"title": "Giugiaro's best wheels", "text": "Italdesign itself has called the Boomerang's wheels some of Giugiaro's finest. Their flat, geometric faces match the faceted body."}, {"title": "A future production language", "text": "The sharp planes reappear in the Esprit, and later in the DeLorean. It is the source code for much of Giugiaro's 1970s and 80s work."}],
+  "specs": [["Designer", "Giorgetto Giugiaro"], ["Debut", "Geneva Motor Show, 1972"], ["Engine", "4.7 L V8, mid-mounted"], ["Power", "≈310 hp"], ["Gearbox", "5-speed manual"], ["Top speed", "≈280 km/h"], ["Weight", "≈1,400 kg"], ["Length / width / height", "4,342 / 1,860 / 1,070 mm"], ["Built", "1, one-off"]],
+  "why": "It showed how far the wedge could be pushed while still being a usable car. It fed straight into Giugiaro's production designs, and is said to have helped convince Volkswagen to hire him for the original Golf.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Maserati_Boomerang"}, {"title": "Maserati", "url": "https://www.maserati.com/hk/zh/news/maserati-boomerang-turns-50"}, {"title": "Classic Driver", "url": "https://www.classicdriver.com/en/node/114193"}, {"title": "Carrozzieri Italiani", "url": "https://carrozzieri-italiani.com/?p=52853"}],
   "photos": {"category": "Maserati Boomerang", "search": "Maserati Boomerang Italdesign"}
 }

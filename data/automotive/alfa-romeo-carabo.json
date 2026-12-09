@@ -1,20 +1,19 @@
 {
-  "id": "alfa-romeo-carabo", "library": "automotive", "date": "2026-12-09",
+  "id": "alfa-romeo-carabo",
+  "library": "automotive",
+  "date": "2026-12-09",
   "title": "Alfa Romeo Carabo",
   "subtitle": "Marcello Gandini for Bertone · Paris, 1968",
-  "type": "Concept", "studio": "Bertone", "designer": "Marcello Gandini", "year": 1968,
-  "tags": ["Bertone", "1960s"], "readMinutes": 5,
-  "story": [
-    "Alfa Romeo's 33 Stradale was one of the most curvaceous cars of the 1960s. Gandini, then about 30, took one of its race-bred chassis and did the opposite: flat planes, hard edges and a sharp nose.",
-    "Shown at the 1968 Paris Motor Show and named after a metallic green beetle, it now lives in Alfa Romeo's own museum."
-  ],
-  "design": [
-    {"title": "Beetle colours", "text": "Iridescent green paint with orange accents up front gives the car its insect look and its name."},
-    {"title": "Doors that open upward", "text": "The scissor doors swing up like wing cases, an idea Gandini carried into the Lamborghini Countach."},
-    {"title": "Louvred glass", "text": "Slatted panels over the rear glass and headlamps keep the surface flat and graphic."}
-  ],
-  "specs": [["Designer", "Marcello Gandini"], ["Engine", "2.0 L V8, mid-mounted"], ["Power", "≈230 hp"], ["Weight", "≈700 kg"], ["Wheelbase", "2,350 mm"], ["Built", "1, one-off"]],
-  "why": "Often called the first true wedge, it pointed straight at the Countach and the shapes of the decade that followed.",
-  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Carabo"}, {"title": "Stellantis Heritage", "url": "https://stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-carabo"}],
+  "type": "Concept",
+  "studio": "Bertone",
+  "designer": "Marcello Gandini",
+  "year": 1968,
+  "tags": ["Bertone", "Italy", "1960s"],
+  "readMinutes": 7,
+  "story": ["Alfa Romeo's 33 Stradale, drawn by Franco Scaglione, was one of the most voluptuous cars of the 1960s, built on a chassis derived from the Tipo 33 race car. Only a handful were made, and several of those chassis were handed to Italian coachbuilders as the base for show cars.", "Bertone's turn went to Marcello Gandini, then about 30. Instead of curves he used flat planes, hard edges and a sharp nose, and named the result after the Carabidae, a family of metallic green beetles. It was shown at the 1968 Paris Motor Show.", "After its show career the Carabo went into Alfa Romeo's own collection, where it still sits in the museum at Arese alongside the other 33-based concepts."],
+  "design": [{"title": "Beetle colours", "text": "Iridescent green paint with orange accents at the nose gives the car its insect look. Colour and name were part of the same idea from the start."}, {"title": "Doors that open upward", "text": "The scissor doors swing up like a beetle's wing cases. Gandini carried the idea into the Lamborghini Countach, where it became a signature."}, {"title": "Louvred glass", "text": "Slatted panels sit over the rear glass and headlamps, keeping the surfaces flat and graphic. The louvres also cut glare and heat."}, {"title": "From curve to edge", "text": "On almost the same mechanicals as the curvy Stradale, Gandini drew a crisp wedge. It is a clear example of how much a designer's language, not the package, decides the result."}],
+  "specs": [["Designer", "Marcello Gandini"], ["Debut", "Paris Motor Show, 1968"], ["Engine", "2.0 L V8, mid-mounted"], ["Power", "≈230 hp @ 8,800 rpm"], ["Gearbox", "6-speed manual"], ["Top speed", "≈250 km/h"], ["Weight", "≈700 kg"], ["Wheelbase", "2,350 mm"], ["Built", "1, one-off"]],
+  "why": "Often called the first true wedge car, it points straight at the Countach and the angular shapes of the 1970s. It also shows how a coachbuilder could reinvent a car's character on an existing chassis.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Carabo"}, {"title": "Stellantis Heritage", "url": "https://stellantisheritage.com/en-uk/heritage/stories/alfa-romeo-carabo"}, {"title": "Car Design News", "url": "https://www.cardesignnews.com/cars/concept-car-of-the-week-bertone-alfa-romeo-carabo-1968/499946"}, {"title": "Supercar Nostalgia", "url": "https://supercarnostalgia.com/blog/alfa-romeo-tipo-33-stradale-bertone-carabo"}],
   "photos": {"category": "Alfa Romeo Carabo", "search": "Alfa Romeo Carabo Bertone"}
 }

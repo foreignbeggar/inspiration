@@ -1,20 +1,19 @@
 {
-  "id": "lancia-stratos-zero", "library": "automotive", "date": "2026-12-09",
+  "id": "lancia-stratos-zero",
+  "library": "automotive",
+  "date": "2026-12-09",
   "title": "Lancia Stratos Zero",
   "subtitle": "Marcello Gandini for Bertone · Turin, 1970",
-  "type": "Concept", "studio": "Bertone", "designer": "Marcello Gandini", "year": 1970,
-  "tags": ["Bertone", "1970s"], "readMinutes": 5,
-  "story": [
-    "Nuccio Bertone wanted to win Lancia's business, so he took the chassis of a wrecked Fulvia HF rally car and let Gandini design without limits. The result was shown at the 1970 Turin Motor Show and became the poster car of the wedge era.",
-    "It was a real, drivable machine. Bertone reportedly drove it to Lancia and slipped it under the factory barrier, which says everything about how low it sits."
-  ],
-  "design": [
-    {"title": "Under a metre, by a lot", "text": "At around 84 cm tall it is barely knee height, a pure arrowhead with almost no vertical surfaces."},
-    {"title": "Walk in through the windscreen", "text": "There are no doors: the windscreen hinges up and you step in over the nose, steering column folding out of the way."},
-    {"title": "Light as a graphic element", "text": "A row of small lamps runs across the full width of the tail, turning the rear into a single light bar decades before it became common."}
-  ],
-  "specs": [["Designer", "Marcello Gandini"], ["Engine", "1.6 L Lancia V4, mid-mounted"], ["Power", "≈115 hp"], ["Height", "≈840 mm"], ["Wheelbase", "2,220 mm"], ["Built", "1, one-off"]],
-  "why": "It opened the door to the production Lancia Stratos rally car, and its extreme wedge set the tone for a decade of Italian concepts.",
-  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lancia_Stratos_Zero"}, {"title": "Petersen Museum", "url": "https://petersen.org/blog/lancia-stratos-hf-zero"}],
+  "type": "Concept",
+  "studio": "Bertone",
+  "designer": "Marcello Gandini",
+  "year": 1970,
+  "tags": ["Bertone", "Italy", "1970s"],
+  "readMinutes": 7,
+  "story": ["At the end of the 1960s Lancia was looking for a car to replace the ageing Fulvia in rallying, and Nuccio Bertone wanted the job. To prove what his studio could do, he bought a crashed Fulvia HF 1600 rally car and handed its running gear to Marcello Gandini, who worked on the design largely in secret.", "Gandini had already drawn the Miura and the Carabo, and here he pushed the wedge as far as it could go. Bertone wanted to call it 'Stratolimite', the limit of the stratosphere; it was shown at the 1970 Turin Motor Show as the Stratos HF, and later became known as the Stratos Zero.", "It was a real, working car. Bertone reportedly drove it to a meeting at Lancia and slipped under the factory's entrance barrier, which helped convince Lancia to commission what became the production Stratos of 1973. The Zero later passed through private collections and is currently owned by collector Phillip Sarofim."],
+  "design": [{"title": "Under a metre, by a lot", "text": "At around 84 cm tall it sits barely at knee height. The whole body is one arrowhead with almost no vertical surfaces, so the side view is a single tapering line."}, {"title": "Enter through the windscreen", "text": "There are no doors: the large windscreen hinges forward and you step in over the nose. The steering column folds away to make room, an extreme solution driven entirely by the silhouette."}, {"title": "Light as a graphic", "text": "The tail carries a full-width band of small lamps, turning the rear into one light bar decades before that became a mainstream detail. The front lights are a thin strip set into the leading edge."}, {"title": "Pockets instead of add-ons", "text": "The gap between the wheel arches and the glass forms small triangular pockets that hold the mirrors, so nothing breaks the outline. It is a good study in hiding functional parts inside the main form."}, {"title": "Engine on display", "text": "Behind the cabin a louvred, triangular cover sits over the mid-mounted V4. The graphic pattern of the louvres doubles as cooling and as surface texture on an otherwise clean body."}],
+  "specs": [["Designer", "Marcello Gandini"], ["Debut", "Turin Motor Show, 1970"], ["Engine", "1.6 L Lancia V4, mid-mounted"], ["Power", "≈115 hp @ 6,000 rpm"], ["Gearbox", "5-speed manual"], ["Weight", "≈710 kg"], ["Length / width", "3,581 / 1,727 mm"], ["Height", "≈840 mm"], ["Built", "1, one-off"]],
+  "why": "It opened the door to the production Lancia Stratos, one of the most successful rally cars ever. Its extreme wedge and integrated lighting set the tone for a decade of Italian concepts, and its influence is still visible in modern low-slung show cars.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lancia_Stratos_Zero"}, {"title": "Petersen Museum", "url": "https://petersen.org/blog/lancia-stratos-hf-zero"}, {"title": "Car Design News", "url": "https://www.cardesignnews.com/cars/concept-car-of-the-week-lancia-stratos-zero-1970/439367"}, {"title": "Classic Driver", "url": "https://www.classicdriver.com/en/article/cars/tangerine-dream-capturing-wild-lancia-stratos-zero-wild"}],
   "photos": {"category": "Lancia Stratos Zero", "search": "Lancia Stratos Zero Bertone"}
 }

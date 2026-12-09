@@ -1,20 +1,19 @@
 {
-  "id": "aston-martin-db4-gt-zagato", "library": "automotive", "date": "2026-12-09",
+  "id": "aston-martin-db4-gt-zagato",
+  "library": "automotive",
+  "date": "2026-12-09",
   "title": "Aston Martin DB4 GT Zagato",
   "subtitle": "Ercole Spada for Zagato · London, 1960",
-  "type": "Production", "studio": "Zagato", "designer": "Ercole Spada", "year": 1960,
-  "tags": ["Zagato", "1960s"], "readMinutes": 5,
-  "story": [
-    "Aston Martin wanted a lighter DB4 GT to take on Ferrari's 250 GT in racing. Rolling chassis were shipped to Zagato in Milan, where a 23-year-old newcomer, Ercole Spada, drew the body.",
-    "It was unveiled at the 1960 London Motor Show. Only 19 were completed, which is why it is one of the most valuable Astons ever made."
-  ],
-  "design": [
-    {"title": "Everything extra removed", "text": "Bumpers and other non-essentials were dropped and much of the steel swapped for aluminium."},
-    {"title": "Tighter and rounder", "text": "Spada made the car shorter and more compact than the factory GT, with muscular rounded haunches."},
-    {"title": "Function you can see", "text": "A big bonnet scoop feeds the triple-carburettor engine and covered headlamps help the airflow."}
-  ],
-  "specs": [["Designer", "Ercole Spada"], ["Engine", "3.7 L straight-six, twin-spark"], ["Power", "≈314 bhp"], ["Top speed", "≈248 km/h"], ["Built", "19 (original run)"]],
-  "why": "A rare case of a coachbuilt racing special that is also regarded as one of the most beautiful GT cars ever drawn.",
-  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB4_GT_Zagato"}, {"title": "Aston Martin", "url": "https://www.astonmartin.com/en-gb/models/past-models/db4gt-db4gt-zagato"}],
+  "type": "Production",
+  "studio": "Zagato",
+  "designer": "Ercole Spada",
+  "year": 1960,
+  "tags": ["Zagato", "UK / Italy", "1960s"],
+  "readMinutes": 7,
+  "story": ["Aston Martin wanted a lighter, faster DB4 GT to take on Ferrari's 250 GT in racing. Rolling chassis were built at Newport Pagnell and shipped to Carrozzeria Zagato in Milan, known for its lightweight aluminium bodies.", "The body was drawn by Ercole Spada, a 23-year-old who had only joined Zagato that year, and it was ready in a matter of weeks. The car was unveiled on Zagato's stand at the 1960 London Motor Show; the plan was 25 cars, but only 19 were completed.", "Most went to privateer racers, and a few were lightened further for competition. Their rarity and beauty made them some of the most valuable Astons ever; in 1991 Aston Martin added a few extra 'Sanction II' cars on unused chassis numbers."],
+  "design": [{"title": "Everything extra removed", "text": "Bumpers and other non-essentials were dropped and much of the steel swapped for aluminium. The weight saving shows in how tight and taut the surfaces are."}, {"title": "Tighter and rounder", "text": "Spada made the car shorter and more compact than the Touring-bodied GT, with rounded, muscular haunches. The rear wheel arches swell out of the body rather than being cut into it."}, {"title": "Function you can see", "text": "A large bonnet scoop feeds the triple-carburettor engine, and faired-in headlamps help the airflow. The performance hardware is part of the face of the car."}, {"title": "A tapered tail", "text": "The rear falls away in a short, rounded tail with small lamps. It keeps the car visually light from behind, which suits its racing purpose."}],
+  "specs": [["Designer", "Ercole Spada"], ["Debut", "London Motor Show, 1960"], ["Engine", "3.7 L straight-six, twin-spark"], ["Compression", "9.7:1"], ["Power", "≈314 bhp @ 6,000 rpm"], ["0–60 mph", "≈6.1 s"], ["Top speed", "≈248 km/h"], ["Built", "19 (original run)"]],
+  "why": "It is a rare case of a racing homologation special that is also regarded as one of the most beautiful GT cars ever drawn. It started a long partnership between Aston Martin and Zagato that still produces special editions today.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB4_GT_Zagato"}, {"title": "Aston Martin", "url": "https://www.astonmartin.com/en-gb/models/past-models/db4gt-db4gt-zagato"}, {"title": "Aston Martin media", "url": "https://media.astonmartin.com/?p=28210"}, {"title": "RM Sotheby's", "url": "https://fe1.rmsothebys.com/stories/beauty-and-the-beast/"}],
   "photos": {"category": "Aston Martin DB4 GT Zagato", "search": "Aston Martin DB4 GT Zagato"}
 }

@@ -1,20 +1,19 @@
 {
-  "id": "de-tomaso-mangusta", "library": "automotive", "date": "2026-12-09",
+  "id": "de-tomaso-mangusta",
+  "library": "automotive",
+  "date": "2026-12-09",
   "title": "De Tomaso Mangusta",
   "subtitle": "Giorgetto Giugiaro at Ghia · Turin, 1966",
-  "type": "Production", "studio": "Ghia", "designer": "Giorgetto Giugiaro", "year": 1967,
-  "tags": ["Ghia", "1960s"], "readMinutes": 5,
-  "story": [
-    "Alejandro de Tomaso wanted a mid-engined car to rival the Lamborghini Miura at a lower price. Giugiaro, then chief designer at Ghia, gave it a low, muscular body, shown at Turin in late 1966.",
-    "Production started in 1967, the same year De Tomaso took control of Ghia. 401 were built before the Pantera replaced it in 1971."
-  ],
-  "design": [
-    {"title": "Gullwing engine covers", "text": "Two rear panels hinge up from the spine like wings, exposing the V8 and the luggage space."},
-    {"title": "Long, low nose", "text": "The bonnet wraps over the front, giving a sloping, predatory face."},
-    {"title": "A mongoose name", "text": "Mangusta means mongoose, the animal that eats cobras: a dig at Shelby's Cobra."}
-  ],
-  "specs": [["Designer", "Giorgetto Giugiaro"], ["Engine", "4.7–5.0 L Ford V8, mid-mounted"], ["Power", "≈305 hp"], ["Gearbox", "ZF 5-speed"], ["Built", "401 (1967–1971)"]],
-  "why": "A Giugiaro production car with concept-car drama, and De Tomaso's first car built in real numbers.",
-  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/De_Tomaso_Mangusta"}, {"title": "RM Sotheby's", "url": "https://rmsothebys.com/auctions/mi25/lots/r0094-1969-de-tomaso-mangusta-by-ghia/"}],
+  "type": "Production",
+  "studio": "Ghia",
+  "designer": "Giorgetto Giugiaro",
+  "year": 1967,
+  "tags": ["Ghia", "Italy / USA", "1960s"],
+  "readMinutes": 7,
+  "story": ["Alejandro de Tomaso, an Argentine racer who had settled in Modena, wanted a mid-engined car that could rival the Lamborghini Miura at a lower price. Giugiaro, then chief designer at Ghia, had a design ready: it had originally been drawn for an Iso concept that was rejected.", "The prototype was shown at Turin in November 1966. In 1967 Ghia was bought by an American company run by de Tomaso's in-laws, he became its president, and production began. Tom Tjaarda worked on the interior, and a Spyder version was shown the same year.", "Its backbone chassis made it fast but tricky, with most of the weight over the rear wheels. 401 were built before the Pantera replaced it in 1971; about 250 went to the US with Ford's 302 V8."],
+  "design": [{"title": "Gullwing engine covers", "text": "Two rear panels hinge up from the spine like wings, exposing the V8 and the luggage space. It turns the engine bay into a design feature, not just a service hatch."}, {"title": "Long, low nose", "text": "The bonnet wraps over the top of the front, giving a sloping, predatory face. The headlights sit so low that the car needed a waiver to be sold in the US."}, {"title": "Flying buttresses", "text": "The rear deck is framed by buttresses running back from the roof, keeping the silhouette sleek while the engine cover stays flat. Later mid-engined cars used the same trick."}, {"title": "A mongoose name", "text": "Mangusta means mongoose, the animal that kills cobras. It was a dig at Carroll Shelby's Cobra, after a falling-out between the two men."}],
+  "specs": [["Designer", "Giorgetto Giugiaro"], ["Debut", "Turin Motor Show, 1966"], ["Engine", "4.7–5.0 L Ford V8, mid-mounted"], ["Power", "≈305 hp"], ["Gearbox", "ZF 5-speed transaxle"], ["Chassis", "Steel backbone"], ["Top speed", "≈250 km/h"], ["Built", "401 (1967–1971)"]],
+  "why": "It is a production car with concept-car drama, and De Tomaso's first car built in real numbers. It paved the way for the Pantera, and its gullwing engine covers remain one of the boldest details of the decade.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/De_Tomaso_Mangusta"}, {"title": "RM Sotheby's", "url": "https://rmsothebys.com/auctions/mi25/lots/r0094-1969-de-tomaso-mangusta-by-ghia/"}, {"title": "Supercar Nostalgia", "url": "https://supercarnostalgia.com/blog/de-tomaso-mangusta"}, {"title": "WhichCar", "url": "https://whichcar.com.au/features/classic-wheels/1967-de-tomaso-mangusta"}],
   "photos": {"category": "De Tomaso Mangusta", "search": "De Tomaso Mangusta"}
 }
