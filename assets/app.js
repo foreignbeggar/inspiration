@@ -218,7 +218,8 @@
     setTab('library');
     const seen = store.get(seenKey(), []);
     const studios = [...new Set(index.map((x) => x.studio))].sort();
-    const chips = ['All', 'Concept', 'Production', ...studios];
+    const types = [...new Set(index.map((x) => x.type))].sort();
+    const chips = ['All', ...types, ...studios];
     if (!chips.includes(filters.chip)) filters.chip = 'All';
     view.innerHTML = `
       <div class="page-head">

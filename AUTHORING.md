@@ -37,6 +37,29 @@ The site loads photos live from Wikimedia Commons, so entries never contain imag
 `studio` is the design house or the maker whose design team drew the car
 (e.g. "Bertone", "Pagani", "Porsche"). `designer` is the lead designer when known.
 
+## Adding the daily entry (weapons)
+
+Same schema, files under `data/weapons/`. Rules:
+
+1. Read `data/weapons/index.json`. Never repeat a weapon already listed.
+2. Scope: anything that shoots something and has a rich history: rifles, pistols, submachine
+   guns, shotguns, machine guns, rocket and novelty guns, from any country and era.
+   **Lean experimental 50–75% of the time**: prototypes, trials rifles, limited runs and odd
+   ideas that never reached full production (Soviet bullpups and multi-barrel rifles, caseless
+   rifles, rocket guns, unusual actions). The rest are significant production designs.
+   Vary country, type and era versus the previous few entries.
+3. Forgotten Weapons (forgottenweapons.com) is a great source of unusual guns: browse it now and
+   then for picks and cite its article when you use it. Never copy its text or photos.
+4. Focus on history, the people, the design idea and how it looks and works at the level of a
+   museum or encyclopedia description. No manufacturing, modification or repair instructions.
+5. `type`: "Prototype" | "Limited production" | "Production". `studio`: maker or design bureau.
+   `tags`: [weapon category, country, decade].
+6. Specs (6–9 rows) from: Designer, Maker/Bureau, Type, Cartridge, Action, Length, Barrel,
+   Weight, Rate of fire, Magazine, Built. Use "≈" and "sources vary" where sources disagree.
+7. Length: same as automotive (3 story paragraphs, 4–5 design moves, 2–3 sentence why).
+   `design` moves should be about form, layout, materials and mechanism as they shape the look.
+8. Commit `data/weapons/<id>.json` and the appended `index.json` in ONE commit: `Add <title>`.
+
 ## Entry schema
 
 ```json
@@ -46,7 +69,7 @@ The site loads photos live from Wikimedia Commons, so entries never contain imag
   "date": "YYYY-MM-DD",
   "title": "Make Model",
   "subtitle": "Designer for Studio · Show/City, Year",
-  "type": "Concept" | "Production",
+  "type": "Concept" | "Production"  (weapons: "Prototype" | "Limited production" | "Production"),
   "studio": "Bertone",
   "designer": "Marcello Gandini",
   "year": 1970,
