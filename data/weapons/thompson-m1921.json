@@ -1,0 +1,20 @@
+{
+  "id": "thompson-m1921",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Thompson M1921",
+  "subtitle": "John T. Thompson, Auto-Ordnance · USA, 1921",
+  "type": "Production",
+  "studio": "Auto-Ordnance",
+  "designer": "John T. Thompson",
+  "year": 1921,
+  "tags": ["Submachine gun", "USA", "1920s"],
+  "story": ["Brigadier General John T. Thompson wanted a 'trench broom', a hand-held machine gun for clearing trenches. He founded Auto-Ordnance in 1916, and the gun was developed in Cleveland from 1917 to 1920.", "It arrived too late for the First World War. Marketed from 1919 as a 'submachine gun', the first weapon sold under that name, it was expensive and sold poorly at first.", "Gangsters and police of the Prohibition era made it famous as the 'Tommy gun' or 'Chicago typewriter'. Simplified M1 and M1A1 versions served in the Second World War, and about 1.75 million were built in all."],
+  "design": [{"title": "Drum magazine", "text": "The round 50-round drum under the gun is the Tommy gun's signature, though box magazines were also used."}, {"title": "Finned barrel and grips", "text": "Early guns had cooling fins on the barrel, a vertical front grip and a compensator on the muzzle."}, {"title": "Walnut and blued steel", "text": "The 1921 is beautifully finished, with polished wood and steel, more like a luxury product than a military tool."}, {"title": "Wartime simplification", "text": "The M1 and M1A1 dropped the drum, fins and front grip, showing how war strips a design down."}],
+  "specs": [["Designer", "John T. Thompson"], ["Maker", "Auto-Ordnance"], ["Type", "Submachine gun"], ["Cartridge", ".45 ACP"], ["Magazines", "20/30-round box; 50/100-round drum"], ["Weight", "≈4.5–4.9 kg (wartime versions)"], ["Built", "≈1.75 million (all variants)"]],
+  "why": "It is one of the most iconic guns in film and popular culture. Comparing the ornate 1921 with the stripped M1A1 is a lesson in how purpose changes form.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Thompson_submachine_gun"}],
+  "photos": {"category": "Thompson submachine gun", "search": "Thompson M1921 submachine gun"},
+  "gallery": [{"title": "Google Images: Thompson 1921 with drum", "url": "https://www.google.com/search?tbm=isch&q=Thompson+M1921+drum+magazine"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Thompson"}],
+  "readMinutes": 7
+}

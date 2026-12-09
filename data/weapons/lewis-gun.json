@@ -1,0 +1,20 @@
+{
+  "id": "lewis-gun",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Lewis Gun",
+  "subtitle": "Isaac Newton Lewis, from Samuel Maclean's work · 1911",
+  "type": "Production",
+  "studio": "BSA (Birmingham Small Arms)",
+  "designer": "Isaac Newton Lewis",
+  "year": 1911,
+  "tags": ["Light machine gun", "USA / UK", "1910s"],
+  "story": ["US Army colonel Isaac Newton Lewis developed the gun in 1911 from earlier work by Samuel Maclean. The US Army did not adopt it, so Lewis moved to Belgium and the British firm BSA licensed it in 1914.", "It was about half the weight of a Vickers, so one soldier could carry it, and it became a standard British light machine gun in the First World War.", "It was also widely used on aircraft, often without its cooling shroud. German troops called it the 'Belgian rattlesnake'."],
+  "design": [{"title": "Pan magazine on top", "text": "A flat, round magazine sits on top of the gun like a plate, a hugely distinctive feature."}, {"title": "Finned shroud", "text": "A fat aluminium tube with internal fins surrounds the barrel, giving it a thick, industrial look."}, {"title": "Aircraft version", "text": "Aircraft guns lost the shroud and gained bigger 97-round magazines, a totally different silhouette."}, {"title": "Spade-like stock", "text": "The narrow butt and pistol grip make it look lighter than water-cooled guns of the era."}],
+  "specs": [["Designer", "Isaac Newton Lewis"], ["Origin", "Samuel Maclean's earlier work"], ["Licensed maker", "BSA (UK)"], ["Magazine", "47 or 97-round pan"], ["Weight", "≈12.7 kg (ground version)"], ["British service", "Approved October 1915"], ["Nickname", "'Belgian rattlesnake'"]],
+  "why": "Its pan magazine and finned shroud make one of the most recognisable silhouettes in weapon history. A great reference for top-fed and aircraft-mounted designs.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lewis_gun"}],
+  "photos": {"category": "Lewis gun", "search": "Lewis gun"},
+  "gallery": [{"title": "Google Images: Lewis gun", "url": "https://www.google.com/search?tbm=isch&q=Lewis+gun+pan+magazine"}, {"title": "Google Images: aircraft Lewis gun", "url": "https://www.google.com/search?tbm=isch&q=Lewis+gun+aircraft+WW1"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Lewis+gun"}],
+  "readMinutes": 7
+}

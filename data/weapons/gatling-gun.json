@@ -1,0 +1,20 @@
+{
+  "id": "gatling-gun",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Gatling Gun",
+  "subtitle": "Richard Jordan Gatling · USA, 1862",
+  "type": "Production",
+  "studio": "Colt and others",
+  "designer": "Richard Jordan Gatling",
+  "year": 1862,
+  "tags": ["Rotary gun", "USA", "1860s"],
+  "story": ["Richard Gatling designed his gun in 1861 and patented it in 1862. He claimed he wanted to reduce the size of armies, and so the deaths from combat and disease, by letting a few men do the work of many.", "It saw only limited use in the American Civil War, and the US Army did not adopt it until 1866. Colt became a major manufacturer, and rates of fire grew from about 200 to 800–900 rounds per minute in later models.", "Obsolete by 1911, its idea of several barrels rotating around a central shaft came back after the Second World War in electric rotary guns like the M61 Vulcan and the Minigun."],
+  "design": [{"title": "A ring of barrels", "text": "Six to ten barrels rotate around a central axis, the instantly recognisable 'Gatling' silhouette."}, {"title": "Hand crank", "text": "A crank on the side drives the whole mechanism, giving it a machine-tool look."}, {"title": "Artillery carriage", "text": "Many Gatlings sat on wheeled carriages like small cannons, with brass fittings and wooden wheels."}, {"title": "A form that came back", "text": "The rotating-barrel form reappeared in jets and helicopters a century later, a rare case of an old shape returning."}],
+  "specs": [["Inventor", "Richard Jordan Gatling"], ["Patent", "4 November 1862"], ["Type", "Hand-cranked multi-barrel rotary gun"], ["Barrels", "6 (up to 10)"], ["Rate of fire", "≈200 rpm (early) to 800–900 rpm (M1893/M1895)"], ["US Army adoption", "1866"], ["Obsolete", "By 1911"]],
+  "why": "It is the ancestor of every rotary cannon and an icon of 19th-century industrial warfare. Its rotating barrel cluster is one of the most reused shapes in game and sci-fi weapon design.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Gatling_gun"}],
+  "photos": {"category": "Gatling guns", "search": "Gatling gun"},
+  "gallery": [{"title": "Google Images: Gatling gun on carriage", "url": "https://www.google.com/search?tbm=isch&q=Gatling+gun+carriage+museum"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Gatling"}],
+  "readMinutes": 7
+}

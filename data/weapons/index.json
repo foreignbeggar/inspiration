@@ -14,5 +14,11 @@
   {"id": "ferguson-rifle", "title": "Ferguson Rifle", "studio": "Durs Egg and others", "designer": "Patrick Ferguson", "year": 1776, "type": "Limited production", "date": "2026-12-10"},
   {"id": "nock-gun", "title": "Nock Volley Gun", "studio": "Henry Nock", "designer": "James Wilson", "year": 1780, "type": "Limited production", "date": "2026-12-10"},
   {"id": "jarre-harmonica-pistol", "title": "Harmonica Pistol (Jarre)", "studio": "Jarre, Paris", "designer": "P. J. Jarre / A. E. Jarre", "year": 1862, "type": "Limited production", "date": "2026-12-10"},
-  {"id": "lemat-revolver", "title": "LeMat Revolver", "studio": "LeMat (made in France and Belgium)", "designer": "Jean Alexandre LeMat", "year": 1856, "type": "Production", "date": "2026-12-10"}
+  {"id": "lemat-revolver", "title": "LeMat Revolver", "studio": "LeMat (made in France and Belgium)", "designer": "Jean Alexandre LeMat", "year": 1856, "type": "Production", "date": "2026-12-10"},
+  {"id": "gatling-gun", "title": "Gatling Gun", "studio": "Colt and others", "designer": "Richard Jordan Gatling", "year": 1862, "type": "Production", "date": "2026-12-10"},
+  {"id": "maxim-gun", "title": "Maxim Gun", "studio": "Maxim (later Vickers)", "designer": "Hiram Maxim", "year": 1884, "type": "Production", "date": "2026-12-10"},
+  {"id": "pedersen-device", "title": "Pedersen Device", "studio": "Remington Arms", "designer": "John Pedersen", "year": 1918, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "chauchat", "title": "Chauchat (CSRG Mle 1915)", "studio": "Gladiator / SIDARME", "designer": "Louis Chauchat, Charles Sutter, Paul Ribeyrolles", "year": 1915, "type": "Production", "date": "2026-12-10"},
+  {"id": "lewis-gun", "title": "Lewis Gun", "studio": "BSA (Birmingham Small Arms)", "designer": "Isaac Newton Lewis", "year": 1911, "type": "Production", "date": "2026-12-10"},
+  {"id": "thompson-m1921", "title": "Thompson M1921", "studio": "Auto-Ordnance", "designer": "John T. Thompson", "year": 1921, "type": "Production", "date": "2026-12-10"}
 ]

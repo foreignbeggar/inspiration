@@ -1,0 +1,20 @@
+{
+  "id": "maxim-gun",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Maxim Gun",
+  "subtitle": "Hiram Maxim · London, 1884",
+  "type": "Production",
+  "studio": "Maxim (later Vickers)",
+  "designer": "Hiram Maxim",
+  "year": 1884,
+  "tags": ["Machine gun", "UK / USA", "1880s"],
+  "story": ["American-born inventor Hiram Maxim built the first true automatic machine gun in London in 1884. Instead of a hand crank, it used the energy of each shot to load and fire the next.", "In trials it fired about 600 rounds per minute, roughly the fire of 60 riflemen. A water jacket around the barrel let it fire for long periods, but it was heavy and needed a crew.", "Colonial powers used it heavily in Africa, and descendants like the British Vickers, German MG 08 and Russian PM M1910 dominated the First World War. Historians note its reputation sometimes exceeded its real battlefield effect."],
+  "design": [{"title": "Water jacket", "text": "A big cylindrical jacket surrounds the barrel, giving the gun its heavy, industrial look."}, {"title": "Box receiver", "text": "The mechanism sits in a rectangular box behind the jacket, with spade grips and a thumb trigger."}, {"title": "Mounts", "text": "It sat on tripods, sledges or wheeled carriages, each giving a very different silhouette."}, {"title": "A family tree", "text": "Vickers, MG 08 and PM M1910 all share its basic form, so one design shaped a whole era."}],
+  "specs": [["Inventor", "Hiram Maxim"], ["Introduced", "1884"], ["Type", "Recoil-operated, water-cooled machine gun"], ["Rate of fire", "≈600 rpm"], ["Crew", "4–6"], ["Descendants", "Vickers, MG 08, PM M1910"]],
+  "why": "It changed warfare and defined the look of the machine gun for half a century. Its water jacket and spade grips are classic reference for heavy, crew-served weapons.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Maxim_gun"}],
+  "photos": {"category": "Maxim gun", "search": "Maxim gun"},
+  "gallery": [{"title": "Google Images: Maxim gun", "url": "https://www.google.com/search?tbm=isch&q=Maxim+gun+1884+museum"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Maxim"}],
+  "readMinutes": 7
+}

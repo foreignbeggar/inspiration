@@ -1,0 +1,20 @@
+{
+  "id": "chauchat",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Chauchat (CSRG Mle 1915)",
+  "subtitle": "Louis Chauchat, Charles Sutter, Paul Ribeyrolles · France, 1915",
+  "type": "Production",
+  "studio": "Gladiator / SIDARME",
+  "designer": "Louis Chauchat, Charles Sutter, Paul Ribeyrolles",
+  "year": 1915,
+  "tags": ["Light machine gun", "France", "1910s"],
+  "story": ["France entered the First World War without a light machine gun. Colonel Louis Chauchat and armourer Charles Sutter had been working on one since around 1903, and General Joffre backed it because it was already tested.", "It was mass-produced cheaply, mainly at Gladiator, a converted bicycle and motorcar factory, and about 262,000 were made, making it the most-produced automatic weapon of the war.", "Its reputation is terrible: cheap parts and open-sided magazines caused jams, and the American .30-06 version was largely defective. Some modern reviewers argue it was better than its legend."],
+  "design": [{"title": "Half-moon magazine", "text": "A tight semicircular magazine curves under the gun, the Chauchat's signature shape."}, {"title": "Pistol grip and bipod", "text": "It has a pistol grip, wooden stock and a light bipod, an early version of the modern light machine gun layout."}, {"title": "Made like a bicycle", "text": "Stamped and tubular parts show its bicycle-factory origins, a different look from hand-machined guns."}, {"title": "Light for its time", "text": "About 9 kg, it was much lighter than its contemporaries, so one soldier could carry it."}],
+  "specs": [["Designers", "Louis Chauchat, Charles Sutter, Paul Ribeyrolles"], ["Maker", "Gladiator (later also SIDARME)"], ["Type", "Long-recoil light machine gun"], ["Cartridge", "8 mm Lebel (US: .30-06)"], ["Weight", "≈9 kg"], ["Rate of fire", "≈240–400 rpm (sources vary)"], ["Built", "≈262,000"]],
+  "why": "It is the first mass-produced light machine gun and a lesson in how manufacturing choices shape both form and reputation. Its half-moon magazine is an iconic WWI shape.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Chauchat"}],
+  "photos": {"category": "Chauchat", "search": "Chauchat machine gun"},
+  "gallery": [{"title": "Google Images: Chauchat", "url": "https://www.google.com/search?tbm=isch&q=Chauchat+CSRG+1915"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Chauchat"}],
+  "readMinutes": 7
+}

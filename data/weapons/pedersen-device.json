@@ -1,0 +1,20 @@
+{
+  "id": "pedersen-device",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Pedersen Device",
+  "subtitle": "John Pedersen for Remington · USA, 1918",
+  "type": "Limited production",
+  "studio": "Remington Arms",
+  "designer": "John Pedersen",
+  "year": 1918,
+  "tags": ["Rifle conversion", "USA", "1910s"],
+  "story": ["Remington designer John Pedersen came up with a secret way to turn a standard M1903 Springfield bolt-action rifle into a semi-automatic weapon. A soldier could swap the rifle's bolt for Pedersen's unit, which fired a small pistol-type cartridge from a long magazine.", "To hide its purpose, the Army called it the 'Automatic Pistol, Caliber .30, Model of 1918'. About 65,000 were made, with over 100,000 modified rifles, for a planned offensive in the spring of 1919.", "The war ended first. The devices were stored, declared surplus in 1931 and almost all destroyed; fewer than 100 survive."],
+  "design": [{"title": "A rifle that becomes something else", "text": "The idea of a drop-in unit that transforms a weapon's role is a fascinating design concept."}, {"title": "Long magazine at an angle", "text": "A long, slim 40-round magazine sticks up and out to the side, an unusual and recognisable silhouette."}, {"title": "Port in the rifle", "text": "Converted rifles had an extra opening cut into the receiver, a small visible clue to their secret role."}, {"title": "Secret name", "text": "Its misleading name is part of the story, an early example of disinformation in weapon programmes."}],
+  "specs": [["Designer", "John Pedersen"], ["Maker", "Remington Arms"], ["Type", "Semi-automatic conversion unit for M1903 rifle"], ["Cartridge", ".30-18 Auto"], ["Magazine", "40 rounds"], ["Built", "≈65,000 devices"], ["Survivors", "Fewer than 100"]],
+  "why": "It is a rare example of a modular 'role swap' weapon from 1918. Great reference for conversion kits and transforming weapon designs.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Pedersen_device"}],
+  "photos": {"category": "Pedersen device", "search": "Pedersen device Springfield"},
+  "gallery": [{"title": "Google Images: Pedersen device", "url": "https://www.google.com/search?tbm=isch&q=Pedersen+device+M1903"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Pedersen+device"}],
+  "readMinutes": 7
+}
