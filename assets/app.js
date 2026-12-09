@@ -68,7 +68,28 @@
     }).filter(Boolean);
   }
 
-  async function photosFor(entry, width = 1200, max = 8) {
+  const NOT_PHOTO = /(drawing|diagram|schem|svg|vector|patent|blueprint|line[ _-]?art|icon|logo|render|illustration|silhouette|cartoon|sketch|map)/i;
+  const photoScore = (p) => (NOT_PHOTO.test(p.title) ? 2 : 0) + (/\.png$/i.test(p.title) ? 1 : 0);
+
+  async function openverseQuery(q) {
+    const key = `ov:${q}`;
+    try { const c = JSON.parse(localStorage.getItem(key) || 'null'); if (c && Date.now() - c.t < 7 * 864e5) return c.v; } catch { /* ignore */ }
+    const p = new URLSearchParams({ q, page_size: '20', mature: 'false' });
+    const data = await getJSON(`https://api.openverse.org/v1/images/?${p}`);
+    const v = (data.results || []).filter((r) => (r.width || 0) >= 640 && r.url).map((r) => ({
+      title: r.title || q,
+      src: r.url,
+      page: r.foreign_landing_url || r.url,
+      artist: r.creator || 'Unknown author',
+      license: `${(r.license || '').toUpperCase()} ${r.license_version || ''}`.trim(),
+      via: r.source ? r.source.charAt(0).toUpperCase() + r.source.slice(1) : 'Openverse',
+      hay: `${r.title || ''} ${(r.tags || []).map((x) => x.name).join(' ')}`,
+    }));
+    try { localStorage.setItem(key, JSON.stringify({ t: Date.now(), v })); } catch { /* ignore */ }
+    return v;
+  }
+
+  async function photosFor(entry, width = 1200, max = 16) {
     const key = `ph:${lib.id}:${entry.id}:${width}`;
     try { const c = sessionStorage.getItem(key); if (c) return JSON.parse(c); } catch { /* ignore */ }
     const spec = entry.photos || {};
@@ -86,13 +107,24 @@
         list = list.concat(more);
       }
     } catch (e) { console.warn('Photos unavailable', e); }
+    if (max > 1 && list.length < 10) {
+      try {
+        // keep only results that name this object (model numbers like 059, G11, C96, or the key words)
+        const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+        const words = entry.title.split(/[\s'"()]+/).filter((w) => /\d/.test(w) || w.length > 4).map(norm).filter(Boolean);
+        const keys = [...words.filter((w) => /\d/.test(w) && /[a-z]/.test(w)), words[words.length - 1]].filter(Boolean);
+        const ok = (p) => { const h = norm(p.hay || p.title); return keys.some((w) => h.includes(w)); };
+        list = list.concat((await openverseQuery(spec.search || entry.title)).filter(ok));
+      } catch (e) { console.warn('Openverse unavailable', e); }
+    }
     const seen = new Set();
-    list = list.filter((p) => !seen.has(p.title) && seen.add(p.title)).slice(0, max);
+    list = list.filter((p) => !seen.has(p.src) && seen.add(p.src));
+    list = list.map((p, i) => ({ p, i })).sort((a, b) => photoScore(a.p) - photoScore(b.p) || a.i - b.i).map((x) => x.p).slice(0, max);
     if (list.length) { try { sessionStorage.setItem(key, JSON.stringify(list)); } catch { /* ignore */ } }
     return list;
   }
 
-  const creditHtml = (p) => `${esc(p.artist)} · ${esc(p.license)} · <a href="${esc(safeUrl(p.page))}" target="_blank" rel="noopener">Wikimedia Commons</a>`;
+  const creditHtml = (p) => `${esc(p.artist)} · ${esc(p.license)} · <a href="${esc(safeUrl(p.page))}" target="_blank" rel="noopener">${esc(p.via || 'Wikimedia Commons')}</a>`;
 
   function fillPhoto(slot, p, alt) {
     if (!slot) return;
@@ -174,11 +206,22 @@
           <div class="moves">${(e.design || []).map((d) => `<div><h3>${esc(d.title)}</h3><p>${esc(d.text)}</p></div>`).join('')}</div>
         </section>
         <div class="pair">${[5, 6].map((i) => `<figure><div class="ph" data-slot="${i}"></div><figcaption class="credit"></figcaption></figure>`).join('')}</div>
+        ${(e.videos || []).length ? `<section><h2>Watch</h2><div class="videos">${e.videos.map((v) => `<figure class="video"><button class="yt" data-yt="${esc(v.id)}" aria-label="Play video: ${esc(v.title)}"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/hqdefault.jpg"><span class="play" aria-hidden="true">▶</span></button><figcaption class="credit">${esc(v.title)}${v.channel ? ` · ${esc(v.channel)}` : ''}</figcaption></figure>`).join('')}</div></section>` : ''}
         <section><h2>Specs</h2>
           <table><tbody>${(e.specs || []).map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table>
         </section>
         ${e.why ? `<div class="why"><h2>Why it matters</h2><p>${esc(e.why)}</p></div>` : ''}
-        <div class="sources">Sources: ${(e.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(' · ')}<br>Photos: Wikimedia Commons, credited under each image.</div>
+        <section id="moreSec" hidden><h2>More photos</h2><div class="more" id="more"></div></section>
+        <section><h2>More photos &amp; video elsewhere</h2>
+          <div class="links">${[
+            ...(e.gallery || []).map((g) => [g.title, g.url]),
+            ['Google Images', `https://www.google.com/search?tbm=isch&q=${encodeURIComponent(e.photos?.search || e.title)}`],
+            ['Yandex Images', `https://yandex.com/images/search?text=${encodeURIComponent(e.photos?.search || e.title)}`],
+            ['YouTube', `https://www.youtube.com/results?search_query=${encodeURIComponent(e.title)}`],
+          ].map(([t, u]) => `<a class="chip link" href="${esc(safeUrl(u))}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}</div>
+          <p class="credit">These open other sites; their photos stay with their owners.</p>
+        </section>
+        <div class="sources">Sources: ${(e.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.title)}</a>`).join(' · ')}<br>Photos: Wikimedia Commons and Openverse, credited under each image.</div>
       </article>`;
     window.scrollTo(0, 0);
 
@@ -189,10 +232,22 @@
       b.innerHTML = `${heart(now)}<span>${now ? 'Saved' : 'Save'}</span>`;
     });
     $('#moreBtn').addEventListener('click', () => { filters.chip = e.studio; filters.q = ''; });
+    view.querySelectorAll('.yt').forEach((b) => b.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`;
+      f.title = b.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+      b.replaceWith(f);
+    }));
 
     const photos = await photosFor(e);
     if (!view.contains(document.querySelector('[data-slot="0"]'))) return;
     for (let i = 0; i <= 6; i++) fillPhoto(view.querySelector(`[data-slot="${i}"]`), photos[i], `${e.title}, photo ${i + 1}`);
+    const rest = photos.slice(7);
+    if (rest.length) {
+      $('#more').innerHTML = rest.map((_, i) => `<figure><div class="ph" data-slot="${i + 7}"></div><figcaption class="credit"></figcaption></figure>`).join('');
+      $('#moreSec').hidden = false;
+      rest.forEach((p, i) => fillPhoto(view.querySelector(`[data-slot="${i + 7}"]`), p, `${e.title}, photo ${i + 8}`));
+    }
   }
 
   function cardHtml(x) {
