@@ -29,5 +29,10 @@
   {"id": "aston-martin-valkyrie", "title": "Aston Martin Valkyrie", "studio": "Aston Martin / Red Bull Advanced Technologies", "designer": "Adrian Newey, Miles Nurnberger", "year": 2021, "type": "Production", "date": "2026-12-10"},
   {"id": "bugatti-tourbillon", "title": "Bugatti Tourbillon", "studio": "Bugatti", "designer": "Frank Heyl", "year": 2024, "type": "Production", "date": "2026-12-10"},
   {"id": "gma-t50", "title": "Gordon Murray Automotive T.50", "studio": "Gordon Murray Automotive", "designer": "Gordon Murray", "year": 2020, "type": "Production", "date": "2026-12-10"},
-  {"id": "lamborghini-countach-lp400", "title": "Lamborghini Countach LP400", "studio": "Bertone", "designer": "Marcello Gandini", "year": 1974, "type": "Production", "date": "2026-12-10"}
+  {"id": "lamborghini-countach-lp400", "title": "Lamborghini Countach LP400", "studio": "Bertone", "designer": "Marcello Gandini", "year": 1974, "type": "Production", "date": "2026-12-10"},
+  {"id": "ferrari-f40", "title": "Ferrari F40", "studio": "Pininfarina", "designer": "Pietro Camardella (under Aldo Brovarone)", "year": 1987, "type": "Production", "date": "2026-12-10"},
+  {"id": "porsche-959", "title": "Porsche 959", "studio": "Porsche", "designer": "Helmuth Bott (chief engineer)", "year": 1986, "type": "Production", "date": "2026-12-10"},
+  {"id": "rimac-nevera", "title": "Rimac Nevera", "studio": "Rimac", "designer": "Adriano Mudri", "year": 2021, "type": "Production", "date": "2026-12-10"},
+  {"id": "mercedes-amg-one", "title": "Mercedes-AMG One", "studio": "Mercedes-AMG", "designer": "Gorden Wagener (design), Hartmut Sinkwitz (interior)", "year": 2022, "type": "Production", "date": "2026-12-10"},
+  {"id": "apollo-intensa-emozione", "title": "Apollo Intensa Emozione", "studio": "Apollo Automobil", "designer": "Jowyn Wong", "year": 2017, "type": "Production", "date": "2026-12-10"}
 ]

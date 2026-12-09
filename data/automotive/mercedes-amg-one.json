@@ -1,0 +1,20 @@
+{
+  "id": "mercedes-amg-one",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Mercedes-AMG One",
+  "subtitle": "Gorden Wagener, interior by Hartmut Sinkwitz · Frankfurt, 2017",
+  "type": "Production",
+  "studio": "Mercedes-AMG",
+  "designer": "Gorden Wagener (design), Hartmut Sinkwitz (interior)",
+  "year": 2022,
+  "tags": ["Mercedes-AMG", "Germany", "2020s"],
+  "story": ["Mercedes-AMG set out to put a real Formula One power unit in a road car. The Project One concept appeared at the 2017 Frankfurt show, but making a racing engine meet road rules took years.", "The production car arrived in 2022 with a 1.6-litre turbo V6 hybrid from the 2015 championship-winning F1 car, four electric motors and over 1,000 PS. Its V6 revs to 11,000 rpm.", "Only 275 were built, at around $2.7 million each. In 2022 it set a Nürburgring lap record for road-legal production cars."],
+  "design": [{"title": "An F1 car in disguise", "text": "Proportions follow the engine: a long rear section, a cab-forward canopy and a central air intake on the roof, like an F1 car's airbox."}, {"title": "Shark fin", "text": "A tall fin runs down the engine cover, adding stability and recalling Le Mans prototypes."}, {"title": "Louvres over the wheels", "text": "Vents on top of the front wheel arches release air pressure, a racing detail used as a graphic."}, {"title": "Spare cabin", "text": "Inside it is minimal, with screens and a racing-style wheel, designed under Hartmut Sinkwitz."}],
+  "specs": [["Head of design", "Gorden Wagener"], ["Interior", "Hartmut Sinkwitz"], ["Engine", "1.6 L turbo V6 hybrid (from F1 W06)"], ["Redline", "11,000 rpm"], ["Power", "1,063 PS combined"], ["Production", "275"], ["Nürburgring", "6:35.183 (2022)"]],
+  "why": "It is the closest any carmaker has come to selling a real F1 car for the road. Its roof scoop and fin are perfect reference for blending racing hardware into a road body.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_One"}],
+  "photos": {"category": "Mercedes-AMG One", "search": "Mercedes-AMG One"},
+  "gallery": [{"title": "Google Images: AMG One", "url": "https://www.google.com/search?tbm=isch&q=Mercedes+AMG+One"}, {"title": "Google Images: Project One concept", "url": "https://www.google.com/search?tbm=isch&q=Mercedes-AMG+Project+One+2017"}],
+  "readMinutes": 7
+}

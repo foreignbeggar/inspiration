@@ -1,0 +1,20 @@
+{
+  "id": "porsche-959",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Porsche 959",
+  "subtitle": "Helmuth Bott · Frankfurt, 1985",
+  "type": "Production",
+  "studio": "Porsche",
+  "designer": "Helmuth Bott (chief engineer)",
+  "year": 1986,
+  "tags": ["Porsche", "Germany", "1980s"],
+  "story": ["Porsche's chief engineer Helmuth Bott pitched the 959 as a technology showcase for Group B rallying. A prototype appeared at the 1983 Frankfurt show, and the road car followed in 1985.", "It packed technology years ahead of its time: sequential twin turbos, computer-controlled all-wheel drive, and a body of aluminium and Kevlar shaped to cancel aerodynamic lift.", "At 317 km/h it was briefly the world's fastest road car. 959s won the 1986 Paris–Dakar rally, and the 961 racing version finished seventh at Le Mans that year. Around 337 were built."],
+  "design": [{"title": "A 911 stretched by the wind", "text": "It keeps the 911's outline but adds wide, smooth flanks, integrated intakes and a looped rear wing. It looks like a 911 reshaped in a wind tunnel."}, {"title": "Zero lift", "text": "The body was tuned to cancel lift completely, rare for a road car in the 1980s."}, {"title": "Smart all-wheel drive", "text": "The PSK system shifted torque between the axles, a forerunner of modern four-wheel-drive supercars."}, {"title": "Rally and Dakar", "text": "The same body went off-road in raised Dakar versions, a striking contrast with the low road car."}],
+  "specs": [["Chief engineer", "Helmuth Bott"], ["Engine", "2.85 L sequential twin-turbo flat-six"], ["Power", "450 PS"], ["Drive", "PSK variable all-wheel drive"], ["Body", "Aluminium and aramid (Kevlar) composite"], ["Top speed", "317 km/h"], ["Built", "≈337 (plus 8 in 1992–93)"]],
+  "why": "It was the technology flagship of the 1980s and set the template for the modern all-wheel-drive supercar. Its road and Dakar versions show how one design can work in very different worlds.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Porsche_959"}],
+  "photos": {"category": "Porsche 959", "search": "Porsche 959"},
+  "gallery": [{"title": "Google Images: 959 Paris–Dakar", "url": "https://www.google.com/search?tbm=isch&q=Porsche+959+Paris+Dakar+1986"}, {"title": "Google Images: 961 Le Mans", "url": "https://www.google.com/search?tbm=isch&q=Porsche+961+Le+Mans"}],
+  "readMinutes": 7
+}

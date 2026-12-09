@@ -1,0 +1,20 @@
+{
+  "id": "ferrari-f40",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Ferrari F40",
+  "subtitle": "Pietro Camardella under Aldo Brovarone at Pininfarina · Maranello, 1987",
+  "type": "Production",
+  "studio": "Pininfarina",
+  "designer": "Pietro Camardella (under Aldo Brovarone)",
+  "year": 1987,
+  "tags": ["Ferrari", "Italy", "1980s"],
+  "story": ["The F40 was built to celebrate Ferrari's 40th anniversary in 1987 and developed in about thirteen months. It was the last new Ferrari personally approved by Enzo Ferrari before his death.", "Chief engineer Nicola Materazzi turned the 288 GTO's racing ideas into a road car with a twin-turbo V8, while Pietro Camardella shaped the body at Pininfarina under Aldo Brovarone.", "Ferrari built around 1,311 cars, far more than first planned. Racing versions, the F40 LM and Competizione, ran in IMSA, the BPR series and at Le Mans."],
+  "design": [{"title": "Function on show", "text": "The body is Kevlar, carbon fibre and aluminium, and the interior shows bare carbon weave with no carpets or luxuries. It looks like a race car for the road."}, {"title": "The wing", "text": "A full-width rear wing grows out of the bodywork, one of the most famous rear views in car design."}, {"title": "Plastic windows", "text": "Early cars had sliding plastic side windows and a clear engine cover showing the V8. Weight saving became part of the aesthetic."}, {"title": "Ducts and slots", "text": "NACA ducts, louvres and a slotted engine cover are used as a graphic language, not just for cooling."}],
+  "specs": [["Body design", "Pietro Camardella, Pininfarina"], ["Chief engineer", "Nicola Materazzi"], ["Engine", "2.9 L twin-turbo V8"], ["Power", "478 PS"], ["Weight", "≈1,254 kg (EU)"], ["Top speed", "≈321 km/h (claimed)"], ["Built", "≈1,311–1,315"]],
+  "why": "It is the definitive 'raw' supercar, where engineering and materials became the look. Its wing and slotted engine cover are among the most drawn shapes in car culture.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ferrari_F40"}],
+  "photos": {"category": "Ferrari F40", "search": "Ferrari F40"},
+  "gallery": [{"title": "Google Images: F40 interior", "url": "https://www.google.com/search?tbm=isch&q=Ferrari+F40+interior+carbon"}, {"title": "Google Images: F40 LM race car", "url": "https://www.google.com/search?tbm=isch&q=Ferrari+F40+LM+race"}],
+  "readMinutes": 7
+}

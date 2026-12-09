@@ -1,0 +1,20 @@
+{
+  "id": "apollo-intensa-emozione",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Apollo Intensa Emozione",
+  "subtitle": "Jowyn Wong · Apollo Automobil, 2017",
+  "type": "Production",
+  "studio": "Apollo Automobil",
+  "designer": "Jowyn Wong",
+  "year": 2017,
+  "tags": ["Apollo", "Germany", "2010s"],
+  "story": ["Apollo Automobil, the successor to the German Gumpert company, revealed the Intensa Emozione (IE) in October 2017. Its chief designer Jowyn Wong drew one of the most dramatic shapes of the decade.", "It uses a naturally aspirated Ferrari-derived 6.3-litre V12, developed by Autotecnica Motori and HWA, revving to about 9,000 rpm and making around 780 PS.", "Only ten were built, at about €2.3 million each, with final assembly by HWA in Affalterbach, Germany."],
+  "design": [{"title": "Skeleton and skin", "text": "The body looks like taut carbon skin stretched over a skeleton, with deep cuts and voids between panels."}, {"title": "Spine and fins", "text": "A central spine and fins run down the rear, giving it an almost animal, prehistoric silhouette."}, {"title": "Downforce first", "text": "It can generate about 1,350 kg of downforce, which shapes the huge rear wing and diffuser."}, {"title": "Nearly all carbon", "text": "The chassis alone weighs about 105 kg, and almost the whole car is carbon fibre."}],
+  "specs": [["Designer", "Jowyn Wong"], ["Engine", "6.3 L naturally aspirated V12"], ["Power", "≈780 PS"], ["Redline", "≈9,000 rpm"], ["Gearbox", "6-speed Hewland sequential"], ["Weight", "≈1,250 kg"], ["Downforce", "≈1,350 kg at 299 km/h"], ["Built", "10"]],
+  "why": "It is one of the most extreme design statements of any modern car, closer to a creature or a game vehicle than a supercar. Great reference for aggressive, skeletal surfacing.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Apollo_Intensa_Emozione"}],
+  "photos": {"category": "Apollo Intensa Emozione", "search": "Apollo Intensa Emozione"},
+  "gallery": [{"title": "Google Images: Apollo IE", "url": "https://www.google.com/search?tbm=isch&q=Apollo+Intensa+Emozione"}, {"title": "Google Images: Apollo IE rear", "url": "https://www.google.com/search?tbm=isch&q=Apollo+IE+rear+wing+fins"}],
+  "readMinutes": 7
+}

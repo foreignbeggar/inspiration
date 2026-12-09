@@ -1,0 +1,20 @@
+{
+  "id": "rimac-nevera",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Rimac Nevera",
+  "subtitle": "Adriano Mudri for Mate Rimac · Geneva, 2018",
+  "type": "Production",
+  "studio": "Rimac",
+  "designer": "Adriano Mudri",
+  "year": 2021,
+  "tags": ["Rimac", "Croatia", "2020s"],
+  "story": ["Mate Rimac started by converting an old BMW to electric power in his garage in Croatia. His company grew into a supplier of electric technology to major brands, and the Nevera is its flagship.", "It was shown as the C_Two at Geneva in 2018 and renamed Nevera, after a sudden Adriatic storm with lightning. Exterior designer Adriano Mudri shaped the car.", "With a motor at each wheel and close to 1,900 hp, it set a string of records, including 412 km/h top speed and 0–100 km/h in 1.82 seconds. Only 150 are planned."],
+  "design": [{"title": "Calm shape, huge power", "text": "The body is smooth and restrained, with no huge wings. The violence is hidden, which makes the car feel almost serene."}, {"title": "Active aero", "text": "Moving flaps and a rear wing adjust automatically for downforce or low drag."}, {"title": "Battery as backbone", "text": "The large battery sits in the floor and spine of the car, shaping its proportions."}, {"title": "Croatian identity", "text": "Names and details refer to Croatian culture and weather, giving a young brand a sense of place."}],
+  "specs": [["Founder", "Mate Rimac"], ["Exterior designer", "Adriano Mudri"], ["Motors", "4 (one per wheel)"], ["Power", "1,914 PS"], ["Torque", "2,360 Nm"], ["0–100 km/h", "1.82 s"], ["Top speed", "412 km/h"], ["Battery", "120 kWh"], ["Production", "150"]],
+  "why": "It is the benchmark electric hypercar and proof that a tiny company from Croatia could beat the giants. It shows how electric drive changes proportions and the language of speed.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Rimac_Nevera"}],
+  "photos": {"category": "Rimac Nevera", "search": "Rimac Nevera"},
+  "gallery": [{"title": "Google Images: Nevera", "url": "https://www.google.com/search?tbm=isch&q=Rimac+Nevera"}, {"title": "Google Images: Concept Two", "url": "https://www.google.com/search?tbm=isch&q=Rimac+C+Two+Geneva+2018"}],
+  "readMinutes": 7
+}
