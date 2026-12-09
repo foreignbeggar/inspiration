@@ -1,0 +1,20 @@
+{
+  "id": "spiw",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "SPIW (Special Purpose Individual Weapon)",
+  "subtitle": "AAI, Springfield Armory, Winchester, H&R · US Army, 1960s",
+  "type": "Prototype",
+  "studio": "AAI / Springfield Armory / Winchester / H&R",
+  "designer": "Several competing teams",
+  "year": 1962,
+  "tags": ["Flechette rifle", "USA", "1960s"],
+  "story": ["Following Project SALVO in the 1950s, the US Army spent years on the SPIW: a futuristic infantry weapon firing tiny darts called flechettes, combined with a grenade launcher.", "AAI, Springfield Armory, Winchester and Harrington & Richardson all built competing designs, from bullpups with twin magazines to guns with special recoil-absorbing stocks.", "None were ready: they were too heavy, the darts were expensive and easily deflected, and the M16 was adopted instead. But AAI's simple grenade launcher became the very successful M203."],
+  "design": [{"title": "Rifle plus launcher", "text": "Most designs stack a flechette rifle with a grenade launcher, a bulky, sci-fi form decades before the XM29."}, {"title": "Darts, not bullets", "text": "Flechettes are like tiny steel arrows, which changes the cartridge and the gun around it."}, {"title": "Competing shapes", "text": "The four designs look very different, from bullpups to boxy carbines, a rich set of alternatives."}, {"title": "Heavy future", "text": "Weight pushed past the limits, up to 14 lb and more, giving them a chunky, overbuilt look."}],
+  "specs": [["Programme", "US Army SPIW (after Project SALVO)"], ["Competitors", "AAI, Springfield Armory, Winchester, H&R"], ["Ammunition", "Flechettes (e.g. XM110 5.6×53 mm)"], ["Concept", "Rifle + grenade launcher"], ["Weight", "Up to ≈14 lb or more"], ["Outcome", "Cancelled; M16 adopted; launcher became M203"]],
+  "why": "It is a whole catalogue of 1960s 'future rifle' designs that never were. Perfect reference for retro-futurist infantry weapons.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Special_Purpose_Individual_Weapon"}],
+  "photos": {"category": "Special Purpose Individual Weapon", "search": "SPIW flechette rifle"},
+  "gallery": [{"title": "Google Images: SPIW prototypes", "url": "https://www.google.com/search?tbm=isch&q=SPIW+flechette+rifle+prototype"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=SPIW"}],
+  "readMinutes": 7
+}

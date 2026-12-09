@@ -1,0 +1,20 @@
+{
+  "id": "mars-pistol",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Mars Automatic Pistol",
+  "subtitle": "Hugh Gabbett-Fairfax · Birmingham, c. 1900",
+  "type": "Limited production",
+  "studio": "Webley & Scott / Mars Syndicate",
+  "designer": "Hugh Gabbett-Fairfax",
+  "year": 1900,
+  "tags": ["Pistol", "Britain", "1900s"],
+  "story": ["Englishman Hugh Gabbett-Fairfax worked through the 1890s on a semi-automatic pistol that would fire extremely powerful cartridges. The Mars appeared around 1900, first made by Webley & Scott.", "In its .45 Mars calibre it was at one time considered the most powerful handgun in the world.", "The British tested it as a replacement for the service revolver, but found the recoil, muzzle flash and complexity too much. One tester wrote that nobody who fired it once wanted to fire it again. Only about 80 were made before 1907."],
+  "design": [{"title": "Long and heavy", "text": "A long, heavy slide and barrel assembly gives it the look of a small artillery piece."}, {"title": "Exposed hammer", "text": "A big exposed hammer and complex external parts make the mechanism feel visible and mechanical."}, {"title": "Victorian engineering", "text": "Its fine finish and complexity are very much of the Edwardian gunmaking world."}, {"title": "Overbuilt", "text": "Everything about it says 'too much': too powerful, too complex, too big."}],
+  "specs": [["Designer", "Hugh Gabbett-Fairfax"], ["Makers", "Webley & Scott, then small Birmingham/London firms"], ["Type", "Long-recoil semi-automatic pistol"], ["Calibres", "8.5 mm, 9 mm, .45 Mars"], ["Built", "≈80 (to 1907)"], ["Outcome", "Rejected by the British War Office"]],
+  "why": "It is a cautionary tale of power over usability, and a great reference for oversized, steam-age handguns.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Mars_Automatic_Pistol"}],
+  "photos": {"category": "Mars Automatic Pistol", "search": "Mars automatic pistol Gabbett-Fairfax"},
+  "gallery": [{"title": "Google Images: Mars pistol", "url": "https://www.google.com/search?tbm=isch&q=Mars+automatic+pistol+Gabbett-Fairfax"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Mars+pistol"}],
+  "readMinutes": 7
+}

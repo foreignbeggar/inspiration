@@ -1,0 +1,20 @@
+{
+  "id": "cei-rigotti",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Cei-Rigotti Rifle",
+  "subtitle": "Amerigo Cei-Rigotti · Italy, c. 1900",
+  "type": "Prototype",
+  "studio": "Amerigo Cei-Rigotti",
+  "designer": "Amerigo Cei-Rigotti",
+  "year": 1900,
+  "tags": ["Automatic rifle", "Italy", "1900s"],
+  "story": ["Amerigo Cei-Rigotti, an Italian army officer, designed a gas-operated rifle around 1890 that could fire both single shots and fully automatic. It was decades ahead of its time.", "Accounts of its demonstrations conflict: one describes a Rome demonstration in 1900 where it fired 300 rounds before overheating, another a display of 15 shots in a second at Brescia.", "The British tested it in 1901 and found it nearly uncontrollable on full auto. Italy bought a small batch for trials in Libya in 1911, but it was never adopted. Historians still debate whether it counts as an early assault rifle."],
+  "design": [{"title": "A rifle ahead of time", "text": "It looks like a conventional wooden rifle of 1900, but works like a much later automatic weapon."}, {"title": "Visible gas system", "text": "A gas piston and operating rod run along the side, showing the mechanism more openly than later rifles."}, {"title": "Fixed magazine", "text": "Its box magazine is fixed and loaded from above, which keeps the classic rifle silhouette."}, {"title": "Many experiments", "text": "Several versions existed, with different magazine sizes and calibres, like a series of design sketches in steel."}],
+  "specs": [["Designer", "Amerigo Cei-Rigotti"], ["Type", "Gas-operated, selective-fire rifle"], ["Cartridge", "6.5×52 mm Carcano (prototypes); 7.65×53 mm (survivors)"], ["Magazine", "Fixed box, 6–30 rounds (versions vary)"], ["Weight", "≈4.3 kg"], ["Length", "≈1,000 mm"], ["Built", "Prototypes and a small trial batch"]],
+  "why": "It is one of the earliest self-loading select-fire rifles, a true 'too early' invention. A great reference for weapons that mix classic forms with modern function.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Cei-Rigotti"}],
+  "photos": {"category": "Cei-Rigotti", "search": "Cei-Rigotti rifle"},
+  "gallery": [{"title": "Google Images: Cei-Rigotti", "url": "https://www.google.com/search?tbm=isch&q=Cei-Rigotti+rifle"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Cei-Rigotti"}],
+  "readMinutes": 7
+}

@@ -26,5 +26,11 @@
   {"id": "fg-42", "title": "FG 42", "studio": "Rheinmetall-Borsig / Krieghoff", "designer": "Louis Stange", "year": 1942, "type": "Limited production", "date": "2026-12-10"},
   {"id": "welrod", "title": "Welrod", "studio": "SOE Station IX (Welwyn)", "designer": "Hugh Reeves", "year": 1942, "type": "Limited production", "date": "2026-12-10"},
   {"id": "fp-45-liberator", "title": "FP-45 Liberator", "studio": "General Motors (Guide Lamp)", "designer": "George Hyde", "year": 1942, "type": "Production", "date": "2026-12-10"},
-  {"id": "fedorov-avtomat", "title": "Fedorov Avtomat", "studio": "Kovrov factory", "designer": "Vladimir Fedorov", "year": 1916, "type": "Limited production", "date": "2026-12-10"}
+  {"id": "fedorov-avtomat", "title": "Fedorov Avtomat", "studio": "Kovrov factory", "designer": "Vladimir Fedorov", "year": 1916, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "cei-rigotti", "title": "Cei-Rigotti Rifle", "studio": "Amerigo Cei-Rigotti", "designer": "Amerigo Cei-Rigotti", "year": 1900, "type": "Prototype", "date": "2026-12-10"},
+  {"id": "stoner-63", "title": "Stoner 63", "studio": "Cadillac Gage", "designer": "Eugene Stoner, Robert Fremont, James Sullivan", "year": 1963, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "spiw", "title": "SPIW (Special Purpose Individual Weapon)", "studio": "AAI / Springfield Armory / Winchester / H&R", "designer": "Several competing teams", "year": 1962, "type": "Prototype", "date": "2026-12-10"},
+  {"id": "johnson-m1941", "title": "Johnson M1941 Rifle", "studio": "Johnson Automatics", "designer": "Melvin Johnson", "year": 1941, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "mars-pistol", "title": "Mars Automatic Pistol", "studio": "Webley & Scott / Mars Syndicate", "designer": "Hugh Gabbett-Fairfax", "year": 1900, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "pancor-jackhammer", "title": "Pancor Jackhammer", "studio": "Pancor Corporation", "designer": "John A. Anderson", "year": 1984, "type": "Prototype", "date": "2026-12-10"}
 ]

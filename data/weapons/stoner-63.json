@@ -1,0 +1,20 @@
+{
+  "id": "stoner-63",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Stoner 63",
+  "subtitle": "Eugene Stoner with Robert Fremont and James Sullivan · Cadillac Gage, 1963",
+  "type": "Limited production",
+  "studio": "Cadillac Gage",
+  "designer": "Eugene Stoner, Robert Fremont, James Sullivan",
+  "year": 1963,
+  "tags": ["Modular weapon system", "USA", "1960s"],
+  "story": ["After designing the AR-15, Eugene Stoner worked with Robert Fremont and James Sullivan at Cadillac Gage in California on a bold idea: one common receiver that could be rebuilt into a rifle, carbine or several kinds of machine gun.", "The first production models appeared in 1963. The Marines liked its light weight, but Army trials found reliability problems, and an improved 63A followed in 1966.", "US Navy SEALs used it in small numbers in Vietnam, where its belt-fed commando version became a favourite. The programme was cancelled in 1971 as too complex, after about 4,000 were built."],
+  "design": [{"title": "Lego for weapons", "text": "One receiver plus different barrels, stocks, feeds and mounts make a whole family. It is the most famous early modular weapon system."}, {"title": "Top-fed or belt-fed", "text": "Some configurations feed from a magazine on top, others from a belt, completely changing the silhouette."}, {"title": "Commando version", "text": "The short belt-fed SEAL version with a box for the belt is a classic Vietnam-era look."}, {"title": "Pre-Picatinny era", "text": "Everything is about swapping major parts, not attaching accessories, a different idea of modularity."}],
+  "specs": [["Designers", "Eugene Stoner, Robert Fremont, James Sullivan"], ["Maker", "Cadillac Gage"], ["Type", "Modular weapon system"], ["Cartridge", "5.56×45 mm"], ["Configurations", "Rifle, carbine, light and medium machine guns"], ["Built", "≈4,000 (all versions)"], ["Users", "US Navy SEALs (Mk 23), USMC trials"]],
+  "why": "It is the ancestor of every 'modular platform' idea in modern weapons. Excellent reference for designing weapon families from one core.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Stoner_63"}],
+  "photos": {"category": "Stoner 63", "search": "Stoner 63"},
+  "gallery": [{"title": "Google Images: Stoner 63 configurations", "url": "https://www.google.com/search?tbm=isch&q=Stoner+63+configurations"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Stoner+63"}],
+  "readMinutes": 7
+}

@@ -1,0 +1,20 @@
+{
+  "id": "johnson-m1941",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Johnson M1941 Rifle",
+  "subtitle": "Melvin Johnson · USA, 1941",
+  "type": "Limited production",
+  "studio": "Johnson Automatics",
+  "designer": "Melvin Johnson",
+  "year": 1941,
+  "tags": ["Semi-automatic rifle", "USA", "1940s"],
+  "story": ["Melvin Johnson, a Marine Corps officer and gun enthusiast, designed a semi-automatic rifle in the late 1930s as an alternative to the M1 Garand. The Army tested it briefly and kept the Garand.", "The Netherlands ordered it for its forces in the East Indies, but only about 2,000 shipped before the Japanese invasion. The US Marines took some for their Paramarine units, and one was carried at Iwo Jima by Medal of Honor recipient Robert Dunlap.", "Fewer than 30,000 were made in total. Johnson later championed the AR-15, which used a similar style of rotating bolt."],
+  "design": [{"title": "Rotary magazine", "text": "A round, rotary magazine inside the stock gives the rifle a slightly bulging profile under the receiver."}, {"title": "Exposed barrel", "text": "The barrel is partly exposed with a perforated cooling sleeve near the muzzle."}, {"title": "Classic WWII lines", "text": "Walnut stock and blued steel make it look like a close cousin of the Garand."}, {"title": "Different internals", "text": "It used the barrel's recoil instead of gas, a different engineering path in a familiar shape."}],
+  "specs": [["Designer", "Melvin Johnson"], ["Maker", "Johnson Automatics"], ["Type", "Recoil-operated semi-automatic rifle"], ["Cartridge", ".30-06 (also 7×57 mm for Chile)"], ["Magazine", "10-round rotary"], ["Built", "Under 30,000 (incl. LMGs)"], ["Users", "Dutch KNIL, USMC Paramarines, Chile"]],
+  "why": "It is the Garand's forgotten rival and a nice study in how different mechanisms can live inside similar silhouettes.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/M1941_Johnson_rifle"}],
+  "photos": {"category": "M1941 Johnson rifle", "search": "Johnson M1941 rifle"},
+  "gallery": [{"title": "Google Images: Johnson M1941", "url": "https://www.google.com/search?tbm=isch&q=Johnson+M1941+rifle"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Johnson+1941"}],
+  "readMinutes": 7
+}

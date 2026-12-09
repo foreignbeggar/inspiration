@@ -1,0 +1,20 @@
+{
+  "id": "pancor-jackhammer",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Pancor Jackhammer",
+  "subtitle": "John A. Anderson · Pancor Corporation, 1984",
+  "type": "Prototype",
+  "studio": "Pancor Corporation",
+  "designer": "John A. Anderson",
+  "year": 1984,
+  "tags": ["Automatic shotgun", "USA", "1980s"],
+  "story": ["Korean War veteran John Anderson wanted a combat shotgun that reloaded faster than the pump guns he had used. His company, Pancor, designed the Jackhammer in 1984, and the patent came in 1987.", "It was a 12-gauge, gas-operated automatic shotgun in a bullpup layout, with a 10-round revolving cylinder and lots of polymer parts.", "Only three working prototypes were built, two destroyed in testing. Export never got approved, US law blocked civilian sales, and Pancor went bankrupt. Its looks made it a star in films and games anyway."],
+  "design": [{"title": "Revolver cylinder at the back", "text": "A big, round cylinder sits behind the grip, giving it a unique chunky silhouette."}, {"title": "Bullpup shotgun", "text": "The bullpup layout keeps it short despite the cylinder and barrel."}, {"title": "Plastic future", "text": "Large polymer surfaces and a carry handle make it look like 1980s sci-fi."}, {"title": "Mockups", "text": "Dozens of non-working mockups were made in tin, balsa and clay, a reminder that design and prototype are different worlds."}],
+  "specs": [["Designer", "John A. Anderson"], ["Maker", "Pancor Corporation"], ["Type", "Gas-operated automatic bullpup shotgun"], ["Calibre", "12 gauge"], ["Capacity", "10-round revolving cylinder"], ["Built", "3 working prototypes"], ["Patent", "1987"]],
+  "why": "It is a sci-fi shotgun that almost happened, and one of the most recognisable props in games. Excellent reference for bold, plastic-bodied 1980s weapon design.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Pancor_Jackhammer"}],
+  "photos": {"category": "Pancor Jackhammer", "search": "Pancor Jackhammer shotgun"},
+  "gallery": [{"title": "Google Images: Pancor Jackhammer", "url": "https://www.google.com/search?tbm=isch&q=Pancor+Jackhammer"}, {"title": "Forgotten Weapons search", "url": "https://www.forgottenweapons.com/?s=Jackhammer"}],
+  "readMinutes": 7
+}
