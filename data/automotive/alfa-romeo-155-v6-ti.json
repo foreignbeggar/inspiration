@@ -1,0 +1,20 @@
+{
+  "id": "alfa-romeo-155-v6-ti",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Alfa Romeo 155 V6 TI",
+  "subtitle": "Alfa Corse · DTM / ITC, 1993",
+  "type": "Race car",
+  "studio": "Alfa Corse",
+  "designer": "Alfa Corse engineering team",
+  "year": 1993,
+  "tags": ["Alfa Romeo", "Italy", "1990s"],
+  "story": ["In 1993 the DTM adopted 'Class 1' rules that allowed extremely advanced touring cars underneath a road-car shape. Alfa Romeo's racing department, Alfa Corse, built the 155 V6 TI with a high-revving V6 and four-wheel drive.", "It won at its first attempt: Nicola Larini took the 1993 DTM title, winning 11 of 22 races and beating Mercedes on home ground.", "The car kept evolving until 1996, with a new 90° V6 and later the famous Martini colours. In all it won 38 championship races."],
+  "design": [{"title": "Saloon outside, prototype inside", "text": "The 155 shape hides four-wheel drive and a V6 that revs past 11,000 rpm. Class 1 cars were essentially silhouette racers."}, {"title": "Low and wide", "text": "The body sits much lower and wider than the road car, with deep splitters and a rear wing."}, {"title": "Martini stripes", "text": "From 1995 the cars wore Martini Racing's red and blue stripes on white, one of the great racing liveries."}, {"title": "A sister in Britain", "text": "A two-litre 155 TS won the 1994 British touring car title, with an aero kit so effective it caused controversy."}],
+  "specs": [["Team", "Alfa Corse"], ["Engine (1993)", "2.5 L 60° V6, ≈426 PS at 11,500 rpm"], ["Engine (1996)", "2.5 L 90° V6, ≈490 PS at 11,900 rpm"], ["Drive", "Four-wheel drive"], ["Weight (1996)", "≈1,060 kg"], ["DTM title", "1993 (Nicola Larini)"], ["Wins", "38 championship races"]],
+  "why": "It humbled the German makers on their home turf and is one of the most loved touring cars ever. Its blend of saloon shape and prototype technology is a great study in hidden complexity.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_155"}],
+  "photos": {"category": "Alfa Romeo 155 V6 TI", "search": "Alfa Romeo 155 V6 TI DTM"},
+  "gallery": [{"title": "Google Images: 155 V6 TI Martini", "url": "https://www.google.com/search?tbm=isch&q=Alfa+Romeo+155+V6+TI+Martini"}, {"title": "Google Images: 1993 DTM 155", "url": "https://www.google.com/search?tbm=isch&q=Alfa+Romeo+155+DTM+1993+Larini"}],
+  "readMinutes": 7
+}

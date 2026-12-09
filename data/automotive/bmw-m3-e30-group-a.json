@@ -1,0 +1,20 @@
+{
+  "id": "bmw-m3-e30-group-a",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "BMW M3 (E30) Group A",
+  "subtitle": "BMW Motorsport · DTM and touring cars, 1987",
+  "type": "Race car",
+  "studio": "BMW Motorsport",
+  "designer": "BMW Motorsport GmbH",
+  "year": 1987,
+  "tags": ["BMW", "Germany", "1980s"],
+  "story": ["The first M3 was built so BMW could race a 3 Series in Group A touring cars, where rules demanded 5,000 road cars plus 500 of each evolution. BMW Motorsport reshaped the E30 body with new arches, a flatter rear window and a raised boot lid.", "It became one of the most successful racing cars ever: the 1987 World Touring Car title, European titles in 1987 and 1988, DTM titles in 1987 and 1989, British titles in 1988 and 1991, and wins at the Nürburgring and Spa 24 Hours.", "Prodrive even rallied it, winning the 1987 Tour de Corse. Almost 18,000 road cars were built, including several evolution specials."],
+  "design": [{"title": "Box arches", "text": "Squared-off, flared wheel arches make room for wide racing wheels and give the car its stance."}, {"title": "Changed roofline", "text": "The rear window is flatter and the boot raised to improve airflow to the spoiler, a subtle but important change."}, {"title": "A small, high-revving four", "text": "A 2.3-litre four-cylinder, later 2.5 litres, gave up to around 380 PS in racing form."}, {"title": "Livery reference", "text": "With dozens of teams across Europe, the E30 M3 ran in countless sponsor schemes, making it a goldmine for livery design."}],
+  "specs": [["Builder", "BMW Motorsport GmbH"], ["Category", "Group A / DTM"], ["Engine", "2.3 L four-cylinder (2.5 L evolution)"], ["Race power", "≈300 PS (1988) to ≈379 PS (1990)"], ["Titles", "WTCC 1987, DTM 1987 and 1989, ETCC 1987–88, BTCC 1988 and 1991"], ["Endurance", "Nürburgring 24h ×5, Spa 24h ×4"], ["Road cars", "17,970"]],
+  "why": "It is the benchmark touring car and the start of the M3 legend. Its boxy aggression still shapes how 'sporty saloon' is drawn.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/BMW_M3_(E30)"}],
+  "photos": {"category": "BMW M3 (E30) Group A", "search": "BMW M3 E30 DTM race car"},
+  "gallery": [{"title": "Google Images: E30 M3 DTM liveries", "url": "https://www.google.com/search?tbm=isch&q=BMW+M3+E30+DTM+livery"}, {"title": "Google Images: Prodrive rally M3", "url": "https://www.google.com/search?tbm=isch&q=BMW+M3+E30+Prodrive+rally+Tour+de+Corse"}],
+  "readMinutes": 7
+}

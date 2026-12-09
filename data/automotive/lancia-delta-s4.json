@@ -1,0 +1,20 @@
+{
+  "id": "lancia-delta-s4",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Lancia Delta S4",
+  "subtitle": "Pier Paolo Messori, Sergio Limone and team · Group B, 1985",
+  "type": "Race car",
+  "studio": "Lancia / Abarth",
+  "designer": "Pier Paolo Messori (technical director), Sergio Limone",
+  "year": 1985,
+  "tags": ["Lancia", "Italy", "1980s"],
+  "story": ["To fight Audi and Peugeot in Group B, Lancia built a car that looked like its Delta hatchback but was a mid-engined, four-wheel-drive racer underneath. The team was led by technical director Pier Paolo Messori with Sergio Limone, Renato Sconfienza and Bruno Giardino.", "It won on its debut at the 1985 RAC Rally with Henri Toivonen, then won Monte Carlo, Argentina and the Olympus Rally in 1986.", "On the 1986 Tour de Corse, Toivonen and co-driver Sergio Cresto were killed when their S4 left the road and burned. The crash led directly to the end of Group B."],
+  "design": [{"title": "A hatchback silhouette over a race frame", "text": "The body follows the Delta's shape, but it is carbon composite on a steel tube frame with long-travel suspension."}, {"title": "Twin-charged", "text": "A supercharger for low revs and a turbo for high revs gave up to about 490 PS with little lag. It was a rare and complex solution."}, {"title": "Engine in the middle", "text": "The engine sits behind the seats, so the 'hatchback' is all engine bay, vents and cooling."}, {"title": "Martini stripes", "text": "The works cars ran in Martini Racing's famous colours, part of what made them so iconic."}],
+  "specs": [["Technical director", "Pier Paolo Messori"], ["Engineers", "Sergio Limone, Renato Sconfienza, Bruno Giardino"], ["Engine", "1.8 L inline-four, supercharger + turbo"], ["Power", "≈490 PS"], ["Weight", "≈890–1,050 kg"], ["Chassis", "Steel tube frame, composite body"], ["Wins", "RAC 1985; Monte Carlo, Argentina, Olympus 1986"]],
+  "why": "It is the most extreme and tragic car of Group B, the one that ended the era. Its hatchback-shaped body over a race frame is a classic 'silhouette' design trick.",
+  "sources": [{"title": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Lancia_Delta_S4"}],
+  "photos": {"category": "Lancia Delta S4", "search": "Lancia Delta S4 Martini"},
+  "gallery": [{"title": "Google Images: S4 Martini livery", "url": "https://www.google.com/search?tbm=isch&q=Lancia+Delta+S4+Martini+rally"}, {"title": "Google Images: S4 Stradale", "url": "https://www.google.com/search?tbm=isch&q=Lancia+Delta+S4+Stradale"}],
+  "readMinutes": 7
+}

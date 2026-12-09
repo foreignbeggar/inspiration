@@ -1,0 +1,20 @@
+{
+  "id": "audi-sport-quattro-s1-e2",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Audi Sport quattro S1 E2",
+  "subtitle": "Audi Sport · Group B, 1985",
+  "type": "Race car",
+  "studio": "Audi Sport",
+  "designer": "Audi Sport engineering team",
+  "year": 1985,
+  "tags": ["Audi", "Germany", "1980s"],
+  "story": ["Audi brought four-wheel drive and turbocharging to rallying with the quattro. By Group B's peak, rivals had mid-engined cars, so Audi answered with the S1 E2, a short-wheelbase Sport quattro with extreme aerodynamics.", "Walter Röhrl and Christian Geistdörfer won the 1985 San Remo Rally with it. When Group B was cancelled after 1986, the car found a second life at Pikes Peak.", "In 1987 Röhrl drove a specially prepared S1 up Pikes Peak in a record 10:47.85, the first run under 11 minutes, completing Audi's run of wins there after Michèle Mouton (1985) and Bobby Unser (1986)."],
+  "design": [{"title": "Wings everywhere", "text": "A huge front splitter, wide wings and a big rear spoiler make it the most aggressive-looking car of the Group B era."}, {"title": "Radiators at the back", "text": "The cooling was moved to the rear, which shaped the tail and balanced the heavy front-mounted engine."}, {"title": "Short wheelbase", "text": "The Sport quattro body was shortened for agility, giving a stubby, muscular profile."}, {"title": "Five-cylinder sound", "text": "The 2.1-litre turbo five-cylinder has a unique warbling sound, and on the Pikes Peak car produced around 600 hp."}],
+  "specs": [["Builder", "Audi Sport"], ["Category", "Group B rally"], ["Engine", "2.1 L turbocharged five-cylinder"], ["Power", "≈598 hp (Pikes Peak 1987)"], ["Torque", "≈590 Nm"], ["Weight", "≈1,000 kg (Pikes Peak car)"], ["Wins", "San Remo 1985; Pikes Peak 1987 record 10:47.85"]],
+  "why": "It is the visual icon of Group B excess, with aero that looks like a concept artist's sketch. It shows what happens when rules allow almost anything.",
+  "sources": [{"title": "Audi MediaCenter", "url": "https://audi-mediacenter.com/en/25-years-of-audi-quattro-2831/the-quattro-rally-cars-2868"}, {"title": "Audi: quattro in rallying", "url": "https://www.audi.com/en/quattro-in-rallying-17283"}, {"title": "Jalopnik", "url": "https://jalopnik.com/audi-sport-quattro-s1-pikes-peak-277091"}],
+  "photos": {"category": "Audi Sport quattro S1", "search": "Audi Sport quattro S1 E2"},
+  "gallery": [{"title": "Audi: quattro in rallying (photos)", "url": "https://www.audi.com/en/quattro-in-rallying-17283"}, {"title": "Conceptcarz: S1 Pikes Peak", "url": "https://www.conceptcarz.com/z28025/Audi-Sport-Quattro-S1-Pikes-Peak.aspx"}, {"title": "Google Images: S1 E2 rally", "url": "https://www.google.com/search?tbm=isch&q=Audi+Sport+quattro+S1+E2+rally+1985"}],
+  "readMinutes": 7
+}

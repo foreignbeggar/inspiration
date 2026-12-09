@@ -1,0 +1,20 @@
+{
+  "id": "mercedes-190e-evo2-dtm",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Mercedes-Benz 190E 2.5-16 Evo II",
+  "subtitle": "Aero kit by Prof. Richard Eppler · DTM, 1990",
+  "type": "Race car",
+  "studio": "Mercedes-Benz / AMG",
+  "designer": "Richard Eppler (aero kit)",
+  "year": 1990,
+  "tags": ["Mercedes-Benz", "Germany", "1990s"],
+  "story": ["The 190E was a compact family saloon, but Mercedes wanted it to win in the German touring car championship (DTM). Rules required road versions of every racing upgrade, so Mercedes built 502 Evolution II road cars, all sold before the car was even shown at Geneva in March 1990.", "Its outrageous body kit was designed by Professor Richard Eppler of the University of Stuttgart, an aerodynamics expert. In the wind tunnel it cut drag and added real downforce.", "On track, AMG and other teams raced it against the BMW M3 and Ford Sierra Cosworth. Klaus Ludwig won the 1992 DTM title in an AMG car, and the Evo II became a symbol of DTM's golden age."],
+  "design": [{"title": "A family car in armour", "text": "Huge box arches, a deep front splitter and side skirts turn a modest saloon into a wide, aggressive shape. The contrast is the point."}, {"title": "The wing", "text": "An adjustable rear wing on tall supports, plus a spoiler on the rear window, made it one of the wildest road-legal saloons ever sold."}, {"title": "Short-stroke four", "text": "The 2.5-litre 16-valve four was built to rev; road cars had 235 PS, race engines much more."}, {"title": "Team liveries", "text": "DTM grids were a riot of sponsor colours, and 190E race cars ran in dozens of schemes, from AMG works cars to private teams."}],
+  "specs": [["Aero designer", "Prof. Richard Eppler (University of Stuttgart)"], ["Debut", "Geneva Motor Show, March 1990"], ["Road cars", "502"], ["Road engine", "2.5 L 16-valve inline-four, 235 PS"], ["Drag", "0.29 Cd (road car)"], ["Racing", "DTM, against BMW M3 and Ford Sierra Cosworth"], ["DTM title", "1992 (Klaus Ludwig, AMG)"]],
+  "why": "It is the purest example of how racing rules created wild road cars. Its box arches and huge wing still define the 'homologation special' look.",
+  "sources": [{"title": "Wikipedia: Mercedes-Benz W201", "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W201"}],
+  "photos": {"category": "Mercedes-Benz 190 E 2.5-16 Evolution II", "search": "Mercedes 190E Evolution II DTM"},
+  "gallery": [{"title": "Google Images: 190E Evo II DTM cars", "url": "https://www.google.com/search?tbm=isch&q=Mercedes+190E+Evo+II+DTM+AMG"}, {"title": "Google Images: Evo II road car", "url": "https://www.google.com/search?tbm=isch&q=Mercedes+190E+2.5-16+Evolution+II+road+car"}],
+  "readMinutes": 7
+}
