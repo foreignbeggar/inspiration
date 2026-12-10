@@ -1,0 +1,115 @@
+{
+  "id": "alfa-romeo-33-stradale",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Alfa Romeo 33 Stradale",
+  "subtitle": "Franco Scaglione for Alfa Romeo / Autodelta · Monza, 1967",
+  "type": "Production",
+  "studio": "Franco Scaglione / Carrozzeria Marazzi",
+  "designer": "Franco Scaglione",
+  "year": 1967,
+  "tags": [
+    "Alfa Romeo",
+    "Italy",
+    "1960s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Alfa Romeo wanted the public to be able to buy its Tipo 33 sports prototype, and the 33 Stradale was the answer: a road-registered version of the racer, meant also to help homologate the car for Group 4. Autodelta, Alfa's competition arm under Carlo Chiti, supplied the engineering, and the car was presented at the Monza sports car show in September 1967 before a Paris Salon appearance that October.",
+    "Franco Scaglione, the designer behind the Bertone B.A.T. studies, drew the aluminium body, and the cars were hand-panelled at Carrozzeria Marazzi in Milan, a firm built from what remained of Touring. Because every body was beaten by hand, no two cars are quite alike: headlamps, glazing, wipers and rear-deck vents changed from car to car, and the two prototypes wore twin lamps under clear covers.",
+    "At about US$17,000 in 1968 it was the costliest car on sale, dearer than a Miura, and buyers were few. Alfa had spoken of 50 cars but built only around 18 including prototypes (sources vary), and several chassis were handed to Bertone, Pininfarina and Italdesign, becoming the Carabo, the P33 Roadster, the 33/2 Coupé Speciale, the Iguana and later the Navajo."
+  ],
+  "design": [
+    {
+      "title": "A racer's footprint, shrunk to a body",
+      "text": "On a 2,350 mm wheelbase and under a metre tall, the car has almost no rear overhang and a cabin pushed forward over a mid-mounted V8. Scaglione wrapped the mechanical package tightly, so the wheel arches rise as strong separate volumes above a pinched waist."
+    },
+    {
+      "title": "Glass that climbs into the roof",
+      "text": "The side windows curve up and into the roof canopy, split by a narrow body-coloured bar, so the greenhouse reads as one bubble rather than a box with a lid. It also lets light into a cramped racing cockpit and makes the roofline appear thinner than it is."
+    },
+    {
+      "title": "Butterfly doors",
+      "text": "The doors hinge on the windscreen pillar and roof, swinging up and forward; the car is often cited as the first road production car to use this layout. The opening follows the glass line, so the door cut almost disappears into the canopy graphic."
+    },
+    {
+      "title": "Breathing through the haunches",
+      "text": "Large slatted vents behind each rear wheel feed the engine and brakes and give the flanks a muscular, functional texture. The rear deck vents, in one bank or split into four depending on the car, continue that language across the tail."
+    },
+    {
+      "title": "Hand-built variation",
+      "text": "Single or twin headlamps, single or twin wipers, fixed or sliding side glass: the coachbuilt process left each car slightly different. For a designer it is a useful lesson in how a strong main volume tolerates a lot of variation in detail."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Franco Scaglione; bodies built by Carrozzeria Marazzi"
+    ],
+    [
+      "Engineering",
+      "Autodelta (Carlo Chiti), derived from the Tipo 33 racer"
+    ],
+    [
+      "Engine",
+      "1,995 cc 90° V8, all-alloy, DOHC, dry sump, mid-mounted"
+    ],
+    [
+      "Power",
+      "≈230 PS at 8,800 rpm (sources vary, up to 243 PS)"
+    ],
+    [
+      "Gearbox",
+      "Colotti manual, 6-speed (some sources say 5)"
+    ],
+    [
+      "Weight",
+      "≈700 kg (factory figure)"
+    ],
+    [
+      "Height / wheelbase",
+      "991 mm / 2,350 mm"
+    ],
+    [
+      "Top speed",
+      "≈260 km/h claimed, 252 km/h measured in 1968"
+    ],
+    [
+      "Built",
+      "≈18 including prototypes, 1967–69 (sources vary)"
+    ]
+  ],
+  "why": "The 33 Stradale is one of the purest mid-engined shapes of the 1960s, a racing chassis given a road body with almost no compromise in proportion. Its butterfly doors and roof-wrapped glazing fed straight into the wedge concepts built on its chassis, notably Gandini's Carabo, and Alfa Romeo revived the name for its 2023 33 Stradale.",
+  "sources": [
+    {
+      "title": "Wikipedia: Alfa Romeo 33 Stradale",
+      "url": "https://en.wikipedia.org/wiki/Alfa_Romeo_33_Stradale"
+    },
+    {
+      "title": "Supercar Nostalgia: Alfa Romeo Tipo 33 Stradale, a historical and technical appraisal",
+      "url": "https://supercarnostalgia.com/blog/alfa-romeo-tipo-33-stradale"
+    }
+  ],
+  "photos": {
+    "search": "Alfa Romeo 33 Stradale 1967"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Supercars.net: 1967–1969 Alfa Romeo 33 Stradale, eighteen cars",
+      "url": "https://www.supercars.net/blog/alfa-romeo-33-stradale"
+    },
+    {
+      "title": "Petrolicious: the T33 S road-borne racer (photo feature)",
+      "url": "https://petrolicious.com/articles/alfa-romeo-t33-s"
+    },
+    {
+      "title": "Stellantis media: 33 Stradale, Carabo and Montreal heritage story",
+      "url": "https://www.media.stellantis.com/uk-en/alfa-romeo/press/storie-alfa-romeo-episode-7-a-revolution-in-shapes-and-colours-with-the-33-stradale-carabo-and-montreal"
+    },
+    {
+      "title": "Top Gear: video close-up of a 33 Stradale",
+      "url": "https://www.topgear.com/car-news/video/video-close-gorgeous-alfa-romeo-33-stradale"
+    }
+  ]
+}

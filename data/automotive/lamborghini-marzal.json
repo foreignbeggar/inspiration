@@ -1,0 +1,115 @@
+{
+  "id": "lamborghini-marzal",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Lamborghini Marzal",
+  "subtitle": "Marcello Gandini for Bertone · Geneva, 1967",
+  "type": "Concept",
+  "studio": "Bertone",
+  "designer": "Marcello Gandini",
+  "year": 1967,
+  "tags": [
+    "Bertone",
+    "Italy",
+    "1960s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Ferruccio Lamborghini already had the 400GT and the Miura, but he wanted a genuine four-seat Lamborghini, and Bertone built the Marzal to explore what that could be. It was shown at the Geneva Motor Show in March 1967 as a running concept, which Lamborghini treated more as publicity than as a production plan.",
+    "Marcello Gandini, then in his twenties and fresh from the Miura, styled it in Bertone's Turin studio. Under the skin sat a Miura chassis stretched by about 120 mm, and in the tail a 2-litre straight-six that was essentially one bank of the Lamborghini V12, set transversely behind the rear axle with three Weber carburettors; Wikipedia credits Giampaolo Dallara with the engine work.",
+    "Its first public run came before the 1967 Monaco Grand Prix, when Prince Rainier III and Princess Grace drove it on the parade lap. The Marzal stayed a one-off, but its four-seat idea and much of its shape went into the front-engined Espada; it sold at RM Sotheby's Villa d'Este auction in 2011 for €1,512,000 and returned to Monaco in 2018 for the Historic Grand Prix, driven by Prince Albert II."
+  ],
+  "design": [
+    {
+      "title": "A glass cabin",
+      "text": "About 4.5 m² of glass, supplied by Glaverbel, makes up the roof and the doors, so occupants are visible from almost head to toe. The glazing turns the cabin into the main sculptural element and the painted body into a low plinth under it."
+    },
+    {
+      "title": "One gullwing per side",
+      "text": "Each side has a single huge gullwing door, largely glazed, opening to reach both rows of seats. The door cut runs almost the full length of the cabin, a bold move on a car only about 1.1 m tall."
+    },
+    {
+      "title": "Hexagons everywhere",
+      "text": "Gandini repeated the hexagon on the dashboard, console and seats, in the louvred slats over the rear window and engine, and in the wheel design. Used at every scale, the motif ties a radical concept together as one system."
+    },
+    {
+      "title": "Silver inside and out",
+      "text": "The seats were trimmed in reflective silver upholstery to echo the metallic bodywork, so the exposed interior reads as part of the exterior colour scheme. With so much glass, interior and exterior design had to be treated as one surface."
+    },
+    {
+      "title": "Wedge in the making",
+      "text": "Low, flat and with a long sloping nose, the Marzal points toward the wedge forms Gandini would push further at Bertone. Its packaging, a short six behind the rear axle and fuel and luggage up front, let the cabin stretch forward."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Marcello Gandini, Bertone"
+    ],
+    [
+      "Chassis",
+      "Modified Miura steel semi-monocoque, wheelbase 2,620 mm"
+    ],
+    [
+      "Engine",
+      "≈2.0 L (1,964 cc) DOHC inline-six, half a Lamborghini V12, rear transverse, 3 Weber 40 DCOE"
+    ],
+    [
+      "Power",
+      "≈175 bhp at 6,800 rpm (claimed)"
+    ],
+    [
+      "Length / height",
+      "4,450 mm / 1,100 mm"
+    ],
+    [
+      "Glass area",
+      "≈4.5 m²"
+    ],
+    [
+      "Weight",
+      "≈1,220–1,310 kg (sources vary)"
+    ],
+    [
+      "Top speed",
+      "≈190–225 km/h estimated (sources vary)"
+    ],
+    [
+      "Built",
+      "1 (one-off)"
+    ]
+  ],
+  "why": "The Marzal is one of the most daring concepts of the 1960s: a four-seater that made glass the main design material and a single geometric motif its whole identity. It gave Lamborghini the Espada and shows early on the flat, low language Gandini later took to the Carabo and the Countach.",
+  "sources": [
+    {
+      "title": "Wikipedia: Lamborghini Marzal",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Marzal"
+    },
+    {
+      "title": "Supercar Nostalgia: a historical and technical appraisal of the Lamborghini Marzal",
+      "url": "https://supercarnostalgia.com/blog/lamborghini-marzal"
+    }
+  ],
+  "photos": {
+    "search": "Lamborghini Marzal Bertone 1967"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "conceptcarz: Lamborghini Marzal concept (photo set)",
+      "url": "https://www.conceptcarz.com/w40/lamborghini-marzal-concept.aspx"
+    },
+    {
+      "title": "Classic Driver: Classic Concepts, 1967 Lamborghini Marzal",
+      "url": "https://www.classicdriver.com/de/article/classic-concepts-lamborghini-marzal"
+    },
+    {
+      "title": "Lamborghini media: the Marzal's return to the GP de Monaco Historique (2018)",
+      "url": "https://media.lamborghini.com/english/heritage/history-repeats-itself--the-lamborghini-marzal-made-its-first-outing-since-1967-at-the-gp-de-monaco-/s/6af71d86-fe88-4fa0-955e-094df4d6246c"
+    },
+    {
+      "title": "Top Gear: Marvel excellence, Lamborghini Marzal",
+      "url": "https://www.topgear.com/car-news/concept/marvel-excellence-lamborghini-marzal"
+    }
+  ]
+}

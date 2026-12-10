@@ -1,0 +1,130 @@
+{
+  "id": "bugatti-eb110",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "readMinutes": 7,
+  "title": "Bugatti EB110",
+  "subtitle": "Marcello Gandini, revised by Giampaolo Benedini, for Bugatti Automobili · Paris, 1991",
+  "type": "Production",
+  "studio": "Bugatti Automobili",
+  "designer": "Marcello Gandini (prototype), Giampaolo Benedini (production and interior)",
+  "year": 1991,
+  "tags": [
+    "Bugatti",
+    "Italy",
+    "1990s"
+  ],
+  "story": [
+    "Italian entrepreneur Romano Artioli bought the Bugatti name in 1987 and founded Bugatti Automobili to build the most advanced supercar in the world. The technical base came from ex-Lamborghini engineer Paolo Stanzani, whose earlier V12 project became the starting point, and a new factory, the 'Fabbrica Blu', rose at Campogalliano near Modena.",
+    "Several studios proposed bodies and Marcello Gandini's was chosen, but Artioli found it too angular and too close to Gandini's Lamborghinis. Architect Giampaolo Benedini, who had designed the factory, reworked the car, kept the scissor doors and side glass, swapped pop-up lamps for fixed ones and drew the interior. Under the skin sat a carbon tub made by Aérospatiale, a quad-turbo 3.5-litre V12 and permanent four-wheel drive; Nicola Materazzi, who replaced Stanzani, retuned the torque split towards the rear.",
+    "The car was revealed in Paris in mid-September 1991 with a gala at Versailles, and the lighter EB110 Super Sport followed at Geneva in 1992; Michael Schumacher bought a yellow one. The early-1990s slump, the Lotus purchase and a costly saloon project pushed the company into bankruptcy in 1995, and Dauer later completed the remaining cars."
+  ],
+  "design": [
+    {
+      "title": "Wedge softened",
+      "text": "Benedini rounded off Gandini's sharp wedge so the car reads as a smooth, low capsule rather than a Countach-style origami shape. The underlying Gandini proportions, long cab-forward glasshouse and short nose, still show through."
+    },
+    {
+      "title": "Scissor doors and split side glass",
+      "text": "The upward-swinging doors are one of the Gandini features that survived. The side windows are made in two pieces, partly because a single pane could not cope with the loads at very high speed."
+    },
+    {
+      "title": "A shrunken horseshoe",
+      "text": "The traditional Bugatti horseshoe is reduced to a small central intake in the nose, nicknamed the 'mousehole'. It is a clever way to carry heritage on a modern mid-engined car without a big grille."
+    },
+    {
+      "title": "V12 on show",
+      "text": "The engine sits under glass, with blue fuel rails and carbon piping arranged to be seen. The rear is closed with horizontal cooling slits and pill-shaped tail lamps, a clean graphic that Benedini added."
+    },
+    {
+      "title": "Carbon tub and luxury cabin",
+      "text": "The carbon chassis put the EB110 ahead of most rivals, yet the cabin is wood and Poltrona Frau leather with art-deco seat shapes. The Super Sport swaps that for racing buckets and a fixed rear wing, showing two moods on one body."
+    }
+  ],
+  "specs": [
+    [
+      "Design",
+      "Marcello Gandini (prototype); Giampaolo Benedini (production, interior)"
+    ],
+    [
+      "Engineering",
+      "Paolo Stanzani, then Nicola Materazzi"
+    ],
+    [
+      "Chassis",
+      "Carbon fibre monocoque built by Aérospatiale"
+    ],
+    [
+      "Engine",
+      "3.5 L V12, 60 valves, four turbochargers"
+    ],
+    [
+      "Power",
+      "≈560 PS (GT); ≈612 PS (Super Sport)"
+    ],
+    [
+      "Drive",
+      "Permanent four-wheel drive, 6-speed manual"
+    ],
+    [
+      "Weight",
+      "≈1,620 kg GT; ≈1,418 kg Super Sport (sources vary)"
+    ],
+    [
+      "Top speed",
+      "≈342 km/h GT; ≈355 km/h Super Sport (official)"
+    ],
+    [
+      "Built",
+      "≈128–139 cars, 1991–95 (sources vary)"
+    ]
+  ],
+  "why": "The EB110 revived the Bugatti name and was one of the first road cars with a carbon chassis, four-wheel drive and a quad-turbo engine all at once. Its tiny horseshoe intake and blue engine details set a heritage language that Volkswagen-era Bugatti would later revisit, including in the Centodieci tribute. For designers it is also a case study of a strong Gandini concept diluted by committee.",
+  "sources": [
+    {
+      "title": "Wikipedia: Bugatti EB110",
+      "url": "https://en.wikipedia.org/wiki/Bugatti_EB110"
+    },
+    {
+      "title": "Hagerty: EB110 at 30",
+      "url": "https://www.hagerty.com/media/?p=168783"
+    },
+    {
+      "title": "Supercars.net: Bugatti EB110, the ultimate guide",
+      "url": "https://www.supercars.net/blog/bugatti-eb110"
+    }
+  ],
+  "photos": {
+    "search": "Bugatti EB110 GT"
+  },
+  "videos": [
+    {
+      "id": "mxS2ZYzrUdI",
+      "title": "1993 Bugatti EB110 - Jay Leno's Garage",
+      "channel": "Jay Leno's Garage"
+    },
+    {
+      "id": "OM2sUknP5Pg",
+      "title": "The Bugatti EB110 Was A Quad-Turbo, V-12 Greek Tragedy",
+      "channel": "Revelations with Jason Cammisa"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "conceptcarz: Bugatti EB110 photo gallery",
+      "url": "https://www.conceptcarz.com/w21569/bugatti-eb110.aspx"
+    },
+    {
+      "title": "Classic Driver: the white EB110 'La voiture blanche'",
+      "url": "https://www.classicdriver.com/en/article/cars/la-voiture-blanche-were-all-dreaming-about-white-bugatti-eb110"
+    },
+    {
+      "title": "RM Sotheby's: EB110 at the Paris 2022 auction",
+      "url": "https://rmsothebys.com/all-stories-videos/neo-classic-rm-sotheby-s-paris-2022-auction-features-a-properly-appreciated-bugatti-supercar"
+    },
+    {
+      "title": "Supercars.net: EB110 guide with interior and engine photos",
+      "url": "https://www.supercars.net/blog/bugatti-eb110"
+    }
+  ]
+}

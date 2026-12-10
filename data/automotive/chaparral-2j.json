@@ -1,0 +1,119 @@
+{
+  "id": "chaparral-2j",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Chaparral 2J",
+  "subtitle": "Jim Hall and Hap Sharp for Chaparral Cars · Can-Am, 1970",
+  "type": "Race car",
+  "studio": "Chaparral Cars",
+  "designer": "Jim Hall, Hap Sharp",
+  "year": 1970,
+  "tags": [
+    "Chaparral",
+    "USA",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Jim Hall's Chaparral team in Midland, Texas, had already pioneered high wings; for the 1970 Can-Am series it went after downforce that did not depend on speed at all. The 2J grew out of a Chevrolet research 'Suspension Test Vehicle' led by Don Gates, and Hall and Hap Sharp turned it into a Group 7 racer.",
+    "Two 17-inch fans from an M-109 self-propelled howitzer sat in the tail, driven by a separate JLO two-stroke twin, and sucked air out from under a floor sealed by Lexan skirts linked to the suspension. A big aluminium Chevrolet V8 drove the rear wheels through a three-speed, torque-converter gearbox; the boxy body was the work of Chevrolet's Don Cox, Joe Marasco and Ernie DeFusco, according to the Revs Institute.",
+    "Jackie Stewart set fastest lap on the debut at Watkins Glen, and Vic Elford then put it on pole at Road Atlanta, Laguna Seca and Riverside by up to 2.2 seconds, but the auxiliary engine and other parts kept failing. After McLaren and others objected to 'movable aerodynamic devices', the SCCA ruled it out for 1971; the car is now displayed at the Petroleum Museum in Midland."
+  ],
+  "design": [
+    {
+      "title": "A box, on purpose",
+      "text": "The 2J is slab-sided with almost no curvature, a shape dictated by the job of sealing a low-pressure zone under the car rather than by airflow over it. The nose is shaped to push air up and over, and the bluff tail exists to house the fans."
+    },
+    {
+      "title": "Fans as the face of the car",
+      "text": "The two large fans fill the rear panel and define its look as much as the function. Driven by their own engine, they gave the same grip at walking pace as at top speed, something no wing could do."
+    },
+    {
+      "title": "Skirts that follow the ground",
+      "text": "Thin Lexan skirts ran along the sides and rear and, at the front, as a row of hinged plaques, connected to the suspension to hold a small constant gap to the track. With the fan engine running the car squatted about 2.5 inches, Elford recalled."
+    },
+    {
+      "title": "Honeycomb and monocoque",
+      "text": "A deep central aluminium monocoque was clothed in flat panels of aluminium honeycomb, light and stiff enough to resist the suction. The flat-panel construction is a big reason for the car's crisp, utilitarian geometry."
+    },
+    {
+      "title": "Clean white wedge",
+      "text": "Unlike sponsor-covered rivals, the 2J ran all white with only numbers and small decals. The plain finish makes its unusual volumes read clearly, which is part of why it is still so often drawn and modelled."
+    }
+  ],
+  "specs": [
+    [
+      "Designers",
+      "Jim Hall, Hap Sharp (with Chevrolet R&D input)"
+    ],
+    [
+      "Engine",
+      "Chevrolet aluminium big-block V8, ≈7.6 L (465 cu in)"
+    ],
+    [
+      "Power",
+      "≈680 hp at 7,000 rpm (sources vary, 650–760 hp)"
+    ],
+    [
+      "Fan system",
+      "Two 17-in fans from an M-109 howitzer, JLO two-stroke twin ≈45–55 hp (sources vary)"
+    ],
+    [
+      "Gearbox",
+      "3-speed with torque converter, no clutch pedal"
+    ],
+    [
+      "Weight",
+      "≈1,800 lb (820 kg) with driver to ≈2,030 lb dry (sources vary)"
+    ],
+    [
+      "Length / wheelbase",
+      "145 in (3,700 mm) / ≈95 in"
+    ],
+    [
+      "Racing",
+      "1970 Can-Am: 3 poles, fastest lap on debut; banned for 1971"
+    ]
+  ],
+  "why": "The 2J was the first serious fan-assisted ground-effect car and proved that underbody suction could beat any wing, which is exactly why it was banned. Its idea of downforce that does not depend on speed resurfaced in later fan cars and modern ground-effect racers, and it remains the textbook case of function generating a shape.",
+  "sources": [
+    {
+      "title": "Wikipedia: Chaparral 2J",
+      "url": "https://en.wikipedia.org/wiki/Chaparral_2J"
+    },
+    {
+      "title": "Motor Sport: Vic Elford on racing the fan-powered Chaparral 2J",
+      "url": "https://www.motorsportmagazine.com/articles/historic-racing/car-that-blew-the-others-away-racing-the-fan-powered-chaparral-2j"
+    },
+    {
+      "title": "Revs Institute: The Astonishing Chaparral 2J",
+      "url": "https://automedia.revsinstitute.org/the-astonishing-chaparral-2j"
+    },
+    {
+      "title": "Petroleum Museum, Midland: Chaparral 2J",
+      "url": "https://petroleummuseum.org/chaparral-2j/"
+    }
+  ],
+  "photos": {
+    "search": "Chaparral 2J fan car"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Revs Institute: The Astonishing Chaparral 2J (period photos, technical detail)",
+      "url": "https://automedia.revsinstitute.org/the-astonishing-chaparral-2j"
+    },
+    {
+      "title": "Petroleum Museum: Chaparral 2J on display in Midland",
+      "url": "https://petroleummuseum.org/chaparral-2j/"
+    },
+    {
+      "title": "RACER: Racer Redux, the Chaparral 2J",
+      "url": "https://racer.com/2016/04/08/racer-redux-the-chaparral-2j/"
+    },
+    {
+      "title": "Supercars.net: 1970 Chaparral 2J",
+      "url": "https://www.supercars.net/blog/chaparral-2j"
+    }
+  ]
+}
