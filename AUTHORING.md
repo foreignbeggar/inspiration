@@ -109,6 +109,13 @@ Visual reference matters more than text. Every entry needs all three:
    3 free photos of the object itself exist, add `photos.related: {"label": "Related: …",
    "files": [...]}` with Commons photos of the closest relative (predecessor, rival,
    ammunition, the same museum display). The label is shown on every related photo.
+   **The hero (first file) must show the whole car or weapon**, three-quarter or side view:
+   never a crop, a detail, a tyre, an engine or a different car from the same category. The
+   later files then add details and, for race cars, the other liveries the car raced in.
+   Commons categories often mix in other models (road versions, successors, people with the
+   same name), so only list files whose name or page clearly shows this exact object.
+   `data/<library>/photos.json` (`{"entry-id": ["File.jpg", ...]}`) holds hand-checked picks
+   and wins over `photos.files`; leave existing lines there alone.
 2. **`videos`**: 1–2 YouTube videos that show the object for real: for weapons prefer
    Forgotten Weapons, The Armourer's Bench, InRange or museum channels with disassembly or
    internals; for cars prefer walkarounds, museum or auction films. Only use an ID you have
