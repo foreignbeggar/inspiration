@@ -1,0 +1,121 @@
+{
+  "id": "nexter-ebrc-jaguar",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "EBRC Jaguar",
+  "subtitle": "Nexter / KNDS France, Thales and Arquus · France, 2018",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Armoured car",
+  "studio": "Nexter / KNDS France, Thales, Arquus",
+  "designer": "Nexter, Renault Trucks Defense (Arquus) and Thales design teams",
+  "year": 2018,
+  "tags": [
+    "Armoured car",
+    "France",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "By the late 2000s the French cavalry was running three ageing wheeled vehicles at once: the AMX-10 RC with its big 105 mm gun, the lighter ERC-90 Sagaie and the HOT-missile VAB. In 2009 the army wrote a requirement for a single medium reconnaissance and combat vehicle to replace all three, and it became the EBRC (Engin Blindé de Reconnaissance et de Combat) strand of the wider SCORPION modernisation.",
+    "In December 2014 the contract went to a consortium of Nexter, Renault Trucks Defense (later Arquus) and Thales, which also built the sister Griffon troop carrier on shared components. The full-size vehicle was shown to the public around Eurosatory 2018, and the first batch of 20 production vehicles was handed over at the end of 2021.",
+    "The Jaguar entered French service in 2022, with the Foreign Legion's 1st Foreign Cavalry Regiment among the first units, and by the end of 2023 about 60 had been delivered against a plan of roughly 300 by 2035. Belgium ordered 60 in 2018 as part of a joint capability with France, and Luxembourg signed for its own batch in 2025, while unit cost grew to roughly double the original target."
+  ],
+  "design": [
+    {
+      "title": "Long, low six-wheeler",
+      "text": "The Jaguar sits on three evenly spaced axles under a long, slab-sided hull about 7 m long and 3 m wide, so it reads as a tank on wheels rather than a truck. Adjustable ride height and rear-axle steering let the stance drop or rise and tighten the turning circle of a long wheelbase."
+    },
+    {
+      "title": "Flat-plate armour body",
+      "text": "The hull is built from large flat panels with a sharply raked glacis and a mine-protected underside, designed to STANAG 4569 Level 4 with bolt-on modular kits. The result is a crisp, faceted box whose bolt rows and add-on plates give the surface its layered, industrial texture."
+    },
+    {
+      "title": "Compact cased-telescoped turret",
+      "text": "A two-person turret carries the 40 mm CTA cannon, whose cased-telescoped rounds allow a short gun and a compact, flat turret body. That keeps the silhouette low compared with the old 105 mm AMX-10 RC while the gun still projects strongly forward."
+    },
+    {
+      "title": "Missile pod and sensor crown",
+      "text": "A box launcher for two Akeron MP missiles is mounted on the turret side, and a remote 7.62 mm station sits on top among sights, warning sensors and smoke launchers. These clustered boxes, domes and lenses are what make the turret top read as dense and high-tech."
+    },
+    {
+      "title": "Shared SCORPION DNA",
+      "text": "Driver up front, gunner and commander in the turret and a common SCORPION digital system link the Jaguar to its Griffon and Serval siblings. Wheels, power pack and electronics are shared across the family, so the vehicles look related through common hardware rather than styling."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "KNDS France (Nexter), Arquus, Thales"
+    ],
+    [
+      "Crew",
+      "3"
+    ],
+    [
+      "Length",
+      "≈7.1 m hull, ≈7.8 m with gun"
+    ],
+    [
+      "Width",
+      "≈3 m"
+    ],
+    [
+      "Weight",
+      "≈25 t combat (≈22–25 t, sources vary)"
+    ],
+    [
+      "Engine",
+      "Volvo-based D11 diesel, ≈500 hp"
+    ],
+    [
+      "Top speed",
+      "≈90 km/h"
+    ],
+    [
+      "Armament",
+      "40 mm CTA cannon, Akeron MP missiles, 7.62 mm machine gun"
+    ],
+    [
+      "Introduced",
+      "2022"
+    ]
+  ],
+  "why": "The Jaguar showed how far a wheeled reconnaissance vehicle could be pushed toward a light tank, swapping the classic big-bore gun for a compact cased-telescoped cannon and missiles. Its shared SCORPION hardware and faceted modular armour make it a clear reference for modern 6x6 families and armour-panel surfacing.",
+  "sources": [
+    {
+      "title": "Wikipedia: EBRC Jaguar",
+      "url": "https://en.wikipedia.org/wiki/EBRC_Jaguar"
+    },
+    {
+      "title": "KNDS: Jaguar",
+      "url": "https://knds.com/en/products/systems/jaguar"
+    },
+    {
+      "title": "Army Recognition: Jaguar EBRC",
+      "url": "https://armyrecognition.com/military-products/army/armored-vehicles/reconnaissance-vehicles/jaguar-ebrc-france-uk"
+    },
+    {
+      "title": "Army Recognition: Jaguar at Bastille Day",
+      "url": "https://armyrecognition.com/news/defense-web-tv/jaguar-ebrc-french-army-new-generation-reconnaissance-armored-vehicle-in-action-at-bastille-day"
+    }
+  ],
+  "photos": {
+    "search": "EBRC Jaguar 6x6 armoured vehicle French Army"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "KNDS: the Jaguar in pictures",
+      "url": "https://knds.com/en/products/systems/jaguar"
+    },
+    {
+      "title": "Army Recognition: Jaguar EBRC photos and side views",
+      "url": "https://armyrecognition.com/military-products/army/armored-vehicles/reconnaissance-vehicles/jaguar-ebrc-france-uk"
+    },
+    {
+      "title": "Army Recognition: Jaguar at Bastille Day rehearsals",
+      "url": "https://armyrecognition.com/news/defense-web-tv/jaguar-ebrc-french-army-new-generation-reconnaissance-armored-vehicle-in-action-at-bastille-day"
+    }
+  ]
+}

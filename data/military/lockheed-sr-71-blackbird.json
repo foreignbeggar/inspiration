@@ -1,0 +1,123 @@
+{
+  "id": "lockheed-sr-71-blackbird",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Lockheed SR-71 Blackbird",
+  "subtitle": "Kelly Johnson for Lockheed Skunk Works · Palmdale, 1964",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Reconnaissance",
+  "studio": "Lockheed Skunk Works",
+  "designer": "Clarence \"Kelly\" Johnson",
+  "year": 1964,
+  "tags": [
+    "Reconnaissance",
+    "USA",
+    "1960s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "After a U-2 was shot down over the Soviet Union in 1960, it was clear that a slow, high-flying spy plane was no longer safe. The CIA wanted something that could fly so high and fast that it could not be caught, and Lockheed's secret Skunk Works answered with the A-12, from which the US Air Force's two-seat SR-71 was developed.",
+    "Kelly Johnson led the work, pushing the team through problems no aircraft had faced, from building an airframe mostly of titanium to managing airflow into engines at more than three times the speed of sound. The SR-71 first flew from Palmdale on 22 December 1964 with Bob Gilliland at the controls, and it reached Air Force units at Beale in January 1966.",
+    "Only 32 were built, including two SR-71B trainers with a raised second cockpit and a single hybrid SR-71C, and twelve were lost in accidents, none to enemy action. It set speed and altitude records in 1976 that still stand for jet aircraft, was retired in 1989–90, briefly returned, and flew with NASA until 1999; many survivors are now museum centrepieces, including 61-7972 at the Smithsonian's Udvar-Hazy Center."
+  ],
+  "design": [
+    {
+      "title": "Long dart proportions",
+      "text": "At about 32.7 m long with a wingspan under 17 m, the SR-71 is almost twice as long as it is wide, a slender needle with a thin delta wing at the back. The two huge engine nacelles sit out on the wing, giving it a three-body silhouette that no other aircraft shares."
+    },
+    {
+      "title": "Chines as a form language",
+      "text": "Sharp chines run from the nose along the fuselage sides and merge into the wing, giving lift, stability and a smaller radar return. They turn the cross-section into a flattened blade with a hard edge, which is the defining line of the aircraft."
+    },
+    {
+      "title": "Spikes and inward-canted fins",
+      "text": "Each nacelle carries a large movable cone at its inlet to manage supersonic airflow, and the twin all-moving fins lean inward over the engines. These pointed cones and angled tails are the details most designers copy when they want a Blackbird feel."
+    },
+    {
+      "title": "Titanium and heat",
+      "text": "About 85% of the structure is titanium, chosen to survive skin temperatures produced at Mach 3, and the tail fins use composite to cut radar return. The fuel tanks famously leaked on the ground because their seals only closed once the skin heated up in flight."
+    },
+    {
+      "title": "Black as engineering",
+      "text": "The very dark finish that gave the aircraft its name was there to radiate heat and lower skin temperature, and it also helped hide it. Combined with tandem cockpits for a pilot and a systems officer in pressure suits, the result looks closer to a spacecraft than a jet."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Clarence \"Kelly\" Johnson"
+    ],
+    [
+      "Maker",
+      "Lockheed Skunk Works"
+    ],
+    [
+      "Crew",
+      "2"
+    ],
+    [
+      "Length",
+      "≈32.7 m"
+    ],
+    [
+      "Wingspan",
+      "≈16.9 m"
+    ],
+    [
+      "Weight",
+      "≈30.6 t empty, ≈78 t max takeoff"
+    ],
+    [
+      "Engine",
+      "2 × Pratt & Whitney J58 afterburning turbojets"
+    ],
+    [
+      "Top speed",
+      "Mach 3.2+ (≈Mach 3.3 record)"
+    ],
+    [
+      "First flight",
+      "22 December 1964"
+    ],
+    [
+      "Built",
+      "32"
+    ]
+  ],
+  "why": "The SR-71 is still the fastest air-breathing crewed jet ever flown, and its chined body was an early step toward shaping for low radar visibility. Its blade-like section, inlet spikes and black titanium skin became shorthand for extreme speed in aircraft, spacecraft and vehicle design alike.",
+  "sources": [
+    {
+      "title": "Wikipedia: Lockheed SR-71 Blackbird",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
+    },
+    {
+      "title": "Smithsonian NASM: Lockheed SR-71 Blackbird",
+      "url": "https://www.si.edu/object/lockheed-sr-71-blackbird%3Anasm_A19920072000"
+    }
+  ],
+  "photos": {
+    "search": "Lockheed SR-71 Blackbird"
+  },
+  "videos": [
+    {
+      "id": "F4KD5u-xkik",
+      "title": "A look at the SR-71",
+      "channel": "Smithsonian National Air and Space Museum"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Smithsonian NASM: SR-71 61-7972 object photos",
+      "url": "https://www.si.edu/object/lockheed-sr-71-blackbird%3Anasm_A19920072000"
+    },
+    {
+      "title": "Smithsonian Magazine: why the SR-71 never gets old",
+      "url": "https://www.smithsonianmag.com/blogs/air-space-museum/2024/05/28/why-the-sr-71-blackbird-never-gets-old/"
+    },
+    {
+      "title": "The War Zone: SR-71 cockpit tour",
+      "url": "https://www.twz.com/16243/this-sr-71-blackbird-cockpit-tour-is-the-most-fascinating-thing-youll-see-all-week"
+    }
+  ]
+}
