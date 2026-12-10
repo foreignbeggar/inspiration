@@ -1,0 +1,121 @@
+{
+  "id": "rheinmetall-kf51-panther",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Rheinmetall KF51 Panther",
+  "subtitle": "Rheinmetall · Eurosatory, Paris, 2022",
+  "type": "Prototype",
+  "studio": "Rheinmetall",
+  "designer": "Rheinmetall design team",
+  "year": 2022,
+  "domain": "Ground",
+  "role": "Tank",
+  "tags": [
+    "Tank",
+    "Germany",
+    "2020s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Rheinmetall built the Panther as a private venture, aiming to show a big step in firepower, protection and networking without the weight creep of upgraded Cold War tanks. Work on its main subsystems started in 2016 and system-level design in 2018. The company presented it as a ground-up new tank rather than another Leopard 2 upgrade.",
+    "The demonstrator was unveiled at Eurosatory in Paris on 13 June 2022, riding on a Leopard 2A4-based hull, with a new Rheinmetall hull planned for production. Its headline feature is a 130 mm smoothbore gun with an autoloader, together with a digital NGVA architecture and an active protection suite. In 2024 Rheinmetall showed the KF51-U, a version with an unmanned turret and the crew moved into the hull.",
+    "Hungary signed a development contract in 2023 for its EVO variant, Ukraine agreed a joint venture the same year, and Italy formed a 50:50 venture with Leonardo in 2024, announcing plans for up to 380 KF51-based vehicles. Italy's NMBT demonstrator appeared at Eurosatory 2026. As of late 2026 the Panther is not yet in service."
+  ],
+  "design": [
+    {
+      "title": "Compact, squat stance",
+      "text": "At about 59 t and 2.5 m tall, the Panther reads lower and tighter than a late Leopard 2, with the turret pushed into a broad, flat mass. The 130 mm barrel, about 10 m to its tip with the gun forward, dominates the proportions."
+    },
+    {
+      "title": "Faceted, slab-sided turret",
+      "text": "The turret is built from large flat planes with crisp edges and very few curves, closer to a stealth-ship look than to the classic stepped tank turret. Sensors, smoke launchers and protection systems sit in tidy pods on the surfaces rather than cluttered rails."
+    },
+    {
+      "title": "Two-man turret, autoloader bustle",
+      "text": "Commander and gunner sit in the turret, and the autoloader magazines sit in the rear bustle, which explains its long, deep tail. The driver sits front right under a one-piece glacis hatch, with an optional extra crew station front left."
+    },
+    {
+      "title": "Modular payloads",
+      "text": "Mission pods can take the place of one or both autoloader magazines, for example launchers for loitering munitions. That plug-in thinking extends to the digital architecture, with any crew station able to take over another's role."
+    },
+    {
+      "title": "Built to fit the network",
+      "text": "A fully digital NGVA architecture and large central crew displays let the tank control drones and be upgraded over time. Externally this shows as a clean, integrated surface where hatches, sights and the remote weapon station sit inside the faceted envelope."
+    }
+  ],
+  "specs": [
+    [
+      "Programme lead",
+      "Rheinmetall (private venture, design from 2018)"
+    ],
+    [
+      "Maker",
+      "Rheinmetall"
+    ],
+    [
+      "Crew",
+      "3 (+1 optional)"
+    ],
+    [
+      "Length",
+      "≈7.8 m hull; ≈10 m with gun forward"
+    ],
+    [
+      "Width",
+      "≈3.7 m"
+    ],
+    [
+      "Weight",
+      "≈59 t"
+    ],
+    [
+      "Engine",
+      "MTU MB 873 Ka-501 V12 diesel, ≈1,500 PS"
+    ],
+    [
+      "Top speed",
+      "≈70 km/h"
+    ],
+    [
+      "Armament",
+      "Rheinmetall 130 mm L/52 smoothbore; 12.7 mm coaxial MG; 7.62 mm Natter RWS"
+    ],
+    [
+      "First shown",
+      "13 June 2022 (Eurosatory)"
+    ]
+  ],
+  "why": "The Panther is the first Western tank in decades to show a new visual language: flat, faceted planes, tidy sensor pods and a larger gun on a lighter body. It has become the base for Hungarian and Italian programmes and is a key reference for near-future armour design.",
+  "sources": [
+    {
+      "title": "Wikipedia: KF51 Panther",
+      "url": "https://en.wikipedia.org/wiki/KF51_Panther"
+    },
+    {
+      "title": "Rheinmetall: Kampfpanzer Panther KF51",
+      "url": "https://www.rheinmetall.com/de/produkte/gepanzerte-kettenfahrzeuge/kampfpanzer-panther-kf51"
+    },
+    {
+      "title": "Rheinmetall: A new tank for a new era (2022)",
+      "url": "https://www.rheinmetall.com/en/media/news-watch/news/2022/2022-06-13_a-new-tank-for-a-new-era"
+    }
+  ],
+  "photos": {
+    "search": "Rheinmetall KF51 Panther tank"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Rheinmetall: Panther KF51 product page and image gallery",
+      "url": "https://www.rheinmetall.com/de/produkte/gepanzerte-kettenfahrzeuge/kampfpanzer-panther-kf51"
+    },
+    {
+      "title": "Army Recognition: KF51 Panther at Eurosatory 2022",
+      "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2022/eurosatory-2022-rheinmetall-from-germany-launches-its-new-kf51-panther-mbt-main-battle-tank"
+    },
+    {
+      "title": "The War Zone: KF51 Panther and its 130 mm gun",
+      "url": "https://www.twz.com/new-kf51-panther-tank-packs-big-130mm-gun-aimed-at-aging-leopard-2"
+    }
+  ]
+}

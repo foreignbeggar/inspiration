@@ -1,0 +1,133 @@
+{
+  "id": "leopard-2a7",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Leopard 2A7",
+  "subtitle": "Krauss-Maffei Wegmann · Germany, 2014",
+  "type": "Production",
+  "studio": "Krauss-Maffei Wegmann (KNDS Deutschland)",
+  "designer": "KMW design team (original Leopard 2 project officer: Paul-Werner Krapke)",
+  "year": 2014,
+  "domain": "Ground",
+  "role": "Tank",
+  "tags": [
+    "Tank",
+    "Germany",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Leopard 2 began as West Germany's fallback when the joint US–German MBT-70 collapsed in 1969 under cost and technical problems. Krauss-Maffei had already been building experimental 'Keiler' prototypes with Porsche on the chassis and Wegmann on the turret, and in 1971 that line was named Leopard 2. The first series tank was delivered in October 1979, and around 3,600 were eventually built for Germany and a long list of export users.",
+    "Seventeen prototypes were ordered in 1971, and a US-compatible 2AV version was trialled in America in 1976 before the US Army chose the XM1. Production of 1,800 tanks was ordered in 1977, and the design then grew through a run of upgrades: the 2A5 added the arrow-shaped add-on turret front, and the 2A6 the longer L/55 gun. The 2A7, a reworked 2A6 by Krauss-Maffei Wegmann, folded in lessons from operations abroad, with stronger all-round and mine protection, better optics and a digital command system.",
+    "The German Army received its first 2A7s in December 2014, starting with a batch of about 20. The further-developed 2A7V followed after testing that ended in 2020, with 104 planned for Germany and 44 for Denmark, and Hungary ordered the 2A7+ (export form) in 2018. The Leopard 2 now serves with Germany, more than a dozen other European armies and operators such as Canada, Singapore and Qatar, and the line continues with the 2A8."
+  ],
+  "design": [
+    {
+      "title": "Long, low and planted",
+      "text": "The hull is long and flat with seven road wheels a side and the turret set well back, so the long L/55 barrel overhangs the nose by a large margin. With the gun forward the tank measures close to 11 m, which gives it its stretched, purposeful stance."
+    },
+    {
+      "title": "Arrow-head turret front",
+      "text": "Since the 2A5 the turret wears a pointed, wedge-shaped add-on module over the older flat faces. It is the single most recognisable move of the later Leopards, turning a boxy turret into a sharp, forward-thrusting form."
+    },
+    {
+      "title": "Classic three-zone layout",
+      "text": "The driver sits front right in the hull, commander and gunner in the turret with the loader, and the engine and gearbox sit behind a fireproof bulkhead at the rear. That conventional four-crew layout keeps the silhouette of a traditional Western tank, with a large rear engine deck."
+    },
+    {
+      "title": "Bolt-on protection",
+      "text": "The 2A7 is designed to take extra modules, including side skirts, an upper-glacis add-on, mine protection under the belly and slat packages for urban use. These layers thicken the side skirts and front and shift the look from sleek to heavily kitted."
+    },
+    {
+      "title": "Equipment clutter as character",
+      "text": "Sights for commander and gunner, a remote weapon station on the turret roof, stowage baskets and grousers carried on the turret rear break up the clean surfaces. Those boxes and rails give the 2A7 its busy, modern-service appearance compared with the early, clean Leopards."
+    }
+  ],
+  "specs": [
+    [
+      "Programme",
+      "KMW (Leopard 2 line from 1971, first delivered 1979)"
+    ],
+    [
+      "Maker",
+      "Krauss-Maffei Wegmann (KNDS Deutschland)"
+    ],
+    [
+      "Crew",
+      "4"
+    ],
+    [
+      "Length",
+      "≈10.97 m (gun forward)"
+    ],
+    [
+      "Width",
+      "≈3.77–4.0 m depending on kit (sources vary)"
+    ],
+    [
+      "Weight",
+      "≈64.5 t (2A7); ≈66.5 t (2A7V); sources vary"
+    ],
+    [
+      "Engine",
+      "MTU MB 873 Ka-501 V12 diesel, ≈1,500 hp"
+    ],
+    [
+      "Top speed",
+      "≈68–70 km/h (sources vary)"
+    ],
+    [
+      "Armament",
+      "Rheinmetall 120 mm L/55 smoothbore"
+    ],
+    [
+      "Introduced",
+      "2014 (Leopard 2: 1979)"
+    ],
+    [
+      "Built",
+      "Leopard 2 family ≈3,600"
+    ]
+  ],
+  "why": "The Leopard 2 became Europe's standard heavy tank and the 2A7 shows how a 1970s design can be layered and re-equipped for modern conflict. Its wedge turret front and long-gun proportions shaped how a generation of Western tanks and their game counterparts are drawn.",
+  "sources": [
+    {
+      "title": "Wikipedia: Leopard 2",
+      "url": "https://en.wikipedia.org/wiki/Leopard_2"
+    },
+    {
+      "title": "KNDS: Leopard 2A7V",
+      "url": "https://knds.com/en/products/leopard/leopard-2A7V"
+    },
+    {
+      "title": "Army Recognition: Leopard 2A7",
+      "url": "https://www.armyrecognition.com/wurp"
+    },
+    {
+      "title": "Bundeswehr: Leopard 2 A7V",
+      "url": "https://bundeswehr.de/en/organization/army/mission/vjtf-2023/leopard-2-a7v-main-battle-tank"
+    }
+  ],
+  "photos": {
+    "search": "Leopard 2A7 tank Bundeswehr"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "KNDS: Leopard 2A7V product gallery",
+      "url": "https://knds.com/en/products/leopard/leopard-2A7V"
+    },
+    {
+      "title": "Army Recognition: Leopard 2A7 pictures",
+      "url": "https://www.armyrecognition.com/wurp"
+    },
+    {
+      "title": "Army Recognition: first trials of the Leopard 2A7V",
+      "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2020/first-trial-tests-for-new-german-army-leopard-2a7v-main-battle-tank"
+    },
+    {
+      "title": "Bundeswehr: Leopard 2 A7V",
+      "url": "https://bundeswehr.de/en/organization/army/mission/vjtf-2023/leopard-2-a7v-main-battle-tank"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "uralvagonzavod-t-14-armata",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "T-14 Armata",
+  "subtitle": "Uralvagonzavod · Victory Day Parade, Moscow, 2015",
+  "type": "Production",
+  "studio": "Uralvagonzavod (UKBTM)",
+  "designer": "Ural Design Bureau of Transport Machine-Building (UKBTM) team",
+  "year": 2015,
+  "domain": "Ground",
+  "role": "Tank",
+  "tags": [
+    "Tank",
+    "Russia",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "After Russia cancelled the T-95 in 2010, Uralvagonzavod started the Armata design study to create a new family of heavy vehicles on one common chassis. The tank, Object 148, drew on the cancelled T-95 work and became the T-14, with the T-15 infantry fighting vehicle and other types sharing the platform. Development of the Armata platform is dated from about 2009–2010 and the tank design to 2014.",
+    "Covered prototypes were spotted on a train near Moscow in March 2015, and the T-14 was revealed at the Victory Day Parade on 9 May 2015. One tank stalled during a parade rehearsal and later drove off on its own, an episode that drew wide attention. Its key ideas were an unmanned turret and a three-person crew moved into an armoured capsule in the front of the hull.",
+    "Russia announced plans for 2,300 tanks by 2020, but that was cut back to a 100-tank test batch and later contracts for a few dozen. Rostec announced serial production in 2021 and claimed in 2024 that the tank had entered service, though this has not been independently confirmed. Most estimates put the number built in the low tens, and the T-14 remains better known from parades and exhibitions than from service."
+  ],
+  "design": [
+    {
+      "title": "Long hull, small turret",
+      "text": "The hull is long with seven large road wheels a side, while the unmanned turret is compact and set back. This gives a very different balance from earlier Soviet tanks, where the turret dominated a short, low hull."
+    },
+    {
+      "title": "Signature-conscious faceting",
+      "text": "The turret is a boxy shell of flat, angled panels that hide the gun mechanism and sensors, and the maker claimed reduced radar and heat signature. The result is a clean, armoured-box look rather than the rounded cast turrets of the T-72 and T-90 line."
+    },
+    {
+      "title": "Crew capsule in the nose",
+      "text": "The three crew sit together in an armoured capsule at the front, separate from the ammunition and turret. That moves the hatches and vision blocks forward to the glacis and leaves the turret roof as a sensor platform."
+    },
+    {
+      "title": "Common platform",
+      "text": "The Armata chassis was designed to carry several vehicle types, so the T-14 hull shares its running gear and many parts with siblings like the T-15. The engine sits at the rear, and the hull's three zones are crew, turret and power pack."
+    },
+    {
+      "title": "Layered skin",
+      "text": "Reactive armour blocks run across the front, sides and top, with slat armour on the rear third of the sides and the back. These panels, the radar and protection-system fittings on the turret, and the camera housings give the tank its distinctive banded side profile."
+    }
+  ],
+  "specs": [
+    [
+      "Design bureau",
+      "Uralvagonzavod (UKBTM)"
+    ],
+    [
+      "Crew",
+      "3"
+    ],
+    [
+      "Length",
+      "≈10.7–10.8 m with gun (sources vary)"
+    ],
+    [
+      "Width",
+      "≈3.5 m"
+    ],
+    [
+      "Weight",
+      "≈48–55 t (sources vary)"
+    ],
+    [
+      "Engine",
+      "12N360 (A-85-3A) diesel, ≈1,200–1,500 hp (sources vary)"
+    ],
+    [
+      "Top speed",
+      "≈75–90 km/h (sources vary)"
+    ],
+    [
+      "Armament",
+      "2A82-1M 125 mm smoothbore"
+    ],
+    [
+      "Introduced",
+      "Revealed 9 May 2015"
+    ],
+    [
+      "Built",
+      "Low tens to ≈100 (sources vary)"
+    ]
+  ],
+  "why": "The T-14 was the first production-intent tank to combine an unmanned turret with a crew capsule in the hull, a layout that Western programmes such as the KF51-U have since explored. Its faceted turret and long hull made it a strong visual reference even though it has been built only in small numbers.",
+  "sources": [
+    {
+      "title": "Wikipedia: T-14 Armata",
+      "url": "https://en.wikipedia.org/wiki/T-14_Armata"
+    },
+    {
+      "title": "Tanks Encyclopedia: T-14 Armata",
+      "url": "https://tanks-encyclopedia.com/modern/Russia/T-14-armata.php"
+    },
+    {
+      "title": "Army Technology: T-14 Armata",
+      "url": "https://www.army-technology.com/projects/t-14-armata-main-battle-tank/"
+    }
+  ],
+  "photos": {
+    "search": "T-14 Armata tank"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Tanks Encyclopedia: T-14 Armata photo sections",
+      "url": "https://tanks-encyclopedia.com/modern/Russia/T-14-armata.php"
+    },
+    {
+      "title": "Army Technology: T-14 Armata images",
+      "url": "https://www.army-technology.com/projects/t-14-armata-main-battle-tank/"
+    },
+    {
+      "title": "Army Recognition: T-14 Armata at Alabino range",
+      "url": "https://www.armyrecognition.com/focus-analysis-conflicts/army/defence-security-industry-technology/new-pictures-of-next-generation-of-russian-made-t-14-armata-main-battle-tank-at-alabino-range"
+    }
+  ]
+}
