@@ -1,0 +1,113 @@
+{
+  "id": "eurofighter-typhoon",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Eurofighter Typhoon",
+  "subtitle": "Eurofighter GmbH · UK, Germany, Italy, Spain, 2003",
+  "type": "Production",
+  "studio": "Eurofighter GmbH (BAE Systems, Airbus, Leonardo)",
+  "designer": "Multinational Eurofighter design team (maiden flight by DASA chief test pilot Peter Weger)",
+  "year": 2003,
+  "domain": "Air",
+  "role": "Fighter",
+  "tags": [
+    "Fighter",
+    "Europe",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In the early 1980s the UK, West Germany, France, Italy and Spain began talks on a common future fighter to replace a generation of Cold War jets. France walked out in 1985 to build its own aircraft, and the remaining four partners pressed on with what became the EFA, later the Eurofighter. Its shape had already been proven in Britain by the British Aerospace EAP technology demonstrator, which flew in August 1986.",
+    "Work was shared between national industries under the Eurofighter consortium, today made up of BAE Systems, Airbus and Leonardo. The first prototype took off from Bavaria on 27 March 1994 with DASA test pilot Peter Weger at the controls, followed in April by the first British development aircraft from Warton. The programme was slowed by the end of the Cold War, rising costs and long arguments over workshare.",
+    "Germany accepted its first series aircraft in August 2003, and deliveries followed to the UK, Italy and Spain, then to Austria, Saudi Arabia, Oman, Kuwait and Qatar. Production has run in tranches, each adding capability, and Germany placed a new Tranche 4 order in 2020. More than 600 have been delivered, and the type is the backbone of several European air forces."
+  ],
+  "design": [
+    {
+      "title": "Canard-delta stance",
+      "text": "A large cranked delta wing sits well aft, with two small foreplanes just behind the cockpit, giving a long-nosed, arrow-like plan view. The design is deliberately unstable and relies on fly-by-wire, which lets the shape favour agility over natural balance."
+    },
+    {
+      "title": "The smiling intake",
+      "text": "A broad chin intake under the fuselage, split by a central plate, gives the Typhoon its signature 'grin' from the front. It tucks the engine faces out of direct sight and anchors the visual mass low under the cockpit."
+    },
+    {
+      "title": "Composite skin, few facets",
+      "text": "Most of the airframe surface is carbon and glass fibre composite, with titanium and aluminium-lithium at the edges. Signature reduction comes from sweep, hidden engine faces and absorbent coatings rather than hard stealth facets, so the surfacing stays smooth and organic."
+    },
+    {
+      "title": "Single fin, twin engines",
+      "text": "Two EJ200 engines sit side by side in a compact rear fuselage capped by one tall fin, a clean contrast to the twin-tail American and Russian fighters of its era. The paired round nozzles and the long dorsal spine read strongly in side and rear views."
+    },
+    {
+      "title": "Pilot-centred cockpit",
+      "text": "A bubble canopy sits high on the nose for wide visibility, over a glass cockpit with three colour displays, a wide head-up display and hands-on-throttle-and-stick controls. Two-seat trainers stretch the canopy into a long tandem glasshouse with almost no change to the outer lines."
+    }
+  ],
+  "specs": [
+    [
+      "Programme",
+      "Eurofighter GmbH for NETMA (UK, Germany, Italy, Spain)"
+    ],
+    [
+      "Crew",
+      "1 (2 in trainers)"
+    ],
+    [
+      "Length",
+      "≈15.96 m"
+    ],
+    [
+      "Wingspan",
+      "≈10.95 m"
+    ],
+    [
+      "Weight",
+      "≈11,000 kg empty; ≈23,500 kg max take-off"
+    ],
+    [
+      "Engine",
+      "2 × Eurojet EJ200 afterburning turbofans, ≈90 kN each with reheat"
+    ],
+    [
+      "Top speed",
+      "≈Mach 2 class (≈Mach 2.35 quoted; sources vary)"
+    ],
+    [
+      "Armament",
+      "27 mm Mauser BK-27 cannon; air-to-air and air-to-ground missiles"
+    ],
+    [
+      "First flight / Introduced",
+      "27 March 1994 / 2003"
+    ],
+    [
+      "Built",
+      "≈609 delivered plus 7 prototypes (2025; sources vary)"
+    ]
+  ],
+  "why": "The Typhoon showed that four nations could share the design and building of a front-line fighter, and its canard-delta layout defined the look of the European 'Eurocanard' generation beside the Rafale and Gripen. For designers it is a textbook of how an unstable, computer-flown airframe frees the proportions, and its chin intake remains one of the most recognisable faces in modern aviation.",
+  "sources": [
+    {
+      "title": "Wikipedia: Eurofighter Typhoon",
+      "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon"
+    }
+  ],
+  "photos": {
+    "search": "Eurofighter Typhoon"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Eurofighter: A Star is Born, building a Typhoon",
+      "url": "https://eurofighter.com/multimedia/a-star-is-born"
+    },
+    {
+      "title": "Eurofighter: The Heir to a century of air power (documentary)",
+      "url": "https://eurofighter.com/multimedia/uk-documentary-the-heir-to-a-century-of-air-power-long-version"
+    },
+    {
+      "title": "Airbus: taking to the skies aboard the Typhoon",
+      "url": "https://airbus.com/en/newsroom/news/2018-01-taking-to-the-skies-aboard-the-eurofighter-typhoon"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "saab-jas-39-gripen",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Saab JAS 39 Gripen",
+  "subtitle": "Saab / Industrigruppen JAS · Sweden, 1996",
+  "type": "Production",
+  "studio": "Saab",
+  "designer": "Industrigruppen JAS and FMV design team (first flight by Stig Holmström)",
+  "year": 1996,
+  "domain": "Air",
+  "role": "Fighter",
+  "tags": [
+    "Fighter",
+    "Sweden",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In 1979 Sweden began studying a single aircraft that could fight, attack and reconnoitre, hence JAS, to replace both the Draken and the Viggen. The air force wanted an affordable Mach 2 jet that could fly from short stretches of road and simple strips under Sweden's dispersed Bas 90 system, with a design goal of using snowy runways only 500 m long.",
+    "The industrial group Industrigruppen JAS was formed in 1980 by Saab-Scania, Ericsson, Volvo Flygmotor and others. Prototype 39-1 first flew on 9 December 1988 in the hands of Stig Holmström, but crashed in February 1989 because of a fly-by-wire oscillation problem, and a production jet was lost at a Stockholm display in 1993; both times the pilot was Lars Rådeström, who survived. The software was reworked and the programme carried on.",
+    "The Gripen entered Swedish service in the mid-1990s (dates vary between 1996 and 1997) and went to the Czech Republic, Hungary, South Africa and Thailand, with about 300 built. The much-revised Gripen E (aircraft 39-8, flown by Marcus Wandt) first flew from Linköping on 15 June 2017, with a slightly larger airframe and the more powerful GE F414 engine, and Brazil ordered 28 E and 8 two-seat F models in 2014 to be partly built locally."
+  ],
+  "design": [
+    {
+      "title": "Small and light by intent",
+      "text": "The Gripen is a compact single-engine jet, smaller than the Viggen it replaced, with an empty weight under 7 t. Its short, tight proportions are a direct result of the low-cost, road-basing brief."
+    },
+    {
+      "title": "Close-coupled canards",
+      "text": "Foreplanes sit just ahead of a delta wing, so the two surfaces read as one continuous arrowhead from above. The layout is deliberately unstable and flown through triplex digital fly-by-wire, which lets the shape stay small and agile."
+    },
+    {
+      "title": "Side intakes and slim spine",
+      "text": "Two cheek intakes flank the cockpit and feed one engine, keeping the nose slender and the profile low. A single fin and one round nozzle give a tidy, almost minimalist rear end."
+    },
+    {
+      "title": "Built for roadside service",
+      "text": "The jet was shaped around quick turnarounds on dispersed road bases. The need to use 800 m by 17 m strips keeps the airframe compact and gives it a squat, hard-working look on the ground."
+    },
+    {
+      "title": "Gripen E: grown, not redrawn",
+      "text": "The E model keeps the family outline but is slightly larger, with a strengthened fuselage, bigger intakes, about 30 percent more internal fuel and two extra hardpoints. The changes are subtle in silhouette, which makes the E a good study in evolving a design without losing its identity."
+    }
+  ],
+  "specs": [
+    [
+      "Programme",
+      "Industrigruppen JAS (Saab-led) and FMV"
+    ],
+    [
+      "Maker",
+      "Saab AB"
+    ],
+    [
+      "Crew",
+      "1 (C); 2 (D, F)"
+    ],
+    [
+      "Length",
+      "≈14.9 m (39C); ≈15.6 m (39D)"
+    ],
+    [
+      "Wingspan",
+      "≈8.4 m"
+    ],
+    [
+      "Weight",
+      "≈6,800 kg empty; ≈14,000 kg max take-off (C/D)"
+    ],
+    [
+      "Engine",
+      "Volvo RM12 turbofan, ≈80.5 kN with reheat (E/F: GE F414G)"
+    ],
+    [
+      "Top speed",
+      "≈Mach 2"
+    ],
+    [
+      "First flight / Introduced",
+      "9 December 1988 / 1996–97 (sources vary); Gripen E flew 15 June 2017"
+    ],
+    [
+      "Built",
+      "≈300 (2023; sources vary)"
+    ]
+  ],
+  "why": "The Gripen proved that a small nation could design a capable fourth-generation fighter around cost, ease of upkeep and road basing rather than sheer size. Its tight canard-delta shape is the lightest of the Eurocanards, and the Gripen E shows how a mature outline can be grown into a new generation.",
+  "sources": [
+    {
+      "title": "Wikipedia: Saab JAS 39 Gripen",
+      "url": "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen"
+    },
+    {
+      "title": "Saab: First flight success for Gripen E",
+      "url": "https://www.saab.com/newsroom/press-releases/2017/first-flight-success-for-gripen-e"
+    }
+  ],
+  "photos": {
+    "search": "Saab JAS 39 Gripen"
+  },
+  "videos": [
+    {
+      "id": "2FZlOWIJWCo",
+      "title": "First flight success for Gripen E",
+      "channel": "Saab"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Saab: exploring the first Gripen E with a test pilot",
+      "url": "https://www.saab.com/newsroom/stories/2020/march/exploring-the-first-gripen-e-with-a-saab-test-pilot"
+    },
+    {
+      "title": "Saab: This is Gripen E",
+      "url": "https://www.saab.com/newsroom/press-releases/2016/this-is-gripen-e"
+    },
+    {
+      "title": "The War Zone: the bigger Gripen E in detail",
+      "url": "https://www.twz.com/39081/swedens-bigger-badder-gripen-fighter-packs-a-lot-of-punch-in-an-incredibly-efficient-package"
+    }
+  ]
+}
