@@ -1,0 +1,121 @@
+{
+  "id": "madsen-machine-gun",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Madsen Machine Gun",
+  "subtitle": "Schouboe and Bjarnov for Madsen · Denmark, 1902",
+  "type": "Production",
+  "studio": "Dansk Rekyl Riffel Syndikat (later DISA)",
+  "designer": "Jens Schouboe and Alexander Bjarnov (credits vary)",
+  "year": 1902,
+  "tags": [
+    "Light machine gun",
+    "Denmark",
+    "1900s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Madsen grew out of a recoil-operated rifle begun in the 1880s by Danish officer V.H.O. Madsen and Alexander Bjarnov, with Rasmussen building the prototypes. A syndicate formed in 1898 bought the rights, and under Jens Schouboe's management the light machine gun was patented around 1901. Credits vary between sources, and the gun is sometimes called the Schouboe.",
+    "Denmark adopted it in 1902, and it went to war almost at once with Russian forces in the Russo-Japanese War, often called the first real combat use of a light machine gun. The company sold it to some 34 countries in about a dozen calibres, from 6.5 mm to 8 mm.",
+    "It stayed in production for about half a century and fought in both world wars, the Chaco War and many smaller conflicts. Denmark retired its last ones in 1955, and Brazilian police units used them as late as the 1990s."
+  ],
+  "design": [
+    {
+      "title": "A falling-block machine gun",
+      "text": "Instead of a bolt that slides straight back, the Madsen uses a hinged breechblock that pivots up and down like a Martini rifle. That unusual motion needs a cam plate on the side of the receiver, which gives the gun its slab-sided, boxy profile."
+    },
+    {
+      "title": "Magazine on top, offset left",
+      "text": "A curved box magazine sits on top of the receiver, offset to the left so the sights can pass beside it. The feed lips are machined into the receiver rather than the magazine, a detail that makes the top of the gun look busy and mechanical."
+    },
+    {
+      "title": "A separate rammer",
+      "text": "Because the block swings, a separate arm pushes each round into the chamber and a lever under the barrel pulls the empty case out, throwing it from the bottom. Ian McCollum's mechanism video shows how many moving parts this takes."
+    },
+    {
+      "title": "Light, slim, rifle-like",
+      "text": "At about 9 kg with a bipod, a wooden stock and a long barrel jacket, it is closer to a heavy rifle than a tripod gun. It set the basic look of the squad light machine gun for decades."
+    },
+    {
+      "title": "Low, steady rate",
+      "text": "The long recoil of the barrel kept the rate of fire around 450 rounds per minute, which made the gun easy to control from the shoulder."
+    }
+  ],
+  "specs": [
+    [
+      "Designers",
+      "Jens Schouboe, Alexander Bjarnov, for V.H.O. Madsen (credits vary)"
+    ],
+    [
+      "Maker",
+      "Dansk Rekyl Riffel Syndikat / DISA"
+    ],
+    [
+      "Action",
+      "Recoil-operated, hinged falling breechblock, open bolt"
+    ],
+    [
+      "Cartridges",
+      "About a dozen, 6.5 mm to 8 mm (e.g. 8×58mmR Danish, 7.92×57 mm)"
+    ],
+    [
+      "Length",
+      "≈1,143 mm"
+    ],
+    [
+      "Barrel",
+      "≈584 mm"
+    ],
+    [
+      "Weight",
+      "≈9 kg"
+    ],
+    [
+      "Rate of fire",
+      "≈450 rounds per minute"
+    ],
+    [
+      "Magazine",
+      "Top-mounted box (25, 30 or 40); drum and belt versions"
+    ]
+  ],
+  "why": "The Madsen was the first light machine gun to see real combat and defined the idea of a one-man automatic weapon with a top magazine and bipod. Its odd, mechanical layout and long export career make it a rich source for believable alternative-history infantry guns.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Madsen_machine_gun"
+    },
+    {
+      "title": "Forgotten Weapons: Shooting the Madsen LMG",
+      "url": "https://forgottenweapons.com/shooting-the-madsen-lmg-the-first-true-lmg"
+    }
+  ],
+  "photos": {
+    "search": "Madsen machine gun"
+  },
+  "videos": [
+    {
+      "id": "3CP40hN0dEM",
+      "title": "Shooting the Madsen LMG: the First True LMG",
+      "channel": "Forgotten Weapons"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Forgotten Weapons: shooting the Madsen LMG",
+      "url": "https://forgottenweapons.com/shooting-the-madsen-lmg-the-first-true-lmg"
+    },
+    {
+      "title": "Forgotten Weapons: Madsen LMG mechanics",
+      "url": "https://forgottenweapons.com/the-gun-science-says-cant-work-madsen-lmg-mechanics"
+    },
+    {
+      "title": "Forgotten Weapons: belt-fed Madsen",
+      "url": "https://forgottenweapons.com/beltfed-madsen-lmg-when-the-weird-gets-weirder"
+    },
+    {
+      "title": "Modern Firearms: Madsen light machine gun",
+      "url": "https://modernfirearms.net/en/machineguns/denmark-machineguns/madsen-eng/"
+    }
+  ]
+}

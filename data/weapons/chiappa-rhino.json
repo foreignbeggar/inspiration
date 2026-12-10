@@ -1,0 +1,121 @@
+{
+  "id": "chiappa-rhino",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Chiappa Rhino",
+  "subtitle": "Emilio Ghisoni and Antonio Cudazzo for Chiappa Firearms · Italy, 2009",
+  "type": "Production",
+  "studio": "Chiappa Firearms",
+  "designer": "Emilio Ghisoni, Antonio Cudazzo",
+  "year": 2009,
+  "tags": [
+    "Revolver",
+    "Italy",
+    "2000s"
+  ],
+  "story": [
+    "Emilio Ghisoni founded Mateba and designed its strange Autorevolver, and after selling the company around 2000 he kept working on a new revolver of his own. Antonio Cudazzo, founder of the FAR cartridge system, helped finance it.",
+    "Ghisoni died in 2008 with the gun still in development. Cudazzo then teamed up with Rino Chiappa, whose firm finished the design, and its US arm pushed for changes such as a snub-nose model before it was unveiled to the American market at the 2010 SHOT Show.",
+    "The Rhino has been in production since 2010 in barrel lengths from 2 to 6 inches and in several calibres. Its looks divide opinion, but reviewers consistently note how little the muzzle climbs when it fires."
+  ],
+  "design": [
+    {
+      "title": "Barrel at the bottom",
+      "text": "The gun fires from the lowest chamber of the cylinder rather than the top one, so the barrel lines up with the shooter's hand. This drops the bore axis and reduces muzzle flip, and it flips the usual revolver silhouette upside down."
+    },
+    {
+      "title": "Hexagonal cylinder",
+      "text": "The cylinder has six flat faces with rounded corners instead of a round drum. It slims the gun's width and is the detail most people notice first."
+    },
+    {
+      "title": "A false hammer",
+      "text": "What looks like a hammer is a cocking lever that cocks a hammer hidden inside the frame and then springs back. A small indicator on top of the frame shows when the internal hammer is cocked."
+    },
+    {
+      "title": "High sights over a deep frame",
+      "text": "Because the barrel sits low, the sights ride high above it on a tall, slab-sided frame. That stacked layout gives the Rhino its heavy-browed, almost robotic profile."
+    },
+    {
+      "title": "Aluminium frame, steel core",
+      "text": "The frame is machined from Ergal aluminium alloy with steel internal parts, keeping weight down. Longer models add an accessory rail under the barrel."
+    }
+  ],
+  "specs": [
+    [
+      "Designers",
+      "Emilio Ghisoni, Antonio Cudazzo"
+    ],
+    [
+      "Maker",
+      "Chiappa Firearms"
+    ],
+    [
+      "Type",
+      "Double/single-action revolver"
+    ],
+    [
+      "Cartridge",
+      ".357 Magnum/.38 Special; also 9×19 mm, 9×21 mm, .40 S&W"
+    ],
+    [
+      "Capacity",
+      "6 rounds"
+    ],
+    [
+      "Barrel",
+      "≈51–152 mm (2–6 in)"
+    ],
+    [
+      "Length",
+      "≈164 mm (2 in) to ≈267 mm (6 in)"
+    ],
+    [
+      "Weight",
+      "≈700 g (2 in) to ≈936 g (6 in)"
+    ],
+    [
+      "Built",
+      "2010–present"
+    ]
+  ],
+  "why": "It is a rare genuinely new revolver layout in a very conservative field, reworking where the barrel sits and what the hammer does. Its upside-down proportions and faceted cylinder make it a strong reference for believable future handguns.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chiappa_Rhino"
+    },
+    {
+      "title": "American Rifleman: Charge of the Chiappa Rhino",
+      "url": "https://www.americanrifleman.org/content/charge-of-the-chiappa-rhino"
+    },
+    {
+      "title": "The Firearm Blog: Chiappa Rhino revolver internals",
+      "url": "https://www.thefirearmblog.com/blog/2016/06/13/its-simple-chiappa-rhino-revolver-internals/"
+    }
+  ],
+  "photos": {
+    "search": "Chiappa Rhino revolver"
+  },
+  "videos": [
+    {
+      "id": "w0PdEddL2XA",
+      "title": "Smith & Wesson vs Chiappa Rhino comparison",
+      "channel": "TheYankeeMarshall"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "The Firearm Blog: Rhino internals",
+      "url": "https://www.thefirearmblog.com/blog/2016/06/13/its-simple-chiappa-rhino-revolver-internals/"
+    },
+    {
+      "title": "American Rifleman: Charge of the Chiappa Rhino",
+      "url": "https://www.americanrifleman.org/content/charge-of-the-chiappa-rhino"
+    },
+    {
+      "title": "all4shooters: Chiappa Rhino revolver",
+      "url": "https://www.all4shooters.com/en/shooting/pistols/chiappa-rhino-revolver/"
+    }
+  ],
+  "readMinutes": 7
+}

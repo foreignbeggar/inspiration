@@ -45,5 +45,15 @@
   {"id": "rheinmetall-ssw40", "title": "Rheinmetall SSW40 (and Hydra)", "studio": "Rheinmetall", "designer": "Rheinmetall (Hydra with Milkor USA)", "year": 2022, "type": "Prototype", "date": "2026-12-10"},
   {"id": "fn-mtl-30", "title": "FN MTL-30", "studio": "FN America", "designer": "FN America", "year": 2025, "type": "Prototype", "date": "2026-12-10"},
   {"id": "m32a1-mgl", "title": "M32A1 Multi-shot Grenade Launcher", "studio": "Milkor USA", "designer": "Andries C. Piek", "year": 2011, "type": "Production", "date": "2026-12-10"},
+  {"id": "borchardt-c93", "title": "Borchardt C93", "studio": "Ludwig Loewe & Co., later DWM", "designer": "Hugo Borchardt", "year": 1893, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "chiappa-rhino", "title": "Chiappa Rhino", "studio": "Chiappa Firearms", "designer": "Emilio Ghisoni, Antonio Cudazzo", "year": 2009, "type": "Production", "date": "2026-12-10"},
+  {"id": "de-lisle-carbine", "title": "De Lisle Carbine", "studio": "Sterling Armaments Company", "designer": "William Godfray de Lisle", "year": 1942, "type": "Limited production", "date": "2026-12-10"},
+  {"id": "dreyse-needle-gun", "title": "Dreyse Needle Gun", "studio": "Dreyse (Sömmerda), later Prussian state arsenals", "designer": "Johann Nikolaus von Dreyse", "year": 1841, "type": "Production", "date": "2026-12-10"},
+  {"id": "em-2", "title": "EM-2 (Rifle No. 9 Mk 1)", "studio": "RSAF Enfield / Armament Design Establishment", "designer": "Stefan Kenneth Janson (Kazimierz Januszewski)", "year": 1951, "type": "Prototype", "date": "2026-12-10"},
+  {"id": "hk-vp70", "title": "Heckler & Koch VP70", "studio": "Heckler & Koch", "designer": "Alex Seidel", "year": 1970, "type": "Production", "date": "2026-12-10"},
+  {"id": "madsen-machine-gun", "title": "Madsen Machine Gun", "studio": "Dansk Rekyl Riffel Syndikat (later DISA)", "designer": "Jens Schouboe and Alexander Bjarnov (credits vary)", "year": 1902, "type": "Production", "date": "2026-12-10"},
+  {"id": "mg-42", "title": "MG 42", "studio": "Metall- und Lackierwarenfabrik Johannes Großfuß", "designer": "Werner Gruner", "year": 1942, "type": "Production", "date": "2026-12-10"},
+  {"id": "steyr-aug", "title": "Steyr AUG (StG 77)", "studio": "Steyr-Daimler-Puch", "designer": "Horst Wesp, Karl Wagner, Karl Möser", "year": 1977, "type": "Production", "date": "2026-12-10"},
+  {"id": "villar-perosa", "title": "Villar Perosa M1915", "studio": "Officine di Villar Perosa (OVP, FIAT group)", "designer": "Abiel Bethel Revelli", "year": 1915, "type": "Production", "date": "2026-12-10"},
   {"id": "barrett-mars-pgs", "title": "Barrett / MARS Precision Grenadier System", "studio": "Barrett / MARS Inc.", "designer": "MARS Inc. with Barrett Firearms", "year": 2024, "type": "Prototype", "date": "2026-12-10"}
 ]

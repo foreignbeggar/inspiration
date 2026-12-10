@@ -1,0 +1,126 @@
+{
+  "id": "steyr-aug",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Steyr AUG (StG 77)",
+  "subtitle": "Horst Wesp, Karl Wagner and Karl Möser for Steyr-Daimler-Puch · Austria, 1977",
+  "type": "Production",
+  "studio": "Steyr-Daimler-Puch",
+  "designer": "Horst Wesp, Karl Wagner, Karl Möser",
+  "year": 1977,
+  "tags": [
+    "Bullpup rifle",
+    "Austria",
+    "1970s"
+  ],
+  "story": [
+    "In the 1960s the Austrian army wanted something lighter and handier than its 7.62 mm StG 58, a rifle that kicked less and could cope with Alpine conditions. At Steyr, Karl Wagner started the project after the SSG sniper rifle was finished, working with engineers Horst Wesp and Karl Möser and army officer Walter Stoll, and a first prototype ran in 1970.",
+    "The result was the Armee Universal Gewehr, a modular 5.56 mm bullpup built around a quick-change barrel and a built-in optic. Austria adopted it in 1977 as the StG 77, making it the first bullpup rifle to be adopted and fielded on a large scale.",
+    "Australia, Ireland, New Zealand and many other countries followed, Australia building its own as the F88 Austeyr. Nearly fifty years on it is still in production and service, updated with rails but recognisably the same rifle."
+  ],
+  "design": [
+    {
+      "title": "Sculpted bullpup body",
+      "text": "The stock is one flowing piece of fibreglass-reinforced polyamide, with the action hidden inside and the magazine behind the grip. Its smooth, rounded shell, often in olive green, looked like science fiction in the 1970s."
+    },
+    {
+      "title": "Optic as carry handle",
+      "text": "A 1.5x Swarovski telescope is cast into an aluminium housing that also forms the carry handle. Sight and frame read as a single sculpted unit rather than a gun with a scope on it."
+    },
+    {
+      "title": "Full-hand trigger guard",
+      "text": "A huge guard encloses the whole gripping hand, and a vertical foregrip folds down ahead of it. These two loops give the AUG its unmistakable profile."
+    },
+    {
+      "title": "Modular from the start",
+      "text": "The rifle splits into six main assemblies, and the barrel with its folding grip comes off without tools. Swapping barrel lengths turns the same receiver into a carbine, rifle or light support weapon."
+    },
+    {
+      "title": "Translucent magazines and a two-stage trigger",
+      "text": "Clear plastic magazines show the remaining rounds at a glance. There is no selector lever: a half pull fires single shots and a full pull fires automatic, keeping the sides of the gun clean."
+    }
+  ],
+  "specs": [
+    [
+      "Designers",
+      "Horst Wesp, Karl Wagner, Karl Möser"
+    ],
+    [
+      "Maker",
+      "Steyr-Daimler-Puch (now Steyr Arms)"
+    ],
+    [
+      "Type",
+      "Selective-fire bullpup assault rifle"
+    ],
+    [
+      "Cartridge",
+      "5.56×45 mm NATO"
+    ],
+    [
+      "Action",
+      "Gas-operated short-stroke piston, rotating bolt"
+    ],
+    [
+      "Length",
+      "≈790 mm (508 mm barrel)"
+    ],
+    [
+      "Weight",
+      "≈3.6 kg (508 mm barrel)"
+    ],
+    [
+      "Rate of fire",
+      "≈680–750 rounds/min"
+    ],
+    [
+      "Magazine",
+      "30 or 42 rounds, translucent polymer"
+    ]
+  ],
+  "why": "It proved that a polymer, modular, optic-equipped bullpup could be a practical general-issue rifle, and it shaped the FAMAS-and-SA80 generation of bullpups. Its organic shell and integrated optic remain a key reference for future-soldier and sci-fi weapon design.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steyr_AUG"
+    },
+    {
+      "title": "Steyr Arms: An AUG story, birth of a bullpup",
+      "url": "https://steyr-arms.us/blog/the-illustrious-history-of-the-aug/"
+    },
+    {
+      "title": "Forgotten Weapons: Steyr StG 77, aka the AUG",
+      "url": "https://www.forgottenweapons.com/steyr-stg-77-aka-the-aug/"
+    }
+  ],
+  "photos": {
+    "search": "Steyr AUG rifle"
+  },
+  "videos": [
+    {
+      "id": "IhEPHfvfqR4",
+      "title": "Steyr StG 77, aka the AUG",
+      "channel": "Forgotten Weapons"
+    },
+    {
+      "id": "jkJh2gUwCHo",
+      "title": "An interview with Steyr AUG developer Dr. Ingo Wieser",
+      "channel": "TFBTV"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Forgotten Weapons: Austrian military StG 77",
+      "url": "https://www.forgottenweapons.com/steyr-stg-77-aka-the-aug/"
+    },
+    {
+      "title": "Steyr Arms: history of the AUG",
+      "url": "https://steyr-arms.us/blog/the-illustrious-history-of-the-aug/"
+    },
+    {
+      "title": "The Firearm Blog: interview with AUG developer Ingo Wieser",
+      "url": "https://www.thefirearmblog.com/blog/an-interview-with-steyr-aug-developer-dr-ingo-wieser-44820205"
+    }
+  ],
+  "readMinutes": 7
+}

@@ -1,0 +1,117 @@
+{
+  "id": "de-lisle-carbine",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "De Lisle Carbine",
+  "subtitle": "William Godfray de Lisle · Ford Dagenham and Sterling, UK, 1942",
+  "type": "Limited production",
+  "studio": "Sterling Armaments Company",
+  "designer": "William Godfray de Lisle",
+  "year": 1942,
+  "tags": [
+    "Suppressed carbine",
+    "United Kingdom",
+    "1940s"
+  ],
+  "story": [
+    "William Godfray de Lisle was an engineer at Britain's Air Ministry, not a gun designer, and he worked on a silent carbine as a private project in 1942. He began with a small .22 prototype that he tried out on rabbits before scaling the idea up to a real service cartridge.",
+    "In 1943 he showed it to Major Sir Malcolm Campbell of Combined Operations, and a famous demonstration had it fired into the Thames from a London rooftop without anyone below noticing. A 9 mm version was tried and failed, but the .45 ACP version worked; Ford at Dagenham hand-built a batch of 17, and Sterling was then given a much larger order.",
+    "Sterling's contract was cut short after only about 130 guns, and a folding-stock airborne version never got past a prototype or two. The carbines went to the Commandos and other special units and stayed in limited service for decades, which, together with their tiny numbers, made them one of the most sought-after British arms of the war."
+  ],
+  "design": [
+    {
+      "title": "A rifle reborn as a carbine",
+      "text": "The base is a Short Magazine Lee-Enfield, with the receiver reworked and the bolt shortened for the stubby pistol cartridge. The familiar wooden stock, wrist and bolt handle stay, so it reads instantly as an SMLE that has been transformed."
+    },
+    {
+      "title": "Half gun, half silencer",
+      "text": "A fat, 2-inch-wide tube runs from the receiver to well past the muzzle and makes up about half of the overall length. That smooth cylinder, wrapped by the forend, is the defining shape of the weapon."
+    },
+    {
+      "title": "Subsonic by choice",
+      "text": "The .45 ACP round already flies below the speed of sound from a short barrel, so no special ammunition was needed. A ported Thompson-derived barrel inside the can bleeds gas into the baffles, and a bolt action leaves no mechanical clatter after the shot."
+    },
+    {
+      "title": "Pistol magazine in a rifle body",
+      "text": "Feed comes from a modified M1911 pistol magazine held in a new housing under the action. The short, flush box keeps the underside of the gun clean and compact."
+    },
+    {
+      "title": "Wood or folding steel",
+      "text": "Most were made with a fixed wooden stock, but an airborne version swapped it for a folding metal stock taken from a Patchett submachine gun. The two versions give the same core a very different silhouette."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "William Godfray de Lisle"
+    ],
+    [
+      "Makers",
+      "Ford Dagenham (prototypes), Sterling Armaments"
+    ],
+    [
+      "Type",
+      "Bolt-action suppressed carbine"
+    ],
+    [
+      "Cartridge",
+      ".45 ACP"
+    ],
+    [
+      "Magazine",
+      "7 or 11 rounds (modified M1911)"
+    ],
+    [
+      "Length",
+      "≈901 mm (35.3 in)"
+    ],
+    [
+      "Barrel",
+      "≈210 mm (8.25 in) per Wikipedia, ≈7 in per Forgotten Weapons; sources vary"
+    ],
+    [
+      "Weight",
+      "≈3.7 kg (7 lb 8 oz) unloaded"
+    ],
+    [
+      "Built",
+      "17 Ford prototypes plus ≈129–130 by Sterling; sources vary"
+    ]
+  ],
+  "why": "It is one of the quietest firearms ever fielded, achieved by pairing an existing service rifle with a slow cartridge and a huge integral suppressor. Its tube-forward silhouette set the visual template for later integrally suppressed weapons and still inspires reproductions today.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/De_Lisle_carbine"
+    },
+    {
+      "title": "Forgotten Weapons: The DeLisle, Britain's silenced .45 ACP commando carbine",
+      "url": "https://www.forgottenweapons.com/the-delisle-britains-silenced-45-acp-commando-carbine/"
+    }
+  ],
+  "photos": {
+    "search": "De Lisle carbine"
+  },
+  "videos": [
+    {
+      "id": "YtzaVil5joc",
+      "title": "The DeLisle: Britain's Silenced .45 ACP Commando Carbine",
+      "channel": "Forgotten Weapons"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Forgotten Weapons: prototype, production and folding-stock DeLisles",
+      "url": "https://www.forgottenweapons.com/the-delisle-britains-silenced-45-acp-commando-carbine/"
+    },
+    {
+      "title": "American Rifleman: I Have This Old Gun, De Lisle Commando Carbine",
+      "url": "https://www.americanrifleman.org/content/i-have-this-old-gun-de-lisle-commando-carbine/"
+    },
+    {
+      "title": "Quentin Curtius: A Most Quiet Weapon, the De Lisle Carbine",
+      "url": "https://qcurtius.com/2016/06/23/a-most-quiet-weapon-the-de-lisle-carbine/"
+    }
+  ],
+  "readMinutes": 7
+}

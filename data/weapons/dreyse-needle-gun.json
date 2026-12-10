@@ -1,0 +1,117 @@
+{
+  "id": "dreyse-needle-gun",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Dreyse Needle Gun",
+  "subtitle": "Johann Nikolaus von Dreyse · Prussia, 1841",
+  "type": "Production",
+  "studio": "Dreyse (Sömmerda), later Prussian state arsenals",
+  "designer": "Johann Nikolaus von Dreyse",
+  "year": 1841,
+  "tags": [
+    "Rifle",
+    "Germany",
+    "1840s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Johann Nikolaus von Dreyse, a gunsmith from Sömmerda, spent years from the 1820s experimenting with a long firing needle that set off a primer inside the cartridge itself. His first designs still loaded from the muzzle; the breakthrough came when he paired the needle with a sliding bolt that opened the rear of the barrel.",
+    "Prussia tested the rifle around 1840 and King Friedrich Wilhelm IV ordered 60,000, taking it into service quietly as a 'light percussion rifle, model 1841' to hide what it was. Output was slow at Dreyse's own works, so the state added production, starting at Spandau in 1853, and well over a million were eventually made.",
+    "It first fired in anger in the 1848–49 uprisings, then shaped the wars of German unification, above all 1866, when Prussian infantry could reload lying down while Austrian troops stood to ram muzzleloaders. By 1870 the French Chassepot outranged it, and Prussia replaced it with the Mauser in the 1870s."
+  ],
+  "design": [
+    {
+      "title": "The first military bolt action",
+      "text": "A turning, sliding bolt with a knob handle opens and closes the breech, the layout nearly every later military rifle followed. On the Dreyse it reads as a long, exposed tube at the back of the stock, quite unlike the neat bolts that came later."
+    },
+    {
+      "title": "A needle through the powder",
+      "text": "The firing pin is a long steel needle that pierces the paper cartridge and drives through the powder to hit a primer seated behind the bullet. That hidden mechanism explains the long rear assembly and the gun's name."
+    },
+    {
+      "title": "Paper cartridge, one package",
+      "text": "Bullet, powder and primer were wrapped in a single paper round, so the soldier no longer handled loose caps. The bullet is an acorn-shaped lead slug of about 15.4 mm held in a paper sabot."
+    },
+    {
+      "title": "Muzzleloader proportions",
+      "text": "Apart from the breech, the silhouette is still that of a percussion musket: a long full-length wooden stock, steel barrel bands and a socket bayonet. It is a transitional object, with a new mechanism inside an old body."
+    },
+    {
+      "title": "Gas leak at the breech",
+      "text": "The paper round gave no seal, so gas escaped around the bolt face, which limited power and made soldiers fire from the hip at times. This weakness is part of why later designs moved to metal cases."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Johann Nikolaus von Dreyse"
+    ],
+    [
+      "Type",
+      "Single-shot bolt-action needle-fire rifle"
+    ],
+    [
+      "Cartridge",
+      "15.4 mm paper cartridge with internal primer"
+    ],
+    [
+      "Length",
+      "≈142 cm (M1841; later models shorter, sources vary)"
+    ],
+    [
+      "Barrel",
+      "≈91 cm"
+    ],
+    [
+      "Weight",
+      "≈4.9 kg (M1841)"
+    ],
+    [
+      "Rate of fire",
+      "≈6 rounds per minute"
+    ],
+    [
+      "Service",
+      "1841–1876 (Prussia)"
+    ],
+    [
+      "Built",
+      "≈1.375 million+"
+    ]
+  ],
+  "why": "The Dreyse made the bolt-action breechloader a standard infantry weapon and showed in 1866 how much rate of fire could change a war. Every later bolt rifle, from the Chassepot to the Mauser, follows its layout, and it is a great study of a new mechanism wrapped in a traditional wooden form.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dreyse_needle_gun"
+    },
+    {
+      "title": "Forgotten Weapons: Dreyse M1860 Needle Rifle",
+      "url": "https://www.forgottenweapons.com/dreyse-m1860-needle-rifle-at-ria-video/"
+    }
+  ],
+  "photos": {
+    "search": "Dreyse Zündnadelgewehr needle gun"
+  },
+  "videos": [
+    {
+      "id": "HtO_qFMn9cA",
+      "title": "Dreyse M1860 Needle Rifle at RIA",
+      "channel": "Forgotten Weapons"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Forgotten Weapons: Dreyse M1860 needle rifle video",
+      "url": "https://www.forgottenweapons.com/dreyse-m1860-needle-rifle-at-ria-video/"
+    },
+    {
+      "title": "American Rifleman: I Have This Old Gun, Dreyse needle rifle",
+      "url": "https://www.americanrifleman.org/content/i-have-this-old-gun-dreyse-needle-rifle"
+    },
+    {
+      "title": "IMFDB: Dreyse needle gun in film",
+      "url": "https://www.imfdb.org/wiki/Dreyse_Needle_Gun"
+    }
+  ]
+}

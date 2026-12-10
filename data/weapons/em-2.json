@@ -1,0 +1,130 @@
+{
+  "id": "em-2",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "EM-2 (Rifle No. 9 Mk 1)",
+  "subtitle": "Stefan Janson for the Armament Design Establishment · Enfield, UK, 1951",
+  "type": "Prototype",
+  "studio": "RSAF Enfield / Armament Design Establishment",
+  "designer": "Stefan Kenneth Janson (Kazimierz Januszewski)",
+  "year": 1951,
+  "tags": [
+    "Bullpup rifle",
+    "United Kingdom",
+    "1950s"
+  ],
+  "story": [
+    "After the Second World War Britain decided the full-power .303 was too much cartridge for an automatic rifle and developed a smaller intermediate round, the .280 (7×43 mm). In 1947 it asked for rifles to fire it, and a design team of émigré engineers worked out of Cheshunt under the Armament Design Establishment.",
+    "The lead designer was a Polish officer, Kazimierz Januszewski, who worked in Britain under the name Stefan Kenneth Janson. His rifle grew out of the earlier Korsak EM-1 and was built in small numbers at Enfield and BSA, around 59 in all, between 1948 and 1951.",
+    "Britain adopted it on 25 April 1951 as the Rifle No. 9 Mk 1, but the US rejected the .280 round in favour of its own heavier cartridge. Churchill's new government put NATO commonality first, cancelled the decision and chose the FN FAL, leaving the EM-2 as one of history's great might-have-beens."
+  ],
+  "design": [
+    {
+      "title": "Bullpup before it was fashionable",
+      "text": "The magazine and action sit behind the pistol grip, so a full-length barrel fits in a gun about a fifth shorter than a conventional rifle. The whole silhouette is a compact block with the barrel jutting forward."
+    },
+    {
+      "title": "Carry handle and optical sight",
+      "text": "A tall carry handle on top doubles as the mount for a low-power optical sight. It gives the gun its humped profile, decades before handle sights became common."
+    },
+    {
+      "title": "Pencil barrel, wooden furniture",
+      "text": "A slim fixed barrel projects from a short wooden forend, while a plain wooden butt wraps the action. The mix of thin steel and chunky wood looks oddly elegant next to later plastic bullpups."
+    },
+    {
+      "title": "German-influenced mechanism",
+      "text": "Inside, a long-stroke gas piston runs above the barrel and the bolt locks with lugs that move out to the sides. The receiver layout drew on the German FG-42, and the result was precise but expensive to make."
+    },
+    {
+      "title": "A cartridge-led design",
+      "text": "Its proportions follow from the intermediate .280 round, which kept the magazine short and recoil manageable for automatic fire. The rifle and cartridge were really one package, which is why losing the round meant losing the gun."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Stefan K. Janson (Kazimierz Januszewski)"
+    ],
+    [
+      "Makers",
+      "RSAF Enfield, BSA"
+    ],
+    [
+      "Type",
+      "Selective-fire bullpup rifle"
+    ],
+    [
+      "Cartridge",
+      ".280 British (7×43 mm)"
+    ],
+    [
+      "Action",
+      "Gas-operated, long-stroke piston"
+    ],
+    [
+      "Length",
+      "≈889 mm (35 in)"
+    ],
+    [
+      "Barrel",
+      "≈622–623 mm (24.5 in)"
+    ],
+    [
+      "Weight",
+      "≈3.5–3.75 kg; sources vary"
+    ],
+    [
+      "Rate of fire",
+      "≈450–600 rounds/min"
+    ],
+    [
+      "Magazine",
+      "20-round detachable box"
+    ],
+    [
+      "Built",
+      "≈59"
+    ]
+  ],
+  "why": "It was one of the first bullpup service rifles and a serious argument for an intermediate NATO cartridge, decades before 5.56 mm won that argument anyway. Its bullpup idea, though not its mechanism, resurfaced in Britain's SA80.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/EM-2_rifle"
+    },
+    {
+      "title": "Armament Research Services: British Janson E.M.2 automatic rifle",
+      "url": "https://armamentresearch.com/british-janson-e-m-2-automatic-rifle"
+    },
+    {
+      "title": "Forgotten Weapons: Archival E.M.2 footage",
+      "url": "https://forgottenweapons.com/archival-e-m-2-footage-slow-motion-and-janson-doing-mag-dumps"
+    }
+  ],
+  "photos": {
+    "category": "EM-2 rifle",
+    "search": "EM-2 rifle Enfield bullpup"
+  },
+  "videos": [
+    {
+      "id": "G-vx9a7MnQQ",
+      "title": "Archival E.M.2 footage: slow motion and Janson doing mag dumps",
+      "channel": "Forgotten Weapons"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "ARES: detailed photo set of a Royal Armouries E.M.2",
+      "url": "https://armamentresearch.com/british-janson-e-m-2-automatic-rifle"
+    },
+    {
+      "title": "Forgotten Weapons: archival E.M.2 test footage",
+      "url": "https://forgottenweapons.com/archival-e-m-2-footage-slow-motion-and-janson-doing-mag-dumps"
+    },
+    {
+      "title": "History of War: The EM-2, Britain's original bullpup",
+      "url": "https://www.historyofwar.org/articles/weapons_EM-2_rifle.html"
+    }
+  ],
+  "readMinutes": 7
+}

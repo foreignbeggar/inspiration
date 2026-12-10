@@ -1,0 +1,129 @@
+{
+  "id": "hk-vp70",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Heckler & Koch VP70",
+  "subtitle": "Alex Seidel for Heckler & Koch · West Germany, 1970",
+  "type": "Production",
+  "studio": "Heckler & Koch",
+  "designer": "Alex Seidel",
+  "year": 1970,
+  "tags": [
+    "Machine pistol",
+    "West Germany",
+    "1970s"
+  ],
+  "story": [
+    "The VP70 was drawn up by Heckler & Koch co-founder Alex Seidel around 1970, and its name says what it was for: 'Volkspistole', a people's pistol cheap enough to arm a civilian resistance if the Soviets invaded. That brief pushed it toward simple blowback operation and as few machined steel parts as possible.",
+    "Its frame was moulded in polymer, making it the first production handgun built that way, more than a decade before the Glock 17. The military VP70M added a shoulder stock that doubled as a holster and unlocked a three-round burst, while the civilian VP70Z dropped the burst and stock fittings.",
+    "West Germany never adopted it, and the burst version sold in small numbers, around 3,500 by Forgotten Weapons' count, against roughly 23,000 civilian guns. Production ran until 1989, and the VP70 is remembered as a heavy-triggered oddity that was nonetheless years ahead of its time."
+  ],
+  "design": [
+    {
+      "title": "Polymer frame first",
+      "text": "The grip and frame are one moulded plastic part, with the steel slide sitting on top. Its smooth, slab-sided form is the ancestor of every plastic-framed service pistol that followed."
+    },
+    {
+      "title": "Stock that unlocks a mode",
+      "text": "A clip-on plastic holster-stock turns it into a small carbine and switches on three-round bursts at a very high cyclic rate. Function and accessory are fused: the stock is the selector."
+    },
+    {
+      "title": "Hammerless and blocky",
+      "text": "Instead of a hammer it has a striker that rests fully forward and is cocked by a long, heavy double-action pull. The back of the slide is therefore clean and squared off, adding to its industrial look."
+    },
+    {
+      "title": "Shadow front sight",
+      "text": "There is no front sight blade; a polished ramp with a notch creates the illusion of a dark post. It is a small but unusual piece of visual trickery built into the slide."
+    },
+    {
+      "title": "Big magazine in a long grip",
+      "text": "An 18-round double-stack magazine, huge for the time, gives the grip its long, deep proportions. Deeply cut rifling and a simple blowback action keep the mechanism basic."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Alex Seidel"
+    ],
+    [
+      "Maker",
+      "Heckler & Koch"
+    ],
+    [
+      "Type",
+      "Pistol; VP70M with three-round burst when stocked"
+    ],
+    [
+      "Cartridge",
+      "9×19 mm Parabellum (≈400 VP70Z in 9×21 mm)"
+    ],
+    [
+      "Action",
+      "Blowback, striker-fired, double action only"
+    ],
+    [
+      "Length",
+      "≈204 mm"
+    ],
+    [
+      "Barrel",
+      "≈116 mm"
+    ],
+    [
+      "Weight",
+      "≈820 g empty"
+    ],
+    [
+      "Magazine",
+      "18 rounds"
+    ],
+    [
+      "Rate of fire",
+      "≈2,200 rounds/min in burst"
+    ],
+    [
+      "Built",
+      "1970–1989; ≈3,500 VP70M, ≈23,000 VP70Z"
+    ]
+  ],
+  "why": "It introduced the polymer pistol frame and the stock-activated burst, two ideas that later service pistols and machine pistols took further. Its cold, angular form and integrated holster-stock make it strong reference for utilitarian sci-fi sidearms.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heckler_%26_Koch_VP70"
+    },
+    {
+      "title": "Forgotten Weapons: H&K VP-70M",
+      "url": "https://forgottenweapons.com/hk-vp-70m-polymer-framed-cutting-edge-machine-pistol-from-1973"
+    },
+    {
+      "title": "Forgotten Weapons: H&K VP-70Z video",
+      "url": "https://www.forgottenweapons.com/hk-vp-70z-video/"
+    }
+  ],
+  "photos": {
+    "search": "Heckler Koch VP70 pistol"
+  },
+  "videos": [
+    {
+      "id": "xEMTx5MNqk4",
+      "title": "H&K VP-70M: Polymer Framed Cutting Edge Machine Pistol from 1973",
+      "channel": "Forgotten Weapons"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Forgotten Weapons: VP-70M with holster-stock",
+      "url": "https://forgottenweapons.com/hk-vp-70m-polymer-framed-cutting-edge-machine-pistol-from-1973"
+    },
+    {
+      "title": "The Firearm Blog: Odd Guns, the H&K VP70z",
+      "url": "https://www.thefirearmblog.com/blog/2014/04/01/odd-guns-hk-vp70z/"
+    },
+    {
+      "title": "Forgotten Weapons: VP-70Z shooting and bullet study",
+      "url": "https://www.forgottenweapons.com/hk-vp-70z-video/"
+    }
+  ],
+  "readMinutes": 7
+}

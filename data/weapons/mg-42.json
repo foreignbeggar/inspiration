@@ -1,0 +1,118 @@
+{
+  "id": "mg-42",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "MG 42",
+  "subtitle": "Werner Gruner for Großfuß · Germany, 1942",
+  "type": "Production",
+  "studio": "Metall- und Lackierwarenfabrik Johannes Großfuß",
+  "designer": "Werner Gruner",
+  "year": 1942,
+  "tags": [
+    "Machine gun",
+    "Germany",
+    "1940s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Germany's MG 34 was excellent but slow and expensive to build, so in the late 1930s the army looked for a general-purpose machine gun that could be mass-produced. The winner came from Großfuß, a maker of sheet-metal lanterns, where engineer Werner Gruner had no gun background but a deep knowledge of stamping and welding.",
+    "Gruner studied soldiers' needs and built his design around a roller-locked bolt, beating gas-operated rivals in the 1937 competition. After the MG 39 and about 1,500 MG 39/41 pre-production guns, the MG 42 was accepted in 1942 and first used in North Africa that year. It took roughly half the hours and cost less than the MG 34.",
+    "Großfuß, Mauser, Gustloff and Steyr built over 400,000, and its tearing sound earned it nicknames on every front. After the war it became the MG 1 and MG 3, still in service, and copies and descendants spread across Europe and beyond."
+  ],
+  "design": [
+    {
+      "title": "Stamped steel body",
+      "text": "The receiver and barrel jacket are formed from about 2.5 mm stamped sheet steel and welded, instead of machined. The result has flat sides, pressed ribs and rows of cooling holes that define the gun's industrial look."
+    },
+    {
+      "title": "Roller-locked bolt",
+      "text": "Two rollers in the bolt head lock it into the barrel extension and are pushed inward to unlock as the gun recoils. The idea shaped many later designs, including HK's roller-delayed guns."
+    },
+    {
+      "title": "Side-opening barrel change",
+      "text": "A hatch on the right of the jacket swings open so a hot barrel can be pulled out sideways and replaced in seconds. That hatch and the large cut-out in the jacket are key features of its silhouette."
+    },
+    {
+      "title": "Muzzle booster",
+      "text": "A cone-shaped muzzle device pushes the barrel back with gas, adding to its very high rate of fire and acting as a flash hider. It gives the front of the gun its blunt, bell-shaped tip."
+    },
+    {
+      "title": "One gun, many roles",
+      "text": "The same gun fired from a bipod with a fixed butt, or from the large Lafette tripod and vehicle mounts, using belts or a clip-on 50-round drum. Its high, harsh rate around 1,200 rounds per minute became its legend."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Werner Gruner"
+    ],
+    [
+      "Makers",
+      "Großfuß, Mauser-Werke, Gustloff-Werke, Steyr"
+    ],
+    [
+      "Action",
+      "Recoil-operated, roller-locked, open bolt"
+    ],
+    [
+      "Cartridge",
+      "7.92×57 mm Mauser"
+    ],
+    [
+      "Length",
+      "≈1,220 mm"
+    ],
+    [
+      "Barrel",
+      "≈530 mm"
+    ],
+    [
+      "Weight",
+      "≈11.6 kg with bipod"
+    ],
+    [
+      "Rate of fire",
+      "≈1,200 rpm (≈900–1,500, sources vary)"
+    ],
+    [
+      "Built",
+      "400,000+ (≈423,600, sources vary)"
+    ]
+  ],
+  "why": "The MG 42 proved that a top-tier weapon could be built from stamped and welded steel, and it set the template for the modern general-purpose machine gun. Its feed system influenced the American M60, and the MG 3 still serves today, making it essential reference for industrial, mass-produced weapon form.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/MG_42"
+    },
+    {
+      "title": "Forgotten Weapons: Shooting the MG 34 and MG 42",
+      "url": "https://forgottenweapons.com/shooting-the-mg-34-and-mg-42"
+    }
+  ],
+  "photos": {
+    "category": "MG 42",
+    "search": "MG 42 machine gun"
+  },
+  "videos": [
+    {
+      "id": "GfJkU4Sah8I",
+      "title": "Shooting the MG-34 and MG-42",
+      "channel": "Forgotten Weapons"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Forgotten Weapons: shooting the MG 34 and MG 42",
+      "url": "https://forgottenweapons.com/shooting-the-mg-34-and-mg-42"
+    },
+    {
+      "title": "Forgotten Weapons: an American .30-06 MG 42",
+      "url": "https://forgottenweapons.com/an-american-30-06-mg-42-and-gpmgs-after-wwii"
+    },
+    {
+      "title": "American Rifleman: shooting the MG42",
+      "url": "https://www.americanrifleman.org/content/video-shooting-the-mg42-machine-gun"
+    }
+  ]
+}

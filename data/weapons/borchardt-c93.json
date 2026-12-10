@@ -1,0 +1,117 @@
+{
+  "id": "borchardt-c93",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Borchardt C93",
+  "subtitle": "Hugo Borchardt for Ludwig Loewe & Co. · Germany, 1893",
+  "type": "Limited production",
+  "studio": "Ludwig Loewe & Co., later DWM",
+  "designer": "Hugo Borchardt",
+  "year": 1893,
+  "tags": [
+    "Pistol",
+    "Germany",
+    "1890s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Hugo Borchardt was German-born but learned the gun trade in America, working for Winchester, Remington and Sharps, where he designed the Sharps-Borchardt rifle. Back in Germany he joined Ludwig Loewe in Berlin and, in 1893, produced a self-loading pistol whose locking system borrowed the toggle idea of Hiram Maxim's machine gun.",
+    "Loewe built the first guns hoping for military orders, and DWM later took over the work; about 3,000 were made in total, roughly 1,100 by Loewe. The US Navy and Army and the Swiss all tested it. Testers liked its accuracy and speed but found it costly, awkward in the hand and harder-kicking than expected.",
+    "Borchardt refused to rework it, so DWM handed the job to his former assistant Georg Luger. Luger shortened the toggle, moved the spring into the grip, angled the grip and created the Luger Parabellum, which made the original obsolete within a decade."
+  ],
+  "design": [
+    {
+      "title": "Maxim's toggle, in a pistol",
+      "text": "The breech is locked by a jointed toggle that buckles upward after the barrel and bolt recoil a short way together. On the gun it shows as a knuckled arm sitting on top of a long, flat receiver."
+    },
+    {
+      "title": "The rear overhang",
+      "text": "A large, rounded housing behind the grip holds the coiled recoil spring, so much of the pistol sits behind the shooter's hand. This bulbous tail is the C93's signature and the main reason it handled badly."
+    },
+    {
+      "title": "Magazine in the grip",
+      "text": "A detachable box magazine slides up into a near-vertical grip, an arrangement that became the standard for almost every self-loading pistol after it."
+    },
+    {
+      "title": "Carbine by design",
+      "text": "A long barrel, a slim fore-end and a detachable wooden shoulder stock suggest it was meant to be fired like a small carbine. Shouldered, its balance and odd proportions suddenly make sense."
+    },
+    {
+      "title": "A new bottlenecked round",
+      "text": "Borchardt created the 7.65×25 mm cartridge for it, a small, fast bottlenecked round. It led directly to the 7.63 mm Mauser used in the C96."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Hugo Borchardt"
+    ],
+    [
+      "Makers",
+      "Ludwig Loewe & Co., DWM"
+    ],
+    [
+      "Action",
+      "Short recoil, toggle-locked"
+    ],
+    [
+      "Cartridge",
+      "7.65×25 mm Borchardt"
+    ],
+    [
+      "Magazine",
+      "8-round detachable box in the grip"
+    ],
+    [
+      "Length",
+      "≈355 mm"
+    ],
+    [
+      "Barrel",
+      "≈195 mm"
+    ],
+    [
+      "Weight",
+      "≈1.16 kg (without stock)"
+    ],
+    [
+      "Built",
+      "≈3,000–3,100 (1893–c. 1902)"
+    ]
+  ],
+  "why": "It was the first commercially successful locked-breech self-loading pistol and set the pattern of a detachable magazine in the grip. Its direct descendant, the Luger, became one of the most recognisable handguns ever, and the C93's long-tailed, mechanical look remains a classic steampunk-era reference.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Borchardt_C-93"
+    },
+    {
+      "title": "Forgotten Weapons: C93 Borchardt",
+      "url": "https://forgottenweapons.com/c93-borchardt-the-first-successful-self-loading-pistol-at-ria"
+    }
+  ],
+  "photos": {
+    "search": "Borchardt C93 pistol"
+  },
+  "videos": [
+    {
+      "id": "ItpOBQFVIhM",
+      "title": "C93 Borchardt: the First Successful Self-Loading Pistol",
+      "channel": "Forgotten Weapons"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Forgotten Weapons: C93 Borchardt at RIA",
+      "url": "https://forgottenweapons.com/c93-borchardt-the-first-successful-self-loading-pistol-at-ria"
+    },
+    {
+      "title": "Modern Firearms: Borchardt C-93",
+      "url": "https://modernfirearms.net/?p=10309"
+    },
+    {
+      "title": "Forgotten Weapons: Borchardt C93 manual",
+      "url": "https://www.forgottenweapons.com/borchardt-c93-manual/"
+    }
+  ]
+}

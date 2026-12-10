@@ -1,0 +1,117 @@
+{
+  "id": "villar-perosa",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Villar Perosa M1915",
+  "subtitle": "Abiel Revelli for Officine di Villar Perosa · Italy, 1915",
+  "type": "Production",
+  "studio": "Officine di Villar Perosa (OVP, FIAT group)",
+  "designer": "Abiel Bethel Revelli",
+  "year": 1915,
+  "tags": [
+    "Submachine gun",
+    "Italy",
+    "1910s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Abiel Bethel Revelli, a Piedmontese army officer and prolific designer, patented a light twin-barrelled automatic weapon in 1914. It was built by Officine di Villar Perosa, a FIAT-linked works near Pinerolo, and Italy took it into service in August 1915.",
+    "The first guns went to the air corps for observers, which led to the lasting belief that it was purely an aircraft weapon, but ground use was planned from the start. On the ground it was tried on shields, tripods, bipods, harnesses and even bicycles, and the Arditi assault troops used it to support attacks from 1917. Austria-Hungary captured many and made its own copy.",
+    "As a machine gun it was soon outclassed, and many were split into single-barrel shoulder weapons, such as the Beretta and OVP guns of 1918. That conversion is why complete M1915s are rare, and why it is remembered as an ancestor of the submachine gun."
+  ],
+  "design": [
+    {
+      "title": "Two guns joined together",
+      "text": "It is really two independent blowback actions side by side, each with its own barrel, bolt and trigger. The paired barrels give it a twin-tube look that reads more like a mechanism than a rifle."
+    },
+    {
+      "title": "Magazines on top",
+      "text": "Each side feeds from a curved 25-round box that rises vertically from the top of the receiver. The two tall magazines form a V-shaped silhouette."
+    },
+    {
+      "title": "No stock, spade grips",
+      "text": "Instead of a stock, it has spade grips and thumb triggers at the rear, like a heavy machine gun shrunk down. It was built to be mounted, not shouldered."
+    },
+    {
+      "title": "Pistol round, huge rate",
+      "text": "It fires a 9 mm Glisenti pistol cartridge, and each barrel runs at well over 1,000 rounds per minute, so the magazines empty in seconds. Its bolts rotate slightly on a track to delay opening, a neat touch in a simple design."
+    },
+    {
+      "title": "Many mounts",
+      "text": "Shields, bipods, tripods, harnesses and bicycle mounts gave it many forms, from a field piece to a gun carried on the chest. That variety makes it a rich reference for modular kit."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Abiel Bethel Revelli"
+    ],
+    [
+      "Maker",
+      "Officine di Villar Perosa (FIAT)"
+    ],
+    [
+      "Type",
+      "Twin-barrel light automatic weapon"
+    ],
+    [
+      "Cartridge",
+      "9 mm Glisenti (sources vary on loading)"
+    ],
+    [
+      "Action",
+      "Delayed blowback, open bolt, two independent actions"
+    ],
+    [
+      "Rate of fire",
+      "≈1,200–1,500 rpm per barrel"
+    ],
+    [
+      "Magazine",
+      "2 × 25-round top boxes"
+    ],
+    [
+      "Service",
+      "Italy, from August 1915"
+    ]
+  ],
+  "why": "It is often called the first weapon to fire pistol ammunition automatically, and its conversion into single-barrel carbines led to some of the first true submachine guns. Its twin-barrel, spade-grip form is one of the strangest and most distinctive silhouettes of the First World War.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Villar_Perosa_aircraft_submachine_gun"
+    },
+    {
+      "title": "Forgotten Weapons: M1915 Villar Perosa",
+      "url": "https://forgottenweapons.com/m1915-villar-perosa-video"
+    }
+  ],
+  "photos": {
+    "search": "Villar Perosa M1915 submachine gun"
+  },
+  "videos": [
+    {
+      "id": "NAsH0fVAoxc",
+      "title": "M1915 Villar Perosa",
+      "channel": "Forgotten Weapons"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Forgotten Weapons: M1915 Villar Perosa video",
+      "url": "https://forgottenweapons.com/m1915-villar-perosa-video"
+    },
+    {
+      "title": "Forgotten Weapons: Villar Perosa at the range",
+      "url": "https://forgottenweapons.com/ww1-villar-perosa-smg-at-the-range"
+    },
+    {
+      "title": "Forgotten Weapons: OVP 1918 conversion",
+      "url": "https://forgottenweapons.com/ovp-1918-italys-first-ww1-submachine-gun"
+    },
+    {
+      "title": "IMFDB: Villar Perosa M1915",
+      "url": "https://www.imfdb.org/wiki/Villar-Perosa_M1915"
+    }
+  ]
+}
