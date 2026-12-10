@@ -49,7 +49,7 @@
   // ---------- Wikimedia Commons photos ----------
   const stripTags = (html) => { const d = document.createElement('div'); d.innerHTML = html || ''; return (d.textContent || '').replace(/\s+/g, ' ').trim(); };
 
-  async function commonsQuery(params, width) {
+  async function commonsQuery(params, width, minWidth = 640) {
     const p = new URLSearchParams({
       action: 'query', format: 'json', origin: '*', prop: 'imageinfo',
       iiprop: 'url|extmetadata|mime|size', iiurlwidth: String(width), ...params,
@@ -67,7 +67,7 @@
     }
     return pages.map((pg) => {
       const ii = pg.imageinfo && pg.imageinfo[0];
-      if (!ii || !/^image\/(jpeg|png|webp)$/.test(ii.mime) || (ii.width || 0) < 640) return null;
+      if (!ii || !/^image\/(jpeg|png|webp)$/.test(ii.mime) || (ii.width || 0) < minWidth) return null;
       const m = ii.extmetadata || {};
       return {
         title: pg.title,
@@ -101,25 +101,35 @@
   }
 
   async function photosFor(entry, width = 1200, max = 16) {
-    const key = `ph3:${lib.id}:${entry.id}:${width}`;
+    const key = `ph4:${lib.id}:${entry.id}:${width}`;
     try { const c = sessionStorage.getItem(key); if (c) return JSON.parse(c); } catch { /* ignore */ }
     const spec = { ...(entry.photos || {}) };
-    if (Array.isArray(picked[entry.id]) && picked[entry.id].length) spec.files = picked[entry.id];
+    // hand-picked photos (data/<library>/photos.json) replace every automatic source: Commons file
+    // names, or {src, page, artist, license, via} for photos hosted elsewhere, in display order
+    const pick = Array.isArray(picked[entry.id]) ? picked[entry.id] : null;
+    const fileName = (f) => (f.startsWith('File:') ? f : `File:${f}`);
     let list = [];
     try {
-      if (Array.isArray(spec.files) && spec.files.length) {
-        list = await commonsQuery({ titles: spec.files.slice(0, 20).map((f) => (f.startsWith('File:') ? f : `File:${f}`)).join('|') }, width);
+      if (pick) {
+        const names = pick.filter((f) => typeof f === 'string').slice(0, max === 1 ? 3 : 40); // cards need only the hero
+        const found = new Map();
+        for (let i = 0; i < names.length; i += 20) {
+          (await commonsQuery({ titles: names.slice(i, i + 20).map(fileName).join('|') }, width, 400)).forEach((p) => found.set(p.title, p));
+        }
+        list = pick.map((f) => (typeof f === 'string' ? found.get(fileName(f).replace(/_/g, ' ')) : (f && f.src ? f : null))).filter(Boolean);
+      } else if (Array.isArray(spec.files) && spec.files.length) {
+        list = await commonsQuery({ titles: spec.files.slice(0, 20).map(fileName).join('|') }, width);
       }
-      if (list.length < 3 && spec.category) {
+      if (!pick && list.length < 3 && spec.category) {
         const more = await commonsQuery({ generator: 'categorymembers', gcmtitle: `Category:${spec.category}`, gcmtype: 'file', gcmlimit: '30' }, width);
         list = list.concat(more);
       }
-      if (list.length < 3 && (spec.search || entry.title)) {
+      if (!pick && list.length < 3 && (spec.search || entry.title)) {
         const more = await commonsQuery({ generator: 'search', gsrsearch: `${spec.search || entry.title} filetype:bitmap`, gsrnamespace: '6', gsrlimit: '20' }, width);
         list = list.concat(more);
       }
     } catch (e) { console.warn('Photos unavailable', e); }
-    if (max > 1 && list.length < 10) {
+    if (!pick && max > 1 && list.length < 10) {
       try {
         // keep only results that name this object (model numbers like 059, G11, C96, or the key words)
         const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -143,7 +153,8 @@
     const skip = new Set((spec.exclude || []).map((f) => (f.startsWith('File:') ? f : `File:${f}`)));
     const seen = new Set();
     list = list.filter((p) => !skip.has(p.title) && !seen.has(p.src) && seen.add(p.src));
-    list = list.map((p, i) => ({ p, i })).sort((a, b) => photoScore(a.p) - photoScore(b.p) || a.i - b.i).map((x) => x.p).slice(0, max);
+    if (!pick) list = list.map((p, i) => ({ p, i })).sort((a, b) => photoScore(a.p) - photoScore(b.p) || a.i - b.i).map((x) => x.p);
+    list = list.slice(0, max);
     if (list.length) { try { sessionStorage.setItem(key, JSON.stringify(list)); } catch { /* ignore */ } }
     return list;
   }
@@ -185,6 +196,7 @@
     lib = libraries.find((l) => l.id === id && l.status === 'active') || libraries.find((l) => l.status === 'active');
     store.set('library', lib.id);
     $('#libName').textContent = lib.name;
+    document.body.dataset.lib = lib.id;
     [index, picked] = await Promise.all([
       getJSON(`data/${encodeURIComponent(lib.id)}/index.json`),
       getJSON(`data/${encodeURIComponent(lib.id)}/photos.json`).catch(() => ({})),
