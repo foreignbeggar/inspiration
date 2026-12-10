@@ -301,7 +301,8 @@
       const id = el.dataset.thumb;
       loadEntry(id).then((e) => photosFor(e, 480, 1)).then((ps) => {
         if (!ps[0] || !document.body.contains(el)) return;
-        el.innerHTML = `<img alt="" loading="lazy" src="${esc(safeUrl(ps[0].src))}">`;
+        // a related photo (not the weapon itself) gets a badge so the card doesn't pass it off as the real thing
+        el.innerHTML = `<img alt="" loading="lazy" src="${esc(safeUrl(ps[0].src))}">${ps[0].note ? '<span style="position:absolute;left:6px;bottom:6px;padding:2px 7px;border-radius:9px;background:rgba(21,21,21,.8);color:#fff;font-size:11px;font-weight:600">Related photo</span>' : ''}`;
         const img = el.querySelector('img');
         img.addEventListener('load', () => img.classList.add('on'));
       }).catch(() => {});
