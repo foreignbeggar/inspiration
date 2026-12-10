@@ -1,0 +1,125 @@
+{
+  "id": "hyundai-rotem-k2-black-panther",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Hyundai Rotem K2 Black Panther",
+  "subtitle": "Agency for Defense Development and Hyundai Rotem · South Korea, 2014",
+  "type": "Production",
+  "studio": "Hyundai Rotem",
+  "designer": "Agency for Defense Development (ADD) design team",
+  "year": 2014,
+  "domain": "Ground",
+  "role": "Tank",
+  "tags": [
+    "Tank",
+    "South Korea",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "South Korea wanted a home-grown tank to retire its old M48s and to escape the export limits on the American-derived K1. The army's first priority was a networked tank for fast manoeuvre warfare, with firepower, protection and mobility following. The state Agency for Defense Development began concept work in 1995, and Hyundai Rotem became the builder.",
+    "ADD engineers consulted foreign tank experts, among them Israel Tal and Richard Ogorkiewicz, and a group trained in the UK for a year. Industry partners developed the gun, autoloader, fire control and suspension from 1998, and three pilot vehicles were built between 2003 and 2007, the last shown in March 2007; the army declared it fit for combat in 2008. A domestic powerpack then failed evaluation, so the first batch used a German MTU-based unit while later batches paired a Korean engine with a German transmission.",
+    "The first K2s joined the Republic of Korea Army in 2014, after years of powerpack delays. Poland ordered 180 in 2022, received its first tanks that December and signed for 180 more in 2025, with a local K2PL version planned; Peru has also placed an order. Totals built and on order vary by source, but export orders from Poland and Peru have made the K2 one of the busiest new tank programmes of the 2020s."
+  ],
+  "design": [
+    {
+      "title": "Compact three-crew layout",
+      "text": "An autoloader replaces the loader, so the crew is commander, gunner and driver. Dropping the fourth seat allows a more compact turret on a tank of about 55 t."
+    },
+    {
+      "title": "Bustle autoloader",
+      "text": "The automatic loader sits in a long rear turret bustle holding 16 ready rounds, with more stowed in the front hull. The bustle stretches the turret back over the engine deck and balances the long 120 mm L/55 gun up front."
+    },
+    {
+      "title": "Angular modular armour",
+      "text": "Composite modules and reactive blocks on the hull sides give the turret and hull flat, sharply cut faces. The angular cheek modules and side skirts read as bolt-on layers over the base structure."
+    },
+    {
+      "title": "Posture-changing suspension",
+      "text": "In-arm suspension units let the tank sit, stand, kneel or lean side to side. Its stance can change visibly, nose down or tilted, which is a rare dynamic element in tank design."
+    },
+    {
+      "title": "Sensor-studded roof",
+      "text": "Stabilised gunner and commander sights, warning sensors and smoke launchers crowd the turret roof and cheeks. These boxes and heads give the otherwise clean, low turret its high-tech, busy top surface."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Agency for Defense Development (ADD)"
+    ],
+    [
+      "Maker",
+      "Hyundai Rotem"
+    ],
+    [
+      "Crew",
+      "3"
+    ],
+    [
+      "Length",
+      "≈10.8 m (gun forward); ≈7.5 m hull"
+    ],
+    [
+      "Width",
+      "≈3.6 m"
+    ],
+    [
+      "Weight",
+      "≈55–56 t combat"
+    ],
+    [
+      "Engine",
+      "1,500 hp diesel (MTU MT883-based or HD Hyundai DV27K, by batch)"
+    ],
+    [
+      "Top speed",
+      "≈70 km/h road; ≈50 km/h cross-country"
+    ],
+    [
+      "Armament",
+      "120 mm L/55 smoothbore (CN08)"
+    ],
+    [
+      "Introduced",
+      "2014"
+    ],
+    [
+      "Built",
+      "≈440–500 by 2025, 770+ ordered (sources vary)"
+    ]
+  ],
+  "why": "The K2 proved that a smaller industrial power could design a top-tier modern tank and then win major export orders in Europe. Its three-crew, bustle-autoloader layout and adjustable suspension point the way for compact, high-tech tank design, and it shaped Turkey's Altay through a technology-sharing deal.",
+  "sources": [
+    {
+      "title": "Wikipedia: K2 Black Panther",
+      "url": "https://en.wikipedia.org/wiki/K2_Black_Panther"
+    },
+    {
+      "title": "Army Technology: K2 Black Panther main battle tank",
+      "url": "https://www.army-technology.com/projects/k2-black-panther-main-battle-tank/"
+    },
+    {
+      "title": "Army Recognition: K2 Black Panther",
+      "url": "https://www.armyrecognition.com/kxaq"
+    }
+  ],
+  "photos": {
+    "search": "K2 Black Panther tank"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Technology: K2 Black Panther profile and images",
+      "url": "https://www.army-technology.com/projects/k2-black-panther-main-battle-tank/"
+    },
+    {
+      "title": "DefenceTalk: K2 Black Panther with the South Korean Army",
+      "url": "https://www.defencetalk.com/military/photos/k2-black-panther-south-korean-army.21113"
+    },
+    {
+      "title": "The Defense Post: inside the K2 Black Panther",
+      "url": "https://thedefensepost.com/2026/07/25/k2-black-panther-tank-guide/"
+    }
+  ]
+}

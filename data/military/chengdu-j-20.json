@@ -1,0 +1,125 @@
+{
+  "id": "chengdu-j-20",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Chengdu J-20",
+  "subtitle": "Yang Wei for Chengdu Aircraft Corporation · China, 2011",
+  "type": "Production",
+  "studio": "Chengdu Aircraft Corporation (AVIC)",
+  "designer": "Yang Wei (chief designer)",
+  "year": 2011,
+  "domain": "Air",
+  "role": "Fighter",
+  "tags": [
+    "Fighter",
+    "China",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The J-20 grew out of China's late-1990s J-XX studies for a stealthy fighter able to match the new American designs. Chengdu's proposal, known as Project 718, was backed by the air force in 2008, building on canard and wing-root extension research the company had published as early as 2001. The aim was a large, long-legged air superiority aircraft that could also carry precision weapons internally.",
+    "Chief designer Yang Wei's team rolled out the first prototype, numbered 2001, and flew it for about a quarter of an hour on 11 January 2011 with a J-10B flying chase. More prototypes followed through 2015, including 2011 and 2017, the latter close to the production standard, and low-rate production aircraft appeared at the end of 2015. The type was shown publicly at the Zhuhai airshow in 2016.",
+    "Training units began receiving the J-20 in March 2017 and the first combat brigade formed in early 2018; by 2022 it was spread across all five theatre commands. Early aircraft flew on Russian AL-31 engines before the domestic WS-10C took over, and the WS-15 powers the revised J-20A, while the two-seat J-20S adds a second crew station. Estimates of the fleet vary widely, with the type's Wikipedia infobox giving more than 300 by September 2025."
+  ],
+  "design": [
+    {
+      "title": "Long, slender canard-delta",
+      "text": "At about 21 m the J-20 is unusually long for a fighter, with a narrow fuselage and a delta wing set far aft. All-moving canards just behind the intakes give it a stretched, arrow-like plan view very different from the compact F-22."
+    },
+    {
+      "title": "Chined nose and DSI intakes",
+      "text": "A chined forebody runs back from the radome into bump-type diverterless supersonic inlets that feed curving, hidden ducts. These hard edges and the intake bulges set the faceted, angular face of the aircraft."
+    },
+    {
+      "title": "Canted fins and ventral strakes",
+      "text": "Twin all-moving fins lean outward and two short, deep strakes hang beneath the rear fuselage. Serrated nozzle edges and the blended wing extensions finish a tail that reads as busy and technical in side view."
+    },
+    {
+      "title": "Weapons hidden in the belly and flanks",
+      "text": "Missiles ride in a large main bay under the fuselage and two narrow side bays ahead of the wing, keeping the outline clean in stealth configuration. Four pylons under the wings can carry tanks or extra missiles when stealth matters less."
+    },
+    {
+      "title": "Evolving details",
+      "text": "Prototypes appeared in bare yellow primer and production aircraft in grey, early examples carrying removable radar reflectors for peacetime flights. The J-20A adds a raised cockpit, a deeper spine and a reshaped nose and intakes, while the J-20S stretches the canopy for a second seat."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Yang Wei (chief designer)"
+    ],
+    [
+      "Maker",
+      "Chengdu Aircraft Corporation (AVIC)"
+    ],
+    [
+      "Crew",
+      "1 (J-20S: 2)"
+    ],
+    [
+      "Length",
+      "≈21.2 m"
+    ],
+    [
+      "Wingspan",
+      "≈13.0 m"
+    ],
+    [
+      "Weight",
+      "≈17 t empty; ≈37 t max take-off (sources vary)"
+    ],
+    [
+      "Engines",
+      "2 × AL-31FM2, then WS-10C; WS-15 on J-20A"
+    ],
+    [
+      "Top speed",
+      "≈Mach 2"
+    ],
+    [
+      "Armament",
+      "PL-15 and PL-10 air-to-air missiles"
+    ],
+    [
+      "First flight",
+      "11 January 2011 (in service 2017)"
+    ],
+    [
+      "Built",
+      "300+ by 2025 (estimates, sources vary)"
+    ]
+  ],
+  "why": "The J-20 gave China an operational stealth fighter and showed a distinct answer to the problem: a long canard-delta built for range rather than a copy of the F-22. Its chined, canard-heavy silhouette is now a key reference for what a non-Western fifth-generation fighter looks like.",
+  "sources": [
+    {
+      "title": "Wikipedia: Chengdu J-20",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-20"
+    },
+    {
+      "title": "The Aviationist: rare photos of J-10 and J-20 off the factory",
+      "url": "https://theaviationist.com/2024/03/14/rare-high-rez-photos-of-chinese-j-10-and-j-20-fighters-right-off-the-factory/"
+    },
+    {
+      "title": "The War Zone: upgraded J-20A makes its Zhuhai debut",
+      "url": "https://www.twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut"
+    }
+  ],
+  "photos": {
+    "search": "Chengdu J-20 stealth fighter"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "The Aviationist: high-resolution J-20 photos near the Chengdu factory",
+      "url": "https://theaviationist.com/2024/03/14/rare-high-rez-photos-of-chinese-j-10-and-j-20-fighters-right-off-the-factory/"
+    },
+    {
+      "title": "The War Zone: J-20A at Zhuhai, including WS-15 prototype 2052 and J-20S",
+      "url": "https://www.twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut"
+    },
+    {
+      "title": "The War Zone: high-quality shots of an unpainted J-20",
+      "url": "https://www.twz.com/22534/high-quality-shots-of-unpainted-chinese-j-20-stealth-fighter-offer-new-capability-insights"
+    }
+  ]
+}

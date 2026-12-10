@@ -1,0 +1,129 @@
+{
+  "id": "grumman-f-14-tomcat",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Grumman F-14 Tomcat",
+  "subtitle": "Mike Pelehach for Grumman · USA, 1970",
+  "type": "Production",
+  "studio": "Grumman Aerospace Corporation",
+  "designer": "Mike Pelehach (Grumman programme lead)",
+  "year": 1970,
+  "domain": "Air",
+  "role": "Fighter",
+  "tags": [
+    "Fighter",
+    "USA",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The US Navy needed a long-range fleet defence fighter to replace the F-4 Phantom, but Robert McNamara's push for one common aircraft forced it into the TFX programme and the naval F-111B. That version proved too heavy for carrier work, and Congress stopped funding it in May 1968. The Navy issued its own VFX request that July, and Grumman's design 303 won in January 1969.",
+    "Grumman engineer Mike Pelehach, later called the father of the Tomcat, drew on the company's work on the F-111's swing wing and borrowed its TF30 engines for design 303. The first aircraft flew from Calverton, New York, on 21 December 1970 with chief test pilot Robert Smyth, only to be lost on its second flight nine days later after a hydraulic failure; the crew ejected safely. The programme recovered, and Tomcats reached training squadron VF-124 in 1972 and deployed aboard USS Enterprise in 1974.",
+    "Iran bought 80, the only export customer, and its jets fought through the Iran–Iraq War. Later F-14B and F-14D versions swapped the troublesome TF30 for General Electric F110 engines, and the type picked up reconnaissance and precision-strike roles. Production ended at 712 aircraft, and the US Navy retired its last Tomcats in 2006."
+  ],
+  "design": [
+    {
+      "title": "Swing wings",
+      "text": "The outer wings sweep automatically from 20° for slow carrier approaches to 68° at speed, and fold back to 75° for parking on deck. The changing plan view, from glider-like to dart-shaped, is the Tomcat's signature."
+    },
+    {
+      "title": "Lifting 'pancake' body",
+      "text": "A broad, flat centre section between the widely spaced engine nacelles carries the wing pivots and produces much of the lift, roughly half or more depending on sweep. That wide, slab-like body gives the jet its heavy, purposeful bulk."
+    },
+    {
+      "title": "Twin fins and boxy intakes",
+      "text": "Two vertical tails sit on top of the nacelles, sized to suit carrier hangar heights and high-angle-of-attack handling. Big rectangular raked intakes under the gloves frame the forward fuselage."
+    },
+    {
+      "title": "Two seats in tandem",
+      "text": "The pilot sits in front and a Radar Intercept Officer behind, under a long bubble canopy over a slim nose. The raised, stepped canopy line contrasts with the flat body below."
+    },
+    {
+      "title": "Carrier hardware",
+      "text": "Missiles hang under the belly and on pylons beneath the wing gloves, alongside an internal M61 cannon and sturdy carrier landing gear. Early aircraft had small glove vanes that extended at supersonic speed, later disabled."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Mike Pelehach (Grumman programme lead)"
+    ],
+    [
+      "Maker",
+      "Grumman"
+    ],
+    [
+      "Crew",
+      "2 (pilot and Radar Intercept Officer)"
+    ],
+    [
+      "Length",
+      "≈19.1 m"
+    ],
+    [
+      "Wingspan",
+      "≈19.5 m spread; ≈11.6 m swept"
+    ],
+    [
+      "Weight",
+      "≈19.8 t empty; ≈33.7 t max take-off (F-14D)"
+    ],
+    [
+      "Engines",
+      "2 × Pratt & Whitney TF30 (F-14A); 2 × GE F110-GE-400 (F-14B/D)"
+    ],
+    [
+      "Top speed",
+      "≈Mach 2.34"
+    ],
+    [
+      "Armament",
+      "M61 Vulcan 20 mm; AIM-54 Phoenix, AIM-7 Sparrow, AIM-9 Sidewinder"
+    ],
+    [
+      "First flight",
+      "21 December 1970"
+    ],
+    [
+      "Built",
+      "712"
+    ]
+  ],
+  "why": "The F-14 is the definitive swing-wing fighter, proving that variable geometry could work on a carrier aircraft and shaping a generation's idea of a naval jet. Its flat lifting body and widely spaced engines foreshadowed the blended layouts of later fighters, and its silhouette became a pop-culture icon.",
+  "sources": [
+    {
+      "title": "Wikipedia: Grumman F-14 Tomcat",
+      "url": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat"
+    },
+    {
+      "title": "HistoryNet: why the F-14 never lived up to its reputation",
+      "url": "https://www.historynet.com/tomcatting-why-the-grumman-f-14-never-lived-up-to-its-reputation/"
+    },
+    {
+      "title": "Cradle of Aviation Museum: Grumman F-14A Tomcat",
+      "url": "https://www.cradleofaviation.org/history/exhibits/jet_gallery/grumman_f-14a_tomcat.html"
+    },
+    {
+      "title": "The Aviationist: Tomcat first flight and first crash",
+      "url": "https://theaviationist.com/2013/01/29/tomcat-first-flight/"
+    }
+  ],
+  "photos": {
+    "search": "Grumman F-14 Tomcat"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Smithsonian NASM: F-14D(R) Tomcat at the Udvar-Hazy Center",
+      "url": "https://dashboard.si.edu/object/grumman-f-14dr-tomcat:nasm_A20040156000"
+    },
+    {
+      "title": "Cradle of Aviation Museum: preserved prototype No. 3",
+      "url": "https://www.cradleofaviation.org/history/exhibits/jet_gallery/grumman_f-14a_tomcat.html"
+    },
+    {
+      "title": "The Aviationist: first flight and first crash",
+      "url": "https://theaviationist.com/2013/01/29/tomcat-first-flight/"
+    }
+  ]
+}
