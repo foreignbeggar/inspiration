@@ -1,0 +1,129 @@
+{
+  "id": "bae-cv90",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "CV90 (Hägglunds / BAE Systems)",
+  "subtitle": "FMV, Hägglunds and Bofors · Sweden, 1993",
+  "type": "Production",
+  "studio": "Hägglunds / BAE Systems Hägglunds",
+  "designer": "FMV, Hägglund & Söner and Bofors design team",
+  "year": 1993,
+  "domain": "Ground",
+  "role": "IFV",
+  "tags": [
+    "IFV",
+    "Sweden",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In 1983 the Swedish Army set out its need for a new combat vehicle that could move through deep snow and bog, defend itself against aircraft and armour and protect its crew. A project group under the defence procurement agency FMV settled the design in 1985, with Hägglund & Söner building the vehicle and Bofors the turret and 40 mm gun.",
+    "Prototypes were ordered in 1986 and trialled from 1988 to 1991, and series production began in 1993, with the Swedish Army's Strf 9040 entering service the following year. Hägglunds, later part of BAE Systems, kept the vehicle in its home town of Örnsköldsvik and developed it in marks, from export Mk I and II versions with 30 mm Bushmaster guns to the 35 mm Mk III.",
+    "The CV90 spread to Norway, Denmark, Finland, the Netherlands, Switzerland and Estonia, then Slovakia, Ukraine, the Czech Republic and Lithuania. The MkIV, launched in 2018, brings up to 1,000 hp and higher weight limits, and the family now spans about 17 variants from air-defence and mortar vehicles to the CV90120 light tank, with around 1,400 built according to Wikipedia."
+  ],
+  "design": [
+    {
+      "title": "Low, compact Nordic stance",
+      "text": "The CV90 was shaped for the Nordic subarctic, with a short, low hull and generous ground clearance for snow and wetland. Its compact proportions, about 6.8 m long and 3.2 m wide, give it a squat, tight look next to bigger Western IFVs."
+    },
+    {
+      "title": "Faceted hull and turret",
+      "text": "Flat armour panels meet at sharp angles on the nose, sides and turret, helping keep the radar and heat signature low. The result is a clean, wedge-like form that later marks build on rather than replace."
+    },
+    {
+      "title": "Turret as the variable",
+      "text": "The same chassis has carried a Bofors 40 mm turret, Bushmaster 30 and 35 mm turrets, a 120 mm gun and a twin mortar. Swapping the turret changes the vehicle's character while the hull silhouette stays familiar."
+    },
+    {
+      "title": "Crew and troop layout",
+      "text": "A driver up front, commander and gunner in the turret and a squad of up to seven or eight in the rear in early versions. The rear troop compartment gives the hull its long, flat roof behind the turret."
+    },
+    {
+      "title": "Armour as add-ons",
+      "text": "All CV90s carry a spall liner, and add-on ceramic plates and cage armour can be bolted over the base hull. Later marks add active protection hardware, and the bolted panels and bars change the surfaces from smooth to heavily textured."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "FMV, Hägglund & Söner and Bofors"
+    ],
+    [
+      "Maker",
+      "Hägglunds (BAE Systems Hägglunds)"
+    ],
+    [
+      "Crew",
+      "3 + 6–8 troops (by version)"
+    ],
+    [
+      "Length",
+      "≈6.8 m"
+    ],
+    [
+      "Width",
+      "≈3.2 m"
+    ],
+    [
+      "Weight",
+      "≈23–38 t depending on mark"
+    ],
+    [
+      "Engine",
+      "Scania diesel, ≈550 hp (early) to 1,000 hp (MkIV)"
+    ],
+    [
+      "Top speed",
+      "≈70 km/h"
+    ],
+    [
+      "Armament",
+      "Bofors 40 mm L/70; Bushmaster 30 or 35 mm (export)"
+    ],
+    [
+      "Introduced",
+      "1994 (production from 1993)"
+    ],
+    [
+      "Built",
+      "≈1,400 (sources vary)"
+    ]
+  ],
+  "why": "The CV90 showed that one well-proportioned tracked chassis could become a whole vehicle family, and it became the standard Nordic IFV. Its low, faceted Swedish form and turret-swap modularity are a reference for how a design stays relevant across decades of upgrades.",
+  "sources": [
+    {
+      "title": "Wikipedia: CV90",
+      "url": "https://en.wikipedia.org/wiki/CV90"
+    },
+    {
+      "title": "BAE Systems: CV90",
+      "url": "https://www.baesystems.com/en/product/cv90"
+    },
+    {
+      "title": "BAE Systems: CV90 MkIV IFV",
+      "url": "https://www.baesystems.com/en/product/cv90-mkiv-ifv"
+    },
+    {
+      "title": "BAE Systems: launch of the CV90 MkIV (2018)",
+      "url": "https://www.baesystems.com/en/article/bae-systems-introduces-next-evolution-of-infantry-fighting-vehicle-with-new-cv90-mkiv"
+    }
+  ],
+  "photos": {
+    "search": "CV90 infantry fighting vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "BAE Systems: CV90 family",
+      "url": "https://www.baesystems.com/en/product/cv90"
+    },
+    {
+      "title": "BAE Systems: CV90 MkIV IFV",
+      "url": "https://www.baesystems.com/en/product/cv90-mkiv-ifv"
+    },
+    {
+      "title": "BAE Systems: CV90 in Norway",
+      "url": "https://www.baesystems.com/en-us/feature/cv90-norway-future-forces-in-the-digital-age"
+    }
+  ]
+}

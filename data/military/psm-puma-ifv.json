@@ -1,0 +1,129 @@
+{
+  "id": "psm-puma-ifv",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Puma IFV (PSM: KMW and Rheinmetall)",
+  "subtitle": "PSM (Krauss-Maffei Wegmann and Rheinmetall) · Germany, 2015",
+  "type": "Production",
+  "studio": "PSM Projekt System & Management (KMW / KNDS Deutschland and Rheinmetall)",
+  "designer": "PSM design team (KMW and Rheinmetall)",
+  "year": 2015,
+  "domain": "Ground",
+  "role": "IFV",
+  "tags": [
+    "IFV",
+    "Germany",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Germany's Marder infantry fighting vehicle dated from the early 1970s, and in 1996 the army began the NGP (Neue Gepanzerte Plattformen) study for a common family of new armoured vehicles. When NGP ended in 2001, its ideas fed a dedicated Marder replacement, planned from 2002 and called Puma.",
+    "Krauss-Maffei Wegmann and Rheinmetall set up the joint venture PSM to run the programme, and five pre-production vehicles were ordered in 2002. A budget for 405 vehicles was agreed in 2007, series production started in 2009 and the first production vehicles were handed over in December 2010, followed by cold-weather trials in Norway and hot-weather trials in the UAE. The Bundeswehr formally took it into service in June 2015.",
+    "The Puma's complexity brought delays and, in a 2022 exercise, the breakdown of all 18 vehicles taking part, which paused new orders. An upgrade to the S1 standard adds MELLS anti-tank missiles, new optics and radios, and orders resumed from 2023, with the total planned to reach around 600 vehicles after a December 2025 extension."
+  ],
+  "design": [
+    {
+      "title": "Low, smooth hull",
+      "text": "The hull is low and smooth-sided, with few traps for shots and a reduced visual signature. Its long, flat roof and clean slab sides give it a sleek, almost monolithic look for a tracked vehicle."
+    },
+    {
+      "title": "Unmanned turret, offset gun",
+      "text": "The remotely operated turret sits to the left with the 30 mm cannon offset to the right, and all crew ride inside the hull. A small, low turret on a big hull is the Puma's defining proportion."
+    },
+    {
+      "title": "Protection by level",
+      "text": "The base Level A vehicle is light enough for the A400M transport, and bolt-on side, turret and roof modules bring it to Level C at up to about 43 t. The added flank modules visibly thicken the sides and change the stance."
+    },
+    {
+      "title": "One-piece crew cabin",
+      "text": "With no crew in the turret, the commander, gunner, driver and six soldiers share one protected compartment. A large rear door that can open halfway lets the squad dismount behind it."
+    },
+    {
+      "title": "Kit that defines the S1",
+      "text": "The S1 adds two MELLS missile launchers on the turret side, and smoke dischargers, sensors and cage armour panels on the rear complete the look. These small elements break up the smooth hull and are key detail cues."
+    }
+  ],
+  "specs": [
+    [
+      "Programme",
+      "PSM joint venture of KMW (KNDS Deutschland) and Rheinmetall"
+    ],
+    [
+      "Maker",
+      "PSM (KMW and Rheinmetall)"
+    ],
+    [
+      "Crew",
+      "3 + 6 troops"
+    ],
+    [
+      "Length",
+      "≈7.3–7.4 m (sources vary)"
+    ],
+    [
+      "Width",
+      "≈3.7 m; ≈4.0 m with add-on armour"
+    ],
+    [
+      "Weight",
+      "≈31.5 t (Level A) to ≈43 t (Level C)"
+    ],
+    [
+      "Engine",
+      "MTU MT 892 V10 diesel, ≈1,088 PS (800 kW)"
+    ],
+    [
+      "Top speed",
+      "≈70 km/h"
+    ],
+    [
+      "Armament",
+      "Rheinmetall MK 30-2/ABM 30 mm; MELLS (Spike LR) on S1"
+    ],
+    [
+      "Introduced",
+      "2015"
+    ],
+    [
+      "Built",
+      "≈350 by 2022; ≈600 planned"
+    ]
+  ],
+  "why": "The Puma is the most ambitious Western IFV of its era, pairing an unmanned turret with an air-transportable base and bolt-on protection levels. Its low, smooth hull and offset remote turret show where heavy infantry vehicles were heading, and its troubles became a lesson in the cost of complexity.",
+  "sources": [
+    {
+      "title": "Wikipedia: Puma (IFV)",
+      "url": "https://en.wikipedia.org/wiki/Puma_(IFV)"
+    },
+    {
+      "title": "Bundeswehr: Schützenpanzer Puma",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/landsysteme-bundeswehr/schuetzenpanzer-puma"
+    },
+    {
+      "title": "Rheinmetall: Puma Schützenpanzer",
+      "url": "https://www.rheinmetall.com/de/produkte/gepanzerte-kettenfahrzeuge/puma-schuetzenpanzer"
+    },
+    {
+      "title": "Army Recognition: Puma",
+      "url": "https://armyrecognition.com/military-products/army/infantry-fighting-vehicles/tracked-vehicles/puma-kmw-germany-uk"
+    }
+  ],
+  "photos": {
+    "search": "Puma Schützenpanzer infantry fighting vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Bundeswehr: Puma with captioned detail photos (hatches, seats, optics, driver station)",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/landsysteme-bundeswehr/schuetzenpanzer-puma"
+    },
+    {
+      "title": "Army Recognition: Puma pictures and four-side details",
+      "url": "https://armyrecognition.com/military-products/army/infantry-fighting-vehicles/tracked-vehicles/puma-kmw-germany-uk"
+    },
+    {
+      "title": "Rheinmetall: Puma product photos",
+      "url": "https://www.rheinmetall.com/de/produkte/gepanzerte-kettenfahrzeuge/puma-schuetzenpanzer"
+    }
+  ]
+}
