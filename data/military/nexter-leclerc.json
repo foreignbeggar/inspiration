@@ -1,0 +1,129 @@
+{
+  "id": "nexter-leclerc",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Leclerc (GIAT / Nexter)",
+  "subtitle": "GIAT Industries · France, 1992",
+  "type": "Production",
+  "studio": "GIAT Industries (now Nexter / KNDS France)",
+  "designer": "GIAT Industries design team",
+  "year": 1992,
+  "domain": "Ground",
+  "role": "Tank",
+  "tags": [
+    "Tank",
+    "France",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "France began studying a successor to the AMX-30 as early as 1964, and the effort gained urgency in the 1970s as new Soviet tanks appeared. A joint Franco-German tank agreed in 1980 fell apart in December 1982, and France chose to build its own design rather than buy the Abrams, Leopard 2 or Merkava.",
+    "GIAT Industries took the programme into full-scale development, and in 1986 it was named after General Leclerc, the Free French commander. Six prototypes were built, series production began in 1990 and the tank entered French service in 1992. A large order of 436 tropicalised tanks from the United Arab Emirates helped pay for the programme.",
+    "The Leclerc was built in successive series, with the Series XXI adding stronger protection and digital systems, and an AZUR urban kit added side armour for street fighting. Under the Scorpion programme France is upgrading 200 tanks to the Leclerc XLR standard by about 2029, with better protection and a new panoramic sight. A prototype is preserved at the Musée des Blindés in Saumur."
+  ],
+  "design": [
+    {
+      "title": "Compact three-crew tank",
+      "text": "An autoloader replaces the loader, so the crew drops to three and the turret can be smaller and lower than on most Western tanks. The tank is short for its class, about 6.9 m without the gun, which gives it a tight, compact stance."
+    },
+    {
+      "title": "Autoloader in the bustle",
+      "text": "The 22-round automatic loader sits in the long turret bustle, filled from outside through a small rear hatch. That long, squared-off rear overhang balances the gun and is a key part of the Leclerc's side profile."
+    },
+    {
+      "title": "Modular armour blocks",
+      "text": "The hull and turret are welded steel with bolted-on modular composite armour, so damaged or improved modules can be swapped. The turret front shows these as stacked rectangular blocks, giving a crisp, panelled look; the Series XXI adds titanium in the frontal arc."
+    },
+    {
+      "title": "Crew and sight layout",
+      "text": "The driver sits front left in the hull, with the gunner on the right of the turret and the commander on the left, each with a raised sight head on the roof. These sight boxes, grenade-launcher clusters and the 52-calibre gun, longer than the usual 44, define its busy turret top and long barrel line."
+    },
+    {
+      "title": "Hyperbar engine with gas turbine",
+      "text": "A V8X Hyperbar diesel works with a small Turbomeca gas turbine that acts both as turbocharger and auxiliary power unit, and the exhaust is cooled to reduce smoke and heat. That compact powerpack lets the rear deck stay short and flat."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "GIAT Industries design team"
+    ],
+    [
+      "Maker",
+      "GIAT Industries; now KNDS France (Nexter)"
+    ],
+    [
+      "Crew",
+      "3: driver front left; commander left, gunner right in turret (autoloader)"
+    ],
+    [
+      "Length",
+      "≈6.88 m hull; ≈9.87 m gun forward"
+    ],
+    [
+      "Width",
+      "≈3.60–3.71 m (sources vary)"
+    ],
+    [
+      "Height",
+      "≈2.53 m"
+    ],
+    [
+      "Weight class",
+      "≈54.5–57.4 t depending on series (sources vary)"
+    ],
+    [
+      "Engine layout",
+      "Rear SACM (Wärtsilä) V8X-1500 Hyperbar diesel, ≈1,500 hp, with TM 307B gas turbine"
+    ],
+    [
+      "Main armament",
+      "CN120-26/52 120 mm smoothbore"
+    ],
+    [
+      "Protection",
+      "Welded steel with modular composite armour; titanium in Series XXI turret front"
+    ],
+    [
+      "Introduced",
+      "1992 (named 1986, production from 1990)"
+    ]
+  ],
+  "why": "The Leclerc was one of the first Western tanks built around an autoloader and a three-person crew, and its modular armour and compact size set it apart from the heavier Abrams and Leopard 2. Its panelled turret and long bustle are a clean reference for modular, swap-in armour design, and the XLR shows the concept being updated for the drone era.",
+  "sources": [
+    {
+      "title": "Wikipedia: Leclerc tank",
+      "url": "https://en.wikipedia.org/wiki/Leclerc_tank"
+    },
+    {
+      "title": "Army Recognition: Leclerc MBT",
+      "url": "https://armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/leclerc-mbt-france-uk"
+    },
+    {
+      "title": "KNDS: Leclerc XLR",
+      "url": "https://knds.com/en/products/systems/leclerc-xlr"
+    },
+    {
+      "title": "The Defense Post: Leclerc tank guide",
+      "url": "https://thedefensepost.com/2026/07/18/leclerc-tank-guide/"
+    }
+  ],
+  "photos": {
+    "search": "Leclerc tank French Army"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Leclerc pictures and views",
+      "url": "https://armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/leclerc-mbt-france-uk"
+    },
+    {
+      "title": "KNDS: Leclerc XLR in pictures",
+      "url": "https://knds.com/en/products/systems/leclerc-xlr"
+    },
+    {
+      "title": "Net-Maquettes: Leclerc prototype walkaround (110 photos, Saumur)",
+      "url": "https://www.net-maquettes.com/et/pictures/leclerc-prototype-walkaround/"
+    }
+  ]
+}

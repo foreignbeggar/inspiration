@@ -1,0 +1,129 @@
+{
+  "id": "challenger-2",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Challenger 2",
+  "subtitle": "Vickers Defence Systems · United Kingdom, 1998",
+  "type": "Production",
+  "studio": "Vickers Defence Systems (later BAE Systems; now RBSL)",
+  "designer": "Vickers Defence Systems design team",
+  "year": 1998,
+  "domain": "Ground",
+  "role": "Tank",
+  "tags": [
+    "Tank",
+    "United Kingdom",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In the mid-1980s the British Army needed to replace its ageing Chieftains, and in 1986 Vickers Defence Systems began a private-venture redesign of the Challenger 1 to compete. In December 1988 the Ministry of Defence picked the Vickers design over the M1 Abrams, the Leclerc and the Leopard 2.",
+    "A £90 million demonstration phase followed, with nine prototypes largely finished by August 1990, and a contract for 127 tanks came in 1991. Although the hull and running gear stem from Challenger 1, the design is almost entirely new, with only a few percent of parts shared. Production began in 1993 and the tank entered British service in 1998, while Oman bought 38.",
+    "The Challenger 2 saw combat in Iraq and was later fitted with a Theatre Entry Standard kit of extra armour and bar armour for urban fighting. Fourteen went to Ukraine in 2023. In 2021 the MoD confirmed that 148 would be rebuilt as Challenger 3 by Rheinmetall BAE Systems Land."
+  ],
+  "design": [
+    {
+      "title": "Flat, slab-sided turret",
+      "text": "The turret keeps the low, angular slab shape of Challenger 1, with steep flat faces and a long bustle at the rear that houses the NBC filtration system. Its blocky, faceted mass is the opposite of the curved cast turrets of older tanks and gives the tank its heavy, armoured-box look."
+    },
+    {
+      "title": "Long rifled gun",
+      "text": "The 120 mm L30A1 is a long 55-calibre rifled gun, unusual among NATO tanks, and it fires separately loaded rounds rather than one-piece shells. The barrel and its thermal sleeve stretch the tank to around 13 m and dominate the side view."
+    },
+    {
+      "title": "Classic four-crew layout",
+      "text": "The driver sits in the centre at the front of the hull, with the commander on the right of the turret, the gunner ahead of and below him and the loader on the left. The rear-mounted Perkins CV12 diesel gives the long, flat engine deck typical of Western tanks."
+    },
+    {
+      "title": "Hydrogas running gear and skirts",
+      "text": "Six pairs of aluminium road wheels on hydrogas suspension carry the hull, partly hidden behind aluminium side skirts. The deep skirts and the low hull give a clean, horizontal band along the side when the tank is not wearing add-on kit."
+    },
+    {
+      "title": "Bolt-on theatre kit",
+      "text": "For operations the tank can take add-on armour packs, bar armour and new skirts, raising its weight from about 64 t to about 75 t. Fully kitted, the boxy armour blocks, grilles and extra equipment transform the clean base tank into a bulky, layered machine."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Vickers Defence Systems design team"
+    ],
+    [
+      "Maker",
+      "Vickers Defence Systems / Alvis Vickers / BAE Systems; now Rheinmetall BAE Systems Land"
+    ],
+    [
+      "Crew",
+      "4: driver centre front; commander right, gunner below him, loader left in turret"
+    ],
+    [
+      "Length",
+      "≈8.3 m hull; ≈13–13.5 m gun forward (sources vary)"
+    ],
+    [
+      "Width",
+      "≈3.5 m; ≈4.2 m with add-on armour"
+    ],
+    [
+      "Height",
+      "≈2.49 m"
+    ],
+    [
+      "Weight class",
+      "≈62.5–64 t; up to ≈75 t with add-on armour (sources vary)"
+    ],
+    [
+      "Engine layout",
+      "Rear-mounted Perkins CV12 V12 diesel, ≈1,200 hp, David Brown TN54 gearbox"
+    ],
+    [
+      "Main armament",
+      "L30A1 120 mm rifled gun"
+    ],
+    [
+      "Protection",
+      "Dorchester (second-generation Chobham) armour, plus bolt-on packs"
+    ],
+    [
+      "Introduced",
+      "1998 (selected 1988, production from 1993)"
+    ]
+  ],
+  "why": "The Challenger 2 carried the British tradition of heavy protection and a rifled gun into the modern era. Its slab turret and long barrel are a strong reference for angular, armour-first tank design, and its rebuild into Challenger 3 shows how an old hull can carry a new turret.",
+  "sources": [
+    {
+      "title": "Wikipedia: Challenger 2",
+      "url": "https://en.wikipedia.org/wiki/Challenger_2"
+    },
+    {
+      "title": "British Army: Challenger 2",
+      "url": "https://www.army.mod.uk/learn-and-explore/equipment/combat-vehicles/challenger-2"
+    },
+    {
+      "title": "Tanks Encyclopedia: FV4034 Challenger 2",
+      "url": "https://tanks-encyclopedia.com/modern/UK/FV4034_Challenger-2.php"
+    },
+    {
+      "title": "Army Recognition: Challenger 2",
+      "url": "https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/challenger-2-united-kingdom-uk"
+    }
+  ],
+  "photos": {
+    "search": "FV4034 Challenger 2 tank"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Challenger 2 pictures and views",
+      "url": "https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/challenger-2-united-kingdom-uk"
+    },
+    {
+      "title": "Army Recognition: Challenger 2 TES 'Megatron'",
+      "url": "https://armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/challenger-2-tes-megatron-theatre-entry-standard-main-battle-tank-mbt"
+    },
+    {
+      "title": "Tanks Encyclopedia: FV4034 Challenger 2",
+      "url": "https://tanks-encyclopedia.com/modern/UK/FV4034_Challenger-2.php"
+    }
+  ]
+}
