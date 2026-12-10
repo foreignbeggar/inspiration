@@ -40,5 +40,15 @@
   {"id": "ferrari-enzo", "title": "Ferrari Enzo", "studio": "Pininfarina", "designer": "Ken Okuyama", "year": 2002, "type": "Production", "date": "2026-12-10"},
   {"id": "zenvo-tsr-s", "title": "Zenvo TSR-S", "studio": "Zenvo Automotive", "designer": "Christian Brandt", "year": 2018, "type": "Production", "date": "2026-12-10"},
   {"id": "mclaren-senna", "title": "McLaren Senna", "studio": "McLaren", "designer": "Rob Melville", "year": 2018, "type": "Production", "date": "2026-12-10"},
+  {"id": "alfa-romeo-33-stradale", "title": "Alfa Romeo 33 Stradale", "studio": "Franco Scaglione / Carrozzeria Marazzi", "designer": "Franco Scaglione", "year": 1967, "type": "Production", "date": "2026-12-10"},
+  {"id": "bugatti-eb110", "title": "Bugatti EB110", "studio": "Bugatti Automobili", "designer": "Marcello Gandini (prototype), Giampaolo Benedini (production and interior)", "year": 1991, "type": "Production", "date": "2026-12-10"},
+  {"id": "chaparral-2j", "title": "Chaparral 2J", "studio": "Chaparral Cars", "designer": "Jim Hall, Hap Sharp", "year": 1970, "type": "Race car", "date": "2026-12-10"},
+  {"id": "jaguar-xj220", "title": "Jaguar XJ220", "studio": "Jaguar", "designer": "Keith Helfet", "year": 1992, "type": "Production", "date": "2026-12-10"},
+  {"id": "lamborghini-marzal", "title": "Lamborghini Marzal", "studio": "Bertone", "designer": "Marcello Gandini", "year": 1967, "type": "Concept", "date": "2026-12-10"},
+  {"id": "lancia-037", "title": "Lancia Rally 037", "studio": "Pininfarina / Abarth", "designer": "Enrico Fumia (Pininfarina styling), Sergio Limone (Abarth engineering)", "year": 1982, "type": "Race car", "date": "2026-12-10"},
+  {"id": "peugeot-205-t16-e2", "title": "Peugeot 205 Turbo 16 Evolution 2", "studio": "Peugeot Talbot Sport", "designer": "Jean-Claude Vaucard and Bernard Perron (body), André de Cortanze (chassis), Pierre Boudy (engine)", "year": 1985, "type": "Race car", "date": "2026-12-10"},
+  {"id": "porsche-962", "title": "Porsche 962", "studio": "Porsche", "designer": "Norbert Singer", "year": 1984, "type": "Race car", "date": "2026-12-10"},
+  {"id": "porsche-carrera-gt", "title": "Porsche Carrera GT", "studio": "Porsche", "designer": "Anthony 'Tony' Hatter (production); concept by Jason Hill", "year": 2003, "type": "Production", "date": "2026-12-10"},
+  {"id": "toyota-ts020-gt-one", "title": "Toyota TS020 GT-One", "studio": "Toyota Team Europe", "designer": "André de Cortanze", "year": 1998, "type": "Race car", "date": "2026-12-10"},
   {"id": "talbot-lago-t150c-ss-teardrop", "title": "Talbot-Lago T150-C SS Teardrop", "studio": "Figoni et Falaschi", "designer": "Joseph (Giuseppe) Figoni", "year": 1937, "type": "Production", "date": "2026-12-10"}
 ]
