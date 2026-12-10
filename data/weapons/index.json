@@ -38,5 +38,6 @@
   {"id": "fn-p90", "title": "FN P90", "studio": "FN Herstal", "designer": "René Predazzer", "year": 1990, "type": "Production", "date": "2026-12-10"},
   {"id": "steyr-acr", "title": "Steyr ACR", "studio": "Steyr Mannlicher", "designer": "Steyr Mannlicher", "year": 1989, "type": "Prototype", "date": "2026-12-10"},
   {"id": "calico-m960", "title": "Calico M960", "studio": "Calico Light Weapons Systems", "designer": "Calico Light Weapons Systems", "year": 1985, "type": "Production", "date": "2026-12-10"},
-  {"id": "metal-storm", "title": "Metal Storm", "studio": "Metal Storm Ltd", "designer": "Mike O'Dwyer", "year": 1997, "type": "Prototype", "date": "2026-12-10"}
+  {"id": "metal-storm", "title": "Metal Storm", "studio": "Metal Storm Ltd", "designer": "Mike O'Dwyer", "year": 1997, "type": "Prototype", "date": "2026-12-10"},
+  {"id": "huot-automatic-rifle", "title": "Huot Automatic Rifle", "studio": "Dominion Rifle Factory, Quebec", "designer": "Joseph Alphonse Huot", "year": 1916, "type": "Prototype", "date": "2026-12-10"}
 ]

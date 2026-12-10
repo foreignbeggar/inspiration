@@ -1,0 +1,58 @@
+{
+  "id": "huot-automatic-rifle",
+  "library": "weapons",
+  "date": "2026-12-10",
+  "title": "Huot Automatic Rifle",
+  "subtitle": "Joseph Alphonse Huot · Quebec, 1916–1918",
+  "type": "Prototype",
+  "studio": "Dominion Rifle Factory, Quebec",
+  "designer": "Joseph Alphonse Huot",
+  "year": 1916,
+  "tags": ["Light machine gun", "Canada", "1910s"],
+  "readMinutes": 7,
+  "story": [
+    "By 1916 the Canadian Expeditionary Force was badly short of light machine guns, while the Ross straight-pull rifle it had been issued was being withdrawn from front-line service, leaving large stocks of surplus rifles. Joseph Alphonse Huot, a machinist and blacksmith from Richmond, Quebec, had been tinkering with self-loading rifles and saw an opportunity: turn the unloved Ross into a cheap, drum-fed automatic.",
+    "Working largely at his own expense, Huot built a gas-operated conversion that the Dominion Rifle Factory in Quebec then made in small numbers. It was demonstrated from late 1916 and in a long trial in March 1917 fired about 11,000 rounds; Major Robert Blair became its champion, and in late 1917 he and Huot took the gun to Britain. At Hythe and RSAF Enfield in 1918 it was tested against the Lewis, Hotchkiss and Farquhar-Hill, proving quicker to bring into action and to clear than the Lewis, though less accurate.",
+    "The British concluded it was not enough of an improvement over the Lewis to justify retooling and retraining, and the Armistice ended Canada's own interest even after the Canadian Corps had asked for thousands. Only five were made and four survive, in museums in Ottawa, Vancouver and Halifax. Huot went into debt over the project and was only partly compensated by the government in 1936."
+  ],
+  "design": [
+    {"title": "A rifle wearing a machine gun", "text": "The Huot keeps the long wooden stock and much of the Ross action, so its profile is still a full-length infantry rifle. Bolted on are the parts that make it an automatic, which gives it the cobbled, hybrid look of a field conversion."},
+    {"title": "Gas piston down the side", "text": "Rather than redesigning the action, Huot ran a gas piston along the side of the barrel to push the straight-pull Ross bolt back and forth. The asymmetric piston tube and linkage are a visible, mechanical feature on an otherwise conventional rifle."},
+    {"title": "Lewis-style shroud", "text": "The front of the stock is cut back to make room for a big cylindrical cooling shroud copied from the Lewis gun. That fat tube over a slim rifle barrel is the gun's most recognisable silhouette element."},
+    {"title": "Drum, cover and guard", "text": "A 25-round drum replaced the Ross box magazine, sitting on top of a large sheet-metal action cover. A guard at the rear keeps the firer's face clear of the reciprocating bolt, another add-on that reads clearly from the side."},
+    {"title": "Thrift as a design brief", "text": "Many of its parts were taken directly or modified from the Ross, which was the whole point: an automatic made from scrapped rifles. It shows how a cost-driven brief can produce a distinctive, layered form."}
+  ],
+  "specs": [
+    ["Designer", "Joseph Alphonse Huot"],
+    ["Maker/Bureau", "Dominion Rifle Factory, Quebec"],
+    ["Type", "Light machine gun / automatic rifle (Ross Mk III conversion)"],
+    ["Cartridge", ".303 British"],
+    ["Action", "Gas-operated, straight-pull bolt; full-auto only"],
+    ["Length", "≈1,194 mm (47 in)"],
+    ["Weight", "≈5.9 kg empty, ≈8.6 kg loaded (sources vary)"],
+    ["Rate of fire", "≈470–475 rounds/min"],
+    ["Magazine", "25-round drum"],
+    ["Built", "5 (4 survive)"]
+  ],
+  "why": "The Huot is one of the most successful attempts to turn a bolt-action service rifle into a light machine gun, and it nearly became Canada's own LMG. As a design object it is a textbook kit-bash: a familiar rifle silhouette layered with piston, shroud, drum and guard, great reference for believable improvised or upgraded weapons.",
+  "sources": [
+    {"title": "Wikipedia: Huot Automatic Rifle", "url": "https://en.wikipedia.org/wiki/Huot_Automatic_Rifle"},
+    {"title": "Forgotten Weapons: The Huot Machine Rifle, a Ross conversion", "url": "https://www.forgottenweapons.com/light-machine-guns/huot/"},
+    {"title": "Forgotten Weapons: Huot Automatic Rifle, the Ross goes full auto", "url": "https://www.forgottenweapons.com/huot-automatic-rifle-the-ross-goes-full-auto/"},
+    {"title": "Canadian War Museum: Huot-Ross Automatic Rifle", "url": "https://www.warmuseum.ca/firstworldwar/objects-and-photos/weapons-and-ammunition/firearms/huot-ross-automatic-rifle/"}
+  ],
+  "photos": {
+    "search": "Huot automatic rifle Ross",
+    "files": ["Major Robert Blair with Huot.jpg", "Huot and Lewis - 1.jpg"],
+    "exclude": ["Huot-Ross Automatic Rifle.png"],
+    "related": {"label": "Related: the Ross rifle it was converted from", "files": ["Ross rifle RCRMM 2.jpg"]}
+  },
+  "videos": [
+    {"id": "1UI0XvrIfl0", "title": "Huot Automatic Rifle: The Ross Goes Full Auto", "channel": "Forgotten Weapons"}
+  ],
+  "gallery": [
+    {"title": "Forgotten Weapons: Huot article with breech view and Huot vs Lewis comparison photos", "url": "https://www.forgottenweapons.com/light-machine-guns/huot/"},
+    {"title": "Canadian War Museum: Huot-Ross Automatic Rifle (CWM 19940001-791)", "url": "https://www.warmuseum.ca/firstworldwar/objects-and-photos/weapons-and-ammunition/firearms/huot-ross-automatic-rifle/"},
+    {"title": "Forgotten Weapons: Ross-based experimental machine gun with forced-air cooling (related)", "url": "https://www.forgottenweapons.com/experimental-pre-wwi-ross-30-06-automatic-rifle/"}
+  ]
+}
