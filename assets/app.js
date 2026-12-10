@@ -27,6 +27,7 @@
   let libraries = [];
   let lib = null;          // current library object
   let index = [];          // current library's entries (summaries)
+  let picked = {};         // data/<library>/photos.json: hand-picked Commons files per entry, hero first
   const entryCache = new Map();
   const filters = { q: '', chip: 'All' };
   const SORTS = { added_desc: 'Recently added', added_asc: 'Oldest added', year_desc: 'Year: newest first', year_asc: 'Year: oldest first' };
@@ -100,9 +101,10 @@
   }
 
   async function photosFor(entry, width = 1200, max = 16) {
-    const key = `ph2:${lib.id}:${entry.id}:${width}`;
+    const key = `ph3:${lib.id}:${entry.id}:${width}`;
     try { const c = sessionStorage.getItem(key); if (c) return JSON.parse(c); } catch { /* ignore */ }
-    const spec = entry.photos || {};
+    const spec = { ...(entry.photos || {}) };
+    if (Array.isArray(picked[entry.id]) && picked[entry.id].length) spec.files = picked[entry.id];
     let list = [];
     try {
       if (Array.isArray(spec.files) && spec.files.length) {
@@ -183,7 +185,10 @@
     lib = libraries.find((l) => l.id === id && l.status === 'active') || libraries.find((l) => l.status === 'active');
     store.set('library', lib.id);
     $('#libName').textContent = lib.name;
-    index = await getJSON(`data/${encodeURIComponent(lib.id)}/index.json`);
+    [index, picked] = await Promise.all([
+      getJSON(`data/${encodeURIComponent(lib.id)}/index.json`),
+      getJSON(`data/${encodeURIComponent(lib.id)}/photos.json`).catch(() => ({})),
+    ]);
   }
 
   // ---------- views ----------
