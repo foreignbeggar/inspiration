@@ -29,7 +29,7 @@
   let index = [];          // current library's entries (summaries)
   let picked = {};         // data/<library>/photos.json: hand-picked Commons files per entry, hero first
   const entryCache = new Map();
-  const filters = { q: '', chip: 'All' };
+  const filters = { q: '', chip: 'All', sub: '' };
   const SORTS = { added_desc: 'Recently added', added_asc: 'Oldest added', year_desc: 'Year: newest first', year_asc: 'Year: oldest first' };
 
   const seenKey = () => `seen:${lib.id}`;
@@ -270,7 +270,10 @@
       b.setAttribute('aria-pressed', String(now));
       b.innerHTML = `${heart(now)}<span>${now ? 'Saved' : 'Save'}</span>`;
     });
-    $('#moreBtn').addEventListener('click', () => { filters.chip = e.studio; filters.q = ''; });
+    $('#moreBtn').addEventListener('click', () => {
+      if (lib.chips) { filters.chip = 'All'; filters.sub = ''; filters.q = e.studio; } // chip libraries filter by domain/role, so search the maker instead
+      else { filters.chip = e.studio; filters.q = ''; }
+    });
     view.querySelectorAll('.yt').forEach((b) => b.addEventListener('click', () => {
       const f = document.createElement('iframe');
       f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`;
@@ -312,10 +315,21 @@
   function renderLibrary() {
     setTab('library');
     const seen = store.get(seenKey(), []);
-    const studios = [...new Set(index.map((x) => x.studio))].sort();
-    const types = [...new Set(index.map((x) => x.type))].sort();
-    const chips = ['All', ...types, ...studios];
-    if (!chips.includes(filters.chip)) filters.chip = 'All';
+    // a library can name two index fields to filter by (libraries.json "chips", e.g. domain then role);
+    // picking a first-level chip (Air) shows a second row with only its roles (Fighter, Helicopter...)
+    const [f1, f2] = lib.chips || [];
+    let chips, subs = [];
+    if (f1) {
+      chips = ['All', ...new Set(index.map((x) => x[f1]).filter(Boolean))].sort((a, b) => (a === 'All' ? -1 : b === 'All' ? 1 : a.localeCompare(b)));
+      if (!chips.includes(filters.chip)) filters.chip = 'All';
+      if (f2 && filters.chip !== 'All') subs = [...new Set(index.filter((x) => x[f1] === filters.chip).map((x) => x[f2]).filter(Boolean))].sort();
+      if (!subs.includes(filters.sub)) filters.sub = '';
+    } else {
+      const studios = [...new Set(index.map((x) => x.studio))].sort();
+      const types = [...new Set(index.map((x) => x.type))].sort();
+      chips = ['All', ...types, ...studios];
+      if (!chips.includes(filters.chip)) filters.chip = 'All';
+    }
     view.innerHTML = `
       <div class="page-head">
         <h1>Library</h1>
@@ -329,6 +343,7 @@
         </div>
       </div>
       <div class="chips" role="group" aria-label="Filter">${chips.map((c) => `<button class="chip" aria-pressed="${c === filters.chip}">${esc(c)}</button>`).join('')}</div>
+      ${subs.length ? `<div class="chips sub" role="group" aria-label="Filter by role">${subs.map((c) => `<button class="chip" aria-pressed="${c === filters.sub}">${esc(c)}</button>`).join('')}</div>` : ''}
       <div class="grid" id="grid"></div>`;
     const draw = () => {
       const q = filters.q.toLowerCase();
@@ -341,8 +356,10 @@
         return b.i - a.i;
       });
       const list = ordered.map((o) => o.x).filter((x) => {
-        const chipOk = filters.chip === 'All' || x.type === filters.chip || x.studio === filters.chip;
-        const hay = `${x.title} ${x.studio} ${x.designer || ''} ${x.year}`.toLowerCase();
+        const chipOk = f1
+          ? (filters.chip === 'All' || x[f1] === filters.chip) && (!filters.sub || x[f2] === filters.sub)
+          : filters.chip === 'All' || x.type === filters.chip || x.studio === filters.chip;
+        const hay = `${x.title} ${x.studio} ${x.designer || ''} ${x.year} ${f1 ? x[f1] : ''} ${f2 ? x[f2] : ''}`.toLowerCase();
         return chipOk && (!q || hay.includes(q));
       });
       $('#grid').innerHTML = list.length ? list.map(cardHtml).join('') : '<p class="empty">Nothing matches.</p>';
@@ -350,9 +367,15 @@
     };
     $('#q').addEventListener('input', (e) => { filters.q = e.target.value; draw(); });
     $('#sort').addEventListener('change', (e) => { store.set('sort', e.target.value); draw(); });
-    view.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => {
+    view.querySelectorAll('.chips:not(.sub) .chip').forEach((b) => b.addEventListener('click', () => {
       filters.chip = b.textContent;
+      if (f1) { filters.sub = ''; renderLibrary(); return; } // redraw so the role row matches the new domain
       view.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === b)));
+      draw();
+    }));
+    view.querySelectorAll('.chips.sub .chip').forEach((b) => b.addEventListener('click', () => {
+      filters.sub = filters.sub === b.textContent ? '' : b.textContent; // tap again to clear
+      view.querySelectorAll('.chips.sub .chip').forEach((c) => c.setAttribute('aria-pressed', String(c.textContent === filters.sub)));
       draw();
     }));
     draw();

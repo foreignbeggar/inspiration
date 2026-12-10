@@ -1,26 +1,5 @@
 [
-  {
-    "id": "automotive",
-    "name": "Automotive",
-    "status": "active",
-    "description": "Concept and production cars from the great design houses",
-    "fields": {"story": "The story", "design": "The design"},
-    "specFields": ["Designer", "Engine", "Power", "Weight", "Height", "Wheelbase", "Built"]
-  },
-  {
-    "id": "weapons",
-    "name": "Weapon design",
-    "status": "active",
-    "description": "Rifles, pistols and oddities — production classics and experimental prototypes",
-    "fields": {"story": "The story", "design": "The design"},
-    "specFields": ["Designer", "Maker", "Type", "Cartridge", "Action", "Length", "Weight", "Rate of fire", "Built"]
-  },
-  {
-    "id": "concept-art",
-    "name": "Concept art",
-    "status": "planned",
-    "description": "Artist spotlights that link to their own portfolios",
-    "fields": {"story": "The artist", "design": "What to look at"},
-    "specFields": ["Artist", "Project", "Studio", "Medium", "Year"]
-  }
+  {"id": "automotive", "name": "Automotive", "status": "active", "description": "Concept and production cars from the great design houses", "fields": {"story": "The story", "design": "The design"}, "specFields": ["Designer", "Engine", "Power", "Weight", "Height", "Wheelbase", "Built"]},
+  {"id": "weapons", "name": "Weapon design", "status": "active", "description": "Rifles, pistols and oddities — production classics and experimental prototypes", "fields": {"story": "The story", "design": "The design"}, "specFields": ["Designer", "Maker", "Type", "Cartridge", "Action", "Length", "Weight", "Rate of fire", "Built"]},
+  {"id": "military", "name": "Military vehicles", "status": "active", "description": "Aircraft, helicopters and armoured vehicles — production icons and prototypes", "chips": ["domain", "role"], "fields": {"story": "The story", "design": "The design"}, "specFields": ["Designer", "Maker", "Crew", "Length", "Weight", "Engine", "Top speed", "Armament", "Built"]}
 ]
