@@ -1,0 +1,106 @@
+{
+  "id": "kolibri-pistol",
+  "title": "Kolibri Pistol",
+  "subtitle": "Franz Pfannl & Georg Grabner · Austria-Hungary, 1914",
+  "type": "Production",
+  "studio": "Georg Grabner",
+  "designer": "Franz Pfannl, Georg Grabner",
+  "year": 1914,
+  "tags": [
+    "Pocket pistol",
+    "Austria",
+    "1910s"
+  ],
+  "story": [
+    "Franz Pfannl was an Austrian watchmaker, and he applied that trade to guns. He patented a tiny 2.7 mm centrefire cartridge in 1910, and with money from Georg Grabner the pair put a self-loading pistol around it on the market in 1914.",
+    "They named it Kolibri, German for hummingbird. It is generally counted as the smallest semi-automatic pistol and the smallest commercially made centrefire cartridge ever produced, with a 3-grain bullet leaving the muzzle at about 200 m/s. A 3 mm version followed.",
+    "It was sold as a self-defence gun, but its power was close to an air pistol's and it never caught on. Production estimates vary from about 1,000 to 3,500 pistols, and the cartridge is now a collector's item."
+  ],
+  "design": [
+    {
+      "title": "A full pistol at 1:3 scale",
+      "text": "It has every feature of a normal blowback automatic: slide, grip panels, magazine and safety, all shrunk to about 7 cm long. The miniaturisation shows a watchmaker's precision."
+    },
+    {
+      "title": "Square, upright grip",
+      "text": "The grip is almost square to the slide, which gives it an old-fashioned toy-like silhouette."
+    },
+    {
+      "title": "Smoothbore barrel",
+      "text": "The barrel is not rifled, a simplification that only works at such tiny power."
+    },
+    {
+      "title": "Scale is the design",
+      "text": "Photos usually show it next to a normal cartridge or a coin, because without a reference it looks like an ordinary gun."
+    }
+  ],
+  "specs": [
+    [
+      "Designers",
+      "Franz Pfannl, Georg Grabner"
+    ],
+    [
+      "Type",
+      "Blowback semi-automatic pistol"
+    ],
+    [
+      "Cartridge",
+      "2.7 mm Kolibri (also 3 mm)"
+    ],
+    [
+      "Length",
+      "≈65–70 mm"
+    ],
+    [
+      "Weight",
+      "≈220 g"
+    ],
+    [
+      "Magazine",
+      "5 or 6 rounds"
+    ],
+    [
+      "Built",
+      "≈1,000–3,500 (sources vary), 1914–1920s"
+    ]
+  ],
+  "why": "It is a lesson in scale: a perfectly ordinary pistol layout that becomes strange simply because it is tiny. A great reference for miniature props, concealed weapons and anything where size is the joke.",
+  "sources": [
+    {
+      "title": "Wikipedia: Kolibri Pistol",
+      "url": "https://en.wikipedia.org/wiki/Kolibri_Pistol"
+    },
+    {
+      "title": "Wikipedia: 2mm Kolibri",
+      "url": "https://en.wikipedia.org/wiki/2mm_Kolibri"
+    },
+    {
+      "title": "Rock Island Auction",
+      "url": "https://live.rockislandauction.com/riac-blog/the-diminuitive-kolibri-pistol"
+    }
+  ],
+  "photos": {
+    "search": "Kolibri pistol",
+    "files": [
+      "Kolibri Pistol, AM.059256, 01.jpg",
+      "Kolibri Pistol, AM.059256, 03.jpg",
+      "Kolibri Pistol, AM.059256, 02.jpg",
+      "Pistol Kolibri (19890833309).jpg",
+      "2mm kolibri.jpg",
+      "2mm Kolibri dimensions.jpg"
+    ]
+  },
+  "gallery": [
+    {
+      "title": "Rock Island Auction: engraved Kolibri",
+      "url": "https://live.rockislandauction.com/riac-blog/the-diminuitive-kolibri-pistol"
+    },
+    {
+      "title": "Google Images: Kolibri pistol",
+      "url": "https://www.google.com/search?tbm=isch&q=Kolibri+2.7mm+pistol"
+    }
+  ],
+  "library": "weapons",
+  "date": "2026-12-10",
+  "readMinutes": 7
+}

@@ -1,0 +1,112 @@
+{
+  "id": "aps-underwater-rifle",
+  "title": "APS Underwater Rifle",
+  "subtitle": "Vladimir Simonov · TsNIITochMash, USSR, 1975",
+  "type": "Production",
+  "studio": "TsNIITochMash / Tula Arms Plant",
+  "designer": "Vladimir Simonov",
+  "year": 1975,
+  "tags": [
+    "Underwater rifle",
+    "USSR",
+    "1970s"
+  ],
+  "story": [
+    "Normal bullets lose speed and tumble within a few metres underwater. After the Soviet SPP-1 underwater pistol entered service in 1971, engineer Vladimir Simonov was asked for something with more reach: an automatic rifle for combat divers.",
+    "Instead of a bullet, the APS fires a steel dart about 120 mm long from a 5.66 mm cartridge based on a lengthened rifle case. The dart travels on a thin bubble of vapour around its nose, which cuts drag. The rifle was adopted in 1975 and is made by the Tula Arms Plant.",
+    "It is effective only to tens of metres underwater and wears out fast when fired in air. Russia later developed amphibious successors such as the ASM-DT and ADS, but the APS remains the classic of the type."
+  ],
+  "design": [
+    {
+      "title": "A long, flat magazine",
+      "text": "The 26-round magazine is unusually wide and long to hold the dart cartridges, and it dominates the profile."
+    },
+    {
+      "title": "Wire stock and bare frame",
+      "text": "A retracting wire stock and a skeletal frame keep it slim to move through water."
+    },
+    {
+      "title": "Smoothbore barrel",
+      "text": "The barrel is not rifled; the dart is stabilised by its own length and the water around it."
+    },
+    {
+      "title": "Built for divers",
+      "text": "Large controls and a simple layout with few parts suit gloved hands in cold water."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Vladimir Simonov"
+    ],
+    [
+      "Maker",
+      "TsNIITochMash / Tula Arms Plant"
+    ],
+    [
+      "Type",
+      "Underwater assault rifle"
+    ],
+    [
+      "Cartridge",
+      "5.66×39 mm MPS (steel dart)"
+    ],
+    [
+      "Magazine",
+      "26 rounds"
+    ],
+    [
+      "Length",
+      "≈840 mm (stock out) / ≈620 mm"
+    ],
+    [
+      "Weight",
+      "≈3 kg empty"
+    ],
+    [
+      "In service",
+      "1975–"
+    ]
+  ],
+  "why": "It is one of the few weapons designed around an environment rather than a target, and its odd proportions come straight from that. Great reference for diving gear, sci-fi aquatic weapons and anything with a strange magazine.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/APS_underwater_rifle"
+    },
+    {
+      "title": "Small Arms Review",
+      "url": "https://smallarmsreview.com/?p=14420"
+    }
+  ],
+  "photos": {
+    "search": "APS underwater rifle",
+    "files": [
+      "APS underwater rifle REMOV.jpg",
+      "APS underwater assault rifle at Tula State Museum of Weapons 01.jpg",
+      "APS underwater assault rifle at Tula State Museum of Weapons 02.jpg",
+      "APS underwater assault rifle at Interpolitex-2016 01.jpg",
+      "APS underwater assault rifle at Interpolitex-2016 02.jpg",
+      "Подводный автомат АПС - ЦНИИТОЧМАШ 02.jpg",
+      "Подводный автомат АПС - ЦНИИТОЧМАШ 01.jpg",
+      "Tula State Museum of Weapons (79-64).jpg",
+      "APS and SPP-1m with flechettes at IDEX 2013.jpg",
+      "АПС - Тренировка противодиверсионного отряда Тихоокеанского флота по отработке навыков ведения подводного боя 01.jpg",
+      "АПС - Тренировка противодиверсионного отряда Тихоокеанского флота по отработке навыков ведения подводного боя 02.jpg",
+      "Aps protei ida71 00.jpg"
+    ]
+  },
+  "gallery": [
+    {
+      "title": "Small Arms Review: APS and SPP-1M",
+      "url": "https://smallarmsreview.com/?p=14420"
+    },
+    {
+      "title": "Google Images: APS underwater rifle",
+      "url": "https://www.google.com/search?tbm=isch&q=APS+underwater+rifle"
+    }
+  ],
+  "library": "weapons",
+  "date": "2026-12-10",
+  "readMinutes": 7
+}

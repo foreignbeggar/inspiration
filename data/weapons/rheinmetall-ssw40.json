@@ -1,0 +1,122 @@
+{
+  "id": "rheinmetall-ssw40",
+  "title": "Rheinmetall SSW40 (and Hydra)",
+  "subtitle": "Rheinmetall · Germany, Hydra 2011–16, SSW40 2022",
+  "type": "Prototype",
+  "studio": "Rheinmetall",
+  "designer": "Rheinmetall (Hydra with Milkor USA)",
+  "year": 2022,
+  "tags": [
+    "Grenade launcher",
+    "Germany",
+    "2020s"
+  ],
+  "story": [
+    "The SSW40 began as the Hydra, a 40 mm magazine-fed grenade launcher that Rheinmetall first showed as concept art in 2011. A working prototype followed by 2014, and in 2016 Milkor USA displayed it at SHOT Show: blowback-operated, about 4.5 kg empty and 83 cm long, with 4-, 6- or 10-round magazines.",
+    "Rheinmetall then reworked it into the Squad Support Weapon 40, presented at Eurosatory in 2022 as the world's first automatic, magazine-fed, shoulder-fired 40 mm grenade launcher. It fires the usual low-velocity 40 mm rounds and Rheinmetall's new medium-velocity family, which flies flatter and reaches roughly 800–900 m.",
+    "The first live firing for visitors was in July 2025 at Unterlüß, and it was shown again at DSEI 2025. One source reports a first production batch for an unnamed European NATO customer, but details are still thin."
+  ],
+  "design": [
+    {
+      "title": "From Hydra to SSW40",
+      "text": "The Hydra had a stubby, boxy body; the SSW40 is longer and more rifle-like, with the case ejection moved above the magazine."
+    },
+    {
+      "title": "Massive magazine well",
+      "text": "Fat 40 mm rounds stacked in a box magazine give it a huge, blocky lower half, the key to its 'Terminator' look."
+    },
+    {
+      "title": "Break-open barrel",
+      "text": "The barrel can tip open to load extra-long special rounds by hand, a second loading path built into the silhouette."
+    },
+    {
+      "title": "Stock as charging handle",
+      "text": "Pulling the stock charges the weapon, and rails on top take ranging and ballistic sights."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Rheinmetall"
+    ],
+    [
+      "Prototype",
+      "Hydra (concept 2011, shown 2014–16 with Milkor USA)"
+    ],
+    [
+      "Type",
+      "Magazine-fed 40 mm grenade launcher"
+    ],
+    [
+      "Ammunition",
+      "40 mm LV and Rheinmetall 40 mm MV"
+    ],
+    [
+      "Magazine",
+      "4–10 rounds (sources vary)"
+    ],
+    [
+      "Length",
+      "≈850 mm"
+    ],
+    [
+      "Weight",
+      "≈4 kg empty (provisional)"
+    ],
+    [
+      "Range",
+      "≈800–900 m with MV ammunition"
+    ]
+  ],
+  "why": "It turns the single-shot grenade launcher into something closer to a battle rifle, and both the Hydra and SSW40 show how bulky ammunition drives the shape. Strong reference for heavy, near-future infantry weapons.",
+  "sources": [
+    {
+      "title": "Modern Firearms",
+      "url": "https://modernfirearms.net/?p=12651"
+    },
+    {
+      "title": "The Firearm Blog",
+      "url": "https://www.thefirearmblog.com/blog/2022/06/17/rheinmetall-introduces-squad-support-weapon/"
+    },
+    {
+      "title": "The War Zone",
+      "url": "https://www.twz.com/this-new-automatic-grenade-launcher-looks-straight-out-of-terminator"
+    },
+    {
+      "title": "Rheinmetall press release (2025)",
+      "url": "https://www.rheinmetall.com/en/media/news-watch/news/2025/09/2025-09-09-rheinmetall-presents-new-squad-support-weapon-ssw40"
+    }
+  ],
+  "photos": {
+    "search": "Rheinmetall SSW40",
+    "related": {
+      "label": "Related: 40 mm grenades and the M32 launcher the SSW40 is meant to outgun (no free photos of the SSW40 or Hydra exist yet)",
+      "files": [
+        "MK281ammunition.jpg",
+        "M-32 Grenade Launcher.jpg",
+        "40 mm granatrevolver Armscor MGL.jpg"
+      ]
+    }
+  },
+  "gallery": [
+    {
+      "title": "Modern Firearms: Hydra concept, Hydra prototype and SSW40 photos",
+      "url": "https://modernfirearms.net/?p=12651"
+    },
+    {
+      "title": "The War Zone: SSW40 and Hydra photos",
+      "url": "https://www.twz.com/this-new-automatic-grenade-launcher-looks-straight-out-of-terminator"
+    },
+    {
+      "title": "The Firearm Blog: SSW40 at Eurosatory",
+      "url": "https://www.thefirearmblog.com/blog/2022/06/17/rheinmetall-introduces-squad-support-weapon/"
+    },
+    {
+      "title": "Google Images: Rheinmetall Hydra",
+      "url": "https://www.google.com/search?tbm=isch&q=Rheinmetall+Hydra+grenade+launcher"
+    }
+  ],
+  "library": "weapons",
+  "date": "2026-12-10",
+  "readMinutes": 7
+}

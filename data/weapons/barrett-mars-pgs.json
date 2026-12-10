@@ -1,0 +1,115 @@
+{
+  "id": "barrett-mars-pgs",
+  "title": "Barrett / MARS Precision Grenadier System",
+  "subtitle": "Barrett Firearms with MARS Inc. · USA, 2024–25",
+  "type": "Prototype",
+  "studio": "Barrett / MARS Inc.",
+  "designer": "MARS Inc. with Barrett Firearms",
+  "year": 2024,
+  "tags": [
+    "Grenade rifle",
+    "USA",
+    "2020s"
+  ],
+  "story": [
+    "MARS Inc. is a small Montana R&D company known for low-recoil rifles that use a moving, recoiling barrel. For the Army's Precision Grenadier System it teamed up with Barrett, best known for the .50-calibre M82, plus AMTEC for ammunition and Precision Targeting for fire control.",
+    "The team says it designed, built and demonstrated its 30 mm Squad Support Rifle System in six months, showed a model at AUSA in October 2024, and won the Army's xTech Soldier Lethality competition in May 2025, ahead of FN's PGS-001.",
+    "Barrett now markets it as its Precision Grenadier System. It fires a new family of 30×42 mm rounds, including programmable airburst and anti-drone loads, from a five-round magazine, and the Army is still testing it against FN's MTL-30."
+  ],
+  "design": [
+    {
+      "title": "Recoil handled by mechanism",
+      "text": "A long-recoil action and a pneumatic damper soak up the 30 mm round's kick, so the barrel and action travel inside a long receiver."
+    },
+    {
+      "title": "Integrated fire control",
+      "text": "A computer sight ranges the target and sets the airburst point, and the optic is part of the weapon's mass and shape."
+    },
+    {
+      "title": "Bulky but rifle-shaped",
+      "text": "At about 86 cm it keeps the proportions of a heavy rifle, with a short, wide barrel and a magazine ahead of the grip."
+    },
+    {
+      "title": "Barrett DNA",
+      "text": "Its heavy, industrial character echoes Barrett's big-bore rifles."
+    }
+  ],
+  "specs": [
+    [
+      "Makers",
+      "Barrett Firearms, MARS Inc."
+    ],
+    [
+      "Partners",
+      "AMTEC (ammunition), Precision Targeting (fire control)"
+    ],
+    [
+      "Type",
+      "Semi-automatic 30 mm grenade rifle"
+    ],
+    [
+      "Ammunition",
+      "30×42 mm (airburst, HEDP, anti-drone and others)"
+    ],
+    [
+      "Magazine",
+      "5 rounds"
+    ],
+    [
+      "Length",
+      "≈33.9 in (≈86 cm)"
+    ],
+    [
+      "Weight",
+      "≈13.9 lb (≈6.3 kg) with optic"
+    ],
+    [
+      "Milestone",
+      "Won US Army xTech Soldier Lethality, May 2025"
+    ]
+  ],
+  "why": "It is a rare look at a weapon designed around its fire-control computer and smart ammunition, not just the gun. Good reference for believable near-future infantry weapons.",
+  "sources": [
+    {
+      "title": "Barrett",
+      "url": "https://barrett.net/projects/pgs/"
+    },
+    {
+      "title": "SOFREP",
+      "url": "https://sofrep.com/news/the-army-wants-a-drone-killing-grenade-rifle-so-barrett-built-one/"
+    },
+    {
+      "title": "The Firearm Blog",
+      "url": "https://thefirearmblog.com/blog/barrett-unveils-squad-support-rifle-system-ssrs-at-ausa-44816644"
+    }
+  ],
+  "photos": {
+    "search": "Barrett MARS Precision Grenadier System",
+    "related": {
+      "label": "Related: the XM25, the cancelled airburst weapon the Precision Grenadier System succeeds (no free photos of the Barrett/MARS rifle exist yet)",
+      "files": [
+        "Flickr - The U.S. Army - XM-25 Counter Defilade Target Engagement System.jpg",
+        "XM25-1.jpg",
+        "Flickr - The U.S. Army - Testing the new XM-25 weapon system.jpg",
+        "XM25-2.jpg"
+      ]
+    }
+  },
+  "gallery": [
+    {
+      "title": "Barrett: Precision Grenadier System",
+      "url": "https://barrett.net/projects/pgs/"
+    },
+    {
+      "title": "The Firearm Blog: SSRS at AUSA",
+      "url": "https://thefirearmblog.com/blog/barrett-unveils-squad-support-rifle-system-ssrs-at-ausa-44816644"
+    },
+    {
+      "title": "Google Images: Barrett MARS PGS",
+      "url": "https://www.google.com/search?tbm=isch&q=Barrett+MARS+Precision+Grenadier+System+30mm"
+    }
+  ],
+  "library": "weapons",
+  "date": "2026-12-10",
+  "readMinutes": 7
+}

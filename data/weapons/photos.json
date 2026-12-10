@@ -30,13 +30,19 @@
   "stoner-63": ["Stoner 63.JPG", "Stoner 63 Basic component group.png", "Stoner 63 Fixed machinegun.png", "Stoner 63 Light machinegun, magazine-fed.png", "Stoner 63 Light machinegun, belt-fed.png", "Stoner 63 Carbine.png", "Stoner 63 Assault rifle.png", "Stoner 63 cropped.jpg", "Stoner 63 Medium machinegun.png", "Stoner 63 variants at Quantico, 1969.jpg", "Stoner 63 Carbine at the National Firearms Museum.jpg", "National Firearms Museum rifle.jpg"],
   "spiw": ["SPIW.jpg", "SPIW at the National Firearms Museum.jpg", "AAI SPIW rifle 1969.png"],
   "johnson-m1941": ["Johnson M1941 Rifle.JPG", "M1941.jpg", "Johnson M1941 cropped.jpg", "Johnson Automatic rifle.jpg", "M1941rifle in china.jpg", "Netherlands Marine Corps museum small arms.jpg", "Armamento - Museo de Armas de la Nación 48.JPG", "Armamento - Museo de Armas de la Nación 47.JPG", "US-guns-WWII.jpg"],
-  "mars-pistol": [],
+  "mars-pistol": ["MarsAutomaticPistol.jpg"],
   "webley-fosbery": ["Webley-Fosbery Handgun.jpg", "Webley Fosbery Revolver.jpg", "Webley-Fosbery.jpg", "Webley-Fosbery.png", "Mauser Zig-Zag&Webley-Fosbery.jpg", "Webley-Fosbery short bbl.jpg", "Webley-Fosbery Patent.jpg"],
   "lahti-l-39": ["Lahti L-39 Mikkeli 2.JPG", "Lahti L-39 Finnish Anti-Materiel Rifle-collector.jpg", "Lahti L-39 Mikkeli 1.JPG", "Finnish Lahti L-39 20mm anti-tank rifle 2.JPG", "Finnish Lahti L-39 20mm anti-tank rifle 3.JPG", "Lahti L-39 Mikkeli 6.JPG", "Lahti L-39 toolkit.JPG", "Lahti L-39 anti-tank gun in original transport box.jpg", "Lahti L-39 (Kuuterselkä 1944 memorial zone).jpg", "Finnish Armoured Jägers carrying a Lahti L-39 anti-tank gun, 1941 (cropped).jpg", "Lahti L-39 anti-tank gun mounted to be used as an anti-aircraft weapon, 1942.jpg", "Lahti L-39 Mikkeli 3.JPG"],
   "fn-p90": ["FN-P90.PNG", "P90.png", "P90--.png", "FN-P90.JPG", "FN P90 smg.png", "FN-P90 2.jpg", "Liège, Musée des armes, Grand Curtius. FN-Herstal SA pistolet-mitrailleur P90, 2008 (006), Herstal SA fusil d'assaut F2000, 2008 (007).JPG", "P90 Cyprus.jpg", "5.7-L191.jpg", "P90MadMike.jpg", "P90 buzos tacticos.jpg"],
   "steyr-acr": ["Steyr-Mannlicher ACR Rifle.jpg", "Evers Steyr ACR MOD noBG.png", "Steyr ACR layout schematic.png"],
   "calico-m960": ["Calico M960 SMG.jpg", "M105calico4143.jpg", "Calico M950.jpg", "Calico Systems M951 &Thompson 1921 with 50 round drum on the side.jpg", "Firearms (joelogon).jpg"],
-  "metal-storm": [],
+  "metal-storm": ["MAUL shotgun.PNG"],
   "huot-automatic-rifle": ["Huot and Lewis - 1.jpg", "Huot and Lewis - 2.png", "Huot breech.jpg", "Major Robert Blair with Huot.jpg", "Huot and Lewis.png"],
-  "pancor-jackhammer": []
+  "pancor-jackhammer": ["Jackhammer draw.jpg", "Jackhammer blow.jpg"],
+  "kolibri-pistol": ["Kolibri Pistol, AM.059256, 01.jpg", "Kolibri Pistol, AM.059256, 03.jpg", "Kolibri Pistol, AM.059256, 02.jpg", "Pistol Kolibri (19890833309).jpg", "2mm kolibri.jpg", "2mm Kolibri dimensions.jpg"],
+  "aps-underwater-rifle": ["APS underwater rifle REMOV.jpg", "APS underwater assault rifle at Tula State Museum of Weapons 01.jpg", "APS underwater assault rifle at Tula State Museum of Weapons 02.jpg", "APS underwater assault rifle at Interpolitex-2016 01.jpg", "APS underwater assault rifle at Interpolitex-2016 02.jpg", "Подводный автомат АПС - ЦНИИТОЧМАШ 02.jpg", "Подводный автомат АПС - ЦНИИТОЧМАШ 01.jpg", "Tula State Museum of Weapons (79-64).jpg", "APS and SPP-1m with flechettes at IDEX 2013.jpg", "АПС - Тренировка противодиверсионного отряда Тихоокеанского флота по отработке навыков ведения подводного боя 01.jpg", "АПС - Тренировка противодиверсионного отряда Тихоокеанского флота по отработке навыков ведения подводного боя 02.jpg", "Aps protei ida71 00.jpg"],
+  "rheinmetall-ssw40": [],
+  "fn-mtl-30": [],
+  "m32a1-mgl": ["M-32 Grenade Launcher.jpg", "40 mm granatrevolver Armscor MGL.jpg", "U S FASTEUR Marine fires an M32A1 grenade launcher (9383373).jpg", "Marine loading M32 grenade launcher.jpg", "M32 Grenade Loading.jpg", "Milkor MGL in French service.jpg", "110113-M-9861A-039 (5355006894).jpg", "40 mm granatrevolver Armscor MGL (2).jpg", "40 mm granatrevolver Armscor MGL (3).jpg", "40 mm granatrevolver Armscor MGL (4).jpg", "Milkor GL.jpg", "Marines checking Colombian Milkor MGL Grenade Launcher.jpg"],
+  "barrett-mars-pgs": []
 }

@@ -1,0 +1,112 @@
+{
+  "id": "m32a1-mgl",
+  "title": "M32A1 Multi-shot Grenade Launcher",
+  "subtitle": "Andries Piek (MGL) · Milkor USA for the US Marine Corps, 2010s",
+  "type": "Production",
+  "studio": "Milkor USA",
+  "designer": "Andries C. Piek",
+  "year": 2011,
+  "tags": [
+    "Grenade launcher",
+    "South Africa / USA",
+    "2010s"
+  ],
+  "story": [
+    "The weapon traces back to South Africa. Andries Piek designed the Milkor (Armscor) MGL, a six-shot revolver grenade launcher, around 1980, reportedly inspired after seeing a revolving gas launcher in the film The Dogs of War. It entered service in 1983, and more than 50,000 have been made.",
+    "US Marine Corps gunners pushed for a multi-shot launcher, and in 2005 the Corps bought about 200 MGL-140s as the M32. In 2010 Milkor USA won the Marines' multi-shot launcher competition with a version of SOCOM's Mk 14, which became the M32A1.",
+    "Like a revolver, it fires six 40 mm grenades as fast as the trigger is pulled, giving a squad a burst of indirect fire without a heavy belt-fed launcher."
+  ],
+  "design": [
+    {
+      "title": "A giant revolver",
+      "text": "The fat six-shot cylinder in the middle is the whole identity of the weapon."
+    },
+    {
+      "title": "Spring-driven cylinder",
+      "text": "The cylinder is wound like a clock spring when loaded, and turns itself after each shot."
+    },
+    {
+      "title": "Long, skeletal frame",
+      "text": "A rail-covered frame, folding stock and front grip are built around that cylinder."
+    },
+    {
+      "title": "Tall sight for high arcs",
+      "text": "A raised optic sight lets the gunner aim at the steep angles 40 mm grenades fly."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Andries C. Piek (MGL, 1980)"
+    ],
+    [
+      "Maker",
+      "Milkor (South Africa), Milkor USA"
+    ],
+    [
+      "Type",
+      "Six-shot revolver grenade launcher"
+    ],
+    [
+      "Ammunition",
+      "40×46 mm LV (M32A1 also medium velocity)"
+    ],
+    [
+      "Capacity",
+      "6 rounds"
+    ],
+    [
+      "Weight",
+      "≈5.3 kg (MGL)"
+    ],
+    [
+      "US service",
+      "M32 2005; M32A1 from 2010–12"
+    ]
+  ],
+  "why": "It is one of the most recognisable shapes in modern infantry weapons, a 19th-century revolver idea scaled up to 40 mm. A classic reference for heavy, chunky weapon silhouettes.",
+  "sources": [
+    {
+      "title": "Wikipedia: Milkor MGL",
+      "url": "https://en.wikipedia.org/wiki/Milkor_MGL"
+    },
+    {
+      "title": "Forgotten Weapons",
+      "url": "https://forgottenweapons.com/milkor-m32-and-m32a1-40mm-grenade-launchers"
+    },
+    {
+      "title": "Defense Industry Daily",
+      "url": "https://www.defenseindustrydaily.com/?p=2042"
+    }
+  ],
+  "photos": {
+    "search": "M32A1 grenade launcher",
+    "files": [
+      "M-32 Grenade Launcher.jpg",
+      "40 mm granatrevolver Armscor MGL.jpg",
+      "U S FASTEUR Marine fires an M32A1 grenade launcher (9383373).jpg",
+      "Marine loading M32 grenade launcher.jpg",
+      "M32 Grenade Loading.jpg",
+      "Milkor MGL in French service.jpg",
+      "110113-M-9861A-039 (5355006894).jpg",
+      "40 mm granatrevolver Armscor MGL (2).jpg",
+      "40 mm granatrevolver Armscor MGL (3).jpg",
+      "40 mm granatrevolver Armscor MGL (4).jpg",
+      "Milkor GL.jpg",
+      "Marines checking Colombian Milkor MGL Grenade Launcher.jpg"
+    ]
+  },
+  "gallery": [
+    {
+      "title": "Forgotten Weapons: M32 and M32A1",
+      "url": "https://forgottenweapons.com/milkor-m32-and-m32a1-40mm-grenade-launchers"
+    },
+    {
+      "title": "Google Images: M32A1",
+      "url": "https://www.google.com/search?tbm=isch&q=M32A1+grenade+launcher"
+    }
+  ],
+  "library": "weapons",
+  "date": "2026-12-10",
+  "readMinutes": 7
+}

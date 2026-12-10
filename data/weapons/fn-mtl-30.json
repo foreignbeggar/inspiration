@@ -1,0 +1,115 @@
+{
+  "id": "fn-mtl-30",
+  "title": "FN MTL-30",
+  "subtitle": "FN America · Precision Grenadier System, USA, 2025",
+  "type": "Prototype",
+  "studio": "FN America",
+  "designer": "FN America",
+  "year": 2025,
+  "tags": [
+    "Grenade launcher",
+    "USA",
+    "2020s"
+  ],
+  "story": [
+    "The US Army wants a Precision Grenadier System to replace its 40 mm launchers: a shoulder-fired, magazine-fed, semi-automatic weapon with its own fire control and smart ammunition, able to hit troops behind cover and small drones. It follows the cancelled XM25.",
+    "FN's first entry, the PGS-001, was a finalist in the Army's 2024–25 xTech competition, which Barrett and MARS won. FN then refined it into the MTL-30 (Multi-purpose Tactical Launcher, 30 mm) and in October 2025 received a roughly $2 million Army prototype award to keep developing it.",
+    "It fires 30 mm medium-velocity grenades on a flat trajectory to about 500 m, from 3- or 5-round magazines. FN kept the controls, grip and stock close to the M4 so soldiers already know how to use it. The Army has not yet made a final production choice."
+  ],
+  "design": [
+    {
+      "title": "An oversized rifle",
+      "text": "It looks like a scaled-up carbine rather than a launcher, with a long top rail and M-LOK handguard."
+    },
+    {
+      "title": "Short, fat barrel and big muzzle",
+      "text": "The 30 mm bore and large muzzle device give it a stubby, heavy front end."
+    },
+    {
+      "title": "Familiar controls",
+      "text": "Grip, trigger, selector and stock follow the M4, a deliberate choice to cut training time."
+    },
+    {
+      "title": "Compact for its calibre",
+      "text": "At about 89 cm and 4.5 kg it is lighter and shorter than the XM25 it effectively succeeds."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "FN America (South Carolina)"
+    ],
+    [
+      "Program",
+      "US Army Precision Grenadier System"
+    ],
+    [
+      "Type",
+      "Semi-automatic 30 mm grenade launcher"
+    ],
+    [
+      "Magazine",
+      "3 or 5 rounds"
+    ],
+    [
+      "Length",
+      "≈35 in (≈89 cm)"
+    ],
+    [
+      "Weight",
+      "≈10 lb (≈4.5 kg)"
+    ],
+    [
+      "Effective range",
+      "≈500 m"
+    ]
+  ],
+  "why": "It shows where infantry weapons are heading: small explosive rounds, airburst fuzes and drone defence in a rifle-shaped package. Good reference for near-future and sci-fi military gear that still needs to feel plausible.",
+  "sources": [
+    {
+      "title": "FN America",
+      "url": "https://fnamerica.com/products/military/fn-mtl-30/"
+    },
+    {
+      "title": "The War Zone",
+      "url": "https://www.twz.com/land/fn-americas-futuristic-mtl-30-grenade-launcher-moves-forward-with-new-army-contract"
+    },
+    {
+      "title": "Army Recognition",
+      "url": "https://armyrecognition.com/news/army-news/2025/fn-america-displays-mtl-30-grenade-launcher-at-ausa-2025-following-2m-us-army-prototype-award"
+    }
+  ],
+  "photos": {
+    "search": "FN MTL-30",
+    "related": {
+      "label": "Related: the XM25, the cancelled airburst weapon the Precision Grenadier System succeeds (no free photos of the MTL-30 exist yet)",
+      "files": [
+        "PEO XM25 Grenade Launcher.jpg",
+        "PEO XM25 CDTES.jpg",
+        "XM25 Individual Airburst Weapon System.jpg",
+        "XM25 July 2009.jpg"
+      ]
+    }
+  },
+  "gallery": [
+    {
+      "title": "FN America: MTL-30 product page",
+      "url": "https://fnamerica.com/products/military/fn-mtl-30/"
+    },
+    {
+      "title": "The War Zone: MTL-30 photos",
+      "url": "https://www.twz.com/land/fn-americas-futuristic-mtl-30-grenade-launcher-moves-forward-with-new-army-contract"
+    },
+    {
+      "title": "Soldier Systems: MTL-30 at AUSA 25",
+      "url": "https://soldiersystems.net/2025/10/17/ausa-25-fn-multi-purpose-tactical-launcher-30mm-mtl-30/"
+    },
+    {
+      "title": "Google Images: FN MTL-30",
+      "url": "https://www.google.com/search?tbm=isch&q=FN+MTL-30"
+    }
+  ],
+  "library": "weapons",
+  "date": "2026-12-10",
+  "readMinutes": 7
+}

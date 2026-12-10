@@ -39,5 +39,11 @@
   {"id": "steyr-acr", "title": "Steyr ACR", "studio": "Steyr Mannlicher", "designer": "Steyr Mannlicher", "year": 1989, "type": "Prototype", "date": "2026-12-10"},
   {"id": "calico-m960", "title": "Calico M960", "studio": "Calico Light Weapons Systems", "designer": "Calico Light Weapons Systems", "year": 1985, "type": "Production", "date": "2026-12-10"},
   {"id": "metal-storm", "title": "Metal Storm", "studio": "Metal Storm Ltd", "designer": "Mike O'Dwyer", "year": 1997, "type": "Prototype", "date": "2026-12-10"},
-  {"id": "huot-automatic-rifle", "title": "Huot Automatic Rifle", "studio": "Dominion Rifle Factory, Quebec", "designer": "Joseph Alphonse Huot", "year": 1916, "type": "Prototype", "date": "2026-12-10"}
+  {"id": "huot-automatic-rifle", "title": "Huot Automatic Rifle", "studio": "Dominion Rifle Factory, Quebec", "designer": "Joseph Alphonse Huot", "year": 1916, "type": "Prototype", "date": "2026-12-10"},
+  {"id": "kolibri-pistol", "title": "Kolibri Pistol", "studio": "Georg Grabner", "designer": "Franz Pfannl, Georg Grabner", "year": 1914, "type": "Production", "date": "2026-12-10"},
+  {"id": "aps-underwater-rifle", "title": "APS Underwater Rifle", "studio": "TsNIITochMash / Tula Arms Plant", "designer": "Vladimir Simonov", "year": 1975, "type": "Production", "date": "2026-12-10"},
+  {"id": "rheinmetall-ssw40", "title": "Rheinmetall SSW40 (and Hydra)", "studio": "Rheinmetall", "designer": "Rheinmetall (Hydra with Milkor USA)", "year": 2022, "type": "Prototype", "date": "2026-12-10"},
+  {"id": "fn-mtl-30", "title": "FN MTL-30", "studio": "FN America", "designer": "FN America", "year": 2025, "type": "Prototype", "date": "2026-12-10"},
+  {"id": "m32a1-mgl", "title": "M32A1 Multi-shot Grenade Launcher", "studio": "Milkor USA", "designer": "Andries C. Piek", "year": 2011, "type": "Production", "date": "2026-12-10"},
+  {"id": "barrett-mars-pgs", "title": "Barrett / MARS Precision Grenadier System", "studio": "Barrett / MARS Inc.", "designer": "MARS Inc. with Barrett Firearms", "year": 2024, "type": "Prototype", "date": "2026-12-10"}
 ]
