@@ -1,0 +1,125 @@
+{
+  "id": "lockheed-c-130-hercules",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Lockheed C-130 Hercules",
+  "subtitle": "Willis Hawkins for Lockheed · USA, 1954 (C-130J from 1996)",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Transport",
+  "studio": "Lockheed / Lockheed Martin",
+  "designer": "Willis Hawkins (original design team lead)",
+  "year": 1954,
+  "tags": [
+    "Transport",
+    "USA",
+    "1950s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In February 1951, during the Korean War, the US Air Force issued a requirement for a new transport that could carry troops, cargo and wounded into rough forward airstrips. Lockheed won the contract in July 1951 with a design that was built for the job from the start, rather than adapted from an airliner.",
+    "Willis Hawkins led the design team behind the L-206 proposal; Kelly Johnson disliked the slow, unarmed concept but signed it anyway. The first YC-130 flew from Burbank to Edwards Air Force Base on 23 August 1954, production moved to Marietta, Georgia, and the C-130A entered service in December 1956.",
+    "The Hercules grew into gunships, tankers, rescue, ski-equipped polar and weather aircraft, and passed 70 years in production in 2024. Its current form, the C-130J Super Hercules, first flew on 5 April 1996 with new engines, six-blade propellers and a two-pilot digital cockpit, entered service in 1999, and is flown by many air forces in standard and stretched C-130J-30 lengths."
+  ],
+  "design": [
+    {
+      "title": "High wing, low belly",
+      "text": "The straight wing sits on top of the fuselage, which keeps the engines high above debris and lets the cargo floor sit close to the ground. The result is a deep, boxy body that hangs below a long, flat wing."
+    },
+    {
+      "title": "Upswept tail and rear ramp",
+      "text": "The rear fuselage sweeps up sharply into a tall fin, opening space for a hinged ramp and door that can be lowered on the ground or in flight. This upsweep is the signature of the Hercules profile and of most tactical transports since."
+    },
+    {
+      "title": "Four turboprops in a row",
+      "text": "Four turboprop nacelles hang under the wing, the J model with Rolls-Royce AE 2100D3 engines and six-blade composite scimitar propellers. Those curved blades, replacing the older four-blade props, are the quickest way to tell a C-130J apart."
+    },
+    {
+      "title": "Blister-mounted landing gear",
+      "text": "The main wheels retract into fairings on the sides of the lower fuselage instead of into the wing. These blisters give the body its bulging lower flanks and keep the cargo hold free of wheel wells."
+    },
+    {
+      "title": "Glazed nose and two-pilot flight deck",
+      "text": "A blunt, heavily glazed cockpit sits above a rounded radar nose, giving crews a wide view for low-level flying. In the C-130J the deck was redesigned for two pilots with head-up displays, dropping the navigator and flight engineer stations."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Willis Hawkins (design team lead, 1951)"
+    ],
+    [
+      "Maker",
+      "Lockheed, now Lockheed Martin (Marietta, Georgia)"
+    ],
+    [
+      "Crew",
+      "C-130J: 2 pilots in the flight deck, loadmaster in the cargo hold (earlier models: 5)"
+    ],
+    [
+      "Length",
+      "≈29.8 m (C-130J); ≈34.7 m (C-130J-30)"
+    ],
+    [
+      "Wingspan",
+      "≈40.4 m"
+    ],
+    [
+      "Height",
+      "≈11.8–12 m (sources vary)"
+    ],
+    [
+      "Weight class",
+      "C-130J: ≈34 t empty, ≈74–79 t max takeoff (sources vary)"
+    ],
+    [
+      "Engine",
+      "Four wing-mounted turboprops: Allison T56 (original), Rolls-Royce AE 2100D3 with six-blade Dowty R391 propellers (C-130J)"
+    ],
+    [
+      "First flight / Introduced",
+      "YC-130: 23 August 1954 / 1956; C-130J: 5 April 1996 / 1999"
+    ]
+  ],
+  "why": "The C-130 set the layout every tactical transport since has followed: high wing, low floor, upswept tail with a ramp, and main gear in side blisters. Seventy years of continuous production and dozens of variants make it the longest-produced military aircraft and a baseline reference for utilitarian airframe design.",
+  "sources": [
+    {
+      "title": "Wikipedia: Lockheed C-130 Hercules",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules"
+    },
+    {
+      "title": "Wikipedia: Lockheed Martin C-130J Super Hercules",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_C-130J_Super_Hercules"
+    },
+    {
+      "title": "Air Mobility Command: C-130 Hercules fact sheet",
+      "url": "https://www.amc.af.mil/About-Us/Fact-Sheets/Display/Article/2848932/c-130-hercules/"
+    },
+    {
+      "title": "National Museum of the USAF: Lockheed C-130E Hercules",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195985/lockheed-c-130e-hercules/"
+    },
+    {
+      "title": "Lockheed Martin: C-130J Super Hercules",
+      "url": "https://www.lockheedmartin.com/en-us/products/c130.html"
+    }
+  ],
+  "photos": {
+    "search": "C-130J Super Hercules aircraft"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Lockheed Martin: C-130J Super Hercules product page and mission videos",
+      "url": "https://www.lockheedmartin.com/en-us/products/c130.html"
+    },
+    {
+      "title": "National Museum of the USAF: C-130E Hercules on display",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195985/lockheed-c-130e-hercules/"
+    },
+    {
+      "title": "National Museum of the USAF: AC-130A gunship on display",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/197558/lockheed-ac-130a-hercules/"
+    }
+  ]
+}

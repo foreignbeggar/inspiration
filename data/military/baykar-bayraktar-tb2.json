@@ -1,0 +1,121 @@
+{
+  "id": "baykar-bayraktar-tb2",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Baykar Bayraktar TB2",
+  "subtitle": "Selçuk Bayraktar for Baykar · Turkey, 2014",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Drone",
+  "studio": "Baykar",
+  "designer": "Selçuk Bayraktar",
+  "year": 2014,
+  "tags": [
+    "Drone",
+    "Turkey",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "When the United States declined to sell armed drones to Turkey, the country's defence procurement agency asked the family firm Baykar to build its own. Baykar had already supplied the smaller Bayraktar TB1 to the Turkish Army in 2011, and the TB2 was its answer to the need for a medium-altitude, long-endurance aircraft that could carry light precision weapons.",
+    "The programme was led by Selçuk Bayraktar, an MIT-trained engineer, working with his brother Haluk, who runs the company. The TB2 first flew in August 2014, and in December 2015 a video showed it firing a Roketsan munition. The Turkish forces put it into service the same decade, and a satellite-linked TB2S flew in December 2020.",
+    "The TB2 became Turkey's best-known defence export, sold to more than thirty countries including Ukraine, Azerbaijan, Qatar, Pakistan and Croatia, and it became a symbol of the war in Ukraine in 2022. Baykar kept developing it with a turbocharged version shown in 2025 and the larger carrier-capable TB3 as its successor."
+  ],
+  "design": [
+    {
+      "title": "Small, light-aircraft scale",
+      "text": "With a wingspan of about 12 m on a body of about 6.5 m, the TB2 sits closer to a light sport aircraft than to the big American drones. That compact scale, and a weight of only about 700 kg loaded, give it a lean and almost toy-like look on the runway."
+    },
+    {
+      "title": "Twin booms and inverted V-tail",
+      "text": "Two thin booms run back from the wing to an inverted V-tail, leaving a clear space behind the fuselage. The pusher propeller turns in that gap, so the rear view is an open frame rather than a solid tail cone."
+    },
+    {
+      "title": "Pusher piston engine",
+      "text": "A 100 hp piston engine in the back of the body drives a two-blade, variable-pitch propeller. Putting it at the rear keeps the nose clean for sensors and gives the body a tapered, teardrop shape."
+    },
+    {
+      "title": "Composite monocoque",
+      "text": "The airframe is mostly carbon-fibre composite, with machined aluminium only at the joints, and the wing, booms and tail come off for road transport. The smooth moulded skin and the visible break lines between modules shape its surfaces."
+    },
+    {
+      "title": "Chin sensor and four light hardpoints",
+      "text": "A gimballed camera ball hangs under the nose, and four underwing hardpoints carry small guided munitions such as the MAM-L. Together with the fixed tricycle landing gear, these few hanging parts are the only interruptions to its clean outline."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Selçuk Bayraktar"
+    ],
+    [
+      "Maker",
+      "Baykar"
+    ],
+    [
+      "Crew",
+      "None on board; ground station with pilot, payload operator and mission commander"
+    ],
+    [
+      "Length",
+      "≈6.5 m (≈6.4 m per Baykar, sources vary)"
+    ],
+    [
+      "Wingspan",
+      "≈12 m"
+    ],
+    [
+      "Height",
+      "≈2.2 m"
+    ],
+    [
+      "Weight class",
+      "≈700 kg max takeoff; ≈150 kg payload"
+    ],
+    [
+      "Engine",
+      "Single 100 hp piston engine (Rotax 912 iS or Baykar TM100), rear pusher propeller between twin booms"
+    ],
+    [
+      "Main armament",
+      "MAM-C, MAM-L, L-UMTAS (four hardpoints)"
+    ],
+    [
+      "Airframe",
+      "Carbon-fibre composite with machined aluminium joints"
+    ],
+    [
+      "First flight / Introduced",
+      "August 2014 / 2014"
+    ]
+  ],
+  "why": "The TB2 showed that a mid-sized country could build an armed drone at light-aircraft scale and sell it widely, and it became the most visible drone of the early 2020s. Its twin-boom, pusher, inverted-V layout is now a common reference for compact armed drones and a direct ancestor of Baykar's TB3.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2"
+    },
+    {
+      "title": "Baykar: Bayraktar TB2",
+      "url": "https://baykartech.com/en/uav/bayraktar-tb2/"
+    },
+    {
+      "title": "Migflug: Bayraktar TB2 history and design",
+      "url": "https://migflug.com/he/?p=20655"
+    }
+  ],
+  "photos": {
+    "search": "Bayraktar TB2 drone"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Baykar: TB2 product page with flight photos and 360° viewer",
+      "url": "https://baykartech.com/en/uav/bayraktar-tb2/"
+    },
+    {
+      "title": "Migflug: TB2 photos on the ground, with munitions and on parade",
+      "url": "https://migflug.com/he/?p=20655"
+    }
+  ]
+}
