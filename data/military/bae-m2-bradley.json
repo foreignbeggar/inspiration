@@ -1,0 +1,117 @@
+{
+  "id": "bae-m2-bradley",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "M2 Bradley",
+  "subtitle": "FMC for the US Army · United States, 1981",
+  "type": "Production",
+  "studio": "FMC (later United Defense, now BAE Systems)",
+  "designer": "FMC design team (XM723 / XM2 programme)",
+  "year": 1981,
+  "domain": "Ground",
+  "role": "IFV",
+  "tags": [
+    "IFV",
+    "United States",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The US Army wanted a fighting vehicle that could carry infantry alongside its new main battle tanks, something the M113 carrier was too slow for, and it was also answering the Soviet BMP. After the MICV-65 effort of the 1960s produced rejected designs, the MICV-70 competition of 1972 picked FMC's XM723.",
+    "The XM723 ran over its weight and size targets and its 20 mm gun disappointed, so the project changed course: it split into the XM2 infantry vehicle and the XM3 cavalry scout, armed with a 25 mm Bushmaster and twin TOW launchers. Fourteen prototypes were delivered in 1978–79, production was approved in 1980, and the vehicle was named after General Omar Bradley.",
+    "The first units reached the 2nd Armored Division in 1981 and the vehicle's live-fire testing became famous through Col. James Burton's account, later the film The Pentagon Wars. Later marks added steel and reactive armour, digital systems and, in the M2A4, a stronger drivetrain and engine, and BAE Systems now builds it in York, Pennsylvania, while the Army works toward its XM30 replacement."
+  ],
+  "design": [
+    {
+      "title": "Tall box with a big turret",
+      "text": "The Bradley is a tall, broad box, about 3 m high and 3.6 m wide, with a large turret centred on the roof. The proportions make it look heavy and upright, more like a small tank than a troop carrier."
+    },
+    {
+      "title": "Engine forward, troops aft",
+      "text": "The driver sits at the front left beside a Cummins diesel at the front right, with the turret in the middle and the troop compartment behind. A large hydraulic ramp fills the rear face, so the back of the hull reads as one big door."
+    },
+    {
+      "title": "Aluminium hull, layered over",
+      "text": "The hull is welded aluminium with spaced laminate panels, and later versions add bolted steel appliqué plates and reactive armour blocks. These layers change the clean early surfaces into a heavily panelled, bolted-on look that is the Bradley most people picture today."
+    },
+    {
+      "title": "Turret with a missile box",
+      "text": "A 25 mm M242 Bushmaster and coaxial machine gun sit in the turret, with a twin TOW launcher box folded against the turret side. That box, plus the four-barrel smoke launchers, is the detail that most defines its profile."
+    },
+    {
+      "title": "From firing ports to plated sides",
+      "text": "Early M2s had six firing ports for modified rifles along the sides and rear, a nod to the BMP. The A2 plated most of them over, leaving only two in the ramp, so the sides went from punctured to solid as the armour grew."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "FMC design team (XM723 / XM2)"
+    ],
+    [
+      "Maker",
+      "FMC, then United Defense, now BAE Systems"
+    ],
+    [
+      "Crew",
+      "3 (driver front left, commander, gunner) + 6–7 troops on benches at rear"
+    ],
+    [
+      "Length / Width / Height",
+      "≈6.55 m · ≈3.6 m · ≈2.98 m"
+    ],
+    [
+      "Weight class",
+      "≈25 t early, ≈30+ t with later armour (sources vary)"
+    ],
+    [
+      "Engine",
+      "Cummins VTA-903T diesel, front right of hull"
+    ],
+    [
+      "Main armament",
+      "25 mm M242 Bushmaster, TOW launcher, M240C coaxial"
+    ],
+    [
+      "Hull",
+      "Welded aluminium with spaced laminate, steel appliqué and optional ERA"
+    ],
+    [
+      "Introduced",
+      "1981"
+    ]
+  ],
+  "why": "The Bradley set the pattern for the heavy Western IFV, carrying a full squad with a turret-mounted cannon and anti-tank missiles alongside main battle tanks. Its slow growth from smooth aluminium box to layered, armour-clad vehicle is a good study in how armour packages reshape a design over decades, and it is the benchmark its planned XM30 successor is measured against.",
+  "sources": [
+    {
+      "title": "Wikipedia: M2 Bradley",
+      "url": "https://en.wikipedia.org/wiki/M2_Bradley"
+    },
+    {
+      "title": "Tanks Encyclopedia: M2 Bradley",
+      "url": "https://www.tanks-encyclopedia.com/coldwar/US/M2-Bradley.php"
+    },
+    {
+      "title": "BAE Systems: Bradley Fighting Vehicle",
+      "url": "https://www.baesystems.com/en-us/product/bradley-fighting-vehicle"
+    }
+  ],
+  "photos": {
+    "search": "M2 Bradley fighting vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Tanks Encyclopedia: M2 Bradley history and variants",
+      "url": "https://www.tanks-encyclopedia.com/coldwar/US/M2-Bradley.php"
+    },
+    {
+      "title": "BAE Systems: Bradley Fighting Vehicle family",
+      "url": "https://www.baesystems.com/en-us/product/bradley-fighting-vehicle"
+    },
+    {
+      "title": "Army Recognition: Bradley M2A4",
+      "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2020/bae-systems-bradley-m2-a4-tracked-armored-ifv-us-army"
+    }
+  ]
+}

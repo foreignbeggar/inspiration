@@ -1,0 +1,120 @@
+{
+  "id": "bofors-strv-103",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Stridsvagn 103 'S-tank'",
+  "subtitle": "Sven Berge for Bofors · Sweden, 1967",
+  "type": "Production",
+  "studio": "Bofors (with Volvo and Landsverk)",
+  "designer": "Sven Berge",
+  "year": 1967,
+  "domain": "Ground",
+  "role": "Tank",
+  "tags": [
+    "Tank",
+    "Sweden",
+    "1960s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In the 1950s the Swedish Army wanted a tank of about 30 tonnes with a strong gun, armour and mobility. Studies of combat losses showed how much a tank's height decided whether it got hit, so in 1956 engineer Sven Berge proposed 'Alternative S': a tank with no turret at all, its gun fixed in the hull.",
+    "A contract for two prototype hulls, S1 and S2, followed in February 1958 and Parliament backed the idea that year. Bofors led the work and the gun stabilisation concept, Volvo the engine system and Landsverk the drive trains; ten pre-series vehicles were ordered in 1960, production prototypes were ready in 1961 and the tank was shown publicly in spring 1963.",
+    "Production of 290 tanks ran from 1967 to 1971. The B model brought a stronger gas turbine and more gun elevation, and the 1986–88 C upgrade added a new diesel, a laser rangefinder, fuel cans as extra side protection and a dozer blade on every tank. The S-tank left Swedish service in 1997, when the Strv 121, leased Leopard 2A4s, took over."
+  ],
+  "design": [
+    {
+      "title": "A tank without a turret",
+      "text": "The 105 mm gun is fixed in the hull and the whole vehicle points it: the tracks traverse it and the hydropneumatic suspension tilts the hull to elevate. Removing the turret produces a body about 2.1 m tall, one of the lowest main battle tank profiles ever built."
+    },
+    {
+      "title": "One long wedge",
+      "text": "With no turret, the whole tank becomes one low, wedge-like hull with the barrel projecting straight ahead. It reads as a pure doorstop shape with a spike, with nothing standing proud of the roof but the commander's cupola."
+    },
+    {
+      "title": "Crew in the middle, gun runs through",
+      "text": "The commander and the gunner/driver sit side by side sharing controls, while the third crewman faces backwards and can drive the tank in reverse at full speed. The gun runs back through the vehicle to an autoloader and ammunition at the rear, outside the crew space, which sets the whole internal layout."
+    },
+    {
+      "title": "Twin powerplant",
+      "text": "A diesel paired with a gas turbine drives it, first Rolls-Royce and Boeing units, later Caterpillar and Detroit Diesel. Pairing two very different engines in one hull is among the S-tank's most unusual engineering traits."
+    },
+    {
+      "title": "Add-ons that change the face",
+      "text": "A dozer blade, a flotation screen that could be raised around the upper hull, external fuel cans on the 103C and a wartime slat grid at the front all altered its silhouette. These kit pieces give the otherwise clean wedge a busy, utilitarian edge in later photos."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Sven Berge"
+    ],
+    [
+      "Makers",
+      "Bofors (vehicle, gun), Volvo (engines), Landsverk (drive trains)"
+    ],
+    [
+      "Crew",
+      "3: commander and gunner/driver side by side, rear-facing driver/radio operator"
+    ],
+    [
+      "Length / Width / Height",
+      "≈7.6 m hull, ≈9.0 m with gun · ≈3.3–3.8 m (by version, sources vary) · ≈2.14 m to cupola"
+    ],
+    [
+      "Weight class",
+      "≈38–42.5 t (by version, sources vary)"
+    ],
+    [
+      "Powerplant",
+      "Diesel + gas turbine (Rolls-Royce K60 / Boeing, later Detroit Diesel 6V53T / Caterpillar 553)"
+    ],
+    [
+      "Main armament",
+      "Bofors 105 mm L/62 rifled gun, fixed in hull, with autoloader"
+    ],
+    [
+      "Introduced",
+      "Shown 1963; production 1967–71"
+    ]
+  ],
+  "why": "The S-tank is the boldest rethink of tank layout from the Cold War: it proved that removing the turret could drop height dramatically while keeping a powerful gun and an autoloader. It remains a key reference for turretless, low-profile and crew-in-hull concepts, and its wedge silhouette is still one of the most recognisable shapes in armour design.",
+  "sources": [
+    {
+      "title": "Wikipedia: Stridsvagn 103",
+      "url": "https://en.wikipedia.org/wiki/Stridsvagn_103"
+    },
+    {
+      "title": "Hans Högman: Swedish tanks, Strv 103",
+      "url": "https://hhogman.se/tanks-4-swe.htm"
+    }
+  ],
+  "photos": {
+    "search": "Stridsvagn 103 S-tank"
+  },
+  "videos": [
+    {
+      "id": "IG165a_ygek",
+      "title": "Inside the Chieftain's Hatch: Strv 103C part 1",
+      "channel": "World of Tanks North America"
+    },
+    {
+      "id": "59WYcjlnf-U",
+      "title": "Inside the Chieftain's Hatch: Strv 103C part 2",
+      "channel": "World of Tanks North America"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Hans Högman: Strv 103 versions and photos",
+      "url": "https://hhogman.se/tanks-4-swe.htm"
+    },
+    {
+      "title": "World of Tanks: Strv 103 360° interior tour",
+      "url": "https://worldoftanks.eu/en/news/archive/virtually-inside-tanks-stank-360/"
+    },
+    {
+      "title": "Armorama: Strv 103 feature",
+      "url": "https://archive.armorama.com/features/7544/index.htm"
+    }
+  ]
+}
