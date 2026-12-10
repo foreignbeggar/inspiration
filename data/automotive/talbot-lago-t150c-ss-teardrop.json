@@ -1,0 +1,55 @@
+{
+  "id": "talbot-lago-t150c-ss-teardrop",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Talbot-Lago T150-C SS Teardrop",
+  "subtitle": "Joseph Figoni for Figoni et Falaschi · Paris, 1937",
+  "type": "Production",
+  "studio": "Figoni et Falaschi",
+  "designer": "Joseph (Giuseppe) Figoni",
+  "year": 1937,
+  "tags": ["Figoni et Falaschi", "France", "1930s"],
+  "readMinutes": 7,
+  "story": [
+    "In 1936 the Venetian-born engineer Antonio 'Tony' Lago took control of the French arm of the collapsed Sunbeam-Talbot-Darracq group and set out to make Talbot a sporting name again. With engineer Walter Becchia he developed a 4-litre six with an aluminium hemispherical head, raced it under the new sports-car rules, and at the 1936 Paris Salon offered its ultimate road version: the short-wheelbase T150-C SS, the 'C' standing for Corse. It was sold only as a rolling chassis, so the body was left to the Paris coachbuilders.",
+    "Luigi Chinetti, then Talbot's Paris agent, introduced Lago to Joseph Figoni, whose firm Figoni et Falaschi (founded in 1935 with businessman Ovidio Falaschi) was already known for flamboyant streamlined bodies. Figoni drew a two-seat coupé that the press called the 'goutte d'eau', the water drop, soon anglicised to Teardrop. A first, notchback style (often called 'Jeancart' after its first client) was followed by the fastback 'Modèle New York', named for its showing at the 1937 New York motor show; each car was hand-built and differed in detail.",
+    "The Teardrop was not just a show piece: a Figoni coupé driven by Jean Prenant and André Morel finished third overall at Le Mans in 1938. Only about sixteen Teardrop coupés were made, roughly eleven of them in the New York style, and they are now among the most valuable pre-war cars; chassis 90107 sold for about $13.4 million at Gooding & Company in 2022, a record for a French car at the time."
+  ],
+  "design": [
+    {"title": "One droplet, repeated", "text": "Figoni built the whole car from a single motif: the teardrop appears in the plan view of the body, in each enveloping wing and again in the shape of the side glass. That repetition at three scales is what makes a very ornate car read as one clean idea."},
+    {"title": "Wings as separate volumes", "text": "The front and rear wings are deep, swollen pods that wrap almost to the ground, with spats over the rear wheels and often the fronts too. They sit against a narrow central fuselage, so the car reads as a slim body carried between four aerodynamic pontoons."},
+    {"title": "Racing chassis underneath", "text": "The short T150-C SS frame and the long bonnet over the 4-litre six push the cabin far back towards the rear axle. The low roof then falls away in an unbroken fastback, giving the classic long-nose, cab-rearward stance that later GTs copied."},
+    {"title": "Flush, faired details", "text": "A steeply raked windscreen, headlamps faired into the nose and door handles set flush with the skin all serve the streamlined theme. Thin chrome spears follow the main body lines instead of crossing them, underlining the flow rather than breaking it."},
+    {"title": "Colour that follows form", "text": "Figoni used nitrocellulose lacquers, often in two or three colours split along the body creases. The paint break becomes another drawing tool, sharpening the teardrop sections in a way a single colour could not."}
+  ],
+  "specs": [
+    ["Designer", "Joseph (Giuseppe) Figoni, Figoni et Falaschi"],
+    ["Chassis", "Talbot-Lago T150-C SS, short wheelbase ≈2,650 mm (104 in)"],
+    ["Engine", "4.0 L inline-six, OHV, hemispherical alloy head, three carburettors (Walter Becchia)"],
+    ["Power", "≈140 hp (sources vary, up to 160 hp)"],
+    ["Gearbox", "4-speed Wilson pre-selector"],
+    ["Top speed", "≈175 km/h (sources vary)"],
+    ["Racing", "3rd overall, Le Mans 1938 (Prenant/Morel)"],
+    ["Built", "≈16 Figoni Teardrop coupés, ≈11 in 'New York' style (sources vary)"]
+  ],
+  "why": "The Teardrop is the purest expression of 1930s French streamlining, a racing chassis dressed as rolling sculpture. It defined the 'goutte d'eau' language that Figoni also applied to Delahaye and others and set the template for the long-bonnet, cab-rearward fastback GT. For a designer it is a masterclass in building an entire car from one repeated shape.",
+  "sources": [
+    {"title": "Wikipedia: Figoni et Falaschi", "url": "https://en.wikipedia.org/wiki/Figoni_et_Falaschi"},
+    {"title": "Hagerty: 1938 Talbot-Lago T150 C Teardrop Coupe", "url": "https://www.hagerty.co.uk/articles/automotive-history/as-gorgeous-cars-go-this-1938-talbot-lago-t150-c-teardrop-coupe-is-hard-to-beat/"},
+    {"title": "Louwman Museum: Talbot Lago T150 SS Teardrop Coupe", "url": "https://www.louwmanmuseum.nl/en/collections/automobiles/talbot-lago-t150-ss-teardrop-coupe-figoni-falaschi"},
+    {"title": "conceptcarz: Talbot-Lago T150C SS", "url": "https://www.conceptcarz.com/w9214/talbot-lago-t150c-ss.aspx"},
+    {"title": "Petersen Automotive Museum: 1937 Talbot-Lago Type 150-C-S", "url": "https://petersen.org/vehicle-spotlights/1937-talbot-lago-150-c-s"},
+    {"title": "Robb Report: $13.4 million Talbot-Lago record", "url": "https://robbreport.com/motors/cars/talbot-lago-most-expensive-french-car-1234668474/"}
+  ],
+  "photos": {"search": "Talbot-Lago T150 C SS Teardrop Figoni Falaschi coupe"},
+  "videos": [
+    {"id": "cfxAV_Jmplw", "title": "TALBOT LAGO T150 SS Teardrop Coupé 1937 Figoni & Falaschi - Best of Show Louwman collection", "channel": "YouTube (concours film)"},
+    {"id": "jGSv6PwHhPA", "title": "The 1938 Talbot-Lago T150 C Lago Spéciale Teardrop Coupé by Figoni et Falaschi", "channel": "Broad Arrow Auctions"}
+  ],
+  "gallery": [
+    {"title": "RM Sotheby's: 1938 T150-C SS Teardrop, chassis 90112 (full photo set)", "url": "https://rmsothebys.com/auctions/ve11/lots/r109-1938-talbotlago-t150c-ss-teardrop-coupe-by-figoni-et-falaschi"},
+    {"title": "RM Sotheby's: the competition Teardrop, chassis 90117 (engine bay, interior)", "url": "https://rmsothebys.com/auctions/mo26/lots/r0026-1938-talbotlago-t150c-ss-teardrop-coupe-by-figoni-et-falaschi/"},
+    {"title": "Ultimatecarpage: Teardrop coupé gallery (111 images)", "url": "https://www.ultimatecarpage.com/chassis/34/Talbot-Lago-T150-CSS-Teardrop-Coupe-90117.html"},
+    {"title": "Hagerty: Mullin Museum 'Under the Hood' on the T150-C-SS", "url": "https://www.hagerty.com/media/video/discover-the-mullin-museums-impeccable-1937-talbot-lago-t150-c-ss/"}
+  ]
+}

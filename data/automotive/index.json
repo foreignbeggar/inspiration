@@ -39,5 +39,6 @@
   {"id": "lamborghini-egoista", "title": "Lamborghini Egoista", "studio": "Lamborghini / Volkswagen Group Design", "designer": "Walter de Silva", "year": 2013, "type": "Concept", "date": "2026-12-10"},
   {"id": "ferrari-enzo", "title": "Ferrari Enzo", "studio": "Pininfarina", "designer": "Ken Okuyama", "year": 2002, "type": "Production", "date": "2026-12-10"},
   {"id": "zenvo-tsr-s", "title": "Zenvo TSR-S", "studio": "Zenvo Automotive", "designer": "Christian Brandt", "year": 2018, "type": "Production", "date": "2026-12-10"},
-  {"id": "mclaren-senna", "title": "McLaren Senna", "studio": "McLaren", "designer": "Rob Melville", "year": 2018, "type": "Production", "date": "2026-12-10"}
+  {"id": "mclaren-senna", "title": "McLaren Senna", "studio": "McLaren", "designer": "Rob Melville", "year": 2018, "type": "Production", "date": "2026-12-10"},
+  {"id": "talbot-lago-t150c-ss-teardrop", "title": "Talbot-Lago T150-C SS Teardrop", "studio": "Figoni et Falaschi", "designer": "Joseph (Giuseppe) Figoni", "year": 1937, "type": "Production", "date": "2026-12-10"}
 ]
