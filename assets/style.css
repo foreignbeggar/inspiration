@@ -1,4 +1,4 @@
-/* Inspiration — two themes: Graphite (dark) and Concrete & Signal (light). Colours live in the tokens below. */
+/* Inspiration — two colour themes: Graphite (dark) and Concrete & Signal (light). Fonts and shapes are shared; only colours change. */
 :root,[data-theme="dark"]{
   color-scheme:dark;
   --bg:#0f1012; --surface:#1a1c1f; --ink:#f3f3f1; --muted:#a0a3a9; --soft:#c9cbcf;
@@ -16,9 +16,7 @@
   --chip:#dddad3; --slot:#d9d6cf; --line:#d3d0c9;
   --accent:#ff4f00; --on-accent:#121212; --accent-text:#b03400;
   --pill:#121212; --on-pill:#e9e7e2;
-  --head:'Archivo', 'Arial Narrow', sans-serif; --head-weight:800; --head-stretch:78%; --head-track:-0.01em;
   --select-arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23121212' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
-  --radius:10px;
 }
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
