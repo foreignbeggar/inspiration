@@ -1,0 +1,113 @@
+{
+  "id": "kbp-pantsir-s1",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Pantsir-S1",
+  "subtitle": "KBP Instrument Design Bureau, Tula · Russia, 2012",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Air defence",
+  "studio": "KBP Instrument Design Bureau (Tula)",
+  "designer": "KBP design team",
+  "year": 2012,
+  "tags": [
+    "Air defence",
+    "Russia",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Work on the Pantsir began in 1990 at the KBP Instrument Design Bureau in Tula, as a successor to the tracked 2K22 Tunguska gun-missile vehicle. The aim was a self-propelled system combining cannons and missiles on one vehicle to protect bases, cities and longer-range air defence units.",
+    "A first prototype on a Ural-5323 8x8 truck was ready in 1994 and shown at MAKS-1995, but state funding dried up. KBP carried on with its own money, redesigning the turret and radars, replacing old Tunguska equipment and moving to LCD screens; live firing at Kapustin Yar followed in 2006 and final trials in 2007.",
+    "Production started at the end of the decade on the KAMAZ-6560 8x8, and the Russian Ground Forces formally adopted the Pantsir-S1 in November 2012. It was exported to the UAE on a German MAN chassis, Algeria, Iraq, Serbia and others, and grew into the Pantsir-S2, the Pantsir-SM, the drone-focused SMD-E, the tracked Arctic Pantsir-SA and the naval Pantsir-M."
+  ],
+  "design": [
+    {
+      "title": "Combat module on a heavy truck",
+      "text": "The system is a self-contained turret module bolted onto the rear of an 8x8 truck chassis, mainly the KAMAZ-6560 in Russian service. Because the module is independent, the same top-hamper also appears on MAN, MZKT and tracked chassis."
+    },
+    {
+      "title": "Tall, cab-forward silhouette",
+      "text": "A high, flat-fronted truck cab sits ahead of the front axle pair, with the turret towering behind it. The vehicle stands about 4 m tall and 8 m long, a stacked and very vertical profile for a wheeled vehicle."
+    },
+    {
+      "title": "Missiles and guns on one turret",
+      "text": "Two blocks of six sealed missile tubes flank the turret, with a pair of twin-barrel 30 mm cannons alongside. The mix of square tube packs and long gun barrels gives the turret its crowded, bristling look."
+    },
+    {
+      "title": "Radar face and dish",
+      "text": "A flat radar panel rides on top of the turret and a separate tracking antenna faces forward, with an electro-optical sensor block nearby. These sensor faces are the largest flat surfaces on the vehicle and drive its front and rear views."
+    },
+    {
+      "title": "Operators inside the module",
+      "text": "The operators sit in a cabin within the combat module rather than in the truck cab, at modern LCD consoles that replaced the prototype's CRT screens. Layout-wise the truck is just the carrier; the module is the workplace."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "KBP Instrument Design Bureau, Tula (design team)"
+    ],
+    [
+      "Maker",
+      "KBP / Tula plants; chassis by KAMAZ"
+    ],
+    [
+      "Crew",
+      "≈2–3, operators in the combat module, driver in the truck cab (sources vary)"
+    ],
+    [
+      "Length",
+      "≈8.15 m (on 8x8 truck)"
+    ],
+    [
+      "Width",
+      "≈2.4–2.5 m (sources vary)"
+    ],
+    [
+      "Height",
+      "≈4 m"
+    ],
+    [
+      "Engine",
+      "Truck diesel at the front: KAMAZ-6560 8x8 (≈400 hp) in Russian service; Ural, MAN and tracked chassis also used"
+    ],
+    [
+      "Main armament",
+      "2A38M 30 mm twin-barrel cannons (×2); 57E6 missiles"
+    ],
+    [
+      "Introduced",
+      "Prototype 1994; adopted November 2012"
+    ]
+  ],
+  "why": "Pantsir made the combined gun-and-missile module on a truck a recognisable type of vehicle and showed how a single turret could move between wheeled, tracked and naval platforms. Its stacked, sensor-heavy silhouette is a strong reference for designers drawing modular air-defence vehicles.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pantsir_missile_system"
+    },
+    {
+      "title": "Army Recognition: Pantsir-S1",
+      "url": "https://armyrecognition.com/military-products/army/air-defense-systems/air-defense-vehicles/pantsir-s1-russia-uk"
+    },
+    {
+      "title": "Truck Encyclopedia: Pantsir S1",
+      "url": "https://truck-encyclopedia.com/modern/russia/pantsir-S1.php"
+    }
+  ],
+  "photos": {
+    "search": "Pantsir-S1 KAMAZ air defence vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Pantsir-S1 photos and front, rear and side views",
+      "url": "https://armyrecognition.com/military-products/army/air-defense-systems/air-defense-vehicles/pantsir-s1-russia-uk"
+    },
+    {
+      "title": "Truck Encyclopedia: Pantsir S1 prototype, parade and camouflage photos",
+      "url": "https://truck-encyclopedia.com/modern/russia/pantsir-S1.php"
+    }
+  ]
+}

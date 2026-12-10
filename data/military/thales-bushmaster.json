@@ -1,0 +1,125 @@
+{
+  "id": "thales-bushmaster",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Bushmaster Protected Mobility Vehicle",
+  "subtitle": "ADI / Thales Australia, Bendigo · Australia, 1997",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Light armoured",
+  "studio": "Australian Defence Industries / Thales Australia",
+  "designer": "ADI design team (from the Timoney MP44 by Perry Engineering)",
+  "year": 1997,
+  "tags": [
+    "Light armoured",
+    "Australia",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "A 1991 Australian defence review called for an Infantry Mobility Vehicle to carry soldiers across the country's vast north, and Project Bushranger was set up to find one. Perry Engineering built a prototype in early 1996 based on the Irish Timoney MP44, using components from the American FMTV truck family.",
+    "Government-owned Australian Defence Industries bought the design rights in September 1996 and re-engineered the hull the following year, then beat the rival Taipan in trials that started in 1998 and won the contract in 1999. Production at Bendigo was troubled and deliveries began only in 2005; when Thales took over ADI, the vehicle became a Thales Australia product.",
+    "The Bushmaster went to Iraq and Afghanistan, where its mine-protected hull earned the trust of Australian troops, and the Australian War Memorial notes no Australian died in more than 30 serious blasts. More than 1,000 serve with the Australian forces and others with the Netherlands, New Zealand, Japan and the UK, and Australia gave 120 to Ukraine from 2022."
+  ],
+  "design": [
+    {
+      "title": "V-hull monocoque",
+      "text": "The body is a welded high-hardness steel monocoque whose underside forms a V to push blast away from the crew. The hull is the structure, so the vehicle reads as one tall, faceted steel box on wheels."
+    },
+    {
+      "title": "Bonnet-forward, tall stance",
+      "text": "The engine sits in front under a short bonnet, ahead of the protected compartment, on large off-road tyres with high ground clearance. The resulting proportions are tall and upright, with the cabin floor well above the wheels."
+    },
+    {
+      "title": "Troops face inward",
+      "text": "The driver and up to nine soldiers ride in one long compartment, seated on opposing benches with their backs to the walls and suspended seats at the rear. Rear doors and hatches complete a layout built like a protected bus."
+    },
+    {
+      "title": "Fuel outside the crew cell",
+      "text": "Fuel and hydraulic tanks sit outside the occupied compartment, with automatic fire suppression added. Moving them outboard shapes the external bulges and stowage around the hull."
+    },
+    {
+      "title": "One body, many missions",
+      "text": "On the same hull, Australia fields troop, command, mortar, ambulance, pioneer and air defence versions, and Thales built utility, firefighting and coastal-missile models. Add-on armour panels, remote weapon stations and swing-mounted guns change its look while the core shell stays the same."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "ADI design team, from Perry Engineering's Timoney MP44-based prototype"
+    ],
+    [
+      "Maker",
+      "ADI, now Thales Australia (Bendigo, Victoria)"
+    ],
+    [
+      "Crew",
+      "Driver plus 9 troops on inward-facing benches (troop variants now 10 seats)"
+    ],
+    [
+      "Length",
+      "≈7.18 m"
+    ],
+    [
+      "Width",
+      "≈2.48 m"
+    ],
+    [
+      "Height",
+      "≈2.65 m"
+    ],
+    [
+      "Weight class",
+      "≈11.4 t kerb; ≈15.4 t gross"
+    ],
+    [
+      "Engine",
+      "Caterpillar 3126E six-cylinder turbodiesel in front, ZF six-speed automatic, 4x4"
+    ],
+    [
+      "Protection concept",
+      "High-hardness steel V-hull monocoque, add-on armour panels"
+    ],
+    [
+      "Introduced",
+      "Prototype 1996; deliveries from 2005"
+    ]
+  ],
+  "why": "The Bushmaster was one of the first purpose-built mine-protected troop carriers in Western service, arriving just before IEDs made the type essential. Its tall V-hull box with inward-facing troops set the pattern for the MRAP generation and many later protected mobility vehicles.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bushmaster_Protected_Mobility_Vehicle"
+    },
+    {
+      "title": "Australian War Memorial: On Closer Inspection, Bushmaster",
+      "url": "https://awm.gov.au/visit/exhibitions/on-closer-inspection/bushmaster"
+    },
+    {
+      "title": "Tanks Encyclopedia: Bushmaster Protected Mobility Vehicle",
+      "url": "https://tanks-encyclopedia.com/modern/Australia/Bushmaster-Protected-Mobility-Vehicle.php"
+    },
+    {
+      "title": "Army Recognition: Bushmaster",
+      "url": "https://armyrecognition.com/military-products/army/armoured-personnel-carriers/wheeled-vehicles/bushmaster-australia-uk"
+    }
+  ],
+  "photos": {
+    "search": "Bushmaster Protected Mobility Vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Australian War Memorial: 360° virtual view of a Bushmaster",
+      "url": "https://awm.gov.au/visit/exhibitions/on-closer-inspection/bushmaster"
+    },
+    {
+      "title": "Tanks Encyclopedia: prototype, interior and variant photos",
+      "url": "https://tanks-encyclopedia.com/modern/Australia/Bushmaster-Protected-Mobility-Vehicle.php"
+    },
+    {
+      "title": "Army Recognition: Bushmaster photo gallery and four-side views",
+      "url": "https://armyrecognition.com/military-products/army/armoured-personnel-carriers/wheeled-vehicles/bushmaster-australia-uk"
+    }
+  ]
+}

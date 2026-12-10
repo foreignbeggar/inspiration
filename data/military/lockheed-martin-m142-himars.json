@@ -1,0 +1,121 @@
+{
+  "id": "lockheed-martin-m142-himars",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "M142 HIMARS",
+  "subtitle": "Loral Vought Systems / Lockheed Martin · USA, 2005",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Artillery",
+  "studio": "Lockheed Martin Missiles and Fire Control",
+  "designer": "Loral Vought Systems design team (later Lockheed Martin)",
+  "year": 2005,
+  "tags": [
+    "Artillery",
+    "USA",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The idea of a lighter rocket launcher dates to 1982, when the US Army's 9th Infantry Division wanted something smaller than the tracked M270 MLRS. The 1991 Gulf War revived it, because the M270 was heavy and costly to fly into a theatre, and a concept was tested at White Sands that year using a modified Honest John launcher.",
+    "Loral Vought Systems, later part of Lockheed Martin, developed the launcher as a private venture and showed it in 1993. The Army ordered four prototypes in 1996, the XVIII Airborne Corps evaluated them from 1998, and low-rate production began in 2003 after a development phase; three prototypes even went to Iraq that year.",
+    "HIMARS entered service with the 27th Field Artillery in 2005 and is now built in Camden, Arkansas, for the US Army and Marine Corps and a growing list of countries including Ukraine, Estonia, Poland, Singapore and Australia. Its high profile in Ukraine from 2022 made it a household name, and a two-pod HIMARS FLEX variant appeared in 2026."
+  ],
+  "design": [
+    {
+      "title": "Truck, not tracks",
+      "text": "HIMARS takes the launcher module of the M270 idea and puts it on a 6x6 FMTV truck frame, cutting weight roughly in half. The result is a tall, narrow wheeled vehicle sized to roll into a C-130."
+    },
+    {
+      "title": "Cab-forward with a protected cab",
+      "text": "A flat-fronted, armoured crew cab sits ahead of the front axle, with laminated sapphire, glass and polycarbonate windows. The slab sides and small, thick windows read as armour rather than a civilian truck cab."
+    },
+    {
+      "title": "One-pod launcher box",
+      "text": "Behind the cab, a single boxy launcher-loader module carries one interchangeable pod, which can hold six rockets or one larger missile. The plain rectangular pod is the vehicle's dominant mass and its most recognisable shape."
+    },
+    {
+      "title": "Traversing and elevating launcher",
+      "text": "The launcher turns and tilts on its own powered mount, so the box swings out over the side and lifts its front edge. That transformation, from flat load bed to raised box, gives HIMARS two very different silhouettes."
+    },
+    {
+      "title": "Built-in reload crane",
+      "text": "Lockheed integrated a crane into the launcher module so the crew can swap pods without extra equipment. Its arms and fittings add industrial detail to an otherwise plain, utilitarian rear deck."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Loral Vought Systems, later Lockheed Martin (no individual lead named)"
+    ],
+    [
+      "Maker",
+      "Lockheed Martin Missiles and Fire Control, Camden, Arkansas"
+    ],
+    [
+      "Crew",
+      "3 (commander, gunner and driver) in the armoured front cab"
+    ],
+    [
+      "Length",
+      "≈6.94 m"
+    ],
+    [
+      "Width",
+      "≈2.44 m"
+    ],
+    [
+      "Height",
+      "≈3.18 m"
+    ],
+    [
+      "Weight class",
+      "≈13.5 t gross; ≈16.25 t combat (sources vary)"
+    ],
+    [
+      "Engine",
+      "Caterpillar diesel (3116 or C7, sources vary) at the front under the cab, on a 6x6 FMTV chassis"
+    ],
+    [
+      "Main armament",
+      "One pod: GMLRS rockets, ATACMS, or PrSM"
+    ],
+    [
+      "Introduced",
+      "2005"
+    ]
+  ],
+  "why": "HIMARS showed how much capability could be packaged on an ordinary medium truck, and its cab-plus-box layout became the template for wheeled rocket launchers worldwide. For designers it is a clean study in modular military packaging: a protected cab, a standard truck frame and a single swappable box.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/M142_HIMARS"
+    },
+    {
+      "title": "Lockheed Martin: HIMARS",
+      "url": "https://www.lockheedmartin.com/en-us/products/high-mobility-artillery-rocket-system.html"
+    },
+    {
+      "title": "Army Recognition: HIMARS M142 data",
+      "url": "https://armyrecognition.com/military-products/army/artillery-vehicles-and-weapons/multiple-launch-rocket-systems/himars-m142-high-mobility-rocket-missile-launcher-data"
+    }
+  ],
+  "photos": {
+    "search": "M142 HIMARS launcher vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: HIMARS detail views and photo gallery",
+      "url": "https://armyrecognition.com/military-products/army/artillery-vehicles-and-weapons/multiple-launch-rocket-systems/himars-m142-high-mobility-rocket-missile-launcher-data"
+    },
+    {
+      "title": "Lockheed Martin: HIMARS product page and media kit",
+      "url": "https://www.lockheedmartin.com/en-us/products/high-mobility-artillery-rocket-system.html"
+    },
+    {
+      "title": "DVIDS: M142 HIMARS training video",
+      "url": "https://dvidshub.net/video/784493/m142-himars-training"
+    }
+  ]
+}
