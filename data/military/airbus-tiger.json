@@ -1,0 +1,125 @@
+{
+  "id": "airbus-tiger",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Eurocopter / Airbus Tiger",
+  "subtitle": "Aérospatiale and MBB for Eurocopter · France / Germany, 1991",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Helicopter",
+  "studio": "Eurocopter (Aérospatiale / MBB), now Airbus Helicopters",
+  "designer": "Aérospatiale–MBB joint design team",
+  "year": 1991,
+  "tags": [
+    "Helicopter",
+    "France / Germany",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In 1984 France and West Germany set out a shared requirement for an advanced anti-tank helicopter, with France also wanting an escort version. Aérospatiale and MBB formed a joint venture to build it, but rising costs effectively stopped the programme in 1986 before it was relaunched in November 1987 with more weight on the anti-tank role.",
+    "Five prototypes were planned, three unarmed test aircraft and two armed ones, and the first flew on 27 April 1991. Aérospatiale and MBB's helicopter businesses merged into Eurocopter in 1992, and in 1999 France and Germany ordered 80 Tigers each. The first production machine rolled out in March 2002 and deliveries to both armies began in 2005.",
+    "French Tigers flew in Afghanistan, Libya and Mali, German ones in Afghanistan and Mali, and Spain and Australia also bought the type. It split into many variants, from the French HAP and HAD to the German UHT and Australian ARH; Australia retired its fleet in 2026 in favour of the Apache and Germany plans to retire it by 2032, while France and Spain are upgrading to Mk III."
+  ],
+  "design": [
+    {
+      "title": "Slim tandem body",
+      "text": "The two crew sit in tandem, with the pilot in front and the gunner behind, and either can take over flying or weapons. The result is a very narrow, flat-sided fuselage that Airbus itself highlights as a low, slim silhouette."
+    },
+    {
+      "title": "Composite airframe",
+      "text": "The Tiger was Europe's first all-composite helicopter, with about 80 percent of the structure in carbon-fibre and Kevlar laminates and honeycomb panels. That allowed smooth, flowing surfaces and a clean blended nose rather than a riveted metal box."
+    },
+    {
+      "title": "Signature-aware shaping",
+      "text": "Radar-reflective surfaces were reduced and the design aims for low visual, infrared and acoustic signatures. The soft transitions and narrow frontal area are part of why it looks sleeker than older gunships."
+    },
+    {
+      "title": "Sight on top",
+      "text": "French and Spanish versions carry a Strix sight on the cabin roof above the gunner, while the German UHT has the Osiris sight on top of the rotor mast. These sensor heads are the main visual difference between variants and add a distinctive cap to the profile."
+    },
+    {
+      "title": "Chin gun and short wings",
+      "text": "Combat versions carry a 30 mm cannon in a chin turret and short stub wings for rocket pods, gun pods and missiles. Keeping the stores on short wings close to the slim body preserves its narrow front view."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Aérospatiale–MBB joint team (Eurocopter from 1992)"
+    ],
+    [
+      "Maker",
+      "Eurocopter, now Airbus Helicopters"
+    ],
+    [
+      "Crew",
+      "2 in tandem: pilot in front, gunner behind"
+    ],
+    [
+      "Length",
+      "≈14 m (13.85 m fuselage)"
+    ],
+    [
+      "Rotor diameter",
+      "≈13 m, four-bladed hingeless rotor"
+    ],
+    [
+      "Height",
+      "≈3.8 m"
+    ],
+    [
+      "Weight class",
+      "≈3 t empty, ≈6–6.6 t max (by variant)"
+    ],
+    [
+      "Powerplant",
+      "2 × MTR390 turboshafts"
+    ],
+    [
+      "Main armament",
+      "30 mm cannon; Hellfire II, Spike-ER, HOT 3, PARS 3 LR missiles; Mistral or Stinger; 68/70 mm rockets"
+    ],
+    [
+      "Airframe",
+      "≈80% composite (carbon fibre and Kevlar)"
+    ],
+    [
+      "First flight",
+      "27 April 1991 (sources give 27 or 29 April)"
+    ]
+  ],
+  "why": "The Tiger brought all-composite construction and deliberate signature reduction to the attack helicopter, producing a far slimmer and smoother shape than the metal gunships before it. Its many sensor and weapon fits on one airframe make it a useful study in how a common body can carry distinct national variants.",
+  "sources": [
+    {
+      "title": "Wikipedia: Eurocopter Tiger",
+      "url": "https://en.wikipedia.org/wiki/Eurocopter_Tiger"
+    },
+    {
+      "title": "Army Technology: Tiger",
+      "url": "https://www.army-technology.com/projects/tiger/"
+    },
+    {
+      "title": "Airbus: Tiger",
+      "url": "https://www.airbus.com/en/products-services/helicopters/military-helicopters/tiger"
+    }
+  ],
+  "photos": {
+    "search": "Eurocopter Tiger helicopter"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Airbus: Tiger photos, cockpit and media centre links",
+      "url": "https://www.airbus.com/en/products-services/helicopters/military-helicopters/tiger"
+    },
+    {
+      "title": "Army Technology: Tiger variants, prototype and systems photos",
+      "url": "https://www.army-technology.com/projects/tiger/"
+    },
+    {
+      "title": "OCCAR: the Tiger variants",
+      "url": "https://occar.int/our-work/programmes/tiger-a-new-generation-of-helicopters.aspx"
+    }
+  ]
+}

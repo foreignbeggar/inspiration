@@ -1,0 +1,129 @@
+{
+  "id": "kmw-fennek",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Fennek",
+  "subtitle": "ARGE Fennek (KMW and SP Aerospace) · Germany / Netherlands, 2003",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Armoured car",
+  "studio": "Krauss-Maffei Wegmann / SP Aerospace (ARGE Fennek); now KNDS Deutschland and Dutch Defence Vehicle Systems",
+  "designer": "ARGE Fennek design team",
+  "year": 2003,
+  "tags": [
+    "Armoured car",
+    "Germany / Netherlands",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Germany and the Netherlands both needed a new light armoured reconnaissance vehicle: the German Army to replace the Luchs and the Dutch to replace M113-based scouts. They chose a shared design, the LGS Fennek (Leichter Gepanzerter Spähwagen), developed by the ARGE Fennek consortium of Krauss-Maffei Wegmann and the Dutch firm SP Aerospace and Vehicle Systems.",
+    "A prototype finished field trials in April 2000 and a combined order for 612 vehicles was signed in December 2001. The first Fennek went to the Netherlands in July 2003 and to Germany that December; when SP Aerospace went bankrupt in 2004, KMW set up Dutch Defence Vehicle Systems to keep building the Dutch share.",
+    "Both armies took Fenneks to Afghanistan with ISAF, and the family grew to include anti-tank, Stinger air-defence, joint-fire-support, engineer and general-purpose versions. Qatar also bought it and the Netherlands passed vehicles to Ukraine."
+  ],
+  "design": [
+    {
+      "title": "Low and short",
+      "text": "An H-layout driveline, with gears at the wheels instead of a central shaft, lets the hull sit very low and short. The 4×4 is about 1.8 m to the roof, giving it a crouched, sports-car-like stance for an armoured vehicle."
+    },
+    {
+      "title": "Driver's glass front",
+      "text": "The driver sits up front behind three large armoured windows giving a wide field of view. The broad, faceted windscreen band is the Fennek's face and sets it apart from slit-eyed armoured cars."
+    },
+    {
+      "title": "Telescopic sensor mast",
+      "text": "A mast on the rear left of the hull lifts a sensor head with thermal and day cameras and a laser rangefinder about 1.5 m above the roof. The head can also come off and sit on a tripod up to 40 m away, so the vehicle stays hidden."
+    },
+    {
+      "title": "Bolt-on protection",
+      "text": "The welded hull takes mission-selectable add-on armour modules, and the crew compartment is protected against anti-personnel mines. The flat, angled armour panels give the body its crisp, faceted look."
+    },
+    {
+      "title": "Quiet, cool signature",
+      "text": "Special exhaust ducting reduces the infrared signature and KNDS stresses the low profile and quiet running. The engine is at the rear and the whole power pack lifts out as one unit."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "ARGE Fennek (KMW and SP Aerospace)"
+    ],
+    [
+      "Maker",
+      "KNDS Deutschland (ex-KMW) and Dutch Defence Vehicle Systems"
+    ],
+    [
+      "Crew",
+      "3: driver in front, commander and observer behind"
+    ],
+    [
+      "Length",
+      "≈5.6–5.7 m (sources vary)"
+    ],
+    [
+      "Width",
+      "≈2.5 m"
+    ],
+    [
+      "Height",
+      "≈1.8 m to roof; ≈3.3 m with mast raised"
+    ],
+    [
+      "Weight class",
+      "≈10–12 t (by protection level)"
+    ],
+    [
+      "Engine",
+      "Deutz diesel at the rear, 4×4 with H-layout driveline"
+    ],
+    [
+      "Main armament",
+      "12.7 mm MG, 40 mm grenade launcher or MG3; Spike or Stinger on variants"
+    ],
+    [
+      "Protection",
+      "Welded hull with add-on modules; mine-protected crew compartment"
+    ],
+    [
+      "Introduced",
+      "2003"
+    ]
+  ],
+  "why": "The Fennek showed that a reconnaissance vehicle could trade a turret for a low, compact body and an extendable sensor mast, making stealth and observation its main tools. Its wide glazed front, low H-drive stance and pop-up sensor head are a strong reference for modern light scout vehicle design.",
+  "sources": [
+    {
+      "title": "Wikipedia: Fennek",
+      "url": "https://en.wikipedia.org/wiki/Fennek"
+    },
+    {
+      "title": "Army Technology: Fennek",
+      "url": "https://www.army-technology.com/projects/fennek/"
+    },
+    {
+      "title": "KNDS: Fennek",
+      "url": "https://knds.com/en/products/fennek"
+    },
+    {
+      "title": "Army Recognition: Fennek",
+      "url": "https://armyrecognition.com/military-products/army/armored-vehicles/reconnaissance-vehicles/fennek-germany-uk"
+    }
+  ],
+  "photos": {
+    "search": "Fennek reconnaissance vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "KNDS: Fennek in pictures and media folder",
+      "url": "https://knds.com/en/products/fennek"
+    },
+    {
+      "title": "Army Recognition: Fennek views, variants and photo gallery",
+      "url": "https://armyrecognition.com/military-products/army/armored-vehicles/reconnaissance-vehicles/fennek-germany-uk"
+    },
+    {
+      "title": "Army Technology: Fennek",
+      "url": "https://www.army-technology.com/projects/fennek/"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "gdls-stryker",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Stryker",
+  "subtitle": "GM Defense and General Dynamics Land Systems · United States, 2002",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "APC",
+  "studio": "General Dynamics Land Systems (with GM Defense)",
+  "designer": "GM Defense / GDLS team, based on the LAV III",
+  "year": 2002,
+  "tags": [
+    "APC",
+    "United States",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In October 1999 US Army chief of staff Eric Shinseki set out a plan for lighter, faster-deploying brigades, and the Interim Armored Vehicle programme was meant to fill the gap between heavy tracked vehicles and thin-skinned Humvees. The vehicle had to fit inside a C-130 transport and drive off ready to fight.",
+    "In 2000 the Army picked a GM Defense and General Dynamics Land Systems team offering a version of the Canadian LAV III, itself derived from the Swiss Mowag Piranha. The contract came in November 2000, deliveries began in 2002, and the vehicle was renamed Stryker after two Medal of Honor recipients, Stuart S. Stryker and Robert F. Stryker.",
+    "Strykers first deployed to Iraq in late 2003 and later to Afghanistan, picking up slat armour and later a Double V-hull. The family grew to around ten variants, including the 105 mm Mobile Gun System (retired in 2022), the 30 mm Dragoon and an air-defence version, and Strykers have since gone to Ukraine, Bulgaria, Thailand and North Macedonia."
+  ],
+  "design": [
+    {
+      "title": "Piranha bloodline",
+      "text": "The eight-wheeled Stryker keeps the long, slab-sided, flat-roofed body of the Piranha and LAV III family. Its proportions were also set by the need to fit inside a C-130, giving a low, boxy hull riding on eight large wheels."
+    },
+    {
+      "title": "Steel plus ceramic",
+      "text": "The base hull is high-hardness steel, and bolt-on ceramic appliqué panels cover the sides to raise protection. The grid of applied panels and bolts is a big part of the Stryker's surface texture."
+    },
+    {
+      "title": "Slat cage",
+      "text": "In Iraq many vehicles were fitted with slat armour, a cage of bars standing off from the hull that added about 2.3 tonnes. It changed the silhouette completely and made the vehicle too large for a C-130."
+    },
+    {
+      "title": "Double V-hull",
+      "text": "Later vehicles were rebuilt with a shallow V-shaped underside to deflect blasts from below. It raised and reshaped the lower hull and became the standard for later Stryker upgrades."
+    },
+    {
+      "title": "One hull, many roles",
+      "text": "The same chassis carries infantry, mortars, command posts, ambulances, engineers, missile launchers and turreted gun versions. Most infantry carriers wear a small remote weapon station on the roof instead of a manned turret, keeping the roofline flat."
+    }
+  ],
+  "specs": [
+    [
+      "Programme",
+      "US Army Interim Armored Vehicle; GM Defense / GDLS team"
+    ],
+    [
+      "Maker",
+      "General Dynamics Land Systems (built in London, Ontario)"
+    ],
+    [
+      "Crew",
+      "2 (driver and commander) plus 9 troops"
+    ],
+    [
+      "Length",
+      "≈6.95 m"
+    ],
+    [
+      "Width",
+      "≈2.72 m"
+    ],
+    [
+      "Height",
+      "≈2.64 m"
+    ],
+    [
+      "Weight class",
+      "≈16.5 t (ICV); ≈18.8 t (MGS)"
+    ],
+    [
+      "Engine",
+      "Caterpillar C7 diesel, 8×8 with selectable 8×4"
+    ],
+    [
+      "Main armament",
+      "M2 .50 cal or Mk 19 in a Protector remote station; 30 mm (Dragoon); 105 mm M68 (MGS)"
+    ],
+    [
+      "Protection",
+      "High-hardness steel hull, ceramic appliqué, optional slat armour, Double V-hull"
+    ],
+    [
+      "Introduced",
+      "2002"
+    ]
+  ],
+  "why": "The Stryker made the wheeled 8×8 a mainstream US Army vehicle and showed how one modular hull could become a whole brigade's worth of variants. Its add-on armour stages, from ceramic panels to slat cages and the Double V-hull, are a good reference for how protection packages reshape a vehicle over its life.",
+  "sources": [
+    {
+      "title": "Wikipedia: Stryker",
+      "url": "https://en.wikipedia.org/wiki/Stryker"
+    },
+    {
+      "title": "Army Technology: Stryker",
+      "url": "https://www.army-technology.com/projects/stryker/"
+    },
+    {
+      "title": "Wikipedia: LAV III",
+      "url": "https://en.wikipedia.org/wiki/LAV_III"
+    }
+  ],
+  "photos": {
+    "search": "M1126 Stryker infantry carrier vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Technology: Stryker variants and photos",
+      "url": "https://www.army-technology.com/projects/stryker/"
+    },
+    {
+      "title": "DVIDS: 30mm Stryker ICV weapon unveiling",
+      "url": "https://www.dvidshub.net/video/579598/30mm-stryker-icv-weapon-unveiling"
+    },
+    {
+      "title": "Shephard: GD Land Systems M1126 Stryker specifications",
+      "url": "https://www.shephardmedia.com/news/landwarfareintl/gd-land-systems-m1126-stryker-specifications-defen/"
+    }
+  ]
+}

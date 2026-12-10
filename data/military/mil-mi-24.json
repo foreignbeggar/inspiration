@@ -1,0 +1,119 @@
+{
+  "id": "mil-mi-24",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Mil Mi-24 Hind",
+  "subtitle": "Mikhail Mil for the Mil Design Bureau · Soviet Union, 1969",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Helicopter",
+  "studio": "Mil Design Bureau",
+  "designer": "Mikhail Mil (chief designer); Marat Tishchenko after 1970",
+  "year": 1969,
+  "tags": [
+    "Helicopter",
+    "Soviet Union",
+    "1960s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Mikhail Mil wanted a helicopter that behaved like a flying infantry fighting vehicle: able to carry a squad into battle and then cover it with its own guns and missiles. His bureau showed a mock-up called the V-24 in 1966, drawn from the V-22 utility helicopter project, and American gunship use in Vietnam helped win official backing for a battlefield support helicopter.",
+    "Detailed design started in August 1968 and the full-scale mock-up was approved in February 1969. The prototype made tethered hovers from 15 September 1969 and flew freely four days later; Mil died in 1970 and the work carried on under Marat Tishchenko. The Mi-24A went into production in 1970 and was formally accepted in 1972, and the later Mi-24D swapped the original flat-paned cockpit for separate stepped canopies for gunner and pilot.",
+    "The Hind first fought in the Ogaden War of 1977–78 and became a symbol of the Soviet war in Afghanistan, where crews called it the 'flying tank' and 'Crocodile'. Around 2,600 were built and dozens of countries flew it, with export Mi-25 and Mi-35 versions; the modernised Mi-35M is still built, while the Mi-28 was developed to succeed it."
+  ],
+  "design": [
+    {
+      "title": "Gunship with a cabin",
+      "text": "The Hind wraps an assault-transport cabin for about eight troops inside a gunship, which is why its fuselage is so deep and long compared with Western attack helicopters. That bulk, with the stub wings and gear hanging below, gives it a heavy, armoured-vehicle stance."
+    },
+    {
+      "title": "Greenhouse to double bubble",
+      "text": "Early versions had a wide, angular cockpit made of many flat glass panes, nicknamed the 'drinking glass'. From the Mi-24D the nose became two stepped tandem canopies, gunner low in front and pilot raised behind, creating the iconic insect-eyed 'double bubble' profile."
+    },
+    {
+      "title": "Armoured tub",
+      "text": "The crew sit in a titanium-armoured tub behind bullet-resistant flat windscreens, and the cockpit and cabin can be overpressurised against contamination. The heavy flat glass and thick frames read clearly from outside and set the face of the aircraft."
+    },
+    {
+      "title": "Stub wings as weapons racks",
+      "text": "Short stub wings about 6.5 m across carry rocket pods and bombs, with guided-missile rails at the tips. The short wings bristling with stores make the mid-body as wide as it is tall and give the Hind its loaded, aggressive front view."
+    },
+    {
+      "title": "Nose gun turret",
+      "text": "The first versions carried a flexible 12.7 mm Yak-B four-barrel gun in a chin turret, later variants a flexible twin-barrel GSh-23L or a fixed twin-barrel GSh-30K. The gun position is one of the quickest ways to tell Hind versions apart."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Mikhail Mil; Marat Tishchenko after 1970"
+    ],
+    [
+      "Maker",
+      "Mil Design Bureau"
+    ],
+    [
+      "Crew",
+      "2 in tandem (gunner front, pilot behind), optional technician; cabin for ≈8 troops"
+    ],
+    [
+      "Length",
+      "≈17.5 m fuselage, ≈19.8 m with rotors"
+    ],
+    [
+      "Rotor / wingspan",
+      "≈17.2–17.3 m rotor (sources vary); ≈6.5 m stub wings"
+    ],
+    [
+      "Height",
+      "≈6.5 m"
+    ],
+    [
+      "Weight class",
+      "≈8.5 t empty, ≈12 t max takeoff"
+    ],
+    [
+      "Powerplant",
+      "2 × Isotov TV3-117 turboshafts"
+    ],
+    [
+      "Main armament",
+      "Yak-B, GSh-23L or GSh-30K guns; Falanga and Shturm missiles; S-5, S-8 and S-24 rockets"
+    ],
+    [
+      "First flight",
+      "19 September 1969 (introduced 1972)"
+    ]
+  ],
+  "why": "The Mi-24 defined the Soviet idea of the helicopter gunship as an armoured, troop-carrying flying vehicle, and its double-bubble nose and loaded stub wings became one of the most recognisable silhouettes of the Cold War. It is essential reference for heavy, armoured rotorcraft and for how a cockpit redesign can completely change a vehicle's character.",
+  "sources": [
+    {
+      "title": "Wikipedia: Mil Mi-24",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-24"
+    },
+    {
+      "title": "The Aviationist: up close with the Mi-24D Hind",
+      "url": "https://theaviationist.com/2021/01/03/up-close-and-personal-with-the-mi-24d-hind-gunship-helicopter-used-as-threat-simulation-aircraft-for-u-s-forces/"
+    }
+  ],
+  "photos": {
+    "search": "Mil Mi-24 Hind helicopter"
+  },
+  "videos": [
+    {
+      "id": "H17sXrWgAgQ",
+      "title": "Hind MI-24 Helicopter Walkaround Tour",
+      "channel": "Erik Johnston"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "The Aviationist: Mi-24D Hind up close, with walkaround video",
+      "url": "https://theaviationist.com/2021/01/03/up-close-and-personal-with-the-mi-24d-hind-gunship-helicopter-used-as-threat-simulation-aircraft-for-u-s-forces/"
+    },
+    {
+      "title": "The War Zone: Mi-24 articles and photos",
+      "url": "https://www.twz.com/tag/mi-24"
+    }
+  ]
+}

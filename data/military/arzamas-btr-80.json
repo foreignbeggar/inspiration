@@ -1,0 +1,125 @@
+{
+  "id": "arzamas-btr-80",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "BTR-80",
+  "subtitle": "GAZ for the Arzamas Machine-Building Plant · Soviet Union, 1986",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "APC",
+  "studio": "GAZ / Arzamas Machine-Building Plant",
+  "designer": "GAZ design team (project GAZ-5903)",
+  "year": 1986,
+  "tags": [
+    "APC",
+    "Soviet Union",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The BTR-70 had kept the twin gasoline engines of the BTR-60, a setup widely criticised as unreliable. Rather than start afresh, the Soviets developed the BTR-80 from the BTR-70 to keep costs and production effort down while fixing those weaknesses.",
+    "The work was done at GAZ under the designation GAZ-5903, and production at the Arzamas plant began around 1984. A single KamAZ-7403 V8 diesel replaced the twin petrol engines, the side doors were redesigned, and the vehicle was approved for service in the mid-1980s (1985 or 1986 depending on the source), first seeing action in Afghanistan.",
+    "About 5,000 were built and the BTR-80 spread to dozens of armies, fighting in Iraq, Nagorno-Karabakh and Ukraine. It grew into the 30 mm-armed BTR-80A and the upgraded BTR-82 and BTR-82A, plus command, recovery, NBC-reconnaissance and 2S23 Nona-SVK fire-support versions."
+  ],
+  "design": [
+    {
+      "title": "Boat hull",
+      "text": "The welded steel hull has a pointed, boat-like bow with a crease where the sloped lower and upper plates meet, because the BTR-80 swims. It gives the vehicle its long, low, wedge-nosed profile over eight large wheels."
+    },
+    {
+      "title": "Split side doors",
+      "text": "The side doors are split horizontally: the top half swings forward as a shield and the bottom half folds down as a step. This detail is one of the clearest ways to tell the BTR-80 from the BTR-70."
+    },
+    {
+      "title": "Raised rear deck",
+      "text": "Moving to a single diesel produced a raised, squared-off engine compartment at the rear with high exhausts, replacing the chamfered roof of earlier BTRs. The stepped rear deck is a key part of its side view."
+    },
+    {
+      "title": "Small faceted turret",
+      "text": "A small, multi-faceted one-man turret sits forward on the roof with a 14.5 mm KPVT and coaxial 7.62 mm PKT, now able to elevate steeply. A row of smoke dischargers on the turret adds a distinctive detail."
+    },
+    {
+      "title": "Crew at the front",
+      "text": "The driver and commander sit side by side at the very front, the gunner hangs in a roof-mounted seat behind them, and the troops sit further back. Firing ports along both sides add a row of small round details on the hull flanks."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "GAZ team (GAZ-5903)"
+    ],
+    [
+      "Maker",
+      "Arzamas Machine-Building Plant"
+    ],
+    [
+      "Crew",
+      "3 (driver and commander in front, gunner in turret seat) plus 7 troops"
+    ],
+    [
+      "Length",
+      "≈7.7 m"
+    ],
+    [
+      "Width",
+      "≈2.9 m"
+    ],
+    [
+      "Height",
+      "≈2.35–2.41 m (sources vary)"
+    ],
+    [
+      "Weight class",
+      "≈13.6 t"
+    ],
+    [
+      "Engine",
+      "KamAZ-7403 V8 diesel at the rear; 8×8, amphibious"
+    ],
+    [
+      "Main armament",
+      "14.5 mm KPVT and 7.62 mm PKT; 30 mm 2A72 on BTR-80A"
+    ],
+    [
+      "Protection",
+      "Welded steel hull against small arms and splinters"
+    ],
+    [
+      "Introduced",
+      "Mid-1980s, ≈1985–86 (sources vary)"
+    ]
+  ],
+  "why": "The BTR-80 refined the Soviet 8×8 amphibious carrier into its classic form and became one of the most widespread wheeled APCs in the world. Its boat bow, split doors and small faceted turret make it a key reference for Eastern Bloc wheeled armour and its many descendants.",
+  "sources": [
+    {
+      "title": "Wikipedia: BTR-80",
+      "url": "https://en.wikipedia.org/wiki/BTR-80"
+    },
+    {
+      "title": "Tanks Encyclopedia: BTR-80",
+      "url": "https://tanks-encyclopedia.com/coldwar/ussr/soviet_BTR-80.php"
+    },
+    {
+      "title": "Army Technology: BTR-80",
+      "url": "https://www.army-technology.com/projects/btr80/"
+    }
+  ],
+  "photos": {
+    "search": "BTR-80 armoured personnel carrier"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Technology: BTR-80, gunner and driver stations, variants",
+      "url": "https://www.army-technology.com/projects/btr80/"
+    },
+    {
+      "title": "Army Recognition: BTR-80",
+      "url": "https://armyrecognition.com/military-products/army/armoured-personnel-carriers/wheeled-vehicles/btr-80-russia-uk"
+    },
+    {
+      "title": "Tanks Encyclopedia: BTR-80 history and photos",
+      "url": "https://tanks-encyclopedia.com/coldwar/ussr/soviet_BTR-80.php"
+    }
+  ]
+}
