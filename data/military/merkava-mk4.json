@@ -1,0 +1,121 @@
+{
+  "id": "merkava-mk4",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Merkava Mk 4",
+  "subtitle": "Israel Defense Forces / MANTAK · Israel, 2004",
+  "type": "Production",
+  "studio": "MANTAK (IDF Merkava Tank Office)",
+  "designer": "Merkava programme founded by Maj. Gen. Israel Tal; Mk 4 by the MANTAK design team",
+  "year": 2004,
+  "domain": "Ground",
+  "role": "Tank",
+  "tags": [
+    "Tank",
+    "Israel",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Israel had hoped to co-develop and buy the British Chieftain, but the deal fell through because Britain was also supplying Arab states, and in 1970 Israel decided it needed to build its own tanks. Major General Israel Tal, an armour commander and one of the country's leading tank thinkers, led the team that designed the first Merkava around Israel's own terrain and the lessons of its wars, with crew survival first.",
+    "The Mk 1 was adopted in 1979, followed by the Mk 2 in 1983 and the much-improved Mk 3 in 1989. Work on the Mk 4 began in 1999, building on the Mk 3 with a new turret, a more powerful 1,500 hp diesel, better armour and a redesigned hull. Tal, born in 1924, died in 2010, having seen his family of tanks reach its fourth generation.",
+    "The Mk 4 entered production around 2003–04 (sources vary) and has been continuously upgraded. The Mk 4M added the Trophy active protection system, in mass production from 2009, and the Mk 4 Barak, with an upgraded Trophy and all-round cameras, entered service in 2023. Several hundred Mk 4s serve the IDF, with more being delivered."
+  ],
+  "design": [
+    {
+      "title": "Engine in front",
+      "text": "Unlike almost every other main battle tank, the Merkava puts its engine and transmission in the front of the hull, with the turret set well back. This creates a long nose and a rear-biased silhouette that is instantly recognisable."
+    },
+    {
+      "title": "Long, set-back turret",
+      "text": "The Mk 4 turret is long and set far back, with rounded, elliptical front and side faces covered by special armour and only a single commander's hatch on the roof. A large storage basket hangs off the turret rear, and chains with iron balls hang at the rear, a Merkava signature."
+    },
+    {
+      "title": "Rear door",
+      "text": "Because the engine is up front, the hull rear is free for a door with clamshell-style leaves, used for loading ammunition and getting the crew in and out under cover. This makes the back of the tank look more like an APC than a conventional tank."
+    },
+    {
+      "title": "Modular armour",
+      "text": "Turret, hull sides, roof and the V-shaped belly use bolt-on armour modules that can be removed and replaced or upgraded. The result is a heavily layered, panelled surface with visible module seams and thick side skirts."
+    },
+    {
+      "title": "Active protection hardware",
+      "text": "On the Mk 4M and Barak, the Trophy system adds boxy sensor panels and launcher housings on the turret sides. These additions create new shapes on the turret flanks that separate late variants from early Mk 4s."
+    }
+  ],
+  "specs": [
+    [
+      "Programme founder",
+      "Maj. Gen. Israel Tal (Merkava line)"
+    ],
+    [
+      "Maker",
+      "MANTAK / IDF Ordnance Corps"
+    ],
+    [
+      "Crew",
+      "4"
+    ],
+    [
+      "Length",
+      "≈9.04 m with gun (hull ≈7.60 m)"
+    ],
+    [
+      "Width",
+      "≈3.72 m without skirts"
+    ],
+    [
+      "Weight",
+      "≈65 t"
+    ],
+    [
+      "Engine",
+      "MTU-designed turbocharged V12 diesel, ≈1,500 hp"
+    ],
+    [
+      "Top speed",
+      "≈60–64 km/h on road (sources vary)"
+    ],
+    [
+      "Armament",
+      "120 mm MG251-LR smoothbore gun"
+    ],
+    [
+      "Introduced / Built",
+      "2003–04 (sources vary) / ≈360 in service plus ≈300 being delivered (sources vary)"
+    ]
+  ],
+  "why": "The Merkava is the clearest case of a tank shaped by a single national philosophy: put everything between the crew and the threat, even the engine. Its front-engine, rear-door layout and long, set-back turret give it a silhouette unlike any other, and its modular armour and active protection hardware point the way for current tank design.",
+  "sources": [
+    {
+      "title": "Wikipedia: Merkava",
+      "url": "https://en.wikipedia.org/wiki/Merkava"
+    },
+    {
+      "title": "Wikipedia: Israel Tal",
+      "url": "https://en.wikipedia.org/wiki/Israel_Tal"
+    },
+    {
+      "title": "Army Recognition: Merkava IV",
+      "url": "https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/merkava-iv-4-israel-uk"
+    }
+  ],
+  "photos": {
+    "search": "Merkava Mk 4 tank"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Merkava IV pictures and data",
+      "url": "https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/merkava-iv-4-israel-uk"
+    },
+    {
+      "title": "Indrastra: Merkava Mk 4 Barak",
+      "url": "https://www.indrastra.com/2018/08/Merkava-MK-IV-Barak-Smart-MBT-004-08-2018-0004.html"
+    },
+    {
+      "title": "The War Zone: Merkava Trophy system",
+      "url": "https://www.twz.com/merkava-tanks-trophy-protection-system-showcased-in-hamas-video"
+    }
+  ]
+}

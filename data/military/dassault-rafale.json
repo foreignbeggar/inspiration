@@ -1,1 +1,121 @@
-PLACEHOLDER
+{
+  "id": "dassault-rafale",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Dassault Rafale",
+  "subtitle": "Dassault Aviation · France, 2001",
+  "type": "Production",
+  "studio": "Dassault Aviation",
+  "designer": "Dassault Aviation design team (Rafale A first flown by Guy Mitaux-Maurouard)",
+  "year": 2001,
+  "domain": "Air",
+  "role": "Fighter",
+  "tags": [
+    "Fighter",
+    "France",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "France needed one new jet to replace several aircraft types across its air force and navy, Dassault says seven in all. It took part in early talks on a shared European fighter, but left in July 1985 to keep its own industry and requirements, and the other partners went on to build the Typhoon. Dassault had already won a demonstrator contract, ACX, in 1983, and the programme was named Rafale in 1985.",
+    "The Rafale A demonstrator was rolled out in December 1985 and flew from Istres on 4 July 1986, flown by Guy Mitaux-Maurouard. The production design was then slightly shrunk and refined, with the Rafale C prototype flying in May 1991, the carrier Rafale M in December 1991 and the two-seat Rafale B in 1993.",
+    "The French Navy formed its first Rafale squadron in May 2001, and the air force received its first production two-seaters for evaluation and training in 2005. Export orders came from Egypt, India, Qatar, Greece, Croatia, the UAE, Indonesia and Serbia, and the type is planned to serve France beyond 2060. Its three versions share most of their airframe, and the jet is regularly upgraded through new standards, up to the current F4."
+  ],
+  "design": [
+    {
+      "title": "Close-coupled canard delta",
+      "text": "Small canards sit just above and ahead of the wing roots, working closely with a large delta wing that gives a broad, flat plan form. The canards and wing read as one lifting system, which is the core of the Rafale's look from above."
+    },
+    {
+      "title": "Intakes under the wing",
+      "text": "The two intakes sit low on the fuselage sides, partly tucked under the wing junction, and were placed there partly to reduce radar return. Seen from the front they frame the nose like two scoops beneath the canards."
+    },
+    {
+      "title": "Quiet signature shaping",
+      "text": "Dassault reduced radar signature without full stealth facets: a smaller fin, serrated trailing edges on wings and canards and a large share of composite surfaces. The result keeps soft, flowing surfaces with fine sawtooth details only visible up close."
+    },
+    {
+      "title": "Sensors in the nose",
+      "text": "An AESA radar fills the nose cone, and the OSF optronic sensor sits just ahead of the windscreen as a small glazed bump. These sensor fairings and the integrated SPECTRA defensive antennas are the fine details that identify the jet up close."
+    },
+    {
+      "title": "One family, three jets",
+      "text": "The single-seat C, two-seat B and carrier M share most of their structure. The M adds a stronger undercarriage, an arrester hook and extra weight of about 500 kg, a lesson in hiding carrier hardware inside a land-jet silhouette."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Dassault Aviation"
+    ],
+    [
+      "Crew",
+      "1 (C, M); 2 (B)"
+    ],
+    [
+      "Length",
+      "≈15.3 m"
+    ],
+    [
+      "Wingspan",
+      "≈10.9 m"
+    ],
+    [
+      "Weight",
+      "≈10 t empty class; ≈24.5 t max take-off"
+    ],
+    [
+      "Engine",
+      "2 × Snecma (Safran) M88, ≈75 kN each with reheat"
+    ],
+    [
+      "Top speed",
+      "≈Mach 1.8"
+    ],
+    [
+      "Armament",
+      "30 mm GIAT 30 revolver cannon; missiles on 14 hardpoints (13 on M)"
+    ],
+    [
+      "First flight / Introduced",
+      "4 July 1986 (Rafale A) / 2001 (French Navy)"
+    ],
+    [
+      "Built",
+      "≈316 of ≈647 ordered (sources vary)"
+    ]
+  ],
+  "why": "The Rafale is France's single answer to the roles of seven earlier aircraft, from carrier fighter to nuclear strike, and it became one of the most exported Western fighters of its era. Its tightly integrated canard-delta and subtle signature detailing make it the most sculpted of the Eurocanards, and a model for building one airframe for land and sea.",
+  "sources": [
+    {
+      "title": "Wikipedia: Dassault Rafale",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Rafale"
+    },
+    {
+      "title": "Dassault Aviation: Rafale introduction",
+      "url": "https://www.dassault-aviation.com/en/defense/rafale/introduction/"
+    },
+    {
+      "title": "Dassault Aviation: specifications and performance data",
+      "url": "https://www.dassault-aviation.com/en/defense/rafale/specifications-and-performance-data/"
+    }
+  ],
+  "photos": {
+    "search": "Dassault Rafale"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Dassault Aviation: Rafale overview and photo library links",
+      "url": "https://www.dassault-aviation.com/en/defense/rafale/introduction/"
+    },
+    {
+      "title": "The Aviationist: 360-degree camera inside a Rafale M at low level",
+      "url": "https://theaviationist.com/2019/07/18/stabilized-360-degree-camera-shows-what-life-in-a-french-navy-rafale-m-flying-at-500-knots-and-100-feet-looks-like"
+    },
+    {
+      "title": "Fighter Sweep: Rafale cockpit",
+      "url": "https://fightersweep.com/1158/cockpit-dassault-rafale/"
+    }
+  ]
+}

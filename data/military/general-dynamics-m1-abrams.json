@@ -1,0 +1,113 @@
+{
+  "id": "general-dynamics-m1-abrams",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "M1 Abrams",
+  "subtitle": "Chrysler Defense / General Dynamics Land Systems · USA, 1980",
+  "type": "Production",
+  "studio": "Chrysler Defense / General Dynamics Land Systems",
+  "designer": "Chrysler Defense design team (Army programme manager Gen. Robert J. Baer)",
+  "year": 1980,
+  "domain": "Ground",
+  "role": "Tank",
+  "tags": [
+    "Tank",
+    "USA",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "After the joint US–West German MBT-70 failed and its cheaper American follow-on, the XM803, was cancelled by Congress in December 1971, the US Army still needed a successor to the M60. A task force under Major General William Desobry set out the requirement for a new tank, with crew survivability and mobility at its heart. Chrysler and General Motors each built competing XM1 prototypes.",
+    "Chrysler won the development contract on 12 November 1976, with General Robert J. Baer running the programme for the Army. The tank was named after General Creighton Abrams, a former Army chief of staff and armour commander. Its two big departures from earlier American tanks were a gas-turbine engine and layered composite armour developed from British Chobham research.",
+    "The M1 entered service in 1980, and 3,273 of the first version were built by 1985. Later models moved from the 105 mm gun to a 120 mm smoothbore (M1A1) and added digital systems (M1A2 and its SEP updates), and around 10,000 have been built for the US Army, the Marines and buyers such as Egypt, Saudi Arabia, Kuwait, Australia, Poland and Iraq. Chrysler's tank business became General Dynamics Land Systems, and the Army is now moving to the M1E3."
+  ],
+  "design": [
+    {
+      "title": "Low, wide and flat",
+      "text": "The Abrams sits low and broad on its tracks, at about 2.4 m to the turret roof and 3.66 m wide. The hull and turret are planned as large flat slabs, giving a heavy, ground-hugging stance rather than the rounded cast forms of earlier American tanks."
+    },
+    {
+      "title": "Angular composite turret",
+      "text": "The turret is built from flat, sharply angled plates that house layered special armour, so its faces are crisp planes with hard edges. This slab-sided turret became the defining look of Western tanks from the 1980s on."
+    },
+    {
+      "title": "Ammunition in the bustle",
+      "text": "Main gun rounds are stored in the long rear overhang of the turret, behind armoured doors and under panels designed to vent outward. That requirement stretches the turret far back over the engine deck, creating the long horizontal silhouette."
+    },
+    {
+      "title": "Turbine at the back",
+      "text": "A 1,500 shp gas turbine sits in the rear hull instead of a diesel, behind a large flat engine deck with a grille at the very back. The unusual multifuel powerplant shapes the rear end and sets the Abrams apart from diesel-engined rivals."
+    },
+    {
+      "title": "Growth through kits",
+      "text": "Each version adds hardware to the same basic body: a bigger gun, new sights and roof equipment, and add-on armour packages. Comparing an early M1 with an M1A2 SEPv3 shows how service kit accumulates into a far busier form."
+    }
+  ],
+  "specs": [
+    [
+      "Programme lead",
+      "Gen. Robert J. Baer (US Army programme manager)"
+    ],
+    [
+      "Maker",
+      "Chrysler Defense, later General Dynamics Land Systems"
+    ],
+    [
+      "Crew",
+      "4"
+    ],
+    [
+      "Length",
+      "≈9.77 m gun forward (hull ≈7.93 m)"
+    ],
+    [
+      "Width",
+      "≈3.66 m"
+    ],
+    [
+      "Weight",
+      "≈54 t (M1); ≈66.8 t (M1A2 SEPv3)"
+    ],
+    [
+      "Engine",
+      "Honeywell AGT1500 gas turbine, ≈1,500 shp"
+    ],
+    [
+      "Top speed",
+      "≈67–72 km/h governed, by version"
+    ],
+    [
+      "Armament",
+      "105 mm M68A1 (M1); 120 mm M256 smoothbore (M1A1, M1A2)"
+    ],
+    [
+      "Introduced / Built",
+      "1980 / ≈10,300 (2017; sources vary)"
+    ]
+  ],
+  "why": "The Abrams set the template for the late Cold War Western tank: flat composite armour, a separated ammunition store and a crew-first layout. Its angular slab turret influenced how designers draw modern armour, and its long service with constant kit upgrades makes it an encyclopedia of how a vehicle's look changes in the field.",
+  "sources": [
+    {
+      "title": "Wikipedia: M1 Abrams",
+      "url": "https://en.wikipedia.org/wiki/M1_Abrams"
+    }
+  ],
+  "photos": {
+    "search": "M1 Abrams tank"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "American Heritage Museum: M1A1 Abrams",
+      "url": "https://www.americanheritagemuseum.org/jml/m1a1-abrams/"
+    },
+    {
+      "title": "First Division Museum: M1 Abrams tank exhibit",
+      "url": "https://www.fdmuseum.org/exhibit/m1-abrams-tank"
+    },
+    {
+      "title": "Aberdeen US Army Ordnance Museum: M1 Abrams photo set",
+      "url": "https://www.williammaloney.com/Aviation/AberdeenUSArmyOrdinanceMuseum/AmericanTanks/M1AbramsMainBattleTank/index.htm"
+    }
+  ]
+}
