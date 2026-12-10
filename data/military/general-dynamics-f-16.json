@@ -1,0 +1,133 @@
+{
+  "id": "general-dynamics-f-16",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "General Dynamics F-16 Fighting Falcon",
+  "subtitle": "Harry Hillaker for General Dynamics · USA, 1974",
+  "type": "Production",
+  "studio": "General Dynamics (now Lockheed Martin)",
+  "designer": "Harry Hillaker (chief designer); Robert H. Widmer led the YF-16 team",
+  "year": 1974,
+  "domain": "Air",
+  "role": "Fighter",
+  "tags": [
+    "Fighter",
+    "USA",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The F-16 grew out of a push inside the Pentagon for a small, cheap, very agile fighter as a counterweight to the large F-15. John Boyd's energy-manoeuvrability theory and his circle, the 'Fighter Mafia', won funding for studies in 1969, which became the USAF Lightweight Fighter programme of 1972.",
+    "At General Dynamics in Fort Worth, Harry Hillaker had been sketching a lightweight fighter in his spare time since the mid-1960s, and he later said his real interest was always the external shape. Robert Widmer led the team that built the YF-16, which left the runway by accident during a taxi test on 20 January 1974 and made its official first flight on 2 February. It beat the YF-17 in the follow-on Air Combat Fighter competition the same year.",
+    "The F-16A reached initial operating capability in January 1979, and the jet grew from a daytime dogfighter into a multirole aircraft through many blocks. Lockheed Martin now builds it, with production moved from Fort Worth to Greenville, South Carolina, where the F-16V (Block 70/72) went into serial production in 2019. The USAF and 25 other nations have flown it, and it is better known to pilots as the Viper."
+  ],
+  "design": [
+    {
+      "title": "Small, sharp proportions",
+      "text": "At under 15 m long with a span under 10 m, the F-16 is compact, with a short cropped-delta wing set well back on a slim fuselage. A single tall fin and a single engine nozzle make the rear simple and vertical, which gives the jet its lean, dart-like stance."
+    },
+    {
+      "title": "Blended wing and strakes",
+      "text": "The wing roots are blended into the body rather than attached to a tube, and sharp forebody strakes run forward along the sides of the nose. These blends add lift and volume and give the top view its smooth, flowing transition from cockpit to wing."
+    },
+    {
+      "title": "Chin intake",
+      "text": "A fixed, open intake hangs under the fuselage below the cockpit, like a mouth under the nose, with small ventral fins under the rear body. This underslung inlet is the F-16's most recognisable feature in side and front views."
+    },
+    {
+      "title": "Bubble canopy and reclined seat",
+      "text": "A frameless bubble canopy sits high on the nose and gives the pilot a clear view in almost every direction. The ejection seat is tilted back 30 degrees instead of the usual 13, and a side-stick replaces the centre stick, which lets the canopy sit low and the cockpit feel more like a reclined pod."
+    },
+    {
+      "title": "Unstable by design",
+      "text": "It was the first production fighter deliberately designed with relaxed static stability, kept flying by a quadruplex fly-by-wire system. That freedom let the designers make the tail and wing smaller and the whole aircraft lighter, which shows in its taut, minimal surfaces."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Harry Hillaker (chief designer); Robert H. Widmer (YF-16 team lead)"
+    ],
+    [
+      "Maker",
+      "General Dynamics; Lockheed Martin since the 1990s"
+    ],
+    [
+      "Crew",
+      "1, under a frameless bubble canopy, seat reclined 30° (two in F-16B/D)"
+    ],
+    [
+      "Length",
+      "≈14.8 m"
+    ],
+    [
+      "Wingspan",
+      "≈9.8 m (≈10 m with wingtip rails; sources vary)"
+    ],
+    [
+      "Height",
+      "≈4.8–5.0 m (sources vary)"
+    ],
+    [
+      "Weight class",
+      "Light fighter: ≈8.9 t empty, ≈17 t max takeoff (F-16C)"
+    ],
+    [
+      "Powerplant",
+      "1 × Pratt & Whitney F100 or General Electric F110 afterburning turbofan, chin intake"
+    ],
+    [
+      "Main armament",
+      "M61A1 Vulcan 20 mm cannon (left wing root)"
+    ],
+    [
+      "Airframe",
+      "≈80% aluminium alloys, 8% steel, 3% composites, 1.5% titanium"
+    ],
+    [
+      "First flight / Introduced",
+      "YF-16: 2 February 1974 (unplanned hop 20 January); F-16A IOC 1979"
+    ]
+  ],
+  "why": "The F-16 proved that fly-by-wire and relaxed stability could make a small, affordable fighter extremely agile, and it became one of the most widely used jets in the world. Its bubble canopy, chin intake and blended wing made it a lasting template for the compact single-engine fighter.",
+  "sources": [
+    {
+      "title": "Wikipedia: General Dynamics F-16 Fighting Falcon",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+    },
+    {
+      "title": "US Air Force: F-16 Fighting Falcon fact sheet",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104505/f-16-fighting-falcon/"
+    },
+    {
+      "title": "National Museum of the USAF: F-16A",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196735/"
+    },
+    {
+      "title": "Code One: In Memoriam, Harry Hillaker",
+      "url": "https://www.codeonemagazine.com/article.html?item_id=26"
+    },
+    {
+      "title": "Lockheed Martin: F-16 history",
+      "url": "https://lockheedmartin.com/en-us/news/features/history/f16.html"
+    }
+  ],
+  "photos": {
+    "search": "F-16 Fighting Falcon USAF"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "National Museum of the USAF: F-16A in Thunderbirds colours",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196735/"
+    },
+    {
+      "title": "US Air Force: F-16 fact sheet with official photos",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104505/f-16-fighting-falcon/"
+    },
+    {
+      "title": "Pima Air & Space Museum: F-16A",
+      "url": "https://pimaair.org/museum-aircraft/general-dynamics-f-16a_1"
+    }
+  ]
+}

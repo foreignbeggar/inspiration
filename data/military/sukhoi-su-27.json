@@ -1,0 +1,121 @@
+{
+  "id": "sukhoi-su-27",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Sukhoi Su-27 Flanker",
+  "subtitle": "Mikhail Simonov for Sukhoi · Soviet Union, 1977",
+  "type": "Production",
+  "studio": "Sukhoi",
+  "designer": "Mikhail Simonov (chief designer, led the T-10S redesign)",
+  "year": 1977,
+  "domain": "Air",
+  "role": "Fighter",
+  "tags": [
+    "Fighter",
+    "Soviet Union",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "When Moscow learned of the American F-X programme that would produce the F-15, the General Staff answered in 1969 with a requirement for a Prospective Frontline Fighter, known as PFI. The work was later split into a light fighter, which became the MiG-29, and a heavy, long-legged fighter that went to the Sukhoi design bureau.",
+    "Sukhoi's first prototype, the T-10, flew on 20 May 1977 but disappointed: the wing gave too little lift, the radar was too heavy and the airframe came in well over its weight target, and a second prototype was lost in 1979. Mikhail Simonov, who had joined Sukhoi as deputy chief designer in 1970, pushed for an almost clean-sheet rework. The resulting T-10S, with a new wing, reshaped root extensions, a moved nose gear and a new tail, first flew on 20 April 1981 and became the production Su-27.",
+    "Soviet units began receiving the Su-27 in June 1985, and the Flanker went on to serve with Russia, China, Ukraine, Vietnam, Kazakhstan, Indonesia and others, with two two-seaters even owned by the US Air Force. The airframe proved a remarkably fertile base: the carrier Su-33, the Su-30 two-seat family, the Su-34, the Su-35 and China's licence-built J-11 all grew out of it."
+  ],
+  "design": [
+    {
+      "title": "Long, swan-like proportions",
+      "text": "At almost 22 m long against a 14.7 m span, the Flanker is stretched far more than its Western rivals, with a long drooping nose and a tail that trails well behind the wing. The raised canopy sits on a slim neck ahead of the wing, giving the classic hunched, swan-like side view."
+    },
+    {
+      "title": "Lifting body and big root extensions",
+      "text": "The fuselage is shaped as a lifting body that merges smoothly into a semi-delta wing with cropped tips, led by large, curving leading-edge root extensions. Those sweeping LERX are the main surfacing move: they blend nose to wing in one long arc and create the vortices that let it fly at very high angles of attack."
+    },
+    {
+      "title": "Podded engines with a tunnel",
+      "text": "Two Saturn AL-31F turbofans sit in separate podded nacelles under the fuselage, with an open tunnel between them. The square-mouthed intakes, the deep valley between the pods and the two big nozzles define the lower view and give designers useful weapon space under the belly."
+    },
+    {
+      "title": "Twin tails and fly-by-wire",
+      "text": "Twin vertical fins and all-moving conventional tailplanes sit at the back beside the nozzles. The Su-27 was the first Soviet production fighter with fly-by-wire controls, which let Sukhoi tune the shape for agility rather than built-in stability."
+    },
+    {
+      "title": "A family of add-ons",
+      "text": "Later members added canards ahead of the wing, side-by-side cockpits and thrust-vectoring nozzles while keeping the same basic outline. For a designer the Flanker shows how one strong base silhouette can carry a whole family of variants that still read instantly as kin."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Mikhail Simonov (chief designer of the redesign); Sukhoi design bureau"
+    ],
+    [
+      "Maker",
+      "Sukhoi"
+    ],
+    [
+      "Crew",
+      "1, in a raised cockpit ahead of the wing (two in Su-27UB trainer, tandem)"
+    ],
+    [
+      "Length",
+      "≈21.9 m"
+    ],
+    [
+      "Wingspan",
+      "≈14.7 m"
+    ],
+    [
+      "Height",
+      "≈5.9 m"
+    ],
+    [
+      "Weight class",
+      "Heavy fighter: ≈16.4 t empty, ≈33 t max takeoff (Su-27SK)"
+    ],
+    [
+      "Powerplant",
+      "2 × Saturn AL-31F afterburning turbofans in widely spaced podded nacelles"
+    ],
+    [
+      "Main armament",
+      "GSh-30-1 30 mm cannon (starboard wing root)"
+    ],
+    [
+      "First flight / Introduced",
+      "T-10: 20 May 1977; T-10S: 20 April 1981; in service 1985"
+    ]
+  ],
+  "why": "The Su-27 gave the Soviet Union a fighter that matched the F-15 in size and reach and could fly at very high angles of attack thanks to its root extensions and fly-by-wire. Its blended lifting-body form, podded engines and twin tails became the template for the whole Flanker family and influenced China's J-11 and later heavy fighters.",
+  "sources": [
+    {
+      "title": "Wikipedia: Sukhoi Su-27",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-27"
+    },
+    {
+      "title": "Wikipedia: Mikhail Simonov",
+      "url": "https://en.wikipedia.org/wiki/Mikhail_Simonov"
+    },
+    {
+      "title": "History Rise: how the Su-27 was developed",
+      "url": "https://historyrise.com/article/how-the-su-27-was-developed-from-concept-to-combat-ready-aircraft/"
+    },
+    {
+      "title": "MiGFlug: Su-27 Flanker",
+      "url": "https://migflug.com/aircraft/su-27-flanker/"
+    }
+  ],
+  "photos": {
+    "search": "Sukhoi Su-27 Flanker fighter"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "MiGFlug: Su-27 Flanker history with photo gallery and cockpit",
+      "url": "https://migflug.com/aircraft/su-27-flanker/"
+    },
+    {
+      "title": "Russian Warrior: early Su-27 photos, including underside",
+      "url": "https://russianwarrior.com/1979vehicle_su27photo.htm"
+    }
+  ]
+}

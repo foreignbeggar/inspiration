@@ -1,0 +1,125 @@
+{
+  "id": "mikoyan-mig-29",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Mikoyan MiG-29",
+  "subtitle": "Mikhail Waldenberg for Mikoyan · Soviet Union, 1977",
+  "type": "Production",
+  "studio": "Mikoyan",
+  "designer": "Mikhail Waldenberg (programme lead; also spelled Waldenburg), under general designer Rostislav Belyakov",
+  "year": 1977,
+  "domain": "Air",
+  "role": "Fighter",
+  "tags": [
+    "Fighter",
+    "Soviet Union",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The MiG-29 came out of the same 1969 Soviet requirement for a Prospective Frontline Fighter that produced the Su-27. In 1971 a lighter branch, the LPFI, was split off for a cheaper, agile fighter to be built in large numbers and flown from frontline airfields, and Mikoyan took that job.",
+    "Rostislav Belyakov ran the Mikoyan bureau from 1971 and oversaw the MiG-23 to MiG-31 generation, while Mikhail Waldenberg led the MiG-29 development team. The first prototype flew on 6 October 1977, and after a long test programme the type joined the Soviet Air Forces in August 1983.",
+    "The 'Fulcrum' was exported widely, and more than 30 countries have flown it, from India and Algeria to former Warsaw Pact air forces and Ukraine. In 1997 the United States bought 21 MiG-29s from Moldova, and some ended up in American museums. The line continued with the multirole MiG-29M, the carrier-based MiG-29K and the MiG-35."
+  ],
+  "design": [
+    {
+      "title": "Compact twin-tail fighter",
+      "text": "The MiG-29 is shorter and stockier than the Su-27, at roughly 17 m long with an 11 m span, yet uses a similar twin-engine, twin-fin recipe. The result reads as a tight, muscular little brother, with a short nose and a high, bubble-like canopy."
+    },
+    {
+      "title": "Blended wing and root extensions",
+      "text": "A mid-mounted swept wing is blended into the fuselage through long leading-edge root extensions, with full-span slats and manoeuvring flaps. The LERX run forward to the cockpit and form the broad, flat 'shoulders' that dominate the top view."
+    },
+    {
+      "title": "Wide-set engines and tail booms",
+      "text": "Two Klimov RD-33 engines are spaced well apart under the body, and the twin fins sit on booms outboard of them with a slight outward cant. That spacing leaves a flat, lifting centre body and gives the rear end a wide, split look."
+    },
+    {
+      "title": "Rough-field intakes",
+      "text": "Each angled ventral intake has a door that closes while the jet is on the ground, and the engines then breathe through spring-loaded louvres on top of the root extensions. Those rows of louvres are one of the type's signature details; the MiG-35 dropped them for mesh screens in the main intakes."
+    },
+    {
+      "title": "Conventional cockpit and controls",
+      "text": "Early aircraft used hydraulic controls with an autopilot rather than fly-by-wire, and a cockpit of round dials with a head-up display and helmet sight. Later versions added glass cockpits, HOTAS controls and a refuelling probe, changing the nose and canopy detailing while keeping the outline."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Mikhail Waldenberg (programme lead); Rostislav Belyakov (head of bureau)"
+    ],
+    [
+      "Maker",
+      "Mikoyan"
+    ],
+    [
+      "Crew",
+      "1 (two in the MiG-29UB trainer)"
+    ],
+    [
+      "Length",
+      "≈17.3 m"
+    ],
+    [
+      "Wingspan",
+      "≈11.4 m"
+    ],
+    [
+      "Height",
+      "≈4.7 m"
+    ],
+    [
+      "Weight class",
+      "Light fighter: ≈10.9 t empty, ≈18.5 t loaded (sources vary)"
+    ],
+    [
+      "Powerplant",
+      "2 × Klimov RD-33 afterburning turbofans, widely spaced"
+    ],
+    [
+      "Main armament",
+      "GSh-30-1 30 mm cannon (port wing root)"
+    ],
+    [
+      "Airframe",
+      "Mostly aluminium alloy with some composites"
+    ],
+    [
+      "First flight / Introduced",
+      "6 October 1977; in service August 1983"
+    ]
+  ],
+  "why": "The MiG-29 was the Soviet answer to the F-16 and F/A-18 class and showed that a light fighter could still carry a twin-engine, twin-tail layout. Its blended LERX, louvred intakes and wide-set engines made it one of the most recognisable Cold War silhouettes, and it remains the reference point for Eastern European fighter design.",
+  "sources": [
+    {
+      "title": "Wikipedia: Mikoyan MiG-29",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29"
+    },
+    {
+      "title": "Air Vectors: MiG-29",
+      "url": "https://m.airvectors.net/avmig29.html"
+    },
+    {
+      "title": "AIN: Belyakov, a legend passes on",
+      "url": "https://ainonline.com/aviation-news/2014-03-04/belyakov-legend-passes"
+    },
+    {
+      "title": "Pima Air & Space Museum: MiG-29",
+      "url": "https://pimaair.org/designation/mig-29/"
+    }
+  ],
+  "photos": {
+    "search": "Mikoyan MiG-29 Fulcrum fighter"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Pima Air & Space Museum: MiG-29 Fulcrum-A on display",
+      "url": "https://pimaair.org/designation/mig-29/"
+    },
+    {
+      "title": "Goodfellow AFB: MiG-29 static display, with cockpit photo",
+      "url": "https://www.goodfellow.af.mil/Units/17th-Training-Group/ITU/Static-Display-Mig29/"
+    }
+  ]
+}
