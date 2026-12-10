@@ -1,0 +1,119 @@
+{
+  "id": "bell-boeing-v-22-osprey",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Bell Boeing V-22 Osprey",
+  "subtitle": "Bell Helicopter and Boeing Vertol · USA, 1989",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Transport",
+  "studio": "Bell Boeing",
+  "designer": "Bell Helicopter and Boeing Vertol joint design team",
+  "year": 1989,
+  "tags": [
+    "Transport",
+    "USA",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The failed 1980 Iran hostage rescue, Operation Eagle Claw, exposed the need for an aircraft that could land like a helicopter yet cruise like a fixed-wing transport. In 1981 the Pentagon launched the Joint-service Vertical take-off/landing Experimental (JVX) programme, first under Army leadership, with the Navy and Marine Corps taking over in 1983.",
+    "Bell teamed with Boeing Vertol on the only bid, won a preliminary design contract in April 1983, and the aircraft was named V-22 Osprey in 1985. The first of six prototypes flew as a helicopter on 19 March 1989 and converted to airplane flight that September. Development was long and painful: Defense Secretary Dick Cheney tried to cancel it from 1989 to 1992, Congress kept it alive, and crashes in testing, including two fatal accidents in 2000, forced groundings and redesigns.",
+    "The Marine Corps fielded the MV-22B assault transport in 2007, followed by the Air Force's CV-22B special operations version in 2009 and the Navy's CMV-22B carrier delivery aircraft, while Japan became the first export customer. About 400 had been built by 2020. It remains controversial for its cost and safety record, but it is still the only tiltrotor in large-scale military service."
+  ],
+  "design": [
+    {
+      "title": "Engines on the wingtips",
+      "text": "Each wingtip carries a complete engine nacelle with a large three-bladed proprotor, and the whole pod rotates through 90 degrees between helicopter and airplane modes. This gives the Osprey its unmistakable H-shaped front view and a silhouette that changes completely in flight."
+    },
+    {
+      "title": "Oversized rotors on a short wing",
+      "text": "The proprotors, about 11.6 m across each, are far larger than any airplane propeller but smaller than a helicopter rotor, and with them turning the aircraft spans nearly 26 m. The short, straight high wing sits on top of the fuselage so the blades clear the cabin."
+    },
+    {
+      "title": "Boxy cargo fuselage",
+      "text": "Below the wing is a squared-off, helicopter-like body with a stepped cockpit, sponsons for the landing gear and a rear loading ramp under an upswept tail. Twin fins on the tailplane complete a utilitarian shape built around carrying troops and cargo."
+    },
+    {
+      "title": "Folding for ships",
+      "text": "For stowage the rotors fold and the whole wing swivels to lie along the fuselage, shrinking the footprint to about 5.6 m wide. That fold mechanism drove the hinge lines, the central wing pivot and the compact rotor heads."
+    },
+    {
+      "title": "Composite airframe",
+      "text": "About 43 percent of the airframe is composite, as are the proprotor blades, which was unusual for a production aircraft of its generation. The smooth, rounded panel shapes reflect this shift away from riveted aluminium."
+    }
+  ],
+  "specs": [
+    [
+      "Programme",
+      "JVX, Bell Helicopter and Boeing Vertol"
+    ],
+    [
+      "Maker",
+      "Bell Boeing"
+    ],
+    [
+      "Crew",
+      "3–4 (2 pilots plus crew chief or gunners), up to 24 troops"
+    ],
+    [
+      "Length",
+      "≈17.5 m (fuselage)"
+    ],
+    [
+      "Width",
+      "≈25.8 m with rotors turning; rotors ≈11.6 m each"
+    ],
+    [
+      "Weight",
+      "≈14,430 kg empty; ≈23,860 kg max VTOL"
+    ],
+    [
+      "Engine",
+      "2 × Rolls-Royce T406 (AE 1107C) turboshafts, ≈6,150 shp each"
+    ],
+    [
+      "Top speed",
+      "≈509 km/h (275 kn)"
+    ],
+    [
+      "First flight / Introduced",
+      "19 March 1989 / 2007"
+    ],
+    [
+      "Built",
+      "≈400 by 2020"
+    ]
+  ],
+  "why": "The Osprey turned the tiltrotor from a research curiosity into a working military transport, mixing helicopter and airplane in one shape. Its rotating nacelles and folding wing make it a key design reference for anyone drawing future vertical-lift aircraft.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey"
+    },
+    {
+      "title": "Boeing: V-22 Osprey",
+      "url": "https://www.boeing.com/defense/military-rotorcraft/v-22-osprey"
+    }
+  ],
+  "photos": {
+    "search": "V-22 Osprey MV-22B tiltrotor"
+  },
+  "videos": [
+    {
+      "id": "FYMdllTCrc0",
+      "title": "The Insane Engineering of the V-22 Osprey",
+      "channel": "Real Engineering"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Boeing: V-22 Osprey product page and variant photos",
+      "url": "https://www.boeing.com/defense/military-rotorcraft/v-22-osprey"
+    },
+    {
+      "title": "Smithsonian How Things Fly: Bell Boeing V-22 Osprey",
+      "url": "https://howthingsfly.si.edu/node/222"
+    }
+  ]
+}

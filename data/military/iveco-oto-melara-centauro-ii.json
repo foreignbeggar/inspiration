@@ -1,0 +1,125 @@
+{
+  "id": "iveco-oto-melara-centauro-ii",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Centauro II",
+  "subtitle": "Iveco–Oto Melara consortium (CIO) · Italy, 2016",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Armoured car",
+  "studio": "Iveco Defence Vehicles / Leonardo (Iveco–Oto Melara consortium)",
+  "designer": "CIO design team (Iveco hull and drive, Leonardo/Oto Melara turret)",
+  "year": 2016,
+  "tags": [
+    "Armoured car",
+    "Italy",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Italy's original Centauro of the early 1990s was an 8x8 wheeled tank destroyer meant to give cavalry units the punch of a Leopard 1 with much greater road mobility. By the 2010s the Army wanted a successor with a 120 mm gun, better protection and digital systems, built by the same Iveco–Oto Melara consortium (CIO), where Iveco handles hull and drivetrain and Oto Melara, now Leonardo, the turret and weapons.",
+    "The Centauro II was shown at Eurosatory in Paris in June 2016 and presented to Italian officials in Rome that October, with Iveco Defence Vehicles' chief Vincenzo Giannelli and Leonardo's Gianpiero Lorandi among the presenters. A first contract for 10 vehicles came in July 2018, followed by larger batches from 2020 onward.",
+    "Deliveries to Italian cavalry regiments began around 2021, with Italy's orders reaching 150. Brazil chose it in 2022 as its new wheeled combat vehicle, ordering 98 with more planned. Its 120 mm gun on an eight-wheeled chassis makes it one of the heaviest-armed wheeled combat vehicles in service."
+  ],
+  "design": [
+    {
+      "title": "Tank turret on wheels",
+      "text": "A large, angular turret with a 120 mm, 45-calibre low-recoil gun sits slightly aft of the hull's centre, giving the vehicle tank-like proportions on an 8x8 chassis. The long barrel overhangs the nose, and the whole vehicle is about 8.3 m long and 3.65 m tall."
+    },
+    {
+      "title": "H-drive low hull",
+      "text": "The consortium kept the original Centauro's H-drive layout, routing power along the sides so the hull floor can sit low. That lowered silhouette is what allows such a big gun to fire sideways from a wheeled vehicle."
+    },
+    {
+      "title": "Slab sides and add-on armour",
+      "text": "The welded high-hardness steel hull has flat, near-vertical sides with bolt-on armour packages in two levels and an internal spall liner. Bolted panel lines and the deep wheel arches define the flank surfaces."
+    },
+    {
+      "title": "Mixed-material turret",
+      "text": "The crew part of the turret is aluminium and the bustle, which holds ready ammunition, is composite. That bustle gives the turret its long, stepped rear profile."
+    },
+    {
+      "title": "Digital crew stations",
+      "text": "The driver works from a virtual cockpit with day and night cameras, while commander and gunner use stabilised digital sights. Their optical heads, plus a remote weapon station on the roof, are the main shapes breaking the turret's top line."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Iveco–Oto Melara consortium (CIO)"
+    ],
+    [
+      "Maker",
+      "Iveco Defence Vehicles and Leonardo"
+    ],
+    [
+      "Crew",
+      "4 (driver, commander, gunner, loader)"
+    ],
+    [
+      "Length",
+      "≈8.26 m with gun"
+    ],
+    [
+      "Width",
+      "≈3.1–3.4 m (sources vary)"
+    ],
+    [
+      "Weight",
+      "≈30 t"
+    ],
+    [
+      "Engine",
+      "Iveco Vector 8V diesel, ≈720 hp"
+    ],
+    [
+      "Top speed",
+      "≈105 km/h"
+    ],
+    [
+      "Armament",
+      "120/45 mm gun, 7.62 mm coaxial MG, Hitrole remote weapon station"
+    ],
+    [
+      "Introduced",
+      "Shown 2016; deliveries from ≈2021"
+    ]
+  ],
+  "why": "The Centauro II showed that a 120 mm tank gun can live on a wheeled chassis, keeping the original Centauro's fast, road-mobile concept alive with modern protection and digital systems. It is a key reference for the heavy 8x8 fire-support vehicles that many armies are now studying.",
+  "sources": [
+    {
+      "title": "Wikipedia: Centauro",
+      "url": "https://en.wikipedia.org/wiki/Centauro_II"
+    },
+    {
+      "title": "Army Technology: Centauro II",
+      "url": "https://www.army-technology.com/projects/centauro-ii-wheeled-armoured-vehicle/"
+    },
+    {
+      "title": "Army Recognition: Centauro II MGS",
+      "url": "https://armyrecognition.com/military-products/army/armored-vehicles/fire-support-vehicles/centauro-ii-mgs-120-mm-105mm"
+    },
+    {
+      "title": "EDR Magazine: Italian Army and CIO present the Centauro II",
+      "url": "https://www.edrmagazine.eu/the-italian-army-and-the-cio-consortium-presented-the-cetauro-ii"
+    }
+  ],
+  "photos": {
+    "search": "Centauro II 8x8 120mm"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Centauro II detail views and photo gallery",
+      "url": "https://armyrecognition.com/military-products/army/armored-vehicles/fire-support-vehicles/centauro-ii-mgs-120-mm-105mm"
+    },
+    {
+      "title": "Army Technology: Centauro II wheeled armoured vehicle",
+      "url": "https://www.army-technology.com/projects/centauro-ii-wheeled-armoured-vehicle/"
+    },
+    {
+      "title": "EDR Magazine: Centauro II presentation in Rome",
+      "url": "https://www.edrmagazine.eu/the-italian-army-and-the-cio-consortium-presented-the-cetauro-ii"
+    }
+  ]
+}

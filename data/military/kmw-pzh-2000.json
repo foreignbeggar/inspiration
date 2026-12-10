@@ -1,0 +1,117 @@
+{
+  "id": "kmw-pzh-2000",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Panzerhaubitze 2000",
+  "subtitle": "Wegmann (now KNDS Deutschland) and Rheinmetall · Germany, 1998",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Artillery",
+  "studio": "Krauss-Maffei Wegmann (KNDS Deutschland) / Rheinmetall",
+  "designer": "Wegmann design team (chassis and turret) with Rheinmetall (gun)",
+  "year": 1998,
+  "tags": [
+    "Artillery",
+    "Germany",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Germany, Britain and Italy had spent years on the joint PzH 155-1 (SP70) self-propelled howitzer, but reliability problems and design flaws, including its modified tank chassis, ended the programme in 1986. Germany then asked its own industry for fresh designs, and Wegmann's proposal was chosen.",
+    "Design work ran from 1987 to 1995, with Wegmann (later Krauss-Maffei Wegmann) responsible for the chassis and turret and Rheinmetall for the long 155 mm gun. A March 1996 contract covered 185 vehicles for the German Army, and demonstrations in 1996–97 showed off its high rate of fire.",
+    "The PzH 2000 entered German service in 1998 and was adopted by Italy, the Netherlands, Greece, Croatia, Lithuania, Hungary and Qatar, with around 384 delivered against 425 ordered by late 2024. Dutch and German crews used it in Afghanistan from 2006, and since 2022 it has served in Ukraine, where heavy use tested its automated loader."
+  ],
+  "design": [
+    {
+      "title": "Enormous turret, tank chassis",
+      "text": "A huge box-shaped turret sits on a tracked hull that shares components with the Leopard 2, making the vehicle about 11.7 m long including gun and roughly 56 tonnes. The turret is so large it dominates the hull, which reads almost like a base for it."
+    },
+    {
+      "title": "Long L52 barrel",
+      "text": "The Rheinmetall 155 mm gun is 52 calibres long, with a muzzle brake and travel lock that extend well beyond the nose. That barrel sets the whole proportion of the vehicle and gives it its long, low side profile."
+    },
+    {
+      "title": "Flat-plate welded armour",
+      "text": "Hull and turret are welded steel with flat, slightly angled faces and a crisp edge where they meet. Optional add-on roof armour later changed the turret top, adding thick bolted plates."
+    },
+    {
+      "title": "Automated magazine inside",
+      "text": "A fully automated loading system feeds shells from a 60-round magazine in the hull, and two crew can restock it in minutes. The need to house that machinery explains the turret's height and boxy rear volume."
+    },
+    {
+      "title": "Five crew under one roof",
+      "text": "Commander, driver, gunner and two loaders all work under armour, with the driver forward in the hull and the rest in the turret. Hatches, periscopes and a roof machine-gun mount are the main details breaking the slab surfaces."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Wegmann (chassis, turret) and Rheinmetall (gun)"
+    ],
+    [
+      "Maker",
+      "Krauss-Maffei Wegmann (KNDS Deutschland)"
+    ],
+    [
+      "Crew",
+      "5"
+    ],
+    [
+      "Length",
+      "≈11.7 m with gun"
+    ],
+    [
+      "Width",
+      "≈3.6 m"
+    ],
+    [
+      "Weight",
+      "≈55.3–55.8 t (sources vary)"
+    ],
+    [
+      "Engine",
+      "MTU MT 881 Ka-500 diesel, ≈1,000 PS"
+    ],
+    [
+      "Top speed",
+      "≈60–67 km/h road (sources vary)"
+    ],
+    [
+      "Armament",
+      "Rheinmetall 155 mm L52 howitzer, 7.62 mm MG3"
+    ],
+    [
+      "Introduced / Built",
+      "1998 / ≈384 delivered of 425 ordered (2024)"
+    ]
+  ],
+  "why": "The PzH 2000 set the modern benchmark for tracked self-propelled artillery, pairing a very long 155 mm gun with full automation on a main battle tank-class chassis. Its giant turret on a Leopard-derived hull became the visual reference for later heavy self-propelled howitzers.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Panzerhaubitze_2000"
+    },
+    {
+      "title": "Army Recognition: PzH 2000",
+      "url": "https://armyrecognition.com/military-products/army/artillery-vehicles-and-weapons/self-propelled-howitzers/pzh-2000-germany-uk"
+    }
+  ],
+  "photos": {
+    "search": "Panzerhaubitze 2000 PzH 2000 howitzer"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: PzH 2000 technical data and detail views",
+      "url": "https://armyrecognition.com/military-products/army/artillery-vehicles-and-weapons/self-propelled-howitzers/pzh-2000-germany-uk"
+    },
+    {
+      "title": "Net-Maquettes: Panzerhaubitze 2000 walkaround",
+      "url": "https://www.net-maquettes.com/pictures/panzerhaubitze-2000-walk"
+    },
+    {
+      "title": "Esercito Italiano: PzH 2000 howitzer",
+      "url": "https://www.esercito.difesa.it/en/Equipment/Artillery/Land-artillery/Pagine/Howitzer-PzH.aspx"
+    }
+  ]
+}

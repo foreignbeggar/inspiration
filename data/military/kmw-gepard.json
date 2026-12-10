@@ -1,0 +1,117 @@
+{
+  "id": "kmw-gepard",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Flakpanzer Gepard",
+  "subtitle": "Oerlikon-Contraves and Krauss-Maffei · West Germany, 1976",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Air defence",
+  "studio": "Krauss-Maffei / Oerlikon-Contraves",
+  "designer": "Oerlikon-Contraves-led 5PFZ-A team with Siemens-Albis and Krauss-Maffei",
+  "year": 1976,
+  "tags": [
+    "Air defence",
+    "West Germany",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In the 1960s the West German army needed a radar-guided anti-aircraft gun vehicle to replace the American M42 Duster. Two teams competed: the Matador led by Rheinmetall, and the 5PFZ-A led by Oerlikon with Contraves, Siemens-Albis, the Dutch firm Hollandse Signaal and Krauss-Maffei with Porsche.",
+    "The Oerlikon line won. Four A prototypes built in 1969 tried both 30 mm and 35 mm guns, the 35 mm was chosen in 1970, and twelve B prototypes followed in 1971. Production was approved in 1973 with Krauss-Maffei as prime contractor, and the first vehicle was delivered in December 1976.",
+    "Germany took 420, Belgium 55 and the Netherlands 95 of its own Cheetah version with Philips radar, and second-hand vehicles later went to Romania, Chile, Jordan and Qatar. Germany retired its Gepards in 2010–12 because of upkeep costs, but from 2022 dozens were sent to Ukraine, where they gained a second career and new fame."
+  ],
+  "design": [
+    {
+      "title": "Leopard 1 underneath",
+      "text": "The Gepard uses the Leopard 1 hull, drivetrain, tracks and torsion-bar suspension, so its lower half reads as a familiar main battle tank. Everything distinctive happens on top, in a tall, roomy turret."
+    },
+    {
+      "title": "Guns outside the turret",
+      "text": "Its two 35 mm Oerlikon cannons are mounted on the outside of the turret cheeks, one on each side, rather than inside behind a mantlet. This gives the vehicle its wide, almost symmetrical front face with a barrel at each shoulder."
+    },
+    {
+      "title": "Two radars, front and back",
+      "text": "A round tracking radar dish sits on the turret front between the guns, while a search radar on a swinging arm rises at the back and folds down for travel. These two shapes make the Gepard instantly recognisable, especially with the rear antenna raised."
+    },
+    {
+      "title": "Tall, boxy turret",
+      "text": "To hold radars, fire-control electronics and crew, the turret is a high, flat-sided box with plain welded panels. With the search radar up the vehicle stands over 4 m tall, far higher than the tank it is based on."
+    },
+    {
+      "title": "Compact three-man crew",
+      "text": "Only a driver, gunner and commander are needed, with the driver in the hull and the other two in the turret behind the electronics. Smoke dischargers on the turret sides and ammunition feeds to the external guns add the main secondary details."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Oerlikon-Contraves-led 5PFZ-A consortium"
+    ],
+    [
+      "Maker",
+      "Krauss-Maffei (now KNDS Deutschland)"
+    ],
+    [
+      "Crew",
+      "3 (driver, gunner, commander)"
+    ],
+    [
+      "Length",
+      "≈7.7 m"
+    ],
+    [
+      "Width",
+      "≈3.4–3.7 m (sources vary)"
+    ],
+    [
+      "Weight",
+      "≈44.8–47.5 t (sources vary)"
+    ],
+    [
+      "Engine",
+      "MTU MB 838 10-cylinder multi-fuel, ≈830 PS"
+    ],
+    [
+      "Top speed",
+      "≈65 km/h"
+    ],
+    [
+      "Armament",
+      "2 × 35 mm Oerlikon KDA cannons"
+    ],
+    [
+      "Introduced / Built",
+      "1976 / ≈570 new (Germany 420, Netherlands 95, Belgium 55)"
+    ]
+  ],
+  "why": "The Gepard set the pattern for radar-guided anti-aircraft gun tanks in the West, with its externally mounted twin cannons and front and rear radars. Its late, unexpected return in Ukraine revived interest in gun-based air defence and made its silhouette famous again.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Flakpanzer_Gepard"
+    },
+    {
+      "title": "Army Recognition: Gepard / Cheetah",
+      "url": "https://armyrecognition.com/military-products/army/air-defense-systems/self-propelled-anti-aircraft-guns/gepard-cheetah-35mm-self-propelled-anti-aircraft-cannon-tracked-armored-data"
+    }
+  ],
+  "photos": {
+    "search": "Flakpanzer Gepard anti-aircraft tank"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Gepard / Cheetah technical data and photos",
+      "url": "https://armyrecognition.com/military-products/army/air-defense-systems/self-propelled-anti-aircraft-guns/gepard-cheetah-35mm-self-propelled-anti-aircraft-cannon-tracked-armored-data"
+    },
+    {
+      "title": "Bundeswehr: Flakpanzer Gepard",
+      "url": "https://www.bundeswehr.de/de/meldungen/flugabwehrkanonenpanzer-gepard-5400072"
+    },
+    {
+      "title": "The War Zone: Gepard's 35 mm cannons in action",
+      "url": "https://www.twz.com/gepards-35mm-cannons-blast-russian-drones-out-of-the-sky-in-first-person-video"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "general-atomics-mq-9-reaper",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "General Atomics MQ-9 Reaper",
+  "subtitle": "General Atomics Aeronautical Systems · USA, 2001",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Drone",
+  "studio": "General Atomics Aeronautical Systems",
+  "designer": "GA-ASI design team (derived from Abraham Karem's Predator)",
+  "year": 2001,
+  "tags": [
+    "Drone",
+    "USA",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "By the late 1990s the MQ-1 Predator had shown what a long-endurance remotely piloted aircraft could do, and General Atomics Aeronautical Systems started a bigger, more powerful successor as a private venture in 1998, later with NASA backing. The idea was a scaled-up Predator with a turboprop, much more payload and a higher ceiling.",
+    "The Predator B-001 proof-of-concept aircraft first flew in February 2001, and in 2003 the US Air Force designated the turboprop version MQ-9A and bought two YMQ-9 pre-production aircraft. One of these flew border patrol trials for homeland security and was the first Reaper sent to Afghanistan; it is now in the National Museum of the US Air Force. The name Reaper was given in 2006, and the Air Force reactivated the 432nd Wing to fly it in May 2007.",
+    "The MQ-9 reached initial operating capability in October 2007 and became the Air Force's main armed remotely piloted aircraft, also flying with the RAF, Italy, France, Spain and others, with some 575 built by 2026. A longer-winged MQ-9B family (SkyGuardian, SeaGuardian, the RAF's Protector) followed for civil airspace certification. The Pentagon plans to phase out the MQ-9A by about 2035 in favour of cheaper systems."
+  ],
+  "design": [
+    {
+      "title": "Glider-like wing",
+      "text": "A long, thin straight wing of about 20 m span on an 11 m body gives the Reaper sailplane proportions built for endurance rather than speed. The later MQ-9B stretched it to about 24 m and added winglets, making the silhouette even more stretched."
+    },
+    {
+      "title": "No cockpit, bulbous nose",
+      "text": "With no crew aboard, the forward fuselage swells into a smooth, windowless nose that houses avionics and equipment. The result is a blunt, almost featureless head that defines the 'faceless' look of the type."
+    },
+    {
+      "title": "Upward V-tail",
+      "text": "Unlike the original Predator, the Predator B uses an upward V-tail, which with the slim tail cone gives a clean, insect-like rear view. Together with the long wing it makes the outline readable at any angle."
+    },
+    {
+      "title": "Sensor turret under the chin",
+      "text": "A gimballed multi-sensor turret with thermal and TV cameras hangs below the nose, the main detail breaking the smooth underside. On some versions a radar pod or high-definition camera replaces or supplements it, changing the profile."
+    },
+    {
+      "title": "Hardpoints as modular kit",
+      "text": "Six underwing stations take stores, external fuel tanks or sensor pods, and the extended-range version adds wing fuel pods. The airframe stays the same while what hangs below it changes the look mission to mission."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "GA-ASI, derived from Abraham Karem's Predator"
+    ],
+    [
+      "Maker",
+      "General Atomics Aeronautical Systems"
+    ],
+    [
+      "Crew",
+      "2 remote (pilot and sensor operator)"
+    ],
+    [
+      "Length",
+      "≈11 m (MQ-9A)"
+    ],
+    [
+      "Wingspan",
+      "≈20.1 m (MQ-9A); ≈24 m (MQ-9B)"
+    ],
+    [
+      "Weight",
+      "≈2,220 kg empty; ≈4,760 kg max takeoff (sources vary)"
+    ],
+    [
+      "Engine",
+      "Honeywell TPE331-10 turboprop, ≈900 shp"
+    ],
+    [
+      "Top speed",
+      "≈240 kn (≈445 km/h, sources vary)"
+    ],
+    [
+      "Armament",
+      "AGM-114 Hellfire, GBU-12 Paveway II, GBU-38 JDAM"
+    ],
+    [
+      "First flight / Introduced",
+      "February 2001 / 2007"
+    ],
+    [
+      "Built",
+      "≈575 by 2026"
+    ]
+  ],
+  "why": "The Reaper defined what a large armed remotely piloted aircraft looks like: long wing, windowless nose, chin turret and a slim tail. Its shape and its MQ-9B successors set the template that many medium-altitude long-endurance drones around the world followed.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper"
+    },
+    {
+      "title": "Creech AFB: MQ-9 Reaper fact sheet",
+      "url": "https://www.creech.af.mil/About-Us/Fact-Sheets/Display/Article/669890/"
+    },
+    {
+      "title": "National Museum of the USAF: YMQ-9 Reaper",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196042"
+    },
+    {
+      "title": "Directory of US Military Rockets and Missiles: MQ-9",
+      "url": "https://designation-systems.net/dusrm/app2/q-9.html"
+    },
+    {
+      "title": "GA-ASI: MQ-9A",
+      "url": "https://www.ga-asi.com/predator-b"
+    }
+  ],
+  "photos": {
+    "search": "MQ-9 Reaper aircraft"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "GA-ASI: MQ-9A Predator B product page with photo gallery",
+      "url": "https://www.ga-asi.com/predator-b"
+    },
+    {
+      "title": "National Museum of the USAF: YMQ-9 Reaper on display",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196042"
+    },
+    {
+      "title": "Airman Magazine: MQ-9 Reaper airframe feature",
+      "url": "https://airmanmagazine.af.mil/Features/Display/Article/3003120"
+    }
+  ]
+}
