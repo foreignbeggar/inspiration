@@ -1,0 +1,138 @@
+{
+  "id": "peugeot-205-t16-e2",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "readMinutes": 7,
+  "title": "Peugeot 205 Turbo 16 Evolution 2",
+  "subtitle": "Jean-Claude Vaucard and Bernard Perron for Peugeot Talbot Sport, under Jean Todt · Tour de Corse, 1985",
+  "type": "Race car",
+  "studio": "Peugeot Talbot Sport",
+  "designer": "Jean-Claude Vaucard and Bernard Perron (body), André de Cortanze (chassis), Pierre Boudy (engine)",
+  "year": 1985,
+  "tags": [
+    "Peugeot",
+    "France",
+    "1980s"
+  ],
+  "story": [
+    "Peugeot wanted a halo for its new 205 hatchback, and the Group B rules let it build a rally weapon that only looked like the shopping car. Jean Todt, a former rally co-driver, was put in charge of the new Peugeot Talbot Sport team; Jean-Claude Vaucard and Bernard Perron shaped the body, André de Cortanze ran the chassis and ex-Renault F1 man Pierre Boudy the engine. To homologate it Peugeot had to sell 200 road cars, whose rear halves Heuliez cut away to graft on a tubular frame with the engine behind the seats.",
+    "The first T16 won within a handful of starts in 1984, but it could be nervous over jumps, so for 1985 the team developed the Evolution 2. Homologated on 1 May 1985, it brought a new Garrett turbo with anti-lag, a fully tubular rear frame that saved over 70 kg, and huge front and rear spoilers to keep the car level in the air. Only about 20 were built, chassis C201 to C220, all for the works team.",
+    "Timo Salonen took the 1985 drivers' title and Peugeot the makes' crown; in 1986 Juha Kankkunen did it again in the E2 against the Lancia Delta S4. Group B was then shut down after fatal accidents, and the 205 went desert racing instead: Ari Vatanen won the 1987 Paris-Dakar in a 205 T16, the start of a Peugeot winning streak there."
+  ],
+  "design": [
+    {
+      "title": "A hatchback face on a racing frame",
+      "text": "The cabin, roof and front face stay recognisably 205, but everything behind the doors is a spaceframe carrying a transverse four-cylinder. The brief was brand recognition first, so the silhouette of a cheap hatchback was kept as a disguise over a mid-engined four-wheel-drive car."
+    },
+    {
+      "title": "Swollen arches and a lifting tail",
+      "text": "Wide, flat-topped arches push the track out far beyond the standard car and give it a squat, planted stance. The whole rear body hinges up as one shell to expose engine and suspension, a service-park layout that reads as one big clamshell volume."
+    },
+    {
+      "title": "Aero added as bolt-on graphics",
+      "text": "The E2's big front splitter and tall rear wing were there to stop the nose pitching on jumps rather than for pure downforce. Because they sit on such a small, upright body, they turn the car into a cartoon of a racer, which is much of its visual charm."
+    },
+    {
+      "title": "Engine bay as an air system",
+      "text": "The 1,775 cc turbo four sits sideways behind the cabin with intercooler and radiators fed by intakes cut into the rear quarters and roof. Cooling needs drove many of the cuts and scoops, so the surface language is honest plumbing rather than styling."
+    },
+    {
+      "title": "Lightness everywhere",
+      "text": "Composite panels over a steel tube frame let event weights fall towards about 910 kg. For a designer it is a study in how an off-the-shelf shape can be hollowed out and re-skinned in light material while keeping its identity."
+    }
+  ],
+  "specs": [
+    [
+      "Design",
+      "Jean-Claude Vaucard and Bernard Perron (body), André de Cortanze (chassis), Pierre Boudy (engine)"
+    ],
+    [
+      "Team",
+      "Peugeot Talbot Sport, directed by Jean Todt"
+    ],
+    [
+      "Engine",
+      "1,775 cc turbocharged inline-four, 16 valves, transverse mid-mounted, Garrett turbo with anti-lag"
+    ],
+    [
+      "Power",
+      "≈450–550 bhp (sources vary; usually run below 500 bhp)"
+    ],
+    [
+      "Drive",
+      "Four-wheel drive, Citroën SM-derived gearbox"
+    ],
+    [
+      "Weight",
+      "≈910 kg minimum (sources vary by event)"
+    ],
+    [
+      "Homologated",
+      "1 May 1985; debut Tour de Corse 1985 (Bruno Saby)"
+    ],
+    [
+      "Titles",
+      "WRC makes and drivers 1985 (Salonen) and 1986 (Kankkunen)"
+    ],
+    [
+      "Built",
+      "≈20 E2 works cars (C201–C220)"
+    ]
+  ],
+  "why": "The 205 T16 E2 is the definitive Group B shape: a small family car turned into a wide, winged mid-engined monster that won two world titles. It set the template for silhouette rally cars and for using motorsport to sell a mass-market hatch, and it led directly to Peugeot's Dakar and Pikes Peak programmes. Its team boss Jean Todt and chassis engineer André de Cortanze carried the approach on to Le Mans and beyond.",
+  "sources": [
+    {
+      "title": "Wikipedia: Peugeot 205 Turbo 16",
+      "url": "https://en.wikipedia.org/wiki/Peugeot_205_Turbo_16"
+    },
+    {
+      "title": "Supercar Nostalgia: Peugeot 205 T16 Evolution 2",
+      "url": "https://supercarnostalgia.com/blog/peugeot-205-t16-evolution-2"
+    },
+    {
+      "title": "Top Gear: coolest racing cars, Peugeot 205 T16",
+      "url": "https://www.topgear.com/car-news/motorsport/top-gears-coolest-racing-cars-peugeot-205-t16"
+    },
+    {
+      "title": "WRC: Peugeot 205 Turbo 16 E2",
+      "url": "https://www.wrc.com/en/misc/peugeot-205-t16"
+    },
+    {
+      "title": "Classic Driver: Peugeot 205 T16, homologation handful",
+      "url": "https://www.classicdriver.com/en/article/cars/peugeot-205-t16-homologation-handful"
+    }
+  ],
+  "photos": {
+    "search": "Peugeot 205 Turbo 16 Evolution 2 rally"
+  },
+  "videos": [
+    {
+      "id": "mFla0uIU3-I",
+      "title": "Peugeot 205 T16 Evo 2 driven by Bruno Saby (Linas-Montlhéry 2016)",
+      "channel": "YouTube"
+    },
+    {
+      "id": "wMXSCh-YTJQ",
+      "title": "Peugeot 205 turbo Evo 2 - Built for Group B. Banned for being too fast",
+      "channel": "YouTube"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Supercar Nostalgia: E2 history with period rally photos",
+      "url": "https://supercarnostalgia.com/blog/peugeot-205-t16-evolution-2"
+    },
+    {
+      "title": "Ultimatecarpage: Peugeot 205 T16 gallery",
+      "url": "https://www.ultimatecarpage.com/spec/1953/Peugeot-205-T16.html"
+    },
+    {
+      "title": "WRC: 205 Turbo 16 E2 feature",
+      "url": "https://www.wrc.com/en/misc/peugeot-205-t16"
+    },
+    {
+      "title": "Classic Driver: road-going T16 homologation car",
+      "url": "https://www.classicdriver.com/en/article/cars/peugeot-205-t16-homologation-handful"
+    }
+  ]
+}

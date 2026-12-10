@@ -1,0 +1,130 @@
+{
+  "id": "toyota-ts020-gt-one",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "readMinutes": 7,
+  "title": "Toyota TS020 GT-One",
+  "subtitle": "André de Cortanze for Toyota Team Europe · Le Mans, 1998",
+  "type": "Race car",
+  "studio": "Toyota Team Europe",
+  "designer": "André de Cortanze",
+  "year": 1998,
+  "tags": [
+    "Toyota",
+    "Japan",
+    "1990s"
+  ],
+  "story": [
+    "After sitting out Le Mans in 1997, Toyota Team Europe in Cologne decided to go for outright victory under the GT1 rules, which in practice allowed purpose-built prototypes as long as a road version existed. The team hired André de Cortanze, who had engineered the Peugeot 905 that won Le Mans in 1992 and 1993. Work started in January 1997 and the first car ran that October.",
+    "The carbon tub was designed by TTE and made by Dallara, whose wind tunnel was used to refine a body developed entirely in CAD, around an updated version of Toyota's Group C twin-turbo V8. The rules demanded room for a suitcase, and Toyota famously convinced the ACO that the empty fuel tank counted as luggage space. To satisfy homologation it also built street-legal GT-Ones with a trimmed cabin, softer engine tune and catalytic converters.",
+    "In 1998 the cars led for long spells, but the leading car broke its gearbox about 90 minutes from the end and the best finisher was ninth. For 1999 the car was reworked as an LMGTP prototype and took the front two rows of the grid, yet only the Katayama, Suzuki and Tsuchiya car survived, finishing second overall. Toyota then moved to Formula 1, leaving the GT-One a cult car that never won."
+  ],
+  "design": [
+    {
+      "title": "A prototype in GT clothing",
+      "text": "De Cortanze read the GT1 rules as a licence to build a closed prototype, so the car is a low, long-tailed coupé with a cockpit bubble rather than a road car adapted for racing. The result is one of the most extreme silhouettes ever to race in a GT class."
+    },
+    {
+      "title": "Cut-away fenders",
+      "text": "The inner faces of the front wheel arches are cut open above the tyres to bleed pressure out of the wheel wells, with more cut-outs along the flanks and on top of the rear fenders. The body reads as separate aerodynamic pods for wheels and cabin, almost like a sculpture of airflow."
+    },
+    {
+      "title": "Plunging nose and fastback",
+      "text": "The nose dives steeply between tall front fenders that carry brake ducts in their leading edges, while the roof flows back as a continuous fastback to a slim tail. That contrast between high fenders and a deep central channel became a signature of late-1990s endurance cars."
+    },
+    {
+      "title": "Wing on blade pylons",
+      "text": "The adjustable rear wing sits on two very thin pylons blended into the tail. It keeps the rear view clean and light even though the wing is enormous."
+    },
+    {
+      "title": "Road car as a trimmed race car",
+      "text": "The road GT-One kept the race shape but added meshed intake grilles, a dashboard, leather seats, carpet and an Alcantara headliner. It shows how little a body needs to change when the race car itself is the design statement."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "André de Cortanze (Toyota Team Europe, with Dallara)"
+    ],
+    [
+      "Chassis",
+      "Carbon fibre tub with aluminium honeycomb, engine as stressed member"
+    ],
+    [
+      "Engine",
+      "3.6 L (≈3,579 cc) twin-turbo 90° V8, mid-mounted"
+    ],
+    [
+      "Power",
+      "≈600 hp race car; ≈550 bhp road car (claimed)"
+    ],
+    [
+      "Gearbox",
+      "6-speed sequential"
+    ],
+    [
+      "Weight",
+      "≈920 kg race car; ≈1,100 kg road car"
+    ],
+    [
+      "Dimensions",
+      "L 4,840 mm, W 2,000 mm, H 1,125 mm; wheelbase ≈2,800–2,850 mm (sources vary)"
+    ],
+    [
+      "Le Mans",
+      "9th 1998; 2nd overall 1999"
+    ],
+    [
+      "Built",
+      "7 race cars; 1–2 road cars (sources vary)"
+    ]
+  ],
+  "why": "The GT-One is the high point of the late-1990s GT1 loophole era, when manufacturers built thinly disguised prototypes for Le Mans. Its fender cut-outs and dramatic nose influenced later endurance-car bodywork, and its starring role in Gran Turismo made it one of the best-known race cars of its time. For designers it is a lesson in how far rules can be read creatively.",
+  "sources": [
+    {
+      "title": "Wikipedia: Toyota GT-One",
+      "url": "https://en.wikipedia.org/wiki/Toyota_GT-One"
+    },
+    {
+      "title": "24h Le Mans: Toyota at Le Mans 1998–1999, the iconic GT-One",
+      "url": "https://www.24h-lemans.com/en/news/toyota-at-the-24-hours-of-le-mans-2-1998-1999-the-iconic-gt-one-52856"
+    },
+    {
+      "title": "Supercar Nostalgia: Guide to the Toyota GT-One (TS020)",
+      "url": "https://supercarnostalgia.com/blog/toyota-gt-one-ts020"
+    }
+  ],
+  "photos": {
+    "search": "Toyota TS020 GT-One"
+  },
+  "videos": [
+    {
+      "id": "fmMr6IJq2IQ",
+      "title": "TOYOTA GT-One TS020 Seen Up Close",
+      "channel": "YouTube"
+    },
+    {
+      "id": "e98IeBqcmnk",
+      "title": "Toyota GT-One (1999) Le Mans Classic on board (Emmanuel Collard)",
+      "channel": "YouTube"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Ultimatecarpage: GT-One road car photo set",
+      "url": "https://www.ultimatecarpage.com/car/5919/Toyota-GT-One-Road-Car.html"
+    },
+    {
+      "title": "Supercar Nostalgia: race and road car details",
+      "url": "https://supercarnostalgia.com/blog/toyota-gt-one-ts020"
+    },
+    {
+      "title": "24h Le Mans: 1998–1999 race photos",
+      "url": "https://www.24h-lemans.com/en/news/toyota-at-the-24-hours-of-le-mans-2-1998-1999-the-iconic-gt-one-52856"
+    },
+    {
+      "title": "The Drive: the homologated road-legal GT-One",
+      "url": "https://www.thedrive.com/accelerator/29995/the-homologated-1998-toyota-gt-one-is-the-wildest-road-legal-toyota-ever"
+    }
+  ]
+}

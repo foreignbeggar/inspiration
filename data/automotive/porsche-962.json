@@ -1,0 +1,127 @@
+{
+  "id": "porsche-962",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Porsche 962",
+  "subtitle": "Norbert Singer for Porsche · Daytona, 1984",
+  "type": "Race car",
+  "studio": "Porsche",
+  "designer": "Norbert Singer",
+  "year": 1984,
+  "tags": [
+    "Porsche",
+    "Germany",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Porsche 956 dominated Group C but could not race in America: IMSA ruled it out because the driver's feet sat ahead of the front axle line. Norbert Singer, Porsche's long-time race engineer, stretched the wheelbase by about 121 mm so the front wheels moved ahead of the pedals, added a steel roll cage to the aluminium tub, and fitted a single-turbo flat-six to suit IMSA rules.",
+    "The 962 debuted at the 1984 Daytona 24 Hours, where Mario and Michael Andretti led before retiring, and the twin-turbo 962C took over in Group C. Porsche built 91 cars from 1984 to 1991, 16 for the works team and 75 for customers, and teams such as Joest, Kremer, Brun and Holbert developed them further, with Fabcar and others later building stiffer honeycomb tubs.",
+    "The works Rothmans cars won Le Mans in 1986 and 1987 with Derek Bell, Hans-Joachim Stuck and Al Holbert, while Holbert's blue-and-white Löwenbräu car won the Daytona 24 Hours in 1986 and 1987 and three straight IMSA titles. Privateers kept it winning for a decade, and a road-legal Dauer 962 Le Mans took the race again in 1994."
+  ],
+  "design": [
+    {
+      "title": "A rule written into the wheelbase",
+      "text": "The defining change from the 956 is the longer wheelbase and shorter front overhang that put the pedal box behind the front axle. A small dimensional shift, driven by safety rules, gave the car its slightly longer, more planted stance."
+    },
+    {
+      "title": "The floor does the work",
+      "text": "Venturi tunnels under the car generate most of the grip, and Porsche even used narrower tyres to make room for wider tunnels. The smooth upper body is therefore relatively calm; the real design lies under the car and in the rear diffuser exits."
+    },
+    {
+      "title": "Short tail, long tail",
+      "text": "Teams ran low-drag bodies with long tails and small wings for Le Mans and high-downforce short tails with bigger wings for sprint circuits. The same tub could change character completely with the rear bodywork."
+    },
+    {
+      "title": "Engines that grew",
+      "text": "The flat-six went from an air-cooled 2.8-litre single-turbo for IMSA to 2.8–3.2-litre twin-turbos in Group C, with fully water-cooled versions from 1988. Cooling inlets and ducts multiplied over the years, and they are an easy way to date a car."
+    },
+    {
+      "title": "A canvas for liveries",
+      "text": "Few race cars carried as many famous colours: works Rothmans blue, white, red and gold; Holbert's Löwenbräu and later Miller gold; the Shell-Dunlop works car of 1987; Blaupunkt on Joest's cars; Leyton House on Kremer's; Coca-Cola on Bob Akin's 1986 Sebring winner. For a designer the 962 shows how one simple body can carry very different graphic identities."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Norbert Singer"
+    ],
+    [
+      "Chassis",
+      "Aluminium monocoque with steel roll cage; later aluminium honeycomb tubs from Fabcar and others"
+    ],
+    [
+      "Engine",
+      "Turbo flat-six: 2.8 L single-turbo (IMSA) to 2.8–3.2 L twin-turbo (962C)"
+    ],
+    [
+      "Power",
+      "≈680 hp (1987 Le Mans winner, Porsche Museum); varies widely by spec"
+    ],
+    [
+      "Top speed",
+      "≈350 km/h (1987 Le Mans car)"
+    ],
+    [
+      "Wheelbase",
+      "≈121 mm longer than the 956"
+    ],
+    [
+      "Le Mans",
+      "Overall wins 1986, 1987, and 1994 as the Dauer 962 Le Mans"
+    ],
+    [
+      "Built",
+      "91 by Porsche, 1984–91 (16 works, 75 customer)"
+    ]
+  ],
+  "why": "The 962 is one of the most successful racing cars ever built, winning across Le Mans, the World Sportscar Championship, IMSA and Japan for about a decade. Its ground-effect layout and customer-car model defined Group C and IMSA GTP, and its liveries remain some of the most reproduced in motorsport.",
+  "sources": [
+    {
+      "title": "Wikipedia: Porsche 962",
+      "url": "https://en.wikipedia.org/wiki/Porsche_962"
+    },
+    {
+      "title": "Motor Sport: Why Porsche's 956 and 962 stayed competitive for so long",
+      "url": "https://www.motorsportmagazine.com/special-article/race-to-road-porsche/48/why-porsches-956-and-962-stayed-competitive-for-so-long/"
+    },
+    {
+      "title": "Porsche Museum: Porsche 962 C Le Mans (1987)",
+      "url": "https://presskit.porsche.de/museum/en/2019/topic/exhibitions/cars/porsche-962-c-le-mans-1987.html"
+    },
+    {
+      "title": "RACER: Al Holbert's Löwenbräu Special Porsche 962",
+      "url": "https://racer.com/2014/12/04/throwback-thursday-al-holberts-iconic-lowenbrau-special-porsche-962/"
+    },
+    {
+      "title": "Motor Sport: The livery birds, those Porsche paint jobs",
+      "url": "https://www.motorsportmagazine.com/special-article/24hr-legends-2025/90/the-livery-birds-those-porsche-paint-jobs"
+    },
+    {
+      "title": "Goodwood: The 9 best Porsche racing liveries",
+      "url": "https://www.goodwood.com/grr/race/historic/2023/1/the-9-best-porsche-racing-liveries-ever/"
+    }
+  ],
+  "photos": {
+    "search": "Porsche 962C Rothmans Le Mans"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Motor Sport: 956/962 Le Mans liveries picture special",
+      "url": "https://www.motorsportmagazine.com/special-article/24hr-legends-2025/90/the-livery-birds-those-porsche-paint-jobs"
+    },
+    {
+      "title": "Racing Sports Cars: Porsche 962 period race photos",
+      "url": "https://www.racingsportscars.com/type/photo/Porsche/962.html?page=2"
+    },
+    {
+      "title": "RACER: Holbert's Löwenbräu Special 962",
+      "url": "https://racer.com/2014/12/04/throwback-thursday-al-holberts-iconic-lowenbrau-special-porsche-962/"
+    },
+    {
+      "title": "RM Sotheby's: twin-turbo 962 on track (story and video)",
+      "url": "https://rmsothebys.com/all-stories-videos/over-630-horsepower-on-the-track-with-this-twin-turbocharged-porsche-962-racer"
+    }
+  ]
+}

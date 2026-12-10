@@ -1,0 +1,126 @@
+{
+  "id": "porsche-carrera-gt",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "readMinutes": 7,
+  "title": "Porsche Carrera GT",
+  "subtitle": "Anthony 'Tony' Hatter for Porsche · Paris 2000 / Leipzig, 2003",
+  "type": "Production",
+  "studio": "Porsche",
+  "designer": "Anthony 'Tony' Hatter (production); concept by Jason Hill",
+  "year": 2003,
+  "tags": [
+    "Porsche",
+    "Germany",
+    "2000s"
+  ],
+  "story": [
+    "The Carrera GT grew from a cancelled racer: Porsche's LMP 2000 Le Mans prototype, redesigned around a V10 whose roots went back to a secret Formula 1 engine of the early 1990s, was stopped in late 1999. Rather than waste the engine, Porsche showed an open two-seat study with the 5.5-litre V10 at the Paris Motor Show in September 2000, with Walter Röhrl driving it through Paris before the premiere.",
+    "Wikipedia credits the concept to Jason Hill, with Harm Lagaay running Porsche design. Tony Hatter, the British designer behind the 911 GT1, joined late in the show-car phase and took the data back to a small studio near Weissach to turn what he called a Boxster with a V10 into a real car, working with aero and thermal specialist Norbert Singer and one other designer on the interior. The production car got a carbon monocoque and subframe, a 5.7-litre V10, a ceramic clutch and a six-speed manual only.",
+    "Between autumn 2003 and May 2006 Porsche built 1,270 cars, most of them assembled at its new Leipzig plant, ending short of the planned 1,500 because of new US airbag rules. Its high-revving engine and demanding handling made it a legend, and it is now seen as one of the last great analogue supercars."
+  ],
+  "design": [
+    {
+      "title": "Race car proportions, Porsche face",
+      "text": "The cabin sits forward and low with a long rear deck over the mid-mounted V10, giving a prototype stance. The nose and lamps still use Porsche's family graphics, so a racing layout reads unmistakably as a Porsche."
+    },
+    {
+      "title": "Open top by design",
+      "text": "The show car was an open two-seater with no roof concept at all, and the production car stays a targa-style roadster. Fixed rollover hoops and long rear buttresses carry the silhouette, so the car looks complete with the top off."
+    },
+    {
+      "title": "Hidden mechanics",
+      "text": "Hatter concealed the door handles, borrowed from the 997, to keep the flanks clean. Large side intakes behind the doors feed the engine and coolers and become the main graphic on the side."
+    },
+    {
+      "title": "Motorsport aero",
+      "text": "An adjustable rear wing rises from the tail, and a diffuser taken from racing shapes the underbody. The rear is left open with mesh and exposed structure, so the engineering is part of the look."
+    },
+    {
+      "title": "Carbon structure as a statement",
+      "text": "The monocoque and subframe are carbon, with carbon, magnesium and Kevlar used across the car. Much of that material is left visible, so the structure itself becomes part of the surface language inside and out."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Anthony 'Tony' Hatter (production); concept Jason Hill; Harm Lagaay, head of design"
+    ],
+    [
+      "Engine",
+      "5.7 L (5,733 cc) 68° V10, 8,400 rpm redline"
+    ],
+    [
+      "Power",
+      "≈612 PS (450 kW)"
+    ],
+    [
+      "Gearbox",
+      "6-speed manual, twin-plate ceramic clutch"
+    ],
+    [
+      "Chassis",
+      "Carbon fibre monocoque and subframe"
+    ],
+    [
+      "Weight",
+      "≈1,380 kg"
+    ],
+    [
+      "Dimensions",
+      "L 4,613 mm, W 1,921 mm, H 1,166 mm, wheelbase 2,730 mm"
+    ],
+    [
+      "Top speed",
+      "330 km/h (official)"
+    ],
+    [
+      "Built",
+      "1,270 cars, 2003–2006"
+    ]
+  ],
+  "why": "The Carrera GT brought a full carbon chassis and a race-bred V10 to a Porsche road car and became a benchmark for the analogue supercar. It showed how a cancelled race programme can become a production icon. For designers it is a fine example of making racing hardware look calm and elegant.",
+  "sources": [
+    {
+      "title": "Wikipedia: Porsche Carrera GT",
+      "url": "https://en.wikipedia.org/wiki/Porsche_Carrera_GT"
+    },
+    {
+      "title": "Porsche Newsroom: 25 years of the Carrera GT",
+      "url": "https://newsroom.porsche.com/en/press-kits/Exhibition-Kit-2025/25Y-Carrera-GT.html"
+    },
+    {
+      "title": "Car Design News: Tony Hatter on life as a Porsche designer",
+      "url": "https://www.cardesignnews.com/designers/tony-hatter-on-life-as-a-porsche-designer/45897.article"
+    }
+  ],
+  "photos": {
+    "search": "Porsche Carrera GT"
+  },
+  "videos": [
+    {
+      "id": "RIeTcgY9cN4",
+      "title": "25 years of the Porsche Carrera GT",
+      "channel": "YouTube"
+    },
+    {
+      "id": "dFnTylhAgTY",
+      "title": "Carrera GT Concept Car",
+      "channel": "YouTube"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Porsche Newsroom: 25 years of the Carrera GT (press photos)",
+      "url": "https://newsroom.porsche.com/en/press-kits/Exhibition-Kit-2025/25Y-Carrera-GT.html"
+    },
+    {
+      "title": "Porsche Newsroom: 20 years of the Carrera GT",
+      "url": "https://newsroom.porsche.com/en_US/products/porsche-klassik-20-years-carrera-gt-22859.html"
+    },
+    {
+      "title": "Car Design News: Tony Hatter interview",
+      "url": "https://www.cardesignnews.com/designers/tony-hatter-on-life-as-a-porsche-designer/45897.article"
+    }
+  ]
+}

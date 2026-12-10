@@ -1,0 +1,115 @@
+{
+  "id": "lancia-037",
+  "library": "automotive",
+  "date": "2026-12-10",
+  "title": "Lancia Rally 037",
+  "subtitle": "Pininfarina, Abarth and Dallara for Lancia · Turin, 1982",
+  "type": "Race car",
+  "studio": "Pininfarina / Abarth",
+  "designer": "Enrico Fumia (Pininfarina styling), Sergio Limone (Abarth engineering)",
+  "year": 1982,
+  "tags": [
+    "Lancia",
+    "Italy",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "When the FIA created Group B for 1982 and cut homologation to 200 cars, Lancia's competition boss Cesare Fiorio launched a purpose-built rally car rather than adapt a road model. The 037, named after Abarth's project number, took the centre section of the mid-engined Beta Montecarlo and little else; the first prototype was finished in September 1980 and the car was unveiled at the 1982 Turin show.",
+    "Abarth did most of the engineering under Sergio Limone, with Aurelio Lampredi's supercharged twin-cam four, Dallara built the chassis on its Group 5 Montecarlo jigs, and Pininfarina, with Enrico Fumia, styled the body. Lampredi chose a Volumex Roots-type supercharger over a turbo for sharper throttle response, and Kevlar and fibreglass clamshells front and rear opened wide for fast service stops.",
+    "In 1983 the Martini-liveried works cars of Walter Röhrl and Markku Alén won the World Rally Championship for manufacturers against Audi's four-wheel-drive Quattro, the last rear-wheel-drive car to do so. Private teams such as Jolly Club and Grifone also ran 037s, which won the European championship from 1983 to 1985, but the car was outpaced by four-wheel drive and Attilio Bettega was killed in one in 1985."
+  ],
+  "design": [
+    {
+      "title": "Montecarlo cabin, racing ends",
+      "text": "The steel centre cell comes from the Montecarlo, with tubular subframes front and rear carrying a longitudinal engine and racing suspension. The result is a short, very wide car, 1,850 mm across on a 2,440 mm wheelbase, with a cabin that looks almost too small for its haunches."
+    },
+    {
+      "title": "Clamshells for the service park",
+      "text": "Huge front and rear sections lift away in one piece, exposing the whole mechanical package for mechanics working against the clock. That functional split gives the body its strong panel lines at the A-pillar and behind the doors."
+    },
+    {
+      "title": "Shaped for downforce",
+      "text": "Pininfarina's body was designed to press the car down at speed, with a low nose, a rear spoiler and a lifted tail. Pronounced wheel-arch flares and a long, flat rear deck read clearly from every angle, which suits a car seen flashing past on a stage."
+    },
+    {
+      "title": "Supercharger over turbo",
+      "text": "The Volumex supercharger gave immediate response on tight stages, a deliberate engineering choice against the turbo trend. Grown from about 205 hp in the road car to more than 300 hp in the 2.1-litre Evo 2, the engine dictated the cooling openings across the rear deck."
+    },
+    {
+      "title": "Martini stripes",
+      "text": "Martini Racing's dark blue, light blue and red stripes on white, carried by works Lancias from 1982, run along the body and over the roof, emphasising length on a stubby car. Privateer liveries such as Jolly Club gave the same body very different characters."
+    }
+  ],
+  "specs": [
+    [
+      "Styling",
+      "Pininfarina (Enrico Fumia)"
+    ],
+    [
+      "Engineering",
+      "Abarth (Sergio Limone); chassis built by Dallara"
+    ],
+    [
+      "Engine",
+      "2.0 L DOHC 16-valve inline-four (Lampredi), mid-mounted longitudinally, Volumex supercharger"
+    ],
+    [
+      "Power",
+      "≈205 hp (Stradale) to ≈310–325 PS (2,111 cc Evo 2, sources vary)"
+    ],
+    [
+      "Weight",
+      "≈960 kg rally car (sources vary, up to ≈1,170 kg Stradale)"
+    ],
+    [
+      "Dimensions",
+      "3,915 mm long, 1,850 mm wide, 1,245 mm high, 2,440 mm wheelbase"
+    ],
+    [
+      "Titles",
+      "1983 World Rally Championship for manufacturers; European champion 1983–85"
+    ],
+    [
+      "Built",
+      "≈200 homologation cars plus 20 Evo 1 and 20 Evo 2 (sources vary, ≈207–222 first run)"
+    ]
+  ],
+  "why": "The 037 was the last rear-wheel-drive car to win the World Rally Championship and one of the purest-looking Group B machines. Its clamshell body, Martini colours and wide, short stance became a template for rally-car styling, and it still inspires modern tributes such as the Kimera EVO37.",
+  "sources": [
+    {
+      "title": "Wikipedia: Lancia Rally 037",
+      "url": "https://en.wikipedia.org/wiki/Lancia_037"
+    },
+    {
+      "title": "Stellantis Heritage: Lancia Rally 037 Group B",
+      "url": "https://www.heritagehubitaly.com/en-uk/heritage/stories/lancia-rally-037-group-b"
+    },
+    {
+      "title": "Hagerty: Group B's most legendary Lancia",
+      "url": "https://www.hagerty.com/media/?p=4265"
+    }
+  ],
+  "photos": {
+    "search": "Lancia Rally 037 Martini"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "conceptcarz: Lancia 037 (photo set)",
+      "url": "https://www.conceptcarz.com/w30400/lancia-037.aspx"
+    },
+    {
+      "title": "Supercars.net: Lancia Rally 037 guide",
+      "url": "https://www.supercars.net/blog/all-brands/lancia/lancia-rally-037-guide"
+    },
+    {
+      "title": "Stellantis Heritage: Lancia Rally 037 Group B (works car photos)",
+      "url": "https://www.heritagehubitaly.com/en-uk/heritage/stories/lancia-rally-037-group-b"
+    },
+    {
+      "title": "Top Gear: coolest racing cars, Lancia 037",
+      "url": "https://www.topgear.com/car-news/classic/top-gears-coolest-racing-cars-lancia-037"
+    }
+  ]
+}
