@@ -1,0 +1,117 @@
+{
+  "id": "lockheed-martin-f-35-lightning-ii",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Lockheed Martin F-35 Lightning II",
+  "subtitle": "Lockheed Martin · USA, 2006",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Fighter",
+  "studio": "Lockheed Martin",
+  "designer": "Lockheed Martin design team (lift fan: Paul Bevilaqua)",
+  "year": 2006,
+  "tags": [
+    "Fighter",
+    "USA",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The F-35 grew out of several 1980s and 1990s studies, including DARPA's short-takeoff research, that were merged into the Joint Strike Fighter programme in the mid-1990s. The goal was one affordable stealth fighter, built in three versions, to replace a long list of older types across the US Air Force, Navy and Marines and allied air forces.",
+    "Lockheed Martin's X-35 competed against Boeing's X-32. The X-35A flew on 24 October 2000, the carrier-oriented X-35C that December, and the converted X-35B demonstrated short takeoff and vertical landing in July 2001, using a shaft-driven lift fan patented by Lockheed engineer Paul Bevilaqua and developed by Rolls-Royce. Lockheed won the development contract on 26 October 2001, and the first F-35A flew on 15 December 2006.",
+    "The three versions entered service in turn: the short-takeoff F-35B with the Marines in 2015, the conventional F-35A with the Air Force in 2016 and the carrier F-35C with the Navy in 2019. More than 1,375 had been built by late 2026 for the US and a long list of allies, making it the most widespread Western fighter of its generation. It has also drawn steady criticism for cost overruns, delays and readiness, and the three versions ended up sharing far fewer parts than planned."
+  ],
+  "design": [
+    {
+      "title": "One shape, three jobs",
+      "text": "The A, B and C share the same chined forebody, canopy and tail layout, so they read as one family at a glance. The differences sit in the details: the C has a much larger wing and tail, while the B hides a lift fan behind the cockpit."
+    },
+    {
+      "title": "Short, deep fuselage",
+      "text": "A single large engine and internal bays make the body short and deep relative to its 10.7 m span, giving the F-35 a stocky, compact stance next to the long, flat F-22. The deep midsection is the visual cost of carrying weapons and fuel inside."
+    },
+    {
+      "title": "Bumped inlets",
+      "text": "The diverterless supersonic inlets use a smooth bump on the fuselage side instead of a separate splitter plate. That removes a gap and a set of edges, and it gives the intakes their distinctive swept, pouting shape."
+    },
+    {
+      "title": "Lift-fan hardware on the B",
+      "text": "On the F-35B a large door behind the canopy opens over a vertical fan, while the rear nozzle swivels downward and small roll posts in the wings help balance the hover. In hover mode the jet sprouts doors and openings that change its silhouette completely."
+    },
+    {
+      "title": "Sensors built into the skin",
+      "text": "Six infrared cameras are faired into the airframe, and a faceted window under the nose houses the targeting sensor. With no head-up display, the pilot's helmet does that job, which keeps the cockpit layout clean."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Lockheed Martin"
+    ],
+    [
+      "Crew",
+      "1"
+    ],
+    [
+      "Length",
+      "≈15.7 m (F-35A)"
+    ],
+    [
+      "Wingspan",
+      "≈10.7 m (A, B); ≈13.1 m with folding tips (C)"
+    ],
+    [
+      "Weight",
+      "Empty ≈13,290 kg (A), ≈14,730 kg (B), ≈15,690 kg (C)"
+    ],
+    [
+      "Engine",
+      "Pratt & Whitney F135, ≈191 kN with afterburner; Rolls-Royce LiftSystem on B"
+    ],
+    [
+      "Top speed",
+      "≈Mach 1.6"
+    ],
+    [
+      "Armament",
+      "GAU-22/A 25 mm cannon (internal on A, pod on B and C)"
+    ],
+    [
+      "First flight / Built",
+      "X-35A 2000, F-35A 2006; 1,375+ built (as of late 2026)"
+    ]
+  ],
+  "why": "The F-35 turned stealth from a rare, specialised capability into the standard fighter for much of the Western world, in conventional, carrier and vertical-landing forms. Its bumped inlets, sensor-integrated skin and helmet-based cockpit have become reference points for every new fighter design since.",
+  "sources": [
+    {
+      "title": "Wikipedia: Lockheed Martin F-35 Lightning II",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
+    },
+    {
+      "title": "Wikipedia: Lockheed Martin X-35",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_X-35"
+    },
+    {
+      "title": "The Aviationist: F-35B hover and vertical landing",
+      "url": "https://theaviationist.com/2016/07/08/watch-the-f-35b-lightning-fly-hover-and-perform-vertical-landing-in-this-4k-video/"
+    }
+  ],
+  "photos": {
+    "search": "F-35 Lightning II"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "The Aviationist: F-35B flying, hovering and landing vertically",
+      "url": "https://theaviationist.com/2016/07/08/watch-the-f-35b-lightning-fly-hover-and-perform-vertical-landing-in-this-4k-video/"
+    },
+    {
+      "title": "Breaking Defense: F-35B hover display at RIAT",
+      "url": "https://breakingdefense.com/2016/07/f-35b-performs-first-vertical-land-hover-overseas-at-riat/"
+    },
+    {
+      "title": "Eglin AFB: F-35B hover photo",
+      "url": "https://www.eglin.af.mil/News/Photos/igphoto/2000383919/"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "lockheed-martin-f-22-raptor",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Lockheed Martin F-22 Raptor",
+  "subtitle": "Lockheed Martin with Boeing · USA, 1997",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Fighter",
+  "studio": "Lockheed Martin / Boeing",
+  "designer": "Lockheed–Boeing design team",
+  "year": 1997,
+  "tags": [
+    "Fighter",
+    "USA",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In 1981 the US Air Force launched the Advanced Tactical Fighter programme to find a successor to the F-15 and F-16 for a future fight against a modernised Soviet air force. The brief asked for something new at once: stealth, sustained supersonic cruise without afterburner and close-in agility in one airframe.",
+    "After a 1985 request for proposals, Lockheed and Northrop were picked as finalists in October 1986 and each built two prototypes. The Lockheed YF-22 first flew on 29 September 1990 and, judged more agile and less risky than the sleeker Northrop YF-23, was announced the winner with Pratt & Whitney's engine in April 1991. The production-standard F-22 followed into the air on 7 September 1997.",
+    "The Raptor reached initial operational capability in December 2005, but the planned fleet shrank step by step from 750 to 195 aircraft before the line closed in 2011, with the last jet delivered in May 2012. It flew its first combat sorties over Syria in 2014, and the Air Force expects to begin retiring it in the 2030s as the Boeing F-47 arrives. Navy, two-seat, bomber and tailless derivatives were all studied and cancelled."
+  ],
+  "design": [
+    {
+      "title": "Planform alignment",
+      "text": "The wing and tail leading and trailing edges are swept to a small set of shared angles, so the whole aircraft reads as a family of parallel lines in plan view. The diamond-like wing with about 42° of leading-edge sweep is the anchor of that discipline."
+    },
+    {
+      "title": "Blended faceted volumes",
+      "text": "Instead of the hard facets of the F-117, the Raptor uses continuous curvature between chined fuselage sides, inlets and wing roots. The forebody chine runs unbroken from nose to wing, giving the jet its sharp, wedge-like profile."
+    },
+    {
+      "title": "Square vectoring nozzles",
+      "text": "Two flat, rectangular nozzles that swivel up and down by about 20° close off the rear of the fuselage between widely spaced tail booms. Their flat, letterbox shape is one of the most copied details of fifth-generation fighters."
+    },
+    {
+      "title": "Clean belly, hidden weapons",
+      "text": "Missiles and bombs ride in internal bays on the underside and flanks, so the airframe in its stealthy configuration shows no pylons at all. The bay doors are edged with the same sawtooth geometry used on panel joints across the skin."
+    },
+    {
+      "title": "Big canopy, canted tails",
+      "text": "A large single-piece bubble canopy sits high on the forebody, and two outward-canted fins and all-moving tailplanes frame the rear view. The combination gives the Raptor a compact, muscular stance much bigger than its single-seat cockpit suggests."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Lockheed Martin with Boeing"
+    ],
+    [
+      "Crew",
+      "1"
+    ],
+    [
+      "Length",
+      "≈18.9 m"
+    ],
+    [
+      "Wingspan",
+      "≈13.6 m"
+    ],
+    [
+      "Weight",
+      "≈19,700 kg empty; ≈38,000 kg max take-off"
+    ],
+    [
+      "Engine",
+      "2 × Pratt & Whitney F119-PW-100, ≈156–160 kN each with afterburner (sources vary)"
+    ],
+    [
+      "Top speed",
+      "≈Mach 2.25 at altitude; ≈Mach 1.8 supercruise"
+    ],
+    [
+      "Armament",
+      "M61A2 Vulcan 20 mm cannon; AIM-120 AMRAAM, AIM-9 Sidewinder"
+    ],
+    [
+      "First flight / Built",
+      "YF-22 1990, F-22 1997; 195 built (8 test, 187 operational)"
+    ]
+  ],
+  "why": "The F-22 was the first fighter to combine stealth shaping, supercruise and thrust vectoring in one production airframe, and it defined what 'fifth generation' looks like. Its aligned edges, chined forebody, flat nozzles and internal bays set the visual grammar later followed by the F-35, Su-57 and Chinese J-20.",
+  "sources": [
+    {
+      "title": "Wikipedia: Lockheed Martin F-22 Raptor",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor"
+    },
+    {
+      "title": "Wikipedia: F-22 Raptor Demo Team",
+      "url": "https://en.wikipedia.org/wiki/F-22_Raptor_Demo_Team"
+    }
+  ],
+  "photos": {
+    "search": "F-22 Raptor"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "DVIDS: F-22 Raptor Demo Team photos and video",
+      "url": "https://dvidshub.net/feature/F22RaptorDemoTeam"
+    },
+    {
+      "title": "The Aviationist: F-22 slow-motion demo footage",
+      "url": "https://theaviationist.com/2021/10/28/f-22-raptor-slow-mo-video-2021"
+    },
+    {
+      "title": "The Aviationist: Raptor demo max-power takeoff and loop",
+      "url": "https://theaviationist.com/2020/03/15/jaw-dropping-video-shows-f-22-raptor-demo-jet-performing-a-max-power-takeoff-to-high-aoa-loop-maneuver/"
+    }
+  ]
+}

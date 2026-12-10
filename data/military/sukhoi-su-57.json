@@ -1,0 +1,123 @@
+{
+  "id": "sukhoi-su-57",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Sukhoi Su-57",
+  "subtitle": "Alexander Davidenko for Sukhoi · Russia, 2010",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Fighter",
+  "studio": "Sukhoi",
+  "designer": "Alexander Davidenko",
+  "year": 2010,
+  "tags": [
+    "Fighter",
+    "Russia",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Su-57 began as PAK FA, a programme started in 1999 as a cheaper route to a new-generation fighter after Mikoyan's MFI effort stalled. A competition was announced in 2001, and in April 2002 the Ministry of Defence chose Sukhoi, whose internal designation for the jet was T-50.",
+    "Alexander Davidenko was named chief designer in 2002, with Sukhoi's general director Mikhail Pogosyan steering the programme publicly. The first prototype, T-50-1, flew on 29 January 2010 with test pilot Sergei Bogdan, and further prototypes followed through the decade. The aircraft received the name Su-57 in 2017, and NATO calls it 'Felon'.",
+    "Serial production began in 2019 and the first production jet reached the Russian Aerospace Forces in December 2020. By 2026 more than 44 had been built, including ten test aircraft, and Algeria has reportedly become the first export customer of the Su-57E version. Its flight displays, such as Bogdan's 2019 MAKS routine, made its agility a showpiece, while its combat use has been limited and sparsely documented."
+  ],
+  "design": [
+    {
+      "title": "Long, flat, wide-spaced",
+      "text": "The fuselage is a broad, flat lifting body with the two engines pushed far apart in separate nacelles. That gap creates a long central spine and a tunnel between the engines, giving the Su-57 a very different, more spread-out plan view than its American rivals."
+    },
+    {
+      "title": "Moving leading-edge roots",
+      "text": "The wing roots carry LEVCONs, movable leading-edge surfaces that help control the jet at high angles of attack. They give the forward fuselage a sharp, layered edge where the root extension meets the wing."
+    },
+    {
+      "title": "All-moving tails",
+      "text": "Both the horizontal tails and the small, canted vertical fins move as single pieces. The compact, low-set fins keep the rear silhouette lower and cleaner than on Sukhoi's earlier Flanker family."
+    },
+    {
+      "title": "Frontal stealth focus",
+      "text": "Aligned edges, internal bays and radar-absorbent coatings concentrate on the front aspect, while the widely spaced vectoring nozzles leave the rear more conventional. The result is a hybrid look: stealth-shaped from ahead, closer to a classic Sukhoi from behind."
+    },
+    {
+      "title": "Tandem bays and sensor ball",
+      "text": "Two main weapon bays sit one behind the other between the engines, with smaller bays near the wing roots. A sensor ball ahead of the cockpit on the right side, which rotates away when unused, is one of its most recognisable details."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Alexander Davidenko (chief designer)"
+    ],
+    [
+      "Maker",
+      "Sukhoi"
+    ],
+    [
+      "Crew",
+      "1"
+    ],
+    [
+      "Length",
+      "≈20.1 m"
+    ],
+    [
+      "Wingspan",
+      "≈14.1 m"
+    ],
+    [
+      "Weight",
+      "≈18,500 kg empty"
+    ],
+    [
+      "Engine",
+      "2 × Saturn AL-41F-1, ≈142 kN each with afterburner"
+    ],
+    [
+      "Top speed",
+      "≈Mach 2.0 at altitude"
+    ],
+    [
+      "First flight / Built",
+      "T-50-1 on 29 Jan 2010; 44+ built incl. 10 test aircraft (as of 2026)"
+    ]
+  ],
+  "why": "The Su-57 is Russia's first stealth fighter and a distinctly Russian answer to the F-22, trading all-aspect stealth for agility, size and a wide-set engine layout. For designers it shows how one shared fifth-generation vocabulary can be bent into a very different silhouette.",
+  "sources": [
+    {
+      "title": "Wikipedia: Sukhoi Su-57",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-57"
+    },
+    {
+      "title": "The Aviationist: Sergey Bogdan's Su-57 display at MAKS 2019",
+      "url": "https://theaviationist.com/2019/09/17/lets-talk-about-russian-test-pilot-sergey-bogdans-impressive-su-57-display-at-maks-2019/"
+    },
+    {
+      "title": "The Aviationist: Su-57 photos from MAKS 2019",
+      "url": "https://theaviationist.com/2019/11/05/russian-sukhois-5th-generation-su-57-felon-in-stunning-new-photos-from-maks-2019/"
+    }
+  ],
+  "photos": {
+    "search": "Sukhoi Su-57"
+  },
+  "videos": [
+    {
+      "id": "5iVLLTlviQU",
+      "title": "MAKS 2019 ✈ Sergey Bogdan Steals the Show with the Su-57 - HD 50fps",
+      "channel": "AirGuardian"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "The Aviationist: Su-57 photo set from MAKS 2019",
+      "url": "https://theaviationist.com/2019/11/05/russian-sukhois-5th-generation-su-57-felon-in-stunning-new-photos-from-maks-2019/"
+    },
+    {
+      "title": "The Aviationist: Su-57 low-level photo shoot",
+      "url": "https://theaviationist.com/2018/11/08/check-out-this-new-video-of-russias-sukhoi-su-57-doing-a-low-level-photo-shoot/"
+    },
+    {
+      "title": "The War Zone: Su-57 with open, loaded weapon bays",
+      "url": "https://www.twz.com/air/su-57-felon-brandishes-its-loaded-weapons-bays-for-the-first-time"
+    }
+  ]
+}
