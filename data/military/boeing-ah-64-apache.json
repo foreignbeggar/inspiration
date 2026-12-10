@@ -1,0 +1,117 @@
+{
+  "id": "boeing-ah-64-apache",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Boeing AH-64 Apache",
+  "subtitle": "Hughes Helicopters for the US Army AAH programme · USA, 1975",
+  "type": "Production",
+  "studio": "Hughes Helicopters / McDonnell Douglas / Boeing",
+  "designer": "Hughes Helicopters design team",
+  "year": 1975,
+  "domain": "Air",
+  "role": "Helicopter",
+  "tags": [
+    "Helicopter",
+    "USA",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "After the Lockheed AH-56 Cheyenne was cancelled in 1972, the US Army wanted a tough anti-armour attack helicopter it could field quickly. It issued the Advanced Attack Helicopter request in November 1972, and Hughes answered with its Model 77, while Bell offered the YAH-63.",
+    "The Hughes YAH-64A first flew on 30 September 1975, a day before Bell's rival, and in 1976 the Army chose it, preferring its damage-tolerant four-blade rotor and tailwheel gear. It was named Apache in 1981, full production was approved in 1982, and McDonnell Douglas bought Hughes in 1984 before the type entered service in 1986.",
+    "The Apache first fought in Panama in 1989 and became famous in the Gulf War, then served in the Balkans, Afghanistan and Iraq. The AH-64D Longbow added a mast-mounted radar in the 1990s, the AH-64E Guardian followed from 2011 under Boeing, and Boeing counts more than 2,875 built for the US and well over a dozen export customers, including the British licence-built WAH-64."
+  ],
+  "design": [
+    {
+      "title": "Tandem, stepped cockpits",
+      "text": "The gunner sits in front and low, the pilot behind and higher, in a narrow tandem fuselage with flat-paned canopies. The stepped glasshouse gives the Apache its hunched, aggressive face and a slim frontal profile."
+    },
+    {
+      "title": "Sensor nose",
+      "text": "The nose carries a rotating turret of sighting and night-vision sensors, with the chain gun hung underneath between the main gear. The cluster of drums and windows forms a mechanical 'face' that designers often reference."
+    },
+    {
+      "title": "Stub wings and pylons",
+      "text": "Short wings at mid-body carry four pylons for missiles, rocket pods or fuel tanks, plus wingtip stations on later models. They widen the silhouette and make the helicopter read as a weapons platform from the front."
+    },
+    {
+      "title": "Engine pods and exhaust shrouds",
+      "text": "Two T700 turboshafts sit in pods on either side of the rotor mast, with angled exhaust fairings that spread hot gas. The pods give the upper body a broad, muscular shoulder line behind the cockpits."
+    },
+    {
+      "title": "Longbow dome",
+      "text": "The AH-64D and E add a round radar dome on top of the rotor mast, so the sensor can look over cover. That mushroom-like cap is the quickest way to tell later Apaches from the original A model."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Hughes Helicopters, then McDonnell Douglas (1984), then Boeing (1997)"
+    ],
+    [
+      "Crew",
+      "2 (tandem)"
+    ],
+    [
+      "Length",
+      "≈17.73 m with rotors; fuselage ≈15.06 m"
+    ],
+    [
+      "Main rotor diameter",
+      "≈14.63 m"
+    ],
+    [
+      "Weight",
+      "≈5,165 kg empty; ≈10,433 kg max take-off"
+    ],
+    [
+      "Engine",
+      "2 × General Electric T700 turboshafts (≈1,690–1,994 shp by version)"
+    ],
+    [
+      "Armament",
+      "M230 30 mm chain gun; AGM-114 Hellfire; Hydra 70 rockets"
+    ],
+    [
+      "First flight / Introduced",
+      "30 September 1975 / 1986"
+    ],
+    [
+      "Built",
+      "2,875+ (Boeing figure; sources vary)"
+    ]
+  ],
+  "why": "The Apache set the modern pattern for the heavy attack helicopter: tandem crew, sensor nose, chin gun, stub wings and twin engines spread for survivability. Its long life, from the A to the E model, also shows how a basic layout can absorb new sensors like the mast-mounted radar without losing its identity.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_AH-64_Apache"
+    },
+    {
+      "title": "Boeing: AH-64 Apache",
+      "url": "https://www.boeing.com/defense/ah-64-apache"
+    },
+    {
+      "title": "The Aviationist: The Apache turns 50",
+      "url": "https://theaviationist.com/2025/09/30/the-apache-turns-50/"
+    }
+  ],
+  "photos": {
+    "search": "AH-64 Apache helicopter"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "The Aviationist: the Apache turns 50, from YAH-64 to AH-64E",
+      "url": "https://theaviationist.com/2025/09/30/the-apache-turns-50/"
+    },
+    {
+      "title": "FineScale Modeler: AH-64 Apache walkaround photos",
+      "url": "https://finescale.com/online-extras/extra-photos/2024/08/boeing-ah-64-apache-walkaround"
+    },
+    {
+      "title": "Boeing: AH-64 Apache programme images",
+      "url": "https://www.boeing.com/defense/ah-64-apache"
+    }
+  ]
+}

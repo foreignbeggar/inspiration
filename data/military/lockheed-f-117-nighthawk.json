@@ -1,0 +1,123 @@
+{
+  "id": "lockheed-f-117-nighthawk",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Lockheed F-117 Nighthawk",
+  "subtitle": "Ben Rich for Lockheed Skunk Works · USA, 1981",
+  "type": "Production",
+  "studio": "Lockheed Skunk Works",
+  "designer": "Ben Rich (programme lead); Alan Brown (project manager)",
+  "year": 1981,
+  "domain": "Air",
+  "role": "Attack",
+  "tags": [
+    "Attack",
+    "USA",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In the 1970s the US looked for a way to strike defended targets that Soviet surface-to-air missiles had made deadly. At Lockheed's Skunk Works, analyst Denys Overholser drew on Pyotr Ufimtsev's 1962 paper showing that radar return depends on edge and surface shape, which pointed to a design built from flat panels.",
+    "Under Ben Rich, with Alan Brown as project manager, the team wrote the Echo software that could compute the radar return of faceted shapes. DARPA funded the Have Blue demonstrators, which first flew in December 1977, and although both were lost in testing the data was strong enough for full development to start in November 1978; the YF-117A flew on 18 June 1981 at Groom Lake.",
+    "The aircraft reached initial capability in 1983 but stayed secret until 1988, operating at night from Tonopah. It flew in Panama, the Gulf War, the Balkans, Afghanistan and Iraq, and 64 were built in all; it was retired in 2008 as the F-22 arrived, though some airframes kept flying for test and training, and examples now stand in major museums."
+  ],
+  "design": [
+    {
+      "title": "A body made of flat facets",
+      "text": "The whole airframe is a polyhedron of flat panels, because 1970s computers could only calculate radar returns for flat surfaces. The result is a hard-edged, crystalline object with almost no curved surface anywhere, unlike any aircraft before it."
+    },
+    {
+      "title": "Swept arrow plan",
+      "text": "A 50-degree swept wing blends into a pointed, pyramid-like fuselage, so the plan view reads as one sharp arrowhead. All edges are aligned to a few angles, which gives the shape its disciplined, repeated lines."
+    },
+    {
+      "title": "V-tail and slot exhausts",
+      "text": "Two outward-canted fins form a V-tail, and the engines exhaust through wide, flat slots on the upper rear body to reduce heat signature. The flat exhausts and the lack of afterburners make the tail end low and blade-like."
+    },
+    {
+      "title": "Gridded intakes, faceted canopy",
+      "text": "The engine intakes are covered with fine conductive grids, and the canopy is made of flat panels that follow the facets. These details let the openings and glass read as part of one continuous black skin."
+    },
+    {
+      "title": "Stability by computer",
+      "text": "The shape is unstable in all three axes, so it flies only through a quadruple-redundant fly-by-wire system. That trade, form first and aerodynamics fixed in software, is what made such a radical exterior possible."
+    }
+  ],
+  "specs": [
+    [
+      "Programme lead",
+      "Ben Rich, Lockheed Skunk Works; Alan Brown, project manager"
+    ],
+    [
+      "Crew",
+      "1"
+    ],
+    [
+      "Length",
+      "≈20.09 m"
+    ],
+    [
+      "Wingspan",
+      "≈13.21 m"
+    ],
+    [
+      "Weight",
+      "≈13,381 kg empty; ≈23,814 kg max take-off"
+    ],
+    [
+      "Engine",
+      "2 × General Electric F404-F1D2 turbofans, no afterburner"
+    ],
+    [
+      "Armament",
+      "Two internal bays; laser-guided bombs such as GBU-10 and GBU-27"
+    ],
+    [
+      "First flight / Introduced",
+      "18 June 1981 / 1983"
+    ],
+    [
+      "Built",
+      "64 (5 YF-117A + 59 F-117A)"
+    ]
+  ],
+  "why": "The F-117 was the first operational aircraft designed around low radar visibility, and it made faceted stealth shaping a visual language of its own. Its lessons fed the B-2, F-22 and F-35, and its black polygon form still defines 'stealth' for designers and the public alike.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk"
+    },
+    {
+      "title": "National Museum of the USAF: F-117A fact sheet",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198056/"
+    },
+    {
+      "title": "The War Zone: Skunk Works prepares an F-117 for the Reagan Library",
+      "url": "https://www.twz.com/30931/stunning-video-and-photos-of-skunk-works-preparing-an-f-117-for-the-reagan-library"
+    }
+  ],
+  "photos": {
+    "search": "Lockheed F-117 Nighthawk stealth aircraft"
+  },
+  "videos": [
+    {
+      "id": "WTJEEvGcXNw",
+      "title": "Skunk Works preparing an F-117 for the Reagan Library",
+      "channel": "Lockheed Martin"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "The War Zone: F-117 stripped and reassembled at Skunk Works",
+      "url": "https://www.twz.com/30931/stunning-video-and-photos-of-skunk-works-preparing-an-f-117-for-the-reagan-library"
+    },
+    {
+      "title": "The War Zone: stripped F-117 arrives at the Hill Aerospace Museum",
+      "url": "https://www.twz.com/35455/stripped-f-117-nighthawk-arrives-at-hill-air-force-base-museum-direct-from-tonopah"
+    },
+    {
+      "title": "National Museum of the USAF: F-117A on display",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198056/"
+    }
+  ]
+}

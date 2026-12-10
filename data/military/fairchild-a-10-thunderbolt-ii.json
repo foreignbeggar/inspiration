@@ -1,0 +1,127 @@
+{
+  "id": "fairchild-a-10-thunderbolt-ii",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Fairchild Republic A-10 Thunderbolt II",
+  "subtitle": "Fairchild Republic for the USAF A-X programme · USA, 1972",
+  "type": "Production",
+  "studio": "Fairchild Republic",
+  "designer": "Fairchild Republic team (A-X concept: Pierre Sprey)",
+  "year": 1972,
+  "domain": "Air",
+  "role": "Attack",
+  "tags": [
+    "Attack",
+    "USA",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In 1966 the US Air Force launched the Attack Experimental (A-X) programme for a simple, cheap aircraft dedicated to close air support, partly because the Army's Cheyenne helicopter threatened to take that mission over. The 1970 request for proposals asked for short take-off, a heavy external load, a long loiter and a 30 mm rotary cannon built into the design.",
+    "Analyst Pierre Sprey, part of John Boyd's 'fighter mafia', shaped the concept and pushed the team towards survivability and simplicity. Fairchild Republic and Northrop each built prototypes, and the YA-10 first flew on 10 May 1972; after a fly-off against Northrop's more conventional YA-9, the Air Force chose the Fairchild design in January 1973.",
+    "The A-10 reached initial operating capability in 1977 and about 715 were delivered by 1984, earning the nickname Warthog. It served from the Gulf War through the Balkans, Afghanistan and Iraq, and the fleet was rebuilt as the A-10C with modern avionics from 2005; repeated Air Force attempts to retire it have been slowed by Congress, with the latest plans pointing to around 2030."
+  ],
+  "design": [
+    {
+      "title": "Built around the gun",
+      "text": "The seven-barrel GAU-8/A Avenger sits on the centreline with its huge ammunition drum behind the pilot, so the aircraft is essentially wrapped around it. The gun is so dominant that the nose gear is offset to one side to make room for the muzzle."
+    },
+    {
+      "title": "Pod engines on the back",
+      "text": "Two TF34 turbofans sit in separate nacelles high on the rear fuselage, between the wing and the tail, rather than buried in the body. This gives the A-10 its unmistakable humped, insect-like profile and keeps the engines clear of debris on rough strips."
+    },
+    {
+      "title": "Straight wing, twin fins",
+      "text": "A thick, straight, low-mounted wing with large ailerons favours slow, agile flight close to the ground over speed. The twin fins at the ends of the tailplane frame the exhausts and give the rear view its blocky, H-shaped silhouette."
+    },
+    {
+      "title": "Titanium bathtub",
+      "text": "The pilot sits in a tub of bolted titanium plates, about 1,200 lb of armour, under a bubble canopy with wide visibility. The raised cockpit and blunt nose make the forward fuselage read as a heavy, protected cab."
+    },
+    {
+      "title": "Wheels half outside",
+      "text": "The main gear retracts forward into pods under the wings and the wheels stay partly exposed, with no wheel wells cut into the wing. Those bulging gear fairings, plus the many pylons, give the underside its utilitarian, bolt-on character."
+    }
+  ],
+  "specs": [
+    [
+      "Designer / Maker",
+      "Fairchild Republic; concept shaped by Pierre Sprey"
+    ],
+    [
+      "Crew",
+      "1"
+    ],
+    [
+      "Length",
+      "≈16.26 m"
+    ],
+    [
+      "Wingspan",
+      "≈17.53 m"
+    ],
+    [
+      "Weight",
+      "≈11,321 kg empty; ≈21,361 kg loaded for close support"
+    ],
+    [
+      "Engine",
+      "2 × General Electric TF34-GE-100 turbofans"
+    ],
+    [
+      "Armament",
+      "GAU-8/A Avenger 30 mm cannon; AGM-65 Maverick, Hydra 70 rockets, bombs"
+    ],
+    [
+      "First flight / Introduced",
+      "10 May 1972 / 1977"
+    ],
+    [
+      "Built",
+      "≈715–716 (sources vary)"
+    ]
+  ],
+  "why": "The A-10 is the purest example of an aircraft designed around one weapon and one mission, with survivability and simplicity shaping every surface. Its exposed engines, armoured tub and gun-first layout remain the reference point for what a dedicated ground-attack aircraft looks like.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II"
+    },
+    {
+      "title": "HistoryNet: origins of the A-10 Warthog",
+      "url": "https://historynet.com/a10-warthog-beloved-military-plane-origins/"
+    },
+    {
+      "title": "PBS NewsHour: A-10 designer explains the Warthog",
+      "url": "https://www.pbs.org/newshour/nation/10-aircraft-designer-explains-warthogs-unique-characteristics"
+    },
+    {
+      "title": "The Aviationist: A-10 demo pilot walkaround",
+      "url": "https://theaviationist.com/2020/07/16/a-10-demo-pilot-gives-one-of-the-most-detailed-walkaround-tours-of-the-warthog-weve-ever-seen/"
+    }
+  ],
+  "photos": {
+    "search": "A-10 Thunderbolt II Warthog aircraft"
+  },
+  "videos": [
+    {
+      "id": "rEdy84YGf1k",
+      "title": "A-10 aircraft designer explains Warthog's unique characteristics",
+      "channel": "PBS NewsHour"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "The Aviationist: detailed A-10C walkaround with the demo pilot",
+      "url": "https://theaviationist.com/2020/07/16/a-10-demo-pilot-gives-one-of-the-most-detailed-walkaround-tours-of-the-warthog-weve-ever-seen/"
+    },
+    {
+      "title": "The War Zone: A-10 cockpit and walkaround tour",
+      "url": "https://www.twz.com/air/a-10-cockpit-and-walk-around-tour-with-a-warthog-weapons-instructor"
+    },
+    {
+      "title": "Net-Maquettes: A-10A walkaround photo set",
+      "url": "https://www.net-maquettes.com/pictures/fairchild-republic-a-10-thunderbolt-ii-walkaround"
+    }
+  ]
+}
