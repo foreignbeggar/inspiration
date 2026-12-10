@@ -1,0 +1,117 @@
+{
+  "id": "boeing-sikorsky-rah-66-comanche",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Boeing–Sikorsky RAH-66 Comanche",
+  "subtitle": "Boeing–Sikorsky team · Stratford/Philadelphia, 1996",
+  "type": "Prototype",
+  "domain": "Air",
+  "role": "Helicopter",
+  "studio": "Boeing–Sikorsky",
+  "designer": "Boeing–Sikorsky design team",
+  "year": 1996,
+  "tags": [
+    "Helicopter",
+    "USA",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Comanche began in 1982 as the Army's Light Helicopter Experimental (LHX) programme, meant to replace a mix of Vietnam-era UH-1, AH-1, OH-6 and OH-58 helicopters. Planners wanted a light scout and attack aircraft that could be packed into transport planes for a short-notice war and stay hard to detect with radar and infrared sensors.",
+    "Two industry teams were picked for development in 1988, and in April 1991 the Boeing–Sikorsky team won; the design was named RAH-66 Comanche the same month. The first prototype flew on 4 January 1996, with a second following, but added sensors kept pushing weight past the Army's targets while orders were cut and unit costs climbed.",
+    "After about two decades and some 6.9 billion dollars, the Army cancelled the programme on 23 February 2004, shifting the money to existing helicopters and drones. Only the two prototypes were built, and both now belong to the U.S. Army Aviation Museum in Alabama, while lessons from the programme fed later Army aircraft."
+  ],
+  "design": [
+    {
+      "title": "Faceted stealth body",
+      "text": "The fuselage is a set of flat, angled panels and sharp edges, a helicopter version of the faceting seen on early stealth jets, with radar-absorbent coatings and infrared-suppressant paint. Sources claim a radar cross-section hundreds of times smaller than an Apache's, and the hard chines give it a carved, gemstone-like look."
+    },
+    {
+      "title": "Nothing hanging outside",
+      "text": "Missiles and rockets sat in internal bays, and the 20 mm three-barrel nose gun could swing back and retract under a fairing. That kept the clean silhouette in normal flight, while optional stub wings for extra stores were the one compromise."
+    },
+    {
+      "title": "Shrouded fantail",
+      "text": "A ducted tail rotor buried in the canted fin replaces an open rotor, quieter and less exposed, and hot exhaust was mixed with cooling air and released along the tail boom. The result is a long, smooth tail that ends in a thick, sculpted fin instead of spindly gear."
+    },
+    {
+      "title": "Tandem, narrow and composite",
+      "text": "Two crew sit in tandem under a faceted canopy in a narrow composite fuselage, with an all-composite five-blade main rotor and fly-by-wire controls. The slim front view and pointed nose make it look closer to a fighter than a utility helicopter."
+    },
+    {
+      "title": "Built to be shipped",
+      "text": "The Army wanted it to be broken down and carried in C-5 and C-141 transports, which shaped its compact size and light target weight. That focus on a small, dense package is why it looks tight and tidy rather than bulky."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Boeing–Sikorsky"
+    ],
+    [
+      "Crew",
+      "2"
+    ],
+    [
+      "Length",
+      "≈14.3 m"
+    ],
+    [
+      "Rotor diameter",
+      "≈12.2 m"
+    ],
+    [
+      "Weight",
+      "≈4.2 t empty, ≈7.9 t max takeoff"
+    ],
+    [
+      "Engine",
+      "2 × LHTEC T800 turboshafts"
+    ],
+    [
+      "Top speed",
+      "≈324 km/h"
+    ],
+    [
+      "Armament",
+      "XM301 20 mm cannon, Hellfire, Stinger, Hydra 70 rockets"
+    ],
+    [
+      "First flight",
+      "4 January 1996"
+    ],
+    [
+      "Built",
+      "2 prototypes"
+    ]
+  ],
+  "why": "The Comanche is the most complete attempt to build a stealth helicopter in the open, and its faceted body, hidden weapons and shrouded tail made it an icon even after cancellation. It remains a key reference for anyone designing low-observable rotorcraft or sci-fi gunships, and the Boeing–Sikorsky partnership resurfaced on later Army programmes.",
+  "sources": [
+    {
+      "title": "Wikipedia: Boeing–Sikorsky RAH-66 Comanche",
+      "url": "https://en.wikipedia.org/wiki/Boeing%E2%80%93Sikorsky_RAH-66_Comanche"
+    },
+    {
+      "title": "U.S. Army: Comanche on display",
+      "url": "https://www.army.mil/article/182726/comanche_on_display_on_museum_floor_for_limited_time"
+    }
+  ],
+  "photos": {
+    "search": "RAH-66 Comanche helicopter"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "U.S. Army: Comanche on the Army Aviation Museum floor",
+      "url": "https://www.army.mil/article/182726/comanche_on_display_on_museum_floor_for_limited_time"
+    },
+    {
+      "title": "AirHistory.net: RAH-66 94-0327",
+      "url": "https://www.airhistory.net/photo/807611/94-0327"
+    },
+    {
+      "title": "Secret Projects forum: RAH-66 Comanche thread",
+      "url": "https://www.secretprojects.co.uk/threads/boeing-sikorsky-rah-66-comanche.2009/post-696081"
+    }
+  ]
+}

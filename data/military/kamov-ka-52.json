@@ -1,0 +1,117 @@
+{
+  "id": "kamov-ka-52",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Kamov Ka-52 Alligator",
+  "subtitle": "Kamov Design Bureau · Russia, 1997",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Helicopter",
+  "studio": "Kamov",
+  "designer": "Kamov Design Bureau team",
+  "year": 1997,
+  "tags": [
+    "Helicopter",
+    "Russia",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Ka-52 grew out of the single-seat Ka-50 Black Shark, which had shown Kamov's coaxial-rotor layout could work for an attack helicopter but left one pilot to fly and fight alone. Kamov answered with a two-seat derivative whose second crew member would handle reconnaissance and sensors, so it could also lead groups of other helicopters.",
+    "The first Ka-52 was rolled out in December 1996 and flew on 25 June 1997, with a wider nose and longer fuselage than the Ka-50. Series production began in 2008 at Progress in Arsenyev, the Russian Far East, and the type reached frontline units in 2011 after a large state contract.",
+    "Ka-52s served in Syria from 2015 and in large numbers in the Russo-Ukrainian war, where many were lost. Egypt became the main export customer with 46 aircraft, and the naval Ka-52K Katran added folding blades and wings, while the modernised Ka-52M followed in the 2020s; well over 190 have been built."
+  ],
+  "design": [
+    {
+      "title": "No tail rotor",
+      "text": "Two contra-rotating main rotors stacked on one mast cancel each other's torque, so there is no tail rotor and the tail can be a short, clean boom with fins. The tall rotor head and stacked blades give the Ka-52 a heavy, upright silhouette unlike any Western gunship."
+    },
+    {
+      "title": "Side-by-side cockpit",
+      "text": "Unlike tandem gunships, the two crew sit next to each other, which makes the nose broad and blunt with a wide, flat glazed front. That fat nose with its sensor ball and radar fairing is what earned the 'Alligator' name."
+    },
+    {
+      "title": "Escape through the rotor",
+      "text": "Both crew have rocket-assisted ejection seats, and the rotor blades are blown off before ejection so the seats can clear the stacked rotors. It is a rare system that shaped the cockpit and rotor hub around a survivable exit."
+    },
+    {
+      "title": "Wings full of stores",
+      "text": "Short, stubby wings carry six hardpoints for missiles, rocket pods and other loads, two more than the Ka-50. Hung with tubes and pods, they make the mid-body look wide and busy, contrasting with the narrow tail."
+    },
+    {
+      "title": "Off-axis cannon",
+      "text": "A 30 mm 2A42 cannon is built into the fuselage side rather than slung in a chin turret like most Western gunships. The barrel running alongside the body adds to the asymmetrical, purposeful side view."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Kamov / Progress Arsenyev"
+    ],
+    [
+      "Crew",
+      "2, side by side"
+    ],
+    [
+      "Length",
+      "≈16 m"
+    ],
+    [
+      "Rotor diameter",
+      "2 × ≈14.5 m coaxial"
+    ],
+    [
+      "Weight",
+      "≈7.7 t empty, ≈10.8 t max takeoff"
+    ],
+    [
+      "Engine",
+      "2 × Klimov VK-2500 turboshafts"
+    ],
+    [
+      "Top speed",
+      "≈300–315 km/h (sources vary)"
+    ],
+    [
+      "Armament",
+      "30 mm 2A42 cannon, Vikhr and Ataka missiles, rocket pods"
+    ],
+    [
+      "First flight",
+      "25 June 1997"
+    ],
+    [
+      "Built",
+      "190+ (sources vary)"
+    ]
+  ],
+  "why": "The Ka-52 is the best-known coaxial attack helicopter in service, proving the layout at scale and giving it a look no tail-rotor gunship can match. Its broad side-by-side nose, stacked rotors and ejection-through-the-rotor system make it a strong reference for heavy, unconventional rotorcraft designs.",
+  "sources": [
+    {
+      "title": "Wikipedia: Kamov Ka-50 (Ka-52 sections)",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-50"
+    },
+    {
+      "title": "Airforce Technology: Ka-52 Alligator",
+      "url": "https://www.airforce-technology.com/projects/ka52-alligator-attack-helicopter/"
+    },
+    {
+      "title": "Army Recognition: Ka-52 at Paris Air Show 2013",
+      "url": "https://www.armyrecognition.com/archives/archives-aerospace-defense/aerospace-defense-2013/the-russian-made-ka-52-combat-helicopter-impressive-flight-demonstration-at-paris-air-show-2013-2006131"
+    }
+  ],
+  "photos": {
+    "search": "Kamov Ka-52 Alligator helicopter"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Airforce Technology: Ka-52 Alligator photos",
+      "url": "https://www.airforce-technology.com/projects/ka52-alligator-attack-helicopter/"
+    },
+    {
+      "title": "Army Recognition: Ka-52 display at Paris Air Show 2013",
+      "url": "https://www.armyrecognition.com/archives/archives-aerospace-defense/aerospace-defense-2013/the-russian-made-ka-52-combat-helicopter-impressive-flight-demonstration-at-paris-air-show-2013-2006131"
+    }
+  ]
+}

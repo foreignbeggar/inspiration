@@ -1,0 +1,128 @@
+{
+  "id": "northrop-b-2-spirit",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Northrop B-2 Spirit",
+  "subtitle": "Northrop with Boeing · Palmdale, 1989",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Bomber",
+  "studio": "Northrop (Northrop Grumman)",
+  "designer": "Northrop ATB team (Hal Markarian, John Cashen)",
+  "year": 1989,
+  "tags": [
+    "Bomber",
+    "USA",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In 1979 the US Air Force began a secret Advanced Technology Bomber (ATB) programme for an aircraft that could reach heavily defended targets without being seen by radar. Northrop drew on its classified Tacit Blue demonstrator, which had tested curved stealth surfaces, and on its own history of flying-wing bombers, the YB-35 and YB-49.",
+    "Northrop's team, with Boeing as a principal partner, beat Lockheed and Rockwell, and its design was chosen on 20 October 1981; an early 1979 sketch by Hal Markarian already looked much like the final aircraft, and John Cashen is credited by Northrop Grumman as a B-2 designer. The B-2 first flew on 17 July 1989 from Palmdale.",
+    "Planned numbers were cut after the Cold War and only 21 were built, at a programme cost of about 2 billion dollars per aircraft, making it famously expensive. It reached initial operational capability in 1997, about 19 remained in service in 2024, and the Northrop Grumman B-21 Raider is now replacing it."
+  ],
+  "design": [
+    {
+      "title": "Pure flying wing",
+      "text": "There is no fuselage and no tail: the whole aircraft is one wing about 52 m across but only about 21 m long. The plan view, with long straight leading edges and a W-shaped trailing edge, is one of the most recognisable shapes in aviation."
+    },
+    {
+      "title": "Blended, continuous curves",
+      "text": "Unlike the faceted F-117, the B-2 uses smooth, continuously curved surfaces that blend the cockpit hump and engine humps into the wing. Combined with radar-absorbent materials and a carbon composite structure, the surface reads as one seamless, almost liquid skin."
+    },
+    {
+      "title": "Buried engines",
+      "text": "Four non-afterburning turbofans sit inside the wing, fed by recessed inlets on top and exhausting through flat channels ahead of the trailing edge. This hides hot parts from below and creates the subtle humps and serrated intake lips that give the top surface its detail."
+    },
+    {
+      "title": "Aligned edges",
+      "text": "Leading and trailing edges are kept to a small number of shared angles, so the zigzag trailing edge repeats the same directions as the front. That disciplined parallel-line language is a key lesson for anyone drawing stealth forms."
+    },
+    {
+      "title": "Clean underside, internal bays",
+      "text": "Weapons are carried in internal bays and even the air data sensors are flush plates rather than probes, so almost nothing breaks the surface. The cockpit holds a pilot and mission commander side by side behind small, angled windows."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Northrop ATB team (Hal Markarian, John Cashen)"
+    ],
+    [
+      "Maker",
+      "Northrop (Northrop Grumman), with Boeing"
+    ],
+    [
+      "Crew",
+      "2"
+    ],
+    [
+      "Length",
+      "≈21 m"
+    ],
+    [
+      "Wingspan",
+      "≈52.4 m"
+    ],
+    [
+      "Weight",
+      "≈71.7 t empty, ≈170.6 t max takeoff"
+    ],
+    [
+      "Engine",
+      "4 × General Electric F118 turbofans"
+    ],
+    [
+      "Top speed",
+      "≈1,010 km/h (Mach 0.95 class)"
+    ],
+    [
+      "First flight",
+      "17 July 1989"
+    ],
+    [
+      "Built",
+      "21"
+    ]
+  ],
+  "why": "The B-2 turned Jack Northrop's flying-wing dream into an operational stealth aircraft and showed that curved, blended surfaces could beat radar as well as facets. Its plan-form discipline and seamless skin shaped later stealth designs, from drones to its own successor, the B-21 Raider.",
+  "sources": [
+    {
+      "title": "Wikipedia: Northrop B-2 Spirit",
+      "url": "https://en.wikipedia.org/wiki/Northrop_B-2_Spirit"
+    },
+    {
+      "title": "Northrop Grumman: B-2 Spirit media gallery",
+      "url": "https://www.northropgrumman.com/what-we-do/air/b-2-stealth-bomber/b-2-spirit-media-gallery"
+    }
+  ],
+  "photos": {
+    "search": "Northrop B-2 Spirit stealth bomber"
+  },
+  "videos": [
+    {
+      "id": "7Vb7IKhVKu4",
+      "title": "Come Fly with the B-2 Spirit Stealth Bomber",
+      "channel": "Northrop Grumman"
+    },
+    {
+      "id": "NszwV48xxoc",
+      "title": "Crafting History – John Cashen, B-2 Designer",
+      "channel": "Northrop Grumman"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Northrop Grumman: B-2 Spirit photo and video gallery",
+      "url": "https://www.northropgrumman.com/what-we-do/air/b-2-stealth-bomber/b-2-spirit-media-gallery"
+    },
+    {
+      "title": "The War Zone: B-2 test force highlight video",
+      "url": "https://www.twz.com/26432/this-test-force-highlight-video-shows-the-b-2-spirit-like-youve-never-seen-it-before"
+    },
+    {
+      "title": "The War Zone: the birth of the B-2 video series",
+      "url": "https://www.twz.com/24605/look-back-at-the-birth-of-the-b-2-spirit-stealth-bomber-in-this-intimate-new-video-series"
+    }
+  ]
+}
