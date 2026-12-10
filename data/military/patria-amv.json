@@ -1,0 +1,117 @@
+{
+  "id": "patria-amv",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Patria AMV",
+  "subtitle": "Patria · Finland, 2004",
+  "type": "Production",
+  "studio": "Patria",
+  "designer": "Patria design team",
+  "year": 2004,
+  "domain": "Ground",
+  "role": "APC",
+  "tags": [
+    "APC",
+    "Finland",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "A 1995 Finnish Army study of future armoured vehicles led to a requirement for a successor to the Sisu Pasi six-wheeler. Patria began concept work in 1996, aiming for a modular family that could be built in different sizes and roles.",
+    "The Armoured Modular Vehicle was designed entirely in a 3D virtual environment; 6x6, 8x8 and 10x10 versions were planned, but the 10x10 was dropped. The first prototype was ready in November 2001, Finland ordered two evaluation vehicles that were delivered in 2003, and serial production began in 2004.",
+    "Poland became the largest user with the licence-built KTO Rosomak, and the AMV was also bought by Finland, Croatia, Slovenia, Slovakia, Sweden, the UAE and Japan, with South Africa's Badger built locally. The heavier AMV XP, for extra payload, performance and protection, appeared in 2014."
+  ],
+  "design": [
+    {
+      "title": "Low, long eight-wheeler",
+      "text": "At about 7.7 m long, 2.8 m wide and 2.3 m to the hull roof, the AMV is long and relatively low with evenly spaced wheels. That gives it a lean, fast-looking side view compared with taller European rivals."
+    },
+    {
+      "title": "Power pack forward right",
+      "text": "The engine sits at front right with the driver beside it at front left, leaving a clear rear compartment and a ramp at the back. The asymmetric nose, with grilles on one side and the driver's hatch on the other, is a key detail."
+    },
+    {
+      "title": "Three hull families",
+      "text": "The basic, high-roof and heavy-weapon platforms share the same running gear, with the high-roof version raising the rear box for command, ambulance and workshop roles. For a designer it shows how one lower hull supports several upper volumes."
+    },
+    {
+      "title": "Turrets from MG to mortar",
+      "text": "The same hull carries anything from a light weapon station to 30 mm turrets, the twin-barrel AMOS or NEMO 120 mm mortar turrets and even a BMP-3 turret for the UAE. Each choice changes the silhouette while the hull stays recognisable."
+    },
+    {
+      "title": "Armour that bolts on",
+      "text": "An all-welded steel hull takes modular add-on armour, and the floor is shaped for mine protection. The add-on panels thicken the sides and nose, which is why combat versions look chunkier than the basic vehicle."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Patria (licence: Poland, Croatia, South Africa, Japan)"
+    ],
+    [
+      "Crew",
+      "2–3 + 8–12 troops depending on version"
+    ],
+    [
+      "Length",
+      "≈7.7 m"
+    ],
+    [
+      "Width",
+      "≈2.8 m"
+    ],
+    [
+      "Weight",
+      "≈16–32 t depending on configuration (sources vary)"
+    ],
+    [
+      "Engine",
+      "Scania diesel, ≈360–450 kW depending on version"
+    ],
+    [
+      "Top speed",
+      "100+ km/h road; ≈8–10 km/h in water"
+    ],
+    [
+      "Introduced",
+      "Prototype 2001; series production 2004"
+    ],
+    [
+      "Built",
+      "1,300+ contracted (sources vary)"
+    ]
+  ],
+  "why": "The AMV made the modular 8x8 a mainstream export product, with one hull adapted to many turrets and roles. Its biggest success, Poland's Rosomak, showed how licence production can turn a design into a national vehicle family, and it remains a key reference for modern wheeled armour proportions.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Patria_AMV"
+    },
+    {
+      "title": "Army Recognition: AMV Patria 8x8",
+      "url": "https://www.armyrecognition.com/military-products/army/armoured-personnel-carriers/wheeled-vehicles/amv-patria-finland-uk"
+    },
+    {
+      "title": "Patria: Patria AMVXP",
+      "url": "https://www.patriagroup.com/products/armoured-wheeled-vehicles/patria-amvxp"
+    }
+  ],
+  "photos": {
+    "search": "Patria AMV armoured modular vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: AMV photo set and detail views",
+      "url": "https://www.armyrecognition.com/military-products/army/armoured-personnel-carriers/wheeled-vehicles/amv-patria-finland-uk"
+    },
+    {
+      "title": "Patria: AMVXP product page and videos",
+      "url": "https://www.patriagroup.com/products/armoured-wheeled-vehicles/patria-amvxp"
+    },
+    {
+      "title": "Army Recognition: AMV XP launch, 2014",
+      "url": "https://www.armyrecognition.com/focus-analysis-conflicts/army/defence-security-industry-technology/patria-amv-xp-defense-industry-military-equipment-4-july-2014-uk"
+    }
+  ]
+}

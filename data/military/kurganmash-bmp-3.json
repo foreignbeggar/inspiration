@@ -1,0 +1,121 @@
+{
+  "id": "kurganmash-bmp-3",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "BMP-3",
+  "subtitle": "Kurganmashzavod design bureau · Soviet Union, 1987",
+  "type": "Production",
+  "studio": "Kurganmashzavod (turret armament by KBP Tula)",
+  "designer": "Kurganmashzavod special design bureau (A. Blagonravov)",
+  "year": 1987,
+  "domain": "Ground",
+  "role": "IFV",
+  "tags": [
+    "IFV",
+    "Soviet Union",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Soviet Army wanted a successor to the BMP-1 and BMP-2 with much heavier firepower. Development began in 1977 at the special design bureau of Kurganmashzavod, which reused running gear from its Object 685 light amphibious tank of 1975.",
+    "The first Object 688 prototype of 1981 carried BMP-2 style armament, and the defence industry minister rejected it as a new machine with old weapons, so a new armament set was developed with the KBP bureau in Tula. After trials from 1983 to 1986 the vehicle was adopted as the BMP-3 in 1987 and first shown in public at the 1990 Victory Day parade.",
+    "Russia has used it in Chechnya and Ukraine, and exports went to the UAE, Kuwait, Cyprus, South Korea, Indonesia, Venezuela and others, with more than 2,000 built. Variants include the upgraded BMP-3M, the seagoing BMP-3F, command and reconnaissance versions, and chassis for anti-tank, mortar and recovery vehicles; the turret was also fitted to other hulls, including UAE Patria AMVs."
+  ],
+  "design": [
+    {
+      "title": "Gun cluster turret",
+      "text": "A two-man turret mounts a 100 mm gun-launcher with a 30 mm cannon and a machine gun alongside it in one mantlet. The bundle of barrels gives a tank-like front view on a light vehicle and is its strongest visual signature."
+    },
+    {
+      "title": "Engine in the back, door over it",
+      "text": "Unusually, the engine sits at the rear under the floor, and troops leave through rear doors and roof hatches by stepping over it. The flat, low rear deck and wide doors make the back end look very different from front-engined IFVs."
+    },
+    {
+      "title": "Driver flanked by soldiers",
+      "text": "The driver sits centrally at the front with a soldier on each side manning bow machine guns, and the rest of the squad sits behind the turret. The three-seat front row produces a broad, flat glacis with several hatches across it."
+    },
+    {
+      "title": "Floating hull",
+      "text": "The welded aluminium hull is shaped to swim, with water jets at the rear and a trim vane that folds up from the nose before entering water. Smooth, shallow-angled hull sides and that folding bow plate define its boat-like lower half."
+    },
+    {
+      "title": "Adjustable stance",
+      "text": "Six road wheels per side ride on hydropneumatic suspension whose ground clearance can be adjusted. Later versions add explosive reactive armour and slat screens, which bulk up the clean original lines considerably."
+    }
+  ],
+  "specs": [
+    [
+      "Designer / Maker",
+      "Kurganmashzavod special design bureau (A. Blagonravov); armament KBP Tula"
+    ],
+    [
+      "Crew",
+      "3 + 7 troops"
+    ],
+    [
+      "Length",
+      "≈7.14 m"
+    ],
+    [
+      "Width",
+      "≈3.2 m"
+    ],
+    [
+      "Weight",
+      "≈18.7 t (≈22.2 t with add-on armour)"
+    ],
+    [
+      "Engine",
+      "UTD-29 diesel, ≈450–500 hp (UTD-32, 660 hp, on BMP-3M)"
+    ],
+    [
+      "Top speed",
+      "≈70–72 km/h road; ≈10 km/h in water"
+    ],
+    [
+      "Armament",
+      "2A70 100 mm gun-launcher; 2A72 30 mm cannon; PKT machine guns"
+    ],
+    [
+      "Introduced / Built",
+      "1987 / 2,000+ (sources vary)"
+    ]
+  ],
+  "why": "The BMP-3 pushed infantry vehicle firepower close to that of a light tank while keeping the vehicle amphibious and under 20 tonnes. Its rear-engine layout and multi-barrel turret make it one of the most distinctive IFVs, and its turret travelled on to other hulls around the world.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/BMP-3"
+    },
+    {
+      "title": "Army Recognition: BMP-3",
+      "url": "https://www.armyrecognition.com/military-products/army/infantry-fighting-vehicles/tracked-vehicles/bmp-3-russia-uk"
+    },
+    {
+      "title": "GlobalSecurity: BMP-3 programme",
+      "url": "https://www.globalsecurity.org/military/world/russia/bmp-3-program.htm"
+    },
+    {
+      "title": "Red Star: BMP-3 infantry fighting vehicle",
+      "url": "https://www.redstar.gr/en/other/others-systems/bmp-3-infantry-fighting-vehicle.html"
+    }
+  ],
+  "photos": {
+    "search": "BMP-3 infantry fighting vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: BMP-3 photo set and detail views",
+      "url": "https://www.armyrecognition.com/military-products/army/infantry-fighting-vehicles/tracked-vehicles/bmp-3-russia-uk"
+    },
+    {
+      "title": "Army Recognition: BMP-3M data sheet and pictures",
+      "url": "https://armyrecognition.com/military-products/army/infantry-fighting-vehicles/tracked-vehicles/bmp-3m-ifv-armoured-infantry-fighting-vehicle-technical-data-sheet-specifications-pictures-video-12803164"
+    },
+    {
+      "title": "Red Star: BMP-3 photos",
+      "url": "https://www.redstar.gr/en/other/others-systems/bmp-3-infantry-fighting-vehicle.html"
+    }
+  ]
+}
