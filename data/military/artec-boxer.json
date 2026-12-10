@@ -1,0 +1,125 @@
+{
+  "id": "artec-boxer",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Boxer",
+  "subtitle": "ARTEC (KMW and Rheinmetall) · Germany/Netherlands, 2002",
+  "type": "Production",
+  "studio": "ARTEC (Krauss-Maffei Wegmann / Rheinmetall)",
+  "designer": "ARTEC design team",
+  "year": 2002,
+  "domain": "Ground",
+  "role": "APC",
+  "tags": [
+    "APC",
+    "Germany",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Boxer started in 1993 as a German–French joint venture for a new wheeled armoured vehicle, with the UK joining in 1996 and the requirement known as MRAV (GTK in Germany). France left in 1999 to build its own VBCI, and the Netherlands joined in 2001. The aim was one vehicle with a common base that each nation could fit out for its own roles, reducing through-life costs.",
+    "A 1999 contract funded eight prototypes for Germany and the UK, with four more built for the Netherlands, and the vehicle was unveiled in December 2002 before being named Boxer. It is built by ARTEC, owned by Krauss-Maffei Wegmann and Rheinmetall companies, with the programme managed by OCCAR. The UK left in 2003 to pursue another programme and rejoined in 2018; the prototypes each ran over 90,000 km of trials, and the first production vehicle went to the German Army in 2009.",
+    "Boxer has served since 2011 with Germany and the Netherlands, and later with Lithuania, Australia, the UK, Qatar and Ukraine, with about 1,866 built by early 2025. Derivatives include the Skyranger 30 air-defence vehicle, the RCH 155 wheeled howitzer, the Australian reconnaissance version and the German heavy weapons carrier, and ARTEC had outlined over 30 module configurations by 2023."
+  ],
+  "design": [
+    {
+      "title": "Big, tall slab",
+      "text": "At about 7.9 m long, 3 m wide and 2.4 m to the hull roof, Boxer was much bigger than other wheeled carriers of its day. The size came from a demand for high protection and generous internal space, and it gives the vehicle a tall, almost truck-like bulk on eight wheels."
+    },
+    {
+      "title": "Drive module plus mission module",
+      "text": "The vehicle splits into a drive module, with the engine, suspension, driveline and driver, and a mission module that sits on top as a separate armoured box. The split line between them is visible on the hull and defines its stacked, two-part form."
+    },
+    {
+      "title": "Swap in the field",
+      "text": "Mission modules attach at four points and can be changed in under an hour, so the same chassis can become an ambulance, command post or gun carrier. For a designer, this means one stable lower body with a family of upper volumes built on it."
+    },
+    {
+      "title": "Flat, angled armour panels",
+      "text": "The hull is made of large flat steel and add-on armour panels with plain, angled transitions. Few curves, a sharp nose and straight sides give it the plain, armour-box look of modern European wheeled vehicles."
+    },
+    {
+      "title": "Turrets change the silhouette",
+      "text": "The base troop carrier has a low roof with a remote weapon station, while the RCT30, Lance and Skyranger variants add large turrets on the same body. This range of tops makes Boxer a showcase of how one hull can carry very different silhouettes."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "ARTEC GmbH (KMW and Rheinmetall), managed by OCCAR"
+    ],
+    [
+      "Crew",
+      "3 + up to 8 soldiers (APC; varies by variant)"
+    ],
+    [
+      "Length",
+      "≈7.93 m"
+    ],
+    [
+      "Width",
+      "≈2.99 m"
+    ],
+    [
+      "Weight",
+      "≈33–38.5 t depending on version (sources vary)"
+    ],
+    [
+      "Engine",
+      "MTU 8V199 diesel, ≈720–820 PS"
+    ],
+    [
+      "Top speed",
+      "≈103 km/h"
+    ],
+    [
+      "Introduced",
+      "Unveiled 2002; service 2011"
+    ],
+    [
+      "Built",
+      "≈1,866 (early 2025)"
+    ]
+  ],
+  "why": "Boxer made the drive-module-plus-mission-module idea real at scale and became the core of several European and Australian armies. Its plain, armour-box surfacing and stack of interchangeable tops set the template for many later wheeled armoured vehicles.",
+  "sources": [
+    {
+      "title": "Wikipedia: Boxer (armoured fighting vehicle)",
+      "url": "https://en.wikipedia.org/wiki/Boxer_(armoured_fighting_vehicle)"
+    },
+    {
+      "title": "Rheinmetall: Boxer",
+      "url": "https://www.rheinmetall.com/en/products/wheeled-armoured-vehicles/boxer"
+    },
+    {
+      "title": "Think Defence: Boxer",
+      "url": "https://www.thinkdefence.co.uk/?p=58890"
+    },
+    {
+      "title": "Army Recognition: Boxer 8x8 MRAV",
+      "url": "https://armyrecognition.com/w9ck"
+    }
+  ],
+  "photos": {
+    "search": "Boxer armoured vehicle ARTEC 8x8"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Rheinmetall: Boxer product page and gallery",
+      "url": "https://www.rheinmetall.com/en/products/wheeled-armoured-vehicles/boxer"
+    },
+    {
+      "title": "Army Recognition: Boxer 8x8 MRAV",
+      "url": "https://armyrecognition.com/w9ck"
+    },
+    {
+      "title": "Think Defence: Boxer modules and variants",
+      "url": "https://www.thinkdefence.co.uk/?p=58890"
+    },
+    {
+      "title": "British Army: Boxer",
+      "url": "https://www.army.mod.uk/learn-and-explore/equipment/combat-vehicles/boxer/"
+    }
+  ]
+}

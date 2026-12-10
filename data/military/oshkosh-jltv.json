@@ -1,0 +1,117 @@
+{
+  "id": "oshkosh-jltv",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Oshkosh JLTV",
+  "subtitle": "Oshkosh Defense · Oshkosh, Wisconsin, 2015",
+  "type": "Production",
+  "studio": "Oshkosh Defense",
+  "designer": "Oshkosh Defense engineering team (L-ATV)",
+  "year": 2015,
+  "domain": "Ground",
+  "role": "Light armoured",
+  "tags": [
+    "Light armoured",
+    "USA",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Losses to roadside bombs in Iraq showed that even up-armoured Humvees gave too little protection, while the MRAPs that replaced them were heavy and poor off-road. In 2006 the US Army and Marine Corps launched the Joint Light Tactical Vehicle to combine Humvee-like mobility with MRAP-level protection, at about two-thirds of an MRAP's weight. The programme was approved in November 2006.",
+    "Three teams received technology development contracts in 2008, and in 2012 Oshkosh's L-ATV, Lockheed Martin's JLTV and AM General's BRV-O went into the final phase with 22 prototypes each. Oshkosh won in August 2015 with a contract for the first 16,901 vehicles. Army deliveries began in January 2019, and the Marine Corps declared initial capability that August.",
+    "More than 22,000 had been built by mid-2024, in two- and four-door forms as utility, general-purpose, heavy guns and close-combat weapons carriers, and the type has been exported to more than a dozen countries. In 2023 the Army picked AM General to build the follow-on JLTV A2, and Oshkosh has since shown a hybrid-electric eJLTV."
+  ],
+  "design": [
+    {
+      "title": "High, wide stance",
+      "text": "The JLTV sits tall on large tyres with deep wheel arches and long-travel independent suspension. Its proportions are closer to a desert racer than to the low, wide Humvee, with a high belly and short overhangs."
+    },
+    {
+      "title": "Armoured crew cell",
+      "text": "The crew sit in a protected capsule with thick armoured glass, heavy doors and energy-absorbing seats and floors. The cab's flat, angled panels and small windows give it a compact, fortified look."
+    },
+    {
+      "title": "Two- and four-door family",
+      "text": "The same front end and chassis carry a two-door utility version with a cargo bed and four-door versions for troops and weapons. The short, steep hood and squared-off cab are shared, so the family reads as one design."
+    },
+    {
+      "title": "A-kit and B-kit armour",
+      "text": "Base armour is fitted at the factory, and extra armour can be bolted on in the field when the threat changes. That layered approach keeps the vehicle light for transport, including under helicopters, while still looking robust."
+    },
+    {
+      "title": "Suspension as styling",
+      "text": "The TAK-4i suspension offers up to about 51 cm of wheel travel and adjustable ride height. The exposed arms, big tyres and open wheel wells drive the off-road, athletic character of the vehicle."
+    }
+  ],
+  "specs": [
+    [
+      "Programme",
+      "US Army / USMC JLTV, won by Oshkosh in 2015"
+    ],
+    [
+      "Maker",
+      "Oshkosh Defense"
+    ],
+    [
+      "Crew",
+      "2–5 depending on variant"
+    ],
+    [
+      "Length",
+      "≈6.2 m"
+    ],
+    [
+      "Width",
+      "≈2.5 m"
+    ],
+    [
+      "Weight",
+      "≈6.4 t curb; ≈10.2 t gross"
+    ],
+    [
+      "Engine",
+      "Banks 866T V8 turbodiesel, ≈400 hp"
+    ],
+    [
+      "Top speed",
+      "≈110 km/h"
+    ],
+    [
+      "Introduced",
+      "2019"
+    ],
+    [
+      "Built",
+      "22,000+ (mid-2024)"
+    ]
+  ],
+  "why": "The JLTV redefined the light military truck after Iraq, joining blast protection and off-road speed in a single family. Its tall, armoured, long-travel look has shaped how modern light tactical vehicles are drawn across NATO and beyond.",
+  "sources": [
+    {
+      "title": "Wikipedia: Joint Light Tactical Vehicle",
+      "url": "https://en.wikipedia.org/wiki/Joint_Light_Tactical_Vehicle"
+    },
+    {
+      "title": "Oshkosh Defense: JLTV",
+      "url": "https://oshkoshdefense.com/vehicles/light-tactical-vehicles/jltv/"
+    }
+  ],
+  "photos": {
+    "search": "Oshkosh JLTV Joint Light Tactical Vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Oshkosh Defense: JLTV product page and photos",
+      "url": "https://oshkoshdefense.com/vehicles/light-tactical-vehicles/jltv/"
+    },
+    {
+      "title": "Oshkosh Defense: eJLTV hybrid",
+      "url": "https://oshkoshdefense.com/vehicles/light-tactical-vehicles/ejltv/"
+    },
+    {
+      "title": "DVIDS: JLTV training video",
+      "url": "https://www.dvidshub.net/video/656692/jltv-training-trainers"
+    }
+  ]
+}
