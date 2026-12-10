@@ -1,0 +1,109 @@
+{
+  "id": "mcdonnell-douglas-av-8b-harrier-ii",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "AV-8B Harrier II",
+  "subtitle": "McDonnell Douglas and British Aerospace · United States / UK, 1985",
+  "type": "Production",
+  "studio": "McDonnell Douglas / British Aerospace (later Boeing / BAE Systems)",
+  "designer": "McDonnell Douglas design team (programme GM Ed Harper), from Hawker's Harrier by Sydney Camm and Ralph Hooper",
+  "year": 1985,
+  "domain": "Air",
+  "role": "Attack",
+  "tags": [
+    "Attack",
+    "United States",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Harrier II grew out of the British jump jet. Hawker started the P.1127 in 1957, with Sydney Camm and Ralph Hooper on the airframe and Bristol's Stanley Hooker on the vectored-thrust Pegasus engine; it flew in 1960, led to the Kestrel and then the Harrier GR.1, which joined the RAF in 1969. The US Marine Corps took its first AV-8A in 1971, but the first-generation jet carried less than half an A-4 Skyhawk's load after a short takeoff roll.",
+    "A joint US–UK effort to fix range and payload began in the early 1970s; when Britain left in 1975, McDonnell Douglas redesigned the AV-8A itself. A converted YAV-8B flew on 9 November 1978, Britain rejoined in 1981 with about 40% of the airframe work at Kingston and Dunsfold, and the first full-scale development AV-8B flew on 5 November 1981 under programme manager Ed Harper.",
+    "The Marines declared initial capability in January 1985, and the jet later gained night-attack equipment and, in the Harrier II Plus, an APG-65 radar; the RAF flew its own GR5, GR7 and GR9 versions. The Spanish and Italian navies also flew it from ships, with Italy moving to the F-35B, and after four decades the Marine Corps formally retired its Harriers in June 2026."
+  ],
+  "design": [
+    {
+      "title": "Same layout, new wing",
+      "text": "The Harrier II keeps the classic shoulder wing, side intakes and four nozzles, but adds a larger one-piece supercritical wing with less sweep. The bigger, thicker wing gives it a broader, heavier plan view than the slender first-generation Harrier."
+    },
+    {
+      "title": "Four swivelling nozzles",
+      "text": "A single Pegasus turbofan feeds two forward and two rear nozzles that rotate together, with small reaction jets in the nose, tail and wingtips for hover control. The nozzles clustered under the centre of the fuselage are the defining visual of the type, and they set the whole jet's balance around its middle."
+    },
+    {
+      "title": "Raised bubble canopy",
+      "text": "The cockpit sits about 27 cm higher than on the AV-8A under a new canopy, opening up the view forward, sideways and back. It turns the nose into a hunched, bulbous form that reads instantly as Harrier II rather than first-generation."
+    },
+    {
+      "title": "Carbon composite structure",
+      "text": "It was the first combat aircraft to use carbon-fibre composites on a large scale, about a quarter of the structure, in the wing, nose, forward fuselage, flaps and tail. That allowed the clean, one-piece wing skins and smoother forward body surfacing."
+    },
+    {
+      "title": "Leading-edge root extensions",
+      "text": "Leading-edge root extensions blend the wing into the intakes and helped add thousands of kilograms of short-takeoff payload. They soften the junction between wing and body and add to the jet's broad, low look from above."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "McDonnell Douglas team (GM Ed Harper), from Hawker's P.1127/Harrier"
+    ],
+    [
+      "Makers",
+      "McDonnell Douglas with British Aerospace (later Boeing / BAE Systems)"
+    ],
+    [
+      "Crew",
+      "1 (2 in tandem in TAV-8B)"
+    ],
+    [
+      "Length / Wingspan / Height",
+      "≈14.1 m · ≈9.25 m · ≈3.55 m"
+    ],
+    [
+      "Weight class",
+      "≈6.3 t empty"
+    ],
+    [
+      "Engine",
+      "1 × Rolls-Royce Pegasus (F402) vectored-thrust turbofan, 4 rotating nozzles"
+    ],
+    [
+      "Main armament",
+      "GAU-12 Equalizer 25 mm cannon; AIM-9, AIM-120 (Plus), AGM-65 Maverick, JDAM and Paveway bombs"
+    ],
+    [
+      "First flight / Introduced",
+      "YAV-8B 1978, AV-8B 5 Nov 1981 / 1985"
+    ]
+  ],
+  "why": "The Harrier II took the only successful jump-jet layout of its era and made it a real combat aircraft through composites and a new wing, keeping vertical-landing attack jets alive at sea and ashore for four decades. It held the Marines' short-takeoff, vertical-landing role until the F-35B arrived, and its nozzle-centred, hunched form remains the reference silhouette for a V/STOL aircraft.",
+  "sources": [
+    {
+      "title": "Wikipedia: AV-8B Harrier II",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_AV-8B_Harrier_II"
+    },
+    {
+      "title": "Wikipedia: Hawker Siddeley Harrier",
+      "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Harrier"
+    }
+  ],
+  "photos": {
+    "search": "AV-8B Harrier II"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "The Aviationist: USMC AV-8B Harrier II sundown",
+      "url": "https://theaviationist.com/2026/06/03/end-of-an-era-usmc-av-8b-harrier-ii-sundown/"
+    },
+    {
+      "title": "The Aviationist: last USMC AV-8B goes to a museum",
+      "url": "https://theaviationist.com/2026/09/11/last-av-8b-harrier-built-usmc-museum-display/"
+    },
+    {
+      "title": "The Aviationist: VX-31 bids farewell to the Harrier II",
+      "url": "https://theaviationist.com/2025/10/02/vx-31-bids-farewell-harrier-ii/"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "saab-37-viggen",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Saab 37 Viggen",
+  "subtitle": "Erik Bratt's team at Saab · Sweden, 1971",
+  "type": "Production",
+  "studio": "Saab",
+  "designer": "Erik Bratt (head of the Saab design team)",
+  "year": 1971,
+  "domain": "Air",
+  "role": "Fighter",
+  "tags": [
+    "Fighter",
+    "Sweden",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Saab began looking past the Draken as early as 1952, sketching more than a hundred concepts for a fast interceptor and attack aircraft before budget cuts and a belief in missiles froze the work. In 1961 the Swedish Air Staff revived it with one demanding brief: a single airframe for attack, interception and reconnaissance, supersonic at low level, and able to use 500-metre strips under Sweden's dispersed Bas 60 road-base system.",
+    "The government approved Aircraft System 37 in December 1961, Saab's proposal was chosen in 1962 and the aerodynamic layout was frozen in 1963. Erik Bratt, who had led the Draken's design, headed the team, and chief test pilot Erik Dahlström took the first prototype up on 8 February 1967. Production was authorised in 1968 with an initial order of 175 aircraft.",
+    "The AJ 37 attack version entered service in 1971, followed by the SF 37 and SH 37 reconnaissance types, the SK 37 two-seater and, from 1979–80, the JA 37 interceptor with a new radar and glass-style displays. Production ended in 1990, upgraded AJS versions extended its life, and the last front-line Viggen left service in November 2005, with an SK 37E flying on until 2007."
+  ],
+  "design": [
+    {
+      "title": "Canard-delta silhouette",
+      "text": "The Viggen was the first production aircraft with canard foreplanes, set high on each side of the cockpit, ahead of a large double-delta wing with dogtooth leading edges. The two lifting surfaces read as stacked triangles in plan, giving it a layered, arrow-like outline unlike any other fighter of its time."
+    },
+    {
+      "title": "Flapped foreplanes for short strips",
+      "text": "The canards carry their own powered flaps, which lower with the landing gear to add lift for takeoff and landing. That short-field brief is why the foreplanes are so large and so prominent in side and front views."
+    },
+    {
+      "title": "Thrust reverser in the tail",
+      "text": "A thrust reverser built into the rear fuselage, pre-selected in flight and triggered when the nose wheel compresses, lets the aircraft stop in a very short distance. The reverser and a fin that folds down for storage give the rear end a chunky, mechanical character."
+    },
+    {
+      "title": "Tandem-wheel gear and road-base toughness",
+      "text": "Each main leg carries two wheels in tandem and shortens as it retracts, so the gear stows compactly while spreading load on rough strips. Seen from the side, the paired wheels and tall stance are an instant tell of a jet designed to land on roads."
+    },
+    {
+      "title": "Bonded honeycomb and big single engine",
+      "text": "The airframe uses bonded aluminium honeycomb, with a titanium ring around the hot rear fuselage, wrapped around a single Volvo RM8 afterburning turbofan. The result is a long, deep fuselage that sits heavily on the ground and looks far bigger than its single seat suggests."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Saab team led by Erik Bratt"
+    ],
+    [
+      "Maker",
+      "Saab (Linköping)"
+    ],
+    [
+      "Crew",
+      "1 (2 in SK 37 trainer, in tandem)"
+    ],
+    [
+      "Length / Wingspan / Height",
+      "≈16.4 m · ≈10.6 m · ≈5.9 m"
+    ],
+    [
+      "Weight class",
+      "≈9.5 t empty, ≈17–19 t max (by version, sources vary)"
+    ],
+    [
+      "Engine",
+      "1 × Volvo RM8 afterburning turbofan, single rear nozzle with thrust reverser"
+    ],
+    [
+      "Main armament",
+      "30 mm Oerlikon KCA cannon (JA 37); RB 04, RB 05, RB 15, RB 24, RB 71, RB 75 missiles, rockets"
+    ],
+    [
+      "First flight / Introduced",
+      "8 Feb 1967 / 1971 (AJ 37)"
+    ]
+  ],
+  "why": "The Viggen proved that a canard-delta could be a practical, mass-produced combat aircraft, and it shaped Sweden's dispersed, road-based way of operating fighters. Its configuration paved the way for the Gripen and for the wave of canard-delta fighters that followed in Europe, and it remains one of the most distinctive jet silhouettes ever built.",
+  "sources": [
+    {
+      "title": "Wikipedia: Saab 37 Viggen",
+      "url": "https://en.wikipedia.org/wiki/Saab_37_Viggen"
+    },
+    {
+      "title": "Wikipedia: Erik Bratt",
+      "url": "https://en.wikipedia.org/wiki/Erik_Bratt"
+    },
+    {
+      "title": "Aeroseum: The journey to the Viggen",
+      "url": "https://aeroseum.se/en/exhibitions-objects/saab-viggen-the-journey-to-the-viggen/"
+    }
+  ],
+  "photos": {
+    "search": "Saab 37 Viggen"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Aeroseum: the journey to the Viggen, with SK 37 photos",
+      "url": "https://aeroseum.se/en/exhibitions-objects/saab-viggen-the-journey-to-the-viggen/"
+    },
+    {
+      "title": "The Aviationist: low-level flying with the Viggen",
+      "url": "https://theaviationist.com/2014/01/09/viggen-low-level-video"
+    },
+    {
+      "title": "Ängelholm Flygmuseum: Saab 37 Viggen exhibit",
+      "url": "https://flygmuseum.engelholm.se/se-och-gora/utstallningen/texter-till-qr-koder/aircraft-saab-37-viggen-thunderbolt.html"
+    }
+  ]
+}
