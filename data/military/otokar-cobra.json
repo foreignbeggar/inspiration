@@ -1,0 +1,129 @@
+{
+  "id": "otokar-cobra",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Otokar Cobra",
+  "subtitle": "Otokar · Turkey, 1997 (Cobra II 2013)",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Light armoured",
+  "studio": "Otokar",
+  "designer": "Otokar design team",
+  "year": 1997,
+  "tags": [
+    "Light armoured",
+    "Turkey",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Otokar, a Turkish bus and body builder, developed the Cobra in the 1990s as a light armoured 4x4 built around proven running gear. It uses mechanical components from AM General's HMMWV, which made it easy to support for armies already using the Humvee, and the first five vehicles went to the Turkish Army in 1997.",
+    "The Cobra became a family rather than a single model, with carrier, reconnaissance, anti-tank, ambulance, command and surveillance versions, and options from machine-gun turrets to 20 mm cannon and missile stations. An optional kit with hydraulic water jets made it amphibious, and it sold widely across Africa, the Middle East, the Caucasus and the Balkans.",
+    "In May 2013 Otokar unveiled the Cobra II at IDEF in Istanbul as a larger, more heavily protected successor, roughly twice the weight of the original. Turkey ordered more after IED attacks, it has been seen with Ukrainian forces, and Romania signed for 1,059 vehicles, most to be built locally by SAROM in Mediaș, with configurations from mortar carrier to medical evacuation."
+  ],
+  "design": [
+    {
+      "title": "Humvee bones, armoured skin",
+      "text": "The original Cobra wraps a welded steel monocoque around HMMWV-derived axles and drivetrain. That gives it Humvee-like wheel placement and a wide, planted track under a much taller, boxier body."
+    },
+    {
+      "title": "Angled hull and low nose",
+      "text": "The hull uses sloped side plates and a V-shaped underside to deflect fire and blast, with a short sloping bonnet ahead of a two-piece windscreen. Front wheel arches are meant to break away in a blast, so they read as separate add-on pieces rather than part of the hull."
+    },
+    {
+      "title": "Cab-forward troop box",
+      "text": "Driver and commander sit well forward, with the troop space running back to wide side and rear doors and roof hatches. The result is a compact, almost van-like profile with most of the length given to the protected cabin."
+    },
+    {
+      "title": "A roof made for turrets",
+      "text": "The flat roof is a mounting deck for machine-gun stations, cannon turrets and missile launchers, so the vehicle's character changes with each fit. Many export versions are defined more by what sits on top than by the hull itself."
+    },
+    {
+      "title": "Cobra II grows up",
+      "text": "The Cobra II is longer, wider and taller, with a deeper V-hull, larger glazing and a more upright, slab-sided cabin. Its proportions shift from a scout car towards a small MRAP, with a higher belly and bigger wheels."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Otokar (Cobra II also by SAROM, Romania)"
+    ],
+    [
+      "Crew",
+      "Cobra 1+8; Cobra II up to 10–11 (sources vary)"
+    ],
+    [
+      "Length",
+      "Cobra ≈5.0–5.2 m; Cobra II ≈5.6–6.4 m (sources vary)"
+    ],
+    [
+      "Width",
+      "Cobra ≈2.2 m; Cobra II ≈2.5 m"
+    ],
+    [
+      "Weight",
+      "Cobra ≈6.2 t; Cobra II ≈12–14.5 t (sources vary)"
+    ],
+    [
+      "Engine",
+      "Cobra 6.5 L turbo-diesel V8, ≈190 hp; Cobra II 6.7 L six-cylinder turbo-diesel, ≈281–360 hp (sources vary)"
+    ],
+    [
+      "Top speed",
+      "Cobra ≈115 km/h; Cobra II ≈110 km/h"
+    ],
+    [
+      "Armament",
+      "7.62 or 12.7 mm machine guns, 40 mm grenade launcher, cannon up to 25–30 mm, Spike or TOW missiles"
+    ],
+    [
+      "Introduced",
+      "Cobra 1997; Cobra II 2013"
+    ]
+  ],
+  "why": "The Cobra showed how a mid-sized industry could build a successful export armoured car by wrapping a protected monocoque around proven Humvee running gear. Its jump to the much bigger Cobra II mirrors the wider shift of light patrol vehicles towards mine-protected, MRAP-style forms after the IED wars.",
+  "sources": [
+    {
+      "title": "Wikipedia: Otokar Cobra",
+      "url": "https://en.wikipedia.org/wiki/Otokar_Cobra"
+    },
+    {
+      "title": "Wikipedia: Otokar Cobra II",
+      "url": "https://en.wikipedia.org/wiki/Otokar_Cobra_II"
+    },
+    {
+      "title": "Army Technology: Cobra",
+      "url": "https://www.army-technology.com/projects/cobra/"
+    },
+    {
+      "title": "Army Recognition: Cobra II data",
+      "url": "https://www.armyrecognition.com/military-products/army/armoured-personnel-carriers/wheeled-vehicles/cobra-ii-otokar-tactical-4x4-wheeled-armored-vehicle-data"
+    },
+    {
+      "title": "Army Recognition: Cobra II at IDEF 2013",
+      "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2013/otokar-cobra-2-idef-2013-press-release-9-may-2013-uk"
+    }
+  ],
+  "photos": {
+    "search": "Otokar Cobra armoured vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Cobra II photos and data",
+      "url": "https://www.armyrecognition.com/military-products/army/armoured-personnel-carriers/wheeled-vehicles/cobra-ii-otokar-tactical-4x4-wheeled-armored-vehicle-data"
+    },
+    {
+      "title": "Army Recognition: original Cobra photos",
+      "url": "https://armyrecognition.com/military-products/army/armoured-personnel-carriers/wheeled-vehicles/cobra-otokar-turkey-uk"
+    },
+    {
+      "title": "Army Recognition: Romanian Cobra II with 25 mm cannon",
+      "url": "https://www.armyrecognition.com/focus-analysis-conflicts/army/analysis-defense-and-security-industry/tuerkiyes-otokar-unveils-cobra-ii-4x4-armored-vehicle-for-romanian-army-armed-with-25mm-cannon"
+    },
+    {
+      "title": "Army Technology: Cobra II",
+      "url": "https://www.army-technology.com/projects/cobra-ii-tactical-wheeled-armoured-vehicle/"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "arquus-scarabee",
+  "library": "military",
+  "date": "2026-12-10",
+  "title": "Arquus Scarabee",
+  "subtitle": "Arquus engineering team · Eurosatory, Paris, 2018",
+  "type": "Prototype",
+  "domain": "Ground",
+  "role": "Light armoured",
+  "studio": "Arquus",
+  "designer": "Six-person Arquus engineering team",
+  "year": 2018,
+  "tags": [
+    "Light armoured",
+    "France",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The French Army's ageing Panhard VBL scout car will need a replacement, a future requirement known as VBAE. Arquus, the former Renault Trucks Defense and owner of the Panhard and ACMAT names, decided to get ahead of it with a privately funded light armoured vehicle meant to be the VBL's heir.",
+    "A team of six engineers and technicians started drawing in September 2017 and built the demonstrator in about nine months, borrowing lessons from Panhard's armoured cars, the VBL, the VB2L and the earlier Crab concept. The Scarabee was shown to selected visitors at Eurosatory in June 2018, appeared at the 2019 Paris Air Show and ran in all-electric mode at Satory in October 2020.",
+    "Arquus launched it abroad at IDEX 2021 in reconnaissance, special forces and urban security versions, and in March 2021 its chief executive called it the first truly hybrid armoured vehicle and ready for market. Several patents came out of the work, but by the sources' dates no firm order had been announced, and it remains a company prototype aimed at VBAE and export customers."
+  ],
+  "design": [
+    {
+      "title": "Low, wide and wheels-out",
+      "text": "The body sits low between four big wheels pushed to the corners on a wheelbase of about 4 m, with a height near 1.9 m when lowered. Arquus treated a low, hard-to-see profile as a core requirement, which gives the Scarabee its crouched, beetle-like stance."
+    },
+    {
+      "title": "Survival pod between the wheels",
+      "text": "The crew sits in a protected cell slung between the wheel stations, with a double floor to separate occupants from blast. Extra ballistic and mine protection can be bolted on using part of its 2 t payload."
+    },
+    {
+      "title": "Diamond seating and sliding doors",
+      "text": "The driver sits on the centreline at the front with very wide vision, flanked by two seats and a fourth on the centreline behind. Two sliding side doors with a hinged step, inspired by TGV train geometry, replace the usual heavy swing doors."
+    },
+    {
+      "title": "Hybrid pack in a cassette",
+      "text": "A 300 hp diesel and an electric motor sit at the rear on slide-out cassettes with a lithium-ion battery, allowing silent electric running and a boost mode. Keeping service points reachable from the top shapes a tidy, enclosed rear deck."
+    },
+    {
+      "title": "Crab steering and roof modules",
+      "text": "Both axles steer, so the rear can follow the front for tight turns or angle the same way to move diagonally like a crab. The roof takes interchangeable stations, from the Hornet remote weapon station to a 30 mm turret or missile launcher."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Six-person Arquus engineering team"
+    ],
+    [
+      "Maker",
+      "Arquus (ex-Renault Trucks Defense)"
+    ],
+    [
+      "Crew",
+      "3–4"
+    ],
+    [
+      "Length",
+      "≈5.25 m"
+    ],
+    [
+      "Width",
+      "≈2.1 m"
+    ],
+    [
+      "Weight",
+      "≈8 t gross (≈2 t payload)"
+    ],
+    [
+      "Engine",
+      "≈300 hp V6 turbo-diesel plus ≈70–75 kW electric motor (sources vary)"
+    ],
+    [
+      "Top speed",
+      "≈120–130 km/h (sources vary)"
+    ],
+    [
+      "Introduced",
+      "Shown at Eurosatory, June 2018; prototype"
+    ]
+  ],
+  "why": "The Scarabee is one of the first armoured vehicles designed as a hybrid from day one, and its low body, sliding doors and crab steering broke with the boxy look of most light armour. It points to where scout vehicles are heading: quieter, more electric and modular, with mobility treated as protection.",
+  "sources": [
+    {
+      "title": "Army Technology: Scarabee light armoured vehicle",
+      "url": "https://www.army-technology.com/projects/scarabee-light-armoured-vehicle/"
+    },
+    {
+      "title": "Defense News: Arquus unveils Scarabee (2021)",
+      "url": "https://www.defensenews.com/global/europe/2021/03/11/frances-arquus-unveils-scarabee-a-hybrid-armored-vehicle-that-moves-like-crab/"
+    },
+    {
+      "title": "Joint Forces News: Arquus Scarabee in focus",
+      "url": "https://www.joint-forces.com/features/36541-arquus-scarabee-in-focus"
+    },
+    {
+      "title": "EDR Magazine: The Scarabee crawls forward",
+      "url": "https://www.edrmagazine.eu/the-scarabee-crawls-forward"
+    },
+    {
+      "title": "Army Recognition: Scarabee at Eurosatory 2018",
+      "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2018/eurosatory-2018-arquus-reveals-the-scarabee-4x4-light-armored-vehicle"
+    },
+    {
+      "title": "Army Recognition: Scarabee at IDEX 2021",
+      "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2021/idex-2021-worldwide-launch-of-the-scarabee-light-armored-vehicle"
+    }
+  ],
+  "photos": {
+    "search": "Arquus Scarabee"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Scarabee unveiled at Eurosatory 2018",
+      "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2018/eurosatory-2018-arquus-reveals-the-scarabee-4x4-light-armored-vehicle"
+    },
+    {
+      "title": "Army Recognition: Scarabee versions at IDEX 2021",
+      "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2021/idex-2021-worldwide-launch-of-the-scarabee-light-armored-vehicle"
+    },
+    {
+      "title": "Joint Forces News: Scarabee in focus",
+      "url": "https://www.joint-forces.com/features/36541-arquus-scarabee-in-focus"
+    },
+    {
+      "title": "EDR Magazine: Scarabee development and details",
+      "url": "https://www.edrmagazine.eu/the-scarabee-crawls-forward"
+    }
+  ]
+}
