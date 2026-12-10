@@ -60,6 +60,28 @@ Same schema, files under `data/weapons/`. Rules:
    `design` moves should be about form, layout, materials and mechanism as they shape the look.
 8. Commit `data/weapons/<id>.json` and the appended `index.json` in ONE commit: `Add <title>`.
 
+## Adding the daily entry (military vehicles)
+
+Same schema, files under `data/military/`. Rules:
+
+1. Read `data/military/index.json`. Never repeat a vehicle already listed.
+2. Scope: military aircraft (fighters, bombers, attack and reconnaissance aircraft, helicopters,
+   drones, transports) and ground vehicles (tanks, IFVs, APCs, armoured cars, light armoured and
+   tactical vehicles, artillery, air defence), from any country and era. Mix production icons,
+   prototypes and concepts. Alternate Air and Ground, and vary country and decade.
+3. Every entry and its index item carry `"domain"` (`"Air"` or `"Ground"`) and `"role"`, which
+   drive the filter chips. Use only these roles so the chips stay tidy:
+   Air: Fighter, Bomber, Attack, Reconnaissance, Helicopter, Drone, Transport.
+   Ground: Tank, IFV, APC, Armoured car, Light armoured, Artillery, Air defence.
+   `tags`: [role, country, decade]. `type`: "Production" | "Prototype" | "Concept".
+4. `design` moves are for a vehicle designer: proportions and stance, stealth shaping or armour
+   faceting, crew layout, modularity, details that drive the look. Encyclopedia level only: no
+   tactical, targeting or vulnerability detail.
+5. Specs (6–9 rows) from: Designer, Maker, Crew, Length, Width/Wingspan, Weight, Engine, Top speed,
+   Armament (main weapon names only), First flight/Introduced, Built.
+6. Official military photos (US DoD and others) are often public domain on Commons: use them.
+7. Commit `data/military/<id>.json` and the appended `index.json` in ONE commit: `Add <title>`.
+
 ## Entry schema
 
 ```json
@@ -91,7 +113,7 @@ Same schema, files under `data/weapons/`. Rules:
 }
 ```
 
-Index summary item: `{"id","title","studio","designer","year","type","date"}`.
+Index summary item: `{"id","title","studio","designer","year","type","date"}` (military adds `"domain","role"`).
 
 ## Photos, video and galleries (very important: the reader is a concept designer)
 

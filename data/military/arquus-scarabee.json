@@ -109,7 +109,16 @@
     }
   ],
   "photos": {
-    "search": "Arquus Scarabee"
+    "search": "Arquus Scarabee",
+    "related": {
+      "label": "Related: the Arquus Sherpa Light, the Scarabee's older stablemate from the same maker (no free photos of the Scarabee exist yet)",
+      "files": [
+        "Sherpa Light with Spike LR2.jpg",
+        "Renault Trucks Defense2.JPG",
+        "Sherpa2-openphotonet PICT5973.JPG",
+        "Festival automobile international 2012 - Renault Sherpa light Scout - 006.jpg"
+      ]
+    }
   },
   "videos": [],
   "gallery": [

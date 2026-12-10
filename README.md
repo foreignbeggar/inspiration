@@ -1,7 +1,7 @@
 # Inspiration
 
 A daily design library: one great car every morning, with photos, the design story and specs.
-Automotive is the first library; weapon design and concept art will follow in the same format.
+Three libraries share one format: automotive, weapon design and military vehicles.
 
 - Site: served by GitHub Pages from the `main` branch.
 - Content: JSON in `data/`. See [AUTHORING.md](AUTHORING.md) for the format.
