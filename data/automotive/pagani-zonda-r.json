@@ -1,0 +1,119 @@
+{
+  "id": "pagani-zonda-r",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Pagani Zonda R",
+  "subtitle": "Horacio Pagani for Pagani · Geneva 2007 (preview), 2009",
+  "type": "Race car",
+  "studio": "Pagani",
+  "designer": "Horacio Pagani",
+  "year": 2009,
+  "tags": [
+    "Pagani",
+    "Italy",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Pagani previewed a track-only Zonda at the 2007 Geneva show and released the finished Zonda R in early 2009 as a car for wealthy track-day clients, free of road and racing rules. The Zonda itself had begun life as the Fangio F1, renamed after Juan Manuel Fangio's death in 1995.",
+    "Horacio Pagani's team kept the familiar look but rebuilt nearly everything: only about a tenth of the parts carry over from the Zonda F. A carbon-titanium tub, new Avional subframes, an Xtrac sequential gearbox and a Mercedes-AMG V12 derived from the CLK-GTR racer turned it into a testbed for ideas later used on the Huayra.",
+    "In June 2010 Pagani claimed a 6:47 Nürburgring lap for the car, ahead of the Ferrari 599XX. The Revolución of 2012–13 added a fin, canards and a DRS wing, and a one-off Revolución-spec R later changed hands at auction for millions."
+  ],
+  "design": [
+    {
+      "title": "Longer everywhere",
+      "text": "Compared with the road Zonda, the R gains 47 mm of wheelbase, 50 mm of track and almost 400 mm of overall length. The stretch is mostly overhang, giving the familiar fighter-jet canopy a longer, lower racing-prototype stance."
+    },
+    {
+      "title": "Flapped nose, closed floor",
+      "text": "A longer front bonnet carries flaps, and the underbody is fully closed, feeding a race-style diffuser. Downforce on each wheel is measured and logged, so the shape was developed with data rather than by eye."
+    },
+    {
+      "title": "Tail made of vents",
+      "text": "The rear bodywork is mostly openings to pull heat out of the V12, with an adjustable wing above. Instead of smooth painted panels, the tail reads as a lattice of grilles over the drivetrain."
+    },
+    {
+      "title": "Carbon-titanium and Inconel",
+      "text": "The tub is a carbon-titanium composite, with an Inconel exhaust and a carbon intake on the engine. Pagani's signature is to leave such materials visible, so the craftsmanship becomes part of the look."
+    },
+    {
+      "title": "Race hardware as ornament",
+      "text": "Forged magnesium centre-lock wheels, on-board air jacks and a racing fuel cell with a quick-fill cap all appear on the outside. These functional details give the R a pit-lane character the road Zondas only hinted at."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Horacio Pagani"
+    ],
+    [
+      "Maker",
+      "Pagani, San Cesario sul Panaro"
+    ],
+    [
+      "Engine",
+      "6.0 L Mercedes-AMG M120 V12, from the CLK-GTR, mid-rear"
+    ],
+    [
+      "Power",
+      "≈750 PS; 710 Nm"
+    ],
+    [
+      "Gearbox",
+      "Xtrac 6-speed sequential, magnesium case"
+    ],
+    [
+      "Chassis",
+      "Carbon-titanium monocoque, Avional subframes, roll cage"
+    ],
+    [
+      "Length × width × height",
+      "4,886 × 2,014 × 1,141 mm"
+    ],
+    [
+      "Wheelbase",
+      "2,785 mm"
+    ],
+    [
+      "Weight",
+      "≈1,070 kg (dry)"
+    ]
+  ],
+  "why": "The Zonda R showed that a small maker could build a no-rules track car around its road model and sell it as a collectible with only a tenth of the road car carried over. It also proved the carbon-titanium and component ideas that fed the Huayra.",
+  "sources": [
+    {
+      "title": "Wikipedia: Pagani Zonda R",
+      "url": "https://en.wikipedia.org/wiki/Pagani_Zonda_R"
+    },
+    {
+      "title": "Wikipedia: Pagani Zonda",
+      "url": "https://en.wikipedia.org/wiki/Pagani_Zonda"
+    },
+    {
+      "title": "GTspirit: Pagani Zonda R details",
+      "url": "https://gtspirit.com/2009/03/06/geneva-pagani-zonda-r-details/"
+    },
+    {
+      "title": "Autoblog: Zonda R officially unveiled",
+      "url": "https://www.autoblog.com/2009/01/15/pagani-zonda-r-officially-unveiled-in-vienna/"
+    }
+  ],
+  "photos": {
+    "search": "Pagani Zonda R"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "conceptcarz: Zonda R photo set",
+      "url": "https://www.conceptcarz.com/w16598/pagani-zonda-r.aspx"
+    },
+    {
+      "title": "Autoblog: high-res Zonda R gallery",
+      "url": "https://www.autoblog.com/2009/01/15/pagani-zonda-r-officially-unveiled-in-vienna/"
+    },
+    {
+      "title": "Supercars.net: 2010 Zonda R (RM Sotheby's photos)",
+      "url": "https://www.supercars.net/blog/2010-pagani-zonda-r/"
+    }
+  ]
+}

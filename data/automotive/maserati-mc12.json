@@ -1,0 +1,125 @@
+{
+  "id": "maserati-mc12",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Maserati MC12",
+  "subtitle": "Frank Stephenson, from a Giorgetto Giugiaro idea, for Maserati · 2004",
+  "type": "Production",
+  "studio": "Maserati",
+  "designer": "Frank Stephenson (initial idea by Giorgetto Giugiaro)",
+  "year": 2004,
+  "tags": [
+    "Maserati",
+    "Italy",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Maserati built the MC12 in 2004 to homologate a GT1 racer for the FIA GT Championship. It sits on the Ferrari Enzo's chassis, uses a version of its V12 and its gearbox, renamed Cambiocorsa, but only the windscreen is visibly shared.",
+    "The first shape came from wind-tunnel work on an idea by Giorgetto Giugiaro, and Frank Stephenson, then head of Ferrari-Maserati concept design, did most of the styling. He has said he had to keep the side windows close to the Enzo's profile, and that the long tail came from the race car's needs and aerodynamics; he calls it his most personal design.",
+    "Road testers found it big, awkward in traffic and short of practicalities like a rear window or boot, though some praised its manners. On track it was a force: Maserati won the 2005 FIA GT manufacturers' cup, and Vitaphone Racing's MC12s took the GT1 teams' title year after year into the 2010 GT1 World Championship."
+  ],
+  "design": [
+    {
+      "title": "Stretched Enzo",
+      "text": "The MC12 is longer, wider and taller than the Enzo it is built on, with huge overhangs front and rear. The extra length, especially the long tail, gives a cleaner drag figure and the proportions of a Le Mans car rather than a road supercar."
+    },
+    {
+      "title": "Shared glass, new body",
+      "text": "Only the windscreen carries over, and the side glass had to stay close to the Enzo's line, which Stephenson regretted. Everything else is new carbon bodywork, so the cabin reads as an Enzo canopy dropped into a much longer, lower hull."
+    },
+    {
+      "title": "Roof scoop and targa",
+      "text": "A scoop on the roof feeds the engine and makes the car taller than the Enzo, while the roof panel itself comes off as a targa. The scoop gives the profile its racing-prototype silhouette."
+    },
+    {
+      "title": "Two-metre wing",
+      "text": "The rear wing is about two metres wide and very thin, carried on struts above a tail full of diffusers. Underneath, the floor is smooth, so much of the downforce is made out of sight."
+    },
+    {
+      "title": "Camoradi colours",
+      "text": "The car was offered in white and blue, a tribute to the America Camoradi racing team. The two-tone scheme splits the long body visually and ties it to Maserati's racing past."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Frank Stephenson; initial idea by Giorgetto Giugiaro"
+    ],
+    [
+      "Base",
+      "Ferrari Enzo chassis and gearbox"
+    ],
+    [
+      "Engine",
+      "6.0 L V12 (Ferrari F140 family), mid-rear"
+    ],
+    [
+      "Power",
+      "≈630 PS at 7,500 rpm"
+    ],
+    [
+      "Chassis",
+      "Carbon/Nomex monocoque, aluminium front and rear subframes"
+    ],
+    [
+      "Body",
+      "All carbon fibre, removable targa roof"
+    ],
+    [
+      "Length × width × height",
+      "5,143 × 2,096 × 1,205 mm (later cars ≈150 mm shorter)"
+    ],
+    [
+      "Wheelbase",
+      "2,800 mm"
+    ],
+    [
+      "Weight",
+      "≈1,500 kg (kerb)"
+    ]
+  ],
+  "why": "It is the rare case of one platform giving two very different shapes, and it shows how race-driven proportions can overwhelm a donor car's identity. Its GT1 success gave Maserati a modern racing icon that later Maserati supercars are still measured against.",
+  "sources": [
+    {
+      "title": "Wikipedia: Maserati MC12",
+      "url": "https://en.wikipedia.org/wiki/Maserati_MC12"
+    },
+    {
+      "title": "Carscoops: a deep dive into the MC12's design",
+      "url": "https://www.carscoops.com/2020/07/take-a-deep-dive-into-the-maserati-mc12s-iconic-design/"
+    },
+    {
+      "title": "TopSpeed: how the MC12 was designed",
+      "url": "https://www.topspeed.com/cars/car-news/now-you-can-see-how-frank-stephenson-designed-the-maserati-mc12-ar189013.html"
+    },
+    {
+      "title": "Goodwood: How I designed the Maserati MC12",
+      "url": "https://www.goodwood.com/grr/road/news/how-i-designed-the-maserati-mc12--a-chat-with-frank-stephenson/"
+    }
+  ],
+  "photos": {
+    "search": "Maserati MC12"
+  },
+  "videos": [
+    {
+      "id": "TN9EHXNzK58",
+      "title": "How I Designed...The Maserati MC12! Ep.6",
+      "channel": "Frank Stephenson"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Carscoops: MC12 design deep dive",
+      "url": "https://www.carscoops.com/2020/07/take-a-deep-dive-into-the-maserati-mc12s-iconic-design/"
+    },
+    {
+      "title": "The Drive: MC12 designer explains what could be better",
+      "url": "https://www.thedrive.com/news/34895/designer-of-the-maserati-mc12-explains-how-it-couldve-been-so-much-better"
+    },
+    {
+      "title": "Hagerty: the MC12 with Magnus Walker",
+      "url": "https://hagerty.co.uk/articles/videos-articles/the-maserati-mc12-was-a-ferrari-enzo-that-went-racing-the-big-thing-with-magnus-walker"
+    }
+  ]
+}

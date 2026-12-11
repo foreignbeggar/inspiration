@@ -1,0 +1,111 @@
+{
+  "id": "ford-sierra-rs500-cosworth",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Ford Sierra RS500 Cosworth",
+  "subtitle": "Lothar Pinske for Ford Motorsport · Group A touring car, 1987",
+  "type": "Production",
+  "studio": "Ford",
+  "designer": "Lothar Pinske",
+  "year": 1987,
+  "tags": [
+    "Ford",
+    "United Kingdom",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Ford Motorsport in Europe, under Stuart Turner, set out in 1983 to build a Sierra that could win Group A touring car racing, with Cosworth supplying a turbocharged 16-valve version of Ford's own four-cylinder. The three-door Sierra RS Cosworth was the result, but rivals were catching up, so Ford planned an evolution model that would carry its racing upgrades onto the homologation papers.",
+    "Mike Moreton's team signed Aston Martin Tickford in March 1987 to convert Genk-built RS Cosworths into the RS500, which was announced in July and homologated that summer. Lothar Pinske, responsible for the bodywork, pushed through the aerodynamic changes, while the engine gained a thicker block, a bigger Garrett T04 turbo, a larger intercooler and a second, dormant fuel rail ready for race tuning. Road cars came mostly in black, with smaller batches in white and moonstone blue.",
+    "The racing record is the reason it is remembered. Eggenberger's Texaco cars took the 1987 world touring car entrants' title, Klaus Ludwig won the 1988 DTM, Dick Johnson Racing ruled Australia in 1988–89 and won Bathurst in 1989, and Andy Rouse-built cars in Kaliber, Labatt's and other colours dominated the British series, winning 40 races in a row from 1988, through to Robb Gravett's 1990 title, after which the rules changed to 2-litre cars."
+  ],
+  "design": [
+    {
+      "title": "Two wings, one tail",
+      "text": "The RS500 keeps the Cosworth's tall whale-tail wing and adds a second, lower blade on the tailgate beneath it, with a Gurney flap replacing the upper wing's trailing edge. The stacked planes turn the plain hatchback rear into the car's signature and were meant to keep the tail planted at very high speeds."
+    },
+    {
+      "title": "A bumper built for air",
+      "text": "The front bumper and spoiler were redrawn, with the fog lamps replaced by grilles feeding the brakes. On the race cars the deep air dam is cut open further to feed intercooler, radiator and engine, so the nose reads as a set of mesh-filled openings rather than a styled face."
+    },
+    {
+      "title": "Arches for 10-inch wheels",
+      "text": "Flared arches on the Cosworth body exist to cover wide wheels, and the RS500 kept them for racing rims around 10 inches wide. Combined with the low splitter, they give an ordinary family-car silhouette a squat, planted stance."
+    },
+    {
+      "title": "Hidden race hardware",
+      "text": "Much of the RS500 is invisible: an unused second injector rail, extra mounting points on the rear beam so teams could move the trailing arms, and a beefier block. It is a case of a road car shaped as a kit of parts for the racers who would follow."
+    },
+    {
+      "title": "Sponsor colours on a box",
+      "text": "The flat three-door flanks and big glass areas made the Sierra a clean billboard, which is why the cars are remembered by livery: Texaco black and red, Bastos red and white, Kaliber white and blue, Labatt's blue and white. Each scheme had to work around the same wings, intakes and mesh wheels."
+    }
+  ],
+  "specs": [
+    [
+      "Bodywork aero",
+      "Lothar Pinske (Ford)"
+    ],
+    [
+      "Conversion",
+      "Aston Martin Tickford, 1987"
+    ],
+    [
+      "Engine",
+      "2.0 L Cosworth YB turbo four, 16 valves"
+    ],
+    [
+      "Power",
+      "≈224 bhp road; ≈450–550 bhp in Group A (sources vary)"
+    ],
+    [
+      "Turbo",
+      "Garrett T04, larger intercooler, second injector rail"
+    ],
+    [
+      "Length × width × height",
+      "≈4,460 × 1,730 × 1,380 mm (three-door Cosworth base)"
+    ],
+    [
+      "Weight",
+      "≈1,217 kg (three-door Cosworth base)"
+    ],
+    [
+      "Race debut",
+      "Brno, August 1987"
+    ]
+  ],
+  "why": "It became one of the most successful road-derived racing cars ever, and its stacked rear wing turned a family hatchback into a homologation icon. It set the pattern for later evolution specials in Group A and BTCC, where the road car exists to legalise race parts.",
+  "sources": [
+    {
+      "title": "Wikipedia: Ford Sierra RS Cosworth",
+      "url": "https://en.wikipedia.org/wiki/Ford_Sierra_RS_Cosworth"
+    },
+    {
+      "title": "evo: Ford Sierra RS500, anatomy of a BTCC racer",
+      "url": "https://www.evo.co.uk/features/207822/ford-sierra-rs500-the-anatomy-of-a-btcc-racer"
+    },
+    {
+      "title": "Motor Sport: Spooling for a fight",
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2017/76/spooling-fight/"
+    }
+  ],
+  "photos": {
+    "search": "Ford Sierra RS500 Cosworth Group A"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "evo: BTCC RS500 racer in detail",
+      "url": "https://www.evo.co.uk/features/207822/ford-sierra-rs500-the-anatomy-of-a-btcc-racer"
+    },
+    {
+      "title": "Fast Car: Spa 24 Hours winning RS500",
+      "url": "https://www.fastcar.co.uk/cars/ford-sierra-rs500-cosworth-racer-spa-24-hour-race-winner/"
+    },
+    {
+      "title": "Motor Sport: Riding the RS express",
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2017/66/riding-rs-express/"
+    }
+  ]
+}

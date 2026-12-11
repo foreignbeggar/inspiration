@@ -1,0 +1,121 @@
+{
+  "id": "ferrari-f50",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Ferrari F50",
+  "subtitle": "Pietro Camardella and Lorenzo Ramaciotti for Pininfarina · Geneva, 1995",
+  "type": "Production",
+  "studio": "Pininfarina",
+  "designer": "Pietro Camardella, Lorenzo Ramaciotti",
+  "year": 1995,
+  "tags": [
+    "Pininfarina",
+    "Italy",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Ferrari launched the F50 at the 1995 Geneva show to mark its 50th anniversary, eight years after the F40. The brief was to put Formula 1 technology on the road, starting with a V12 derived from the 3.5-litre engine of the 1990 F1 car and already used in the 333 SP sports prototype.",
+    "Pininfarina's Pietro Camardella and Lorenzo Ramaciotti drew the body, developing themes from the 1989 Mythos concept and borrowing front-end cues from the F1 cars of the time, while Ferrari engineering designed the interior. Underneath sits a carbon tub built by ATR with suspension and drivetrain mounts bonded in, and the V12 bolted straight to it as a stressed member, F1 style.",
+    "It kept the analogue character of the F40, with no brake servo or power steering, while moving the structure much closer to F1 practice. A GT1 racing version, the F50 GT, was developed with Dallara and Michelotto but cancelled when the series it was built for folded."
+  ],
+  "design": [
+    {
+      "title": "One sweep, nose to wing",
+      "text": "Pininfarina treated the body as a single continuous surface running from the front intake to the rear wing, with almost no applied styling. The forms recall the great sports-prototype racers more than a coupe, developing themes from the 1989 Mythos concept."
+    },
+    {
+      "title": "F1 nose",
+      "text": "The front borrows from contemporary F1 cars: a low nose flanked by huge intakes that also feed air to the brakes. The result reads more like a single-seater's front end than a traditional grille face."
+    },
+    {
+      "title": "Engine as structure, on show",
+      "text": "With the V12 bolted directly to the tub and the gearbox case carrying the rear suspension, there is no rear subframe to hide. A vented, transparent engine cover puts the F1-derived engine on display as part of the design."
+    },
+    {
+      "title": "Barchetta and berlinetta",
+      "text": "The car is a targa: it can run open, with anchor points behind the seats for roll hoops, or closed with an integral hardtop that also helps the structure. Designing one body to look right in both states drives the high rear deck and the short cabin."
+    },
+    {
+      "title": "Spartan cockpit",
+      "text": "Inside, composite seats, exposed carbon and an F1-style heel rest sit behind an LCD instrument panel run by a small computer. There is no brake servo and no power steering, so the interior design is about sparseness rather than comfort."
+    }
+  ],
+  "specs": [
+    [
+      "Designers",
+      "Pietro Camardella, Lorenzo Ramaciotti (Pininfarina)"
+    ],
+    [
+      "Introduced",
+      "Geneva Motor Show, 1995"
+    ],
+    [
+      "Engine",
+      "4.7 L 65° V12, 5 valves per cylinder, from the 1990 F1 car; stressed member"
+    ],
+    [
+      "Power",
+      "≈520 PS at 8,500 rpm"
+    ],
+    [
+      "Chassis",
+      "Carbon fibre and Nomex tub (T300 pre-preg), built by ATR"
+    ],
+    [
+      "Length × width × height",
+      "4,480 × 1,986 × 1,120 mm"
+    ],
+    [
+      "Wheelbase",
+      "2,580 mm"
+    ],
+    [
+      "Weight",
+      "≈1,230 kg (kerb)"
+    ],
+    [
+      "Body",
+      "Two-seat targa, removable hardtop; Cd ≈0.37"
+    ]
+  ],
+  "why": "The F50 was the closest Ferrari had come to an F1 car with number plates, with its engine as a structural member and a carbon tub at its core. It bridged the F40's raw approach and the Enzo's F1-style integration, and its open-or-closed format returned in later Ferrari specials.",
+  "sources": [
+    {
+      "title": "Wikipedia: Ferrari F50",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_F50"
+    },
+    {
+      "title": "Ferrari Magazine: The F50, a Formula 1 car for the road",
+      "url": "https://www.ferrari.com/en-EN/magazine/articles/the-f50-a-formula-1-car-for-the-road"
+    },
+    {
+      "title": "conceptcarz: Ferrari F50",
+      "url": "https://www.conceptcarz.com/w378/ferrari-f50.aspx"
+    }
+  ],
+  "photos": {
+    "search": "Ferrari F50"
+  },
+  "videos": [
+    {
+      "id": "f6LV192fj8o",
+      "title": "Ferrari F50 - A Close Look at a Pre-Production Example",
+      "channel": "DK Engineering"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "DK Engineering: pre-production F50 prototype",
+      "url": "https://www.dkeng.co.uk/ferrari-sales/1849/blue_chip_competition_cars/ferrari_f50.html"
+    },
+    {
+      "title": "conceptcarz: Ferrari F50 photo set",
+      "url": "https://www.conceptcarz.com/w378/ferrari-f50.aspx"
+    },
+    {
+      "title": "Ferrari: F50 model page",
+      "url": "https://www.ferrari.com/en-BS/auto/f50"
+    }
+  ]
+}

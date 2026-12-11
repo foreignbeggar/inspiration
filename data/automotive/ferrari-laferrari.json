@@ -1,0 +1,121 @@
+{
+  "id": "ferrari-laferrari",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "LaFerrari",
+  "subtitle": "Flavio Manzoni for Ferrari Centro Stile · Geneva, 2013",
+  "type": "Production",
+  "studio": "Ferrari Centro Stile",
+  "designer": "Flavio Manzoni",
+  "year": 2013,
+  "tags": [
+    "Ferrari",
+    "Italy",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "LaFerrari was unveiled at the 2013 Geneva show as the successor to the Enzo and the first Ferrari road car with a hybrid drivetrain. Its HY-KERS system pairs a 6.3-litre V12 with an electric motor, and the name was meant to signal the ultimate Ferrari.",
+    "It was the first Ferrari since the 1973 Dino 308 GT4 not styled by Pininfarina: Ferrari's own Centro Stile, set up in 2010 under Flavio Manzoni, did it in-house. Nine concept studies led to two full-size models, Manta and Tensostruttura, chosen in April 2011, and the final car leans toward Manta; the carbon tub, built in Maranello with F1 materials and processes, had input from Rory Byrne.",
+    "An open Aperta followed in 2016, and the track-only FXX K pushed the same base much further for Ferrari's client programme."
+  ],
+  "design": [
+    {
+      "title": "Shaped by air, not carved",
+      "text": "Manzoni describes the body as growing out of its aerodynamics rather than being sculpted from a block, with active devices front and rear adjusting downforce and drag. He contrasts the Enzo's crisp, Euclidean surfaces with LaFerrari's more fluid, sculptural ones."
+    },
+    {
+      "title": "Hanging front wing",
+      "text": "Under the nose, a wing hangs from a single central fin, an F1 reference that develops the catamaran theme of the F12. The arrangement lets the front read as two raised fender pods over a deep, open centre."
+    },
+    {
+      "title": "Tensostruttura flanks",
+      "text": "Muscular wheel-arch volumes are set against taut, light surfaces taken from the Tensostruttura model. Those surfaces also partly hide the side radiator intakes, keeping the flank clean."
+    },
+    {
+      "title": "Compact, low cabin",
+      "text": "Cabin and engine both sit within the wheelbase for weight balance, and the seats are fixed to the tub in three sizes while wheel and pedals adjust. That keeps the canopy very low and lets the body wrap tightly around the occupants."
+    },
+    {
+      "title": "P5 dashboard",
+      "text": "The interior draws on the 1968 Pininfarina P5 concept, with a floating bridge carrying the transmission controls and a suspended V motif. Most controls live on the F1-style wheel, freeing the dash to stay minimal."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Flavio Manzoni (Ferrari Centro Stile)"
+    ],
+    [
+      "Introduced",
+      "Geneva Motor Show, 2013"
+    ],
+    [
+      "Engine",
+      "6.3 L 65° V12 with HY-KERS electric motor, mid-rear"
+    ],
+    [
+      "Power",
+      "≈963 PS combined (800 PS V12 + 163 PS electric)"
+    ],
+    [
+      "Chassis",
+      "Carbon-fibre monocoque, four types of pre-preg; Rory Byrne input"
+    ],
+    [
+      "Length × width × height",
+      "4,702 × 1,992 × 1,116 mm"
+    ],
+    [
+      "Wheelbase",
+      "2,650 mm"
+    ],
+    [
+      "Weight",
+      "≈1,585 kg kerb (≈1,255 kg dry claimed)"
+    ],
+    [
+      "Doors",
+      "Butterfly"
+    ]
+  ],
+  "why": "LaFerrari proved Ferrari's in-house studio could design its flagship without Pininfarina, ending a decades-long partnership for halo cars. Its aero-led sculpting and hanging-wing nose carried straight into the track-only FXX K.",
+  "sources": [
+    {
+      "title": "Wikipedia: LaFerrari",
+      "url": "https://en.wikipedia.org/wiki/LaFerrari"
+    },
+    {
+      "title": "Auto&Design: LaFerrari, pura metafisica",
+      "url": "https://autodesignmagazine.com/en/2013/06/laferrari-pura-metafisica/"
+    },
+    {
+      "title": "Ferrari: Extreme innovation (2013)",
+      "url": "https://www.ferrari.com/en-BQ/history/moments/2013/extreme-innovation"
+    }
+  ],
+  "photos": {
+    "search": "LaFerrari"
+  },
+  "videos": [
+    {
+      "id": "kmn-OcceFqg",
+      "title": "LaFerrari design secrets uncovered - autocar.co.uk",
+      "channel": "Autocar"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Ferrari: LaFerrari model page",
+      "url": "https://www.ferrari.com/en-EN/auto/laferrari"
+    },
+    {
+      "title": "Auto&Design: design story and sketches",
+      "url": "https://autodesignmagazine.com/en/2013/06/laferrari-pura-metafisica/"
+    },
+    {
+      "title": "conceptcarz: LaFerrari photo set",
+      "url": "https://www.conceptcarz.com/w22582/ferrari-laferrari.aspx"
+    }
+  ]
+}
