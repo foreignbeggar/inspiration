@@ -1,0 +1,107 @@
+{
+  "id": "mg-metro-6r4",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "readMinutes": 7,
+  "title": "MG Metro 6R4",
+  "subtitle": "Williams Grand Prix Engineering for Austin Rover · Group B, 1985",
+  "type": "Race car",
+  "studio": "Williams Grand Prix Engineering",
+  "designer": "Williams GP Engineering team (O'Rourke, Piper, Wood)",
+  "year": 1985,
+  "tags": [
+    "MG",
+    "United Kingdom",
+    "1980s"
+  ],
+  "story": [
+    "Austin Rover's motorsport chief John Davenport picked the small Metro as the base for a Group B rally car, and Williams Grand Prix Engineering, which Austin Rover already sponsored in F1, took on the development. The car was first shown in February 1984 at London's Excelsior Hotel, where it drove out through a cinema-screen film.",
+    "Williams split the work among specialists: Brian O'Rourke on structure and bodywork, John Piper on layout, transmission and suspension, and David Wood with Bob Farley on the engine. Early cars used a cut-down Rover V8; the definitive V64V was a 3-litre, four-valve V6 drawing on Cosworth DFV ideas, deliberately not turbocharged. The early car wore red with a white roof, a nod to the 1960s Mini Coopers.",
+    "Tony Pond took third on the 1985 Lombard RAC Rally behind two Lancia Delta S4s, but the 1986 season brought mostly retirements before Group B was banned. Austin Rover left motorsport in 1987, sold off the remaining cars, and sold the V6 design to TWR, which turbocharged it for Jaguar's Group C cars and the XJ220. Many 6R4s kept racing in rally and rallycross."
+  ],
+  "design": [
+    {
+      "title": "Metro in name, prototype underneath",
+      "text": "The car keeps the Metro's cabin, roof line and steel doors, but sits on a seam-welded tubular semi-monocoque with the engine behind the seats. The familiar small hatch silhouette is what makes the extreme add-ons read so strongly."
+    },
+    {
+      "title": "Wings grown in testing",
+      "text": "The glass-fibre outer panels sprouted large wings and spoilers during testing to add downforce. Those add-ons turn a tall, boxy hatchback shape into a planted, aggressive one."
+    },
+    {
+      "title": "Door airboxes",
+      "text": "Plastic airbox fairings cover the doors and run along the flanks. They bulk out the sides and give the car its slab-sided, muscular look."
+    },
+    {
+      "title": "Atmospheric V6, four-wheel drive",
+      "text": "The 3-litre V64V sits mid-car and drives all four wheels permanently through separate front and rear prop shafts. Choosing no turbo kept the rear packaging and intake layout simpler than rival Group B cars."
+    },
+    {
+      "title": "Mixed materials",
+      "text": "Most outer panels are GRP, the roof panels are aluminium, and some original Metro steel remains. The patchwork is honest about the car's origins and is a good reference for production-to-race conversions."
+    }
+  ],
+  "specs": [
+    [
+      "Developer",
+      "Williams Grand Prix Engineering for Austin Rover"
+    ],
+    [
+      "Key engineers",
+      "Brian O'Rourke, John Piper, David Wood"
+    ],
+    [
+      "Class",
+      "Group B rally"
+    ],
+    [
+      "First shown",
+      "February 1984, London; homologated late 1985"
+    ],
+    [
+      "Engine",
+      "3.0 L V64V naturally aspirated V6, 4 valves/cyl, mid-mounted"
+    ],
+    [
+      "Power",
+      "≈250 bhp (Clubman), ≈410 bhp (International)"
+    ],
+    [
+      "Drivetrain",
+      "Permanent four-wheel drive"
+    ],
+    [
+      "Chassis / body",
+      "Tubular semi-monocoque; GRP panels, aluminium roof, steel doors"
+    ]
+  ],
+  "why": "It was Britain's purpose-built Group B car and one of the few without a turbo, showing a different answer to the era's power race. Its V6 lived on as the twin-turbo engine of the Jaguar XJ220, and the car remains a rallycross and historic-rally favourite.",
+  "sources": [
+    {
+      "title": "Wikipedia: MG Metro 6R4",
+      "url": "https://en.wikipedia.org/wiki/MG_Metro_6R4"
+    },
+    {
+      "title": "evo: Birth of an icon, MG Metro 6R4",
+      "url": "https://www.evo.co.uk/features/features/260041/birth_of_an_icon_mg_metro_6r4.html"
+    }
+  ],
+  "photos": {
+    "search": "MG Metro 6R4 rally"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "evo: MG Metro 6R4 pictures",
+      "url": "https://www.evo.co.uk/news/22721/mg-metro-6r4-pictures"
+    },
+    {
+      "title": "conceptcarz: MG Metro 6R4",
+      "url": "https://www.conceptcarz.com/w30273/mg-metro-6r4.aspx"
+    },
+    {
+      "title": "evo: 6R4 Clubman driven",
+      "url": "https://www.evo.co.uk/features/features/289690/mg_metro_6r4_clubman.html"
+    }
+  ]
+}

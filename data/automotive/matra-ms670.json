@@ -1,0 +1,127 @@
+{
+  "id": "matra-ms670",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "readMinutes": 7,
+  "title": "Matra MS670",
+  "subtitle": "Bernard Boyer for Matra · Le Mans winner, Matra-Simca Shell, 1972",
+  "type": "Race car",
+  "studio": "Matra",
+  "designer": "Bernard Boyer",
+  "year": 1972,
+  "tags": [
+    "Matra",
+    "France",
+    "1970s"
+  ],
+  "story": [
+    "When sports-prototype rules switched to a 3-litre limit for 1972, Matra had the right engine ready: its own V12, already raced in its F1 and earlier MS650 and MS660 cars. Bernard Boyer designed the MS670 around it, with Le Mans and the Circuit de la Sarthe's long straights as the main goal.",
+    "Équipe Matra-Simca Shell entered four cars at Le Mans in 1972, run in blue with different coloured accents per car and Shell branding. The open car used an aluminium monocoque under a fibreglass body, and the drivers' roster included Henri Pescarolo, Graham Hill, François Cevert, Jean-Pierre Beltoise and Gérard Larrousse.",
+    "On its debut, Pescarolo and Hill won Le Mans by 11 laps ahead of the Cevert and Ganley car, completing Hill's Triple Crown. The B-spec car won Le Mans again in 1973 with Pescarolo and Larrousse and took the World Championship for Makes in 1973 and 1974, the 1974 cars racing as Équipe Gitanes. Matra then withdrew from racing; the 1972 winning car, MS670-01, came up for auction in 2021."
+  ],
+  "design": [
+    {
+      "title": "Built around a V12",
+      "text": "The 3-litre aluminium V12 sits behind the driver as the core of the package, and its length and narrow vee shaped a slim, long rear body. It was rated at ≈450 PS, and Pescarolo later recalled its sound as fantastic."
+    },
+    {
+      "title": "Open barchetta form",
+      "text": "The MS670 is an open-cockpit prototype, so the driver's helmet and roll hoop break the body line between the front and rear decks. Keeping the cockpit open kept frontal area and weight down on a car tuned for the Le Mans straights."
+    },
+    {
+      "title": "Monocoque under a plastic skin",
+      "text": "An all-aluminium monocoque carries the loads while the fibreglass body is pure aero, so the outer surfaces could change between races. Matra ran several body shapes and gearbox setups at the same event."
+    },
+    {
+      "title": "Evolving aero",
+      "text": "A rear wing was added during 1972, the 1973 B-spec moved to a Porsche gearbox and smaller 13-inch wheels, and the 1974 C-spec got remodelled aero with a full-width rear wing and inboard rear brakes. Following the variants is a good lesson in how a base shape was tuned for downforce over three seasons."
+    },
+    {
+      "title": "French blue with colour codes",
+      "text": "The cars ran in blue with white, yellow, green, orange or red accents that told the entries apart, plus Shell and later Gitanes sponsorship. The national colour on a low, smooth body made the team instantly readable on track."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Bernard Boyer"
+    ],
+    [
+      "Maker",
+      "Matra (Équipe Matra-Simca)"
+    ],
+    [
+      "Class",
+      "Group 5 3-litre sports-prototype"
+    ],
+    [
+      "Engine",
+      "3.0 L naturally aspirated 60° V12 (Matra MS73), mid-mounted"
+    ],
+    [
+      "Power",
+      "≈450 PS (sources vary)"
+    ],
+    [
+      "Weight",
+      "≈675–700 kg (by season)"
+    ],
+    [
+      "Wheelbase",
+      "≈2,558 mm"
+    ],
+    [
+      "Chassis / body",
+      "Aluminium monocoque, fibreglass body"
+    ],
+    [
+      "Gearbox",
+      "Matra 5-speed (1972), Porsche 5-speed (1973–74)"
+    ]
+  ],
+  "why": "It ended a long French wait for a home Le Mans win and launched Matra's run of three straight Le Mans victories and two world titles. It showed how a compact monocoque with a swappable aero skin could be developed race by race, a method later prototypes followed.",
+  "sources": [
+    {
+      "title": "Wikipedia: Matra MS670",
+      "url": "https://en.wikipedia.org/wiki/Matra_MS670"
+    },
+    {
+      "title": "Ultimatecarpage: Matra MS670",
+      "url": "https://www.ultimatecarpage.com/txt/3021/2/Matra-MS670.html"
+    },
+    {
+      "title": "Motor Sport: Race car buying guide, Matra MS670",
+      "url": "https://www.motorsportmagazine.com/archive/article/december-2020/164/race-car-buying-guide-matra-ms670"
+    },
+    {
+      "title": "Motor Sport: French pride, Matra's Le Mans win",
+      "url": "https://www.motorsportmagazine.com/special-article/twice-around-the-clock/64/french-pride-matras-ms670-and-its-historic-victory-at-le-mans"
+    },
+    {
+      "title": "Goodwood: The car that sealed Graham Hill's Triple Crown",
+      "url": "https://www.goodwood.com/grr/race/historic/the-car-that-sealed-graham-hills-triple-crown"
+    },
+    {
+      "title": "Goodwood: Le Mans-winning Matra monsters",
+      "url": "https://www.goodwood.com/grr/event-coverage/festival-of-speed/video-le-mans-winning-matra-monsters-the-hill/"
+    }
+  ],
+  "photos": {
+    "search": "Matra MS670 Le Mans"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Racing Sports Cars: MS670 period race photos",
+      "url": "https://www.racingsportscars.com/type/photo/Matra/MS670.html"
+    },
+    {
+      "title": "Racing Sports Cars: chassis MS670-01",
+      "url": "https://www.racingsportscars.com/chassis/photo/MS670-01.html"
+    },
+    {
+      "title": "Ultimatecarpage: MS670 gallery",
+      "url": "https://www.ultimatecarpage.com/txt/3021/2/Matra-MS670.html"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "porsche-917-30",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "readMinutes": 7,
+  "title": "Porsche 917/30 Can-Am",
+  "subtitle": "Porsche for Penske Racing · Can-Am, Sunoco livery, 1973",
+  "type": "Race car",
+  "studio": "Porsche",
+  "designer": "Porsche Weissach racing department",
+  "year": 1973,
+  "tags": [
+    "Porsche",
+    "Germany",
+    "1970s"
+  ],
+  "story": [
+    "The 917/30 was the last official evolution of the 917 family, built for the unlimited Can-Am series in North America after the 917/10 turbo had taken the 1972 title for Roger Penske's team. Porsche lengthened the wheelbase, enlarged the twin-turbo flat-12 to 5.4 litres and gave the car an all-new body; it was finished after Ferdinand Piëch had left the company.",
+    "Penske ran the cars for Sunoco, with Mark Donohue, an engineer as much as a driver, doing the development and the racing. Two complete cars, chassis 002 and 003, went to Penske and wore the same Sunoco livery and race number, while test car 001 raced in Europe's Interserie in Valliant colours. The structure was an aluminium tube frame under glass-fibre panels, and boost was adjustable from the cockpit.",
+    "In 1973 Donohue took pole at the Mosport opener and then won six of the eight rounds, with Charlie Kemp and George Follmer taking the other two in 917s, so the car won every race that year. A fuel-consumption rule for 1974, brought in during the oil crisis, effectively ended its Can-Am career after one more start. In August 1975 Donohue used a 917/30 to set a closed-course speed record at Talladega, a week before his fatal accident in Austria."
+  ],
+  "design": [
+    {
+      "title": "Long, low Spyder",
+      "text": "Stretching the wheelbase to ≈2,500 mm, about 184 mm longer than the 917/10, gave a long, flat deck and a calmer, more stable stance. The open cockpit sits well forward, so the body reads as one long wedge from nose to tail."
+    },
+    {
+      "title": "Gaping intakes, towering wing",
+      "text": "The body carries gaping intakes and a tall rear aerofoil mounted high and far back. For a designer it is a study in how functional inlets and wing struts can dominate a silhouette without breaking its line."
+    },
+    {
+      "title": "Turbo flat-12 as the centrepiece",
+      "text": "The 5.4-litre air-cooled flat-12 with twin Eberspächer turbos sits low and wide behind the driver, under a magnesium-alloy crankcase. Its breadth sets the width of the rear body and the turbo plumbing crowds the rear deck."
+    },
+    {
+      "title": "Light frame, plastic skin",
+      "text": "An aluminium tube frame carries glass-fibre-reinforced bodywork, keeping the car at ≈800–850 kg (sources vary). The thin skins allowed large, simple curved panels that could be revised quickly as the aero was tuned."
+    },
+    {
+      "title": "Sunoco colours",
+      "text": "Both Penske chassis raced in identical Sunoco livery with the same number, while test car 001 ran in Valliant colours in Europe. Large sponsor panels on such a long, flat body read almost like a billboard, which made the car instantly recognisable."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Porsche (Weissach), run by Penske Racing"
+    ],
+    [
+      "Class",
+      "Can-Am (Group 7, unlimited)"
+    ],
+    [
+      "Engine",
+      "5.4 L (5,374 cc) twin-turbo flat-12, mid-mounted"
+    ],
+    [
+      "Power",
+      "≈1,100 PS in race trim, far more at full boost (sources vary)"
+    ],
+    [
+      "Weight",
+      "≈800–850 kg (sources vary)"
+    ],
+    [
+      "Length × width × height",
+      "≈4,562 × 2,085 × 1,080 mm"
+    ],
+    [
+      "Wheelbase",
+      "≈2,500 mm"
+    ],
+    [
+      "Chassis / body",
+      "Aluminium tube frame, glass-fibre body"
+    ],
+    [
+      "Gearbox",
+      "Porsche 4-speed manual"
+    ]
+  ],
+  "why": "It was the peak of the unlimited Can-Am era and is often called the most powerful sports racing car ever raced. Its fuel-driven demise marked the end of unrestricted big-banger prototypes, and its turbo flat-12 experience fed Porsche's later turbo racing and road cars.",
+  "sources": [
+    {
+      "title": "Wikipedia: Porsche 917",
+      "url": "https://en.wikipedia.org/wiki/Porsche_917"
+    },
+    {
+      "title": "Porsche Museum: 917/30 Spyder data sheet",
+      "url": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/17-datenblatt-porsche-917-30-spyder-2034.pdf"
+    },
+    {
+      "title": "RACER: From the vault, Power trip",
+      "url": "https://racer.com/2025/04/24/from-the-vault-power-trip"
+    },
+    {
+      "title": "Goodwood: 917/30s at Goodwood",
+      "url": "https://goodwood.com/grr/event-coverage/members-meeting/porsche-91730s-at-goodwood-the-can-am-car-too-far"
+    },
+    {
+      "title": "Stuttcars: Porsche 917/30 Spyder",
+      "url": "https://www.stuttcars.com/porsche-models/917/30-can-am/"
+    }
+  ],
+  "photos": {
+    "search": "Porsche 917/30 Sunoco Penske"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Racing Sports Cars: 917/30 period race photos",
+      "url": "https://www.racingsportscars.com/type/photo/Porsche/917__30.html"
+    },
+    {
+      "title": "Racing Sports Cars: chassis 917/30-003",
+      "url": "https://www.racingsportscars.com/chassis/photo/917__30-003.html"
+    },
+    {
+      "title": "Stuttcars: 917/30 photo set",
+      "url": "https://www.stuttcars.com/porsche-models/917/30-can-am/"
+    },
+    {
+      "title": "Goodwood: 917/30s at the Members' Meeting",
+      "url": "https://goodwood.com/grr/event-coverage/members-meeting/porsche-91730s-at-goodwood-the-can-am-car-too-far"
+    }
+  ]
+}

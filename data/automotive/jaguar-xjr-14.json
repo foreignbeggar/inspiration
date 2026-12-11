@@ -1,0 +1,111 @@
+{
+  "id": "jaguar-xjr-14",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "readMinutes": 7,
+  "title": "Jaguar XJR-14",
+  "subtitle": "Ross Brawn and John Piper for TWR · Silk Cut Jaguar, 1991",
+  "type": "Race car",
+  "studio": "Tom Walkinshaw Racing (TWR)",
+  "designer": "Ross Brawn",
+  "year": 1991,
+  "tags": [
+    "TWR",
+    "United Kingdom",
+    "1990s"
+  ],
+  "story": [
+    "For 1991 the World Sportscar Championship moved to 3.5-litre engines, essentially F1 units, and TWR hired Ross Brawn from Arrows to design Jaguar's answer. Brawn and chief designer John Piper spent about a year on a car built around the Cosworth-Ford HB V8, with a design team of around a dozen people.",
+    "Piper described it as a fat F1 car: doors and side windows were made the same size to suit the rules, which allowed a narrow, tall, stiff carbon monocoque built by TWR's ASTEC composites arm. The HB was detuned to about 650 bhp for endurance, and the cars ran in Silk Cut purple with Derek Warwick, Teo Fabi, Martin Brundle and later David Brabham.",
+    "The XJR-14 won the 1991 drivers' title for Fabi and the manufacturers' title for Jaguar, before Peugeot's 905 caught up. In 1992 it won twice in IMSA GTP with Davy Jones, and one chassis was later rebuilt as the open TWR-Porsche WSC-95 that won Le Mans in 1996 and 1997."
+  ],
+  "design": [
+    {
+      "title": "A fat F1 car",
+      "text": "The cockpit is a narrow, high-sided tub with equal-size doors and windows, so the canopy reads like a slim teardrop sitting on a wide floor. The rest of the body is wrapped tightly around that core, more single-seater than classic Group C."
+    },
+    {
+      "title": "Radiators to the sidepods",
+      "text": "Moving the radiators from the nose into the sidepods freed the front for aero and allowed a short, low nosebox. The result is a clean, almost blade-like front end with deep side intakes behind the front wheels."
+    },
+    {
+      "title": "Two-tier rear wing",
+      "text": "The rear wing has a second element mounted low, level with the diffuser, extending the underbody's effect. The stacked wing became the car's signature and is the clearest visual cue of its downforce-first brief."
+    },
+    {
+      "title": "Weight kept forward",
+      "text": "Piper's longitudinal gearbox sits ahead of the rear axle line, pulling mass forward and keeping the tail short and tight. The left-hand gear change that came with this packaging was unpopular with drivers."
+    },
+    {
+      "title": "Silk Cut purple",
+      "text": "The car wore the purple Silk Cut scheme, often counted among the best of the Jaguar sports-car liveries. Large flat purple panels with white graphics emphasise the low, wide body and the sharp break of the canopy."
+    }
+  ],
+  "specs": [
+    [
+      "Designers",
+      "Ross Brawn, John Piper"
+    ],
+    [
+      "Maker",
+      "Tom Walkinshaw Racing for Jaguar"
+    ],
+    [
+      "Class",
+      "Group C (3.5-litre)"
+    ],
+    [
+      "Engine",
+      "3.5 L Cosworth-Ford HB V8, mid-mounted"
+    ],
+    [
+      "Power",
+      "≈650 bhp at ≈11,500 rpm"
+    ],
+    [
+      "Weight",
+      "≈750–762 kg (sources vary)"
+    ],
+    [
+      "Length × width × height",
+      "≈4,800 × 2,000 × 1,092 mm"
+    ],
+    [
+      "Wheelbase",
+      "≈2,807 mm"
+    ],
+    [
+      "Chassis",
+      "Carbon fibre and aluminium honeycomb monocoque"
+    ]
+  ],
+  "why": "It brought F1 thinking to sports cars, with downforce Brawn rated far above contemporary F1 cars, and set the template for late Group C. Its tub lived on in the Le Mans-winning TWR-Porsche WSC-95 and its drawings informed the Nissan R390.",
+  "sources": [
+    {
+      "title": "Wikipedia: Jaguar XJR-14",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_XJR-14"
+    },
+    {
+      "title": "Motor Sport: Purple Reign",
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2013/58/purple-reign"
+    }
+  ],
+  "photos": {
+    "search": "Jaguar XJR-14 Silk Cut"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Petrolicious: XJR-14 feature",
+      "url": "https://petrolicious.com/articles/before-it-won-le-mans-as-a-porsche-jaguars-xjr-14-was-a-group-c-champion"
+    },
+    {
+      "title": "Supercars.net: 1991 TWR-Jaguar XJR-14",
+      "url": "https://www.supercars.net/blog/1991-twr-jaguar-xjr14-2"
+    },
+    {
+      "title": "Goodwood: XJR-14 onboard at Imola",
+      "url": "https://goodwood.com/grr/race/historic/video-onboard-a-jaguar-xjr-14-being-hustled-around-a-soaking-wet-imola"
+    }
+  ]
+}

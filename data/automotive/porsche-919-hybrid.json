@@ -1,0 +1,111 @@
+{
+  "id": "porsche-919-hybrid",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "readMinutes": 7,
+  "title": "Porsche 919 Hybrid",
+  "subtitle": "Alex Hitzinger for Porsche · LMP1, Le Mans winner 2015–2017",
+  "type": "Race car",
+  "studio": "Porsche",
+  "designer": "Alexander Hitzinger (technical director)",
+  "year": 2014,
+  "tags": [
+    "Porsche",
+    "Germany",
+    "2010s"
+  ],
+  "story": [
+    "Porsche returned to top-class prototype racing in 2014 with the 919 Hybrid, built for the LMP1 hybrid rules. Alex Hitzinger was hired at the end of 2011 to lead the technical design, while Fritz Enzinger, from BMW, organised the programme.",
+    "The team chose an unusual layout: a small 2.0-litre turbo V4 that also forms part of the structure, plus two energy-recovery systems, one at the front axle and one in the exhaust, feeding a lithium-ion battery. The car debuted at Silverstone in 2014 and won its first race at São Paulo that year.",
+    "It won Le Mans three times in a row, in 2015, 2016 and 2017, and Porsche took the WEC drivers' and manufacturers' titles in each of those years. The programme ended after 2017, and the unrestricted 919 Evo then set a 5:19.546 Nordschleife lap with Timo Bernhard in 2018."
+  ],
+  "design": [
+    {
+      "title": "Tiny engine, big hybrid",
+      "text": "The 90° V4 is compact and load-bearing, leaving space for the hybrid hardware and a narrow rear body. A front motor-generator drives the front wheels under acceleration, so the car is temporarily four-wheel drive."
+    },
+    {
+      "title": "Carbon tub, closed cockpit",
+      "text": "The carbon-fibre monocoque with aluminium honeycomb core sits under a closed canopy that rises out of a low, wide body. Huge front wheel arches and a deeply cut flank give the classic LMP1 stance of pods, cockpit and floor."
+    },
+    {
+      "title": "Two aero kits",
+      "text": "For 2017 Porsche built a low-drag Le Mans kit and a high-downforce kit, with taller, wider, longer front arches and new rear radiator intakes. Comparing the two packages shows how much the silhouette can change for one circuit."
+    },
+    {
+      "title": "Exhaust energy",
+      "text": "A turbine generator in the exhaust stream recovers energy that would otherwise be lost, alongside front-brake recovery. Packaging this plumbing helped shape the tight rear bodywork."
+    },
+    {
+      "title": "Liveries as identity",
+      "text": "The 2014 car was white with the Porsche Intelligent Performance message, and at Le Mans 2015 the three cars wore red, black and white schemes. Later seasons used black and white with red and grey lines, keeping a strong graphic split on the same body."
+    }
+  ],
+  "specs": [
+    [
+      "Technical director",
+      "Alexander Hitzinger"
+    ],
+    [
+      "Maker",
+      "Porsche (Weissach)"
+    ],
+    [
+      "Class",
+      "LMP1 hybrid"
+    ],
+    [
+      "Engine",
+      "2.0 L 90° V4 single-turbo, load-bearing"
+    ],
+    [
+      "Hybrid",
+      "Front-axle motor-generator plus exhaust energy recovery, A123 lithium-ion battery"
+    ],
+    [
+      "System power",
+      "≈900 hp combined (2014–2017)"
+    ],
+    [
+      "Weight",
+      "≈875 kg minimum"
+    ],
+    [
+      "Length × width × height",
+      "≈4,650 × 1,900 × 1,050 mm"
+    ],
+    [
+      "Chassis",
+      "Carbon-fibre monocoque with aluminium honeycomb core"
+    ]
+  ],
+  "why": "It proved that a downsized engine with aggressive energy recovery could win Le Mans, taking three straight wins and three world titles. Its hybrid know-how fed Porsche's road-car electrification and the 919 Evo became a benchmark for unrestricted lap records.",
+  "sources": [
+    {
+      "title": "Wikipedia: Porsche 919 Hybrid",
+      "url": "https://en.wikipedia.org/wiki/Porsche_919_Hybrid"
+    },
+    {
+      "title": "Porsche Motorsport media guide 2017: 919 Hybrid",
+      "url": "https://presskit.porsche.de/motorsport/en/mediaguide-2017/topic/lmp1-programs/porsche-919-hybrid.html"
+    }
+  ],
+  "photos": {
+    "search": "Porsche 919 Hybrid Le Mans"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "evo: 919 Hybrid V4 engine in pictures",
+      "url": "https://www.evo.co.uk/news/17376/porsche-919-hybrid-v4-engine-in-pictures"
+    },
+    {
+      "title": "Car Throttle: the naked 919 Hybrid",
+      "url": "https://www.carthrottle.com/comment/10338661"
+    },
+    {
+      "title": "Porsche Newsroom: 919 Hybrid Evo technical check",
+      "url": "https://newsroom.porsche.com/en/motorsports/porsche-919-hybrid-evo-top-5-series-technical-check-16834.html"
+    }
+  ]
+}
