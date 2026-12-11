@@ -1,0 +1,113 @@
+{
+  "id": "mrap-cougar",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Force Protection Cougar MRAP",
+  "subtitle": "Force Protection, Inc. · United States, 2004",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Light armoured",
+  "studio": "Force Protection, Inc. (later General Dynamics Land Systems)",
+  "designer": "Technical Solutions Group / Force Protection engineering team",
+  "year": 2004,
+  "tags": [
+    "Light armoured",
+    "United States",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Force Protection grew out of Technical Solutions Group, a small American firm working on mine-resistant vehicles derived from South African designs, which became part of Sonic Jet in 2002. Its early Cougars were low-volume vehicles, including range-clearance trucks for the US Army and eight 'Tempest' vehicles for the British Army in 2001.",
+    "In early 2004 the US Marine Corps asked whether the company could deliver a new mine-protected vehicle in about six months; working from little more than a brochure concept, Force Protection handed over the first package that October. The new design kept only the Cougar name, and the first batch, called the Hardened Engineer Vehicle, went straight to Iraq; the Army-led follow-on became JERRV, and the type was later folded into the wider MRAP programme.",
+    "Reports that Cougar crews were surviving roadside bomb attacks helped drive the huge MRAP buy of 2007, and roughly 7,000 Cougar-family vehicles were fielded in total. Britain adopted versions as the Mastiff, Ridgback and Wolfhound, Iraq took the Badger, and General Dynamics bought Force Protection in 2011; used Cougars have since gone to many countries including Poland, Romania and Ukraine."
+  ],
+  "design": [
+    {
+      "title": "V-hull as the whole body",
+      "text": "The Cougar is a monocoque: a single armoured capsule with a V-shaped bottom that runs forward under the engine bay to deflect blast outward. One full-length belly plate covers both crew and engine compartments, giving a stiffer body with fewer welds."
+    },
+    {
+      "title": "Truck-cab proportions",
+      "text": "The layout reads like an armoured truck, with engine in front, a two-seat cab in the middle and the troop box behind. High ground clearance and big wheels push the body up to about 3 m tall on a 2.7 m width, giving the tall, top-heavy stance that defines MRAP design."
+    },
+    {
+      "title": "Armoured glass and slab doors",
+      "text": "The driver and commander look out through two thick rectangular armoured windscreens, with further small windows in the side doors and troop compartment. Heavy side doors, double rear doors and a roof hatch are flush, hinged slabs that emphasise the vehicle's faceted, box-like surfaces."
+    },
+    {
+      "title": "4x4 and 6x6 from one capsule",
+      "text": "The same hull family stretches from a roughly 6.3 m 4x4 to a 7.5 m 6x6 with a second rear axle, added for payload and beach mobility. That simple lengthening produced the family's best-known silhouettes, from the short Category I to the long Mastiff."
+    },
+    {
+      "title": "Built for growth",
+      "text": "Heavier axles, a Caterpillar C-7 engine and an Allison automatic were chosen with margin for added armour, and an armour upgrade pack was offered from the start. Later kits such as independent suspension, add-on panels and remote weapon stations visibly changed the vehicle's outline over its service life."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Technical Solutions Group / Force Protection, Inc."
+    ],
+    [
+      "Maker",
+      "Force Protection, Inc.; General Dynamics Land Systems from 2011"
+    ],
+    [
+      "Crew",
+      "2 + 4 (4x4) or + 8–10 (6x6) (sources vary)"
+    ],
+    [
+      "Length",
+      "≈5.9–6.35 m (4x4); ≈7.5 m (6x6) (sources vary)"
+    ],
+    [
+      "Width",
+      "≈2.7 m"
+    ],
+    [
+      "Height",
+      "≈2.6–3.0 m (sources vary)"
+    ],
+    [
+      "Weight",
+      "≈14.5–15.4 t curb, 4x4 (sources vary)"
+    ],
+    [
+      "Engine",
+      "Caterpillar C-7 inline-6 diesel, ≈330 hp; Allison automatic"
+    ],
+    [
+      "Introduced",
+      "USMC order 2004"
+    ]
+  ],
+  "why": "The Cougar defined the look of the MRAP era: a tall, V-hulled armoured capsule on truck running gear, built in months to answer the roadside-bomb threat in Iraq. Its success shaped the whole generation of protected mobility vehicles that followed, from British Mastiffs to today's armoured patrol trucks.",
+  "sources": [
+    {
+      "title": "Wikipedia: Cougar (MRAP)",
+      "url": "https://en.wikipedia.org/wiki/Cougar_(MRAP)"
+    },
+    {
+      "title": "Army Technology: Cougar MRAP",
+      "url": "https://www.army-technology.com/projects/cougar-mrap/"
+    },
+    {
+      "title": "Army Recognition: Cougar H 4x4",
+      "url": "https://armyrecognition.com/military-products/army/armoured-personnel-carriers/mrap/cougar-h-4x4-united-states-uk"
+    }
+  ],
+  "photos": {
+    "search": "Cougar MRAP 4x4 6x6 vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Cougar H 4x4 photo gallery (about 40 images)",
+      "url": "https://armyrecognition.com/military-products/army/armoured-personnel-carriers/mrap/cougar-h-4x4-united-states-uk"
+    },
+    {
+      "title": "Army Technology: Cougar MRAP",
+      "url": "https://www.army-technology.com/projects/cougar-mrap/"
+    }
+  ]
+}

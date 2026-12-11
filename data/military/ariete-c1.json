@@ -1,0 +1,129 @@
+{
+  "id": "ariete-c1",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "C1 Ariete",
+  "subtitle": "Iveco–Oto Melara consortium (CIO) · Italy, 1986",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Tank",
+  "studio": "Consorzio Iveco Oto Melara (CIO)",
+  "designer": "CIO team (Iveco hull and powerpack, Oto Melara turret and weapons)",
+  "year": 1986,
+  "tags": [
+    "Tank",
+    "Italy",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In the early 1980s the Italian Army set out to replace its ageing M60A1 and Leopard 1 fleets with a home-grown main battle tank. Iveco and Oto Melara, which had built the Leopard under licence, joined forces in 1984 as the Consorzio Iveco Oto Melara, with Iveco responsible for the hull and engine and Oto Melara for the turret, gun and fire control.",
+    "The first prototype appeared in 1986 and took the name Ariete, or Ram, after the Second World War armoured division of the same name. Six pre-series vehicles were finished by 1988 and between them ran some 16,000 km of trials; the brief called for a tank that could fire accurately on the move, day or night, around a digital fire-control computer by Officine Galileo.",
+    "Deliveries slipped from 1993 to 1995, and the last of 200 tanks reached the Army in August 2002. A Mk.2 with an autoloader and more armour was shown in 2002 but shelved for budget reasons; in 2023 Italy instead signed for an upgrade of existing tanks to a C2 standard with a new Iveco Vector engine, electric turret drives and new sights. Ariete crews served on peacekeeping duties in the Balkans and were sent to Iraq in 2004."
+  ],
+  "design": [
+    {
+      "title": "Compact Western layout",
+      "text": "The Ariete follows the classic arrangement of driver in front, a three-man turret in the middle and engine at the rear, but its hull is a little smaller than most contemporary Western tanks. The hull is about 7.6 m long, rising to roughly 9.7 m with the gun forward, and only about 2.5 m to the turret roof."
+    },
+    {
+      "title": "Challenger-style turret face",
+      "text": "Oto Melara's welded turret has a steeply sloped, slab-sided front with a short lower lip, a shape sources often compare to the Challenger 1 and M1 Abrams. Steel and composite armour is concentrated on the frontal arc, and Oto Melara later showed bolt-on add-on packages in two thicknesses."
+    },
+    {
+      "title": "Long bustle and roof furniture",
+      "text": "The 120 mm, 44-calibre smoothbore gun with its thermal sleeve and fume extractor dominates the profile, balanced by a deep rear bustle that stores ready rounds. The roof carries separate commander and loader cupolas, the commander's panoramic sight head and a loader's machine gun, giving a busy, layered top line."
+    },
+    {
+      "title": "Skirted running gear",
+      "text": "Seven dual road wheels and four return rollers per side sit behind armoured side skirts made of six panels, leaving only the lower wheel edges visible. The flat hull sides and a raised rear engine deck give the tank a low, horizontal stance."
+    },
+    {
+      "title": "Digital fire control as a design driver",
+      "text": "The Galileo TURMS system ties together a stabilised panoramic sight for the commander, a thermal sight and laser rangefinder for the gunner, and a ballistic computer using weather and barrel-wear data. Its sight housings, laser-warning sensors and side-mounted smoke and chaff launchers are the key details breaking up the turret surfaces."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Consorzio Iveco Oto Melara (CIO)"
+    ],
+    [
+      "Maker",
+      "Iveco (hull, engine) and Oto Melara (turret, gun)"
+    ],
+    [
+      "Crew",
+      "4 (commander, gunner, loader, driver)"
+    ],
+    [
+      "Length",
+      "≈7.59 m hull; ≈9.67 m with gun forward"
+    ],
+    [
+      "Width",
+      "≈3.42–3.61 m (sources vary)"
+    ],
+    [
+      "Height",
+      "≈2.5 m to turret roof"
+    ],
+    [
+      "Weight",
+      "≈54 t combat (sources vary)"
+    ],
+    [
+      "Engine",
+      "Iveco-Fiat MTCA V12 turbo-diesel, ≈1,250–1,300 hp (sources vary)"
+    ],
+    [
+      "Armament",
+      "120 mm 44-calibre smoothbore, 7.62 mm coaxial and roof MGs"
+    ],
+    [
+      "Introduced",
+      "Prototype 1986; deliveries from 1995"
+    ]
+  ],
+  "why": "The Ariete gave Italy its first fully domestic main battle tank since the Second World War and built the industrial base that later produced the Centauro and Freccia families. Its upgrade to the C2 standard keeps a late-Cold War Western tank shape in service well into the 2020s.",
+  "sources": [
+    {
+      "title": "Wikipedia: C1 Ariete",
+      "url": "https://en.wikipedia.org/wiki/C1_Ariete"
+    },
+    {
+      "title": "Army Technology: Ariete main battle tank",
+      "url": "https://www.army-technology.com/projects/ariete/"
+    },
+    {
+      "title": "History of War: Ariete Main Battle Tank",
+      "url": "https://www.historyofwar.org/articles/weapons_ariete.html"
+    },
+    {
+      "title": "Tanks Encyclopedia: Ariete MBT",
+      "url": "https://tanks-encyclopedia.com/modern/Italy/Ariete-MBT.php"
+    },
+    {
+      "title": "Army Recognition: Ariete",
+      "url": "https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/ariete-italy"
+    }
+  ],
+  "photos": {
+    "search": "C1 Ariete tank Italian Army"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Ariete photo gallery and front, rear and side views",
+      "url": "https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/ariete-italy"
+    },
+    {
+      "title": "Tanks Encyclopedia: Ariete MBT history and photos",
+      "url": "https://tanks-encyclopedia.com/modern/Italy/Ariete-MBT.php"
+    },
+    {
+      "title": "Army Technology: Ariete main battle tank",
+      "url": "https://www.army-technology.com/projects/ariete/"
+    }
+  ]
+}

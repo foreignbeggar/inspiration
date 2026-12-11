@@ -1,0 +1,121 @@
+{
+  "id": "general-dynamics-ajax",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Ajax (General Dynamics UK)",
+  "subtitle": "General Dynamics UK · Millbrook, United Kingdom, 2014",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Armoured car",
+  "studio": "General Dynamics UK",
+  "designer": "General Dynamics UK, based on the GDELS ASCOD 2; turret by Lockheed Martin UK",
+  "year": 2014,
+  "tags": [
+    "Armoured car",
+    "United Kingdom",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Ajax began as the Scout Specialist Vehicle within Britain's Future Rapid Effect System programme, which aimed to replace the CVR(T) family that had served since 1971. General Dynamics UK won in 2010 over BAE Systems' CV90 bid, proposing a heavily developed version of the ASCOD 2 tracked vehicle used by Spain and Austria.",
+    "A pre-production prototype was unveiled at the DVD show at Millbrook in June 2014, and that September the Ministry of Defence ordered 589 vehicles in six variants for about £3.5 billion. The family was renamed Ajax in 2015, with the turreted reconnaissance vehicle as Ajax and support versions named Ares, Athena, Apollo, Atlas and Argus.",
+    "Trials stopped in 2020 after crews reported noise and vibration injuries, and resumed in 2022. Deliveries to regiments began in 2025, years late, but training was halted again that winter after more crew illness, and initial operating capability was withdrawn in January 2026. Trials restarted in April 2026, and by late 2026 the programme had received further funding."
+  ],
+  "design": [
+    {
+      "title": "Big tracked recce vehicle",
+      "text": "Ajax keeps the ASCOD layout of driver front left, powerpack front right and a central turret, but scaled up to about 7.6 m long and 38 t, with growth to 42 t. It is a large step up from the tiny CVR(T) it replaces, and its long, flat-sided hull gives it the presence of a light tank."
+    },
+    {
+      "title": "Telescoped-ammunition turret",
+      "text": "Lockheed Martin UK's two-man turret carries the 40 mm CTA cannon, which fires cased-telescoped rounds and can elevate steeply, to about 80 degrees. A 1.7 m turret ring gives a roomy, wide turret whose width dominates the vehicle's front view."
+    },
+    {
+      "title": "Modular armour skin",
+      "text": "Bolt-on armour modules cover the hull and turret, with fuel tanks moved to the sides and spall liners inside. The panel seams and modular side skirts that hide seven road wheels per side are the strongest surface details."
+    },
+    {
+      "title": "Sensor-led silhouette",
+      "text": "As a reconnaissance vehicle, Ajax is built around its sensors: a Thales panoramic primary sight for the commander, a secondary sight, local situational-awareness cameras, acoustic detectors and laser warning receivers. These heads and housings, plus smoke dischargers, break up the turret roof and edges."
+    },
+    {
+      "title": "One hull, six roles",
+      "text": "Ares carries troops, Athena serves as a command post, Apollo and Atlas do repair and recovery, and Argus handles engineering. Turretless variants swap the turret for a raised rear compartment or crane, giving a family of related but distinct silhouettes."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "General Dynamics UK (from GDELS ASCOD 2)"
+    ],
+    [
+      "Maker",
+      "General Dynamics UK"
+    ],
+    [
+      "Crew",
+      "3 (driver, commander, gunner), room for a 4th"
+    ],
+    [
+      "Length",
+      "≈7.6 m"
+    ],
+    [
+      "Width",
+      "≈3.33–3.35 m (sources vary)"
+    ],
+    [
+      "Height",
+      "≈2.8–3.0 m (sources vary)"
+    ],
+    [
+      "Weight",
+      "≈38 t; growth to 42 t"
+    ],
+    [
+      "Engine",
+      "MTU V8 diesel, ≈600 kW (≈800 hp); RENK transmission"
+    ],
+    [
+      "Armament",
+      "40 mm CTA cannon, 7.62 mm coaxial chain gun"
+    ],
+    [
+      "First shown",
+      "Prototype at Millbrook, June 2014; deliveries from 2025"
+    ]
+  ],
+  "why": "Ajax is the British Army's first new-built tracked armoured family in decades and the first to field the 40 mm cased-telescoped cannon. Its very public troubles have also made it a reference case for how digital, sensor-heavy armoured vehicles are specified, tested and integrated.",
+  "sources": [
+    {
+      "title": "Wikipedia: General Dynamics Ajax",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_Ajax"
+    },
+    {
+      "title": "General Dynamics UK: Ajax variant datasheet",
+      "url": "https://generaldynamics.uk.com/wp-content/uploads/2021/09/AJAX-Variant-Datasheet.pdf"
+    },
+    {
+      "title": "Army Recognition: Scout SV / Ajax",
+      "url": "https://armyrecognition.com/military-products/army/armored-vehicles/reconnaissance-vehicles/scout-sv-ct40-40mm-cannon-united-kingdom-uk"
+    },
+    {
+      "title": "Forces News: Get close and personal with Ajax",
+      "url": "https://www.forcesnews.com/technology/land-vehicles/get-close-and-personal-british-armys-new-ajax-armoured-vehicle"
+    }
+  ],
+  "photos": {
+    "search": "General Dynamics Ajax armoured fighting vehicle British Army"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Ajax photos and front, rear and side views",
+      "url": "https://armyrecognition.com/military-products/army/armored-vehicles/reconnaissance-vehicles/scout-sv-ct40-40mm-cannon-united-kingdom-uk"
+    },
+    {
+      "title": "Forces News: Ajax on Salisbury Plain, photos and video",
+      "url": "https://www.forcesnews.com/technology/land-vehicles/get-close-and-personal-british-armys-new-ajax-armoured-vehicle"
+    }
+  ]
+}

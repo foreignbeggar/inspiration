@@ -1,0 +1,125 @@
+{
+  "id": "kawasaki-c-2",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Kawasaki C-2",
+  "subtitle": "Kawasaki Heavy Industries · Gifu, Japan, 2010",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Transport",
+  "studio": "Kawasaki Heavy Industries",
+  "designer": "Kawasaki Heavy Industries (prime contractor), developed with the P-1",
+  "year": 2010,
+  "tags": [
+    "Transport",
+    "Japan",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Japan's Air Self-Defense Force needed a successor to its small Kawasaki C-1 jet transport and its C-130Hs. In 2000 the Defense Agency set a demanding brief: turbofan power, roughly double the payload of the C-1 or C-130, and the range to reach Hawaii. After the C-130J, C-17 and A400M were judged unsuitable, Kawasaki was named prime contractor in late 2001.",
+    "Kawasaki developed the C-X transport alongside the P-X maritime patrol aircraft, which became the P-1, sharing parts and systems to save cost. The prototype, briefly called XC-2, first flew from Gifu on 26 January 2010, but testing uncovered a deforming horizontal stabiliser, cracked landing-gear fittings and a cargo door that failed pressure tests, and the programme ran years late and well over budget.",
+    "The first production aircraft was delivered in June 2016, development was declared complete in March 2017, and the first squadron formed at Miho that month. The C-2 made its first overseas showing at the 2017 Dubai Airshow as Japan began marketing it for export, and an RC-2 electronic intelligence variant entered service in 2020."
+  ],
+  "design": [
+    {
+      "title": "Shoulder wing, T-tail",
+      "text": "The C-2 follows the classic military airlifter recipe: a swept wing mounted high on the fuselage, two large underwing turbofans and an upswept rear fuselage housing the loading ramp. Its wing shares its basic structure with the P-1 but is set at a different sweep and dihedral with its own high-lift devices."
+    },
+    {
+      "title": "Jet-transport speed",
+      "text": "Two General Electric CF6-80C2 turbofans, each rated at about 266 kN, give it jet cruise speeds of around Mach 0.8 rather than those of turboprop tactical transports. Each engine is roughly 2.7 m in diameter, so the big nacelles are a defining part of its front view."
+    },
+    {
+      "title": "Wide, square hold",
+      "text": "The cargo compartment is about 15.7 m long and 4 m wide and high, with a rear ramp that can open in flight for airdrops. That square cross-section drives the wide, slab-sided fuselage, which rides on a tricycle undercarriage with low-pressure tyres for rough strips."
+    },
+    {
+      "title": "Composite structure",
+      "text": "Kawasaki used its own KMS6115 carbon composite for the forward fuselage and the horizontal stabiliser. The glazed nose and stepped cockpit windows give the C-2 a distinctive face compared with older transports."
+    },
+    {
+      "title": "Automated loading and modern cockpit",
+      "text": "An automated loading and unloading system reduces crew and ground-equipment workload, and the flight deck is a glass cockpit with fly-by-wire and a head-up display. Its normal crew is just two pilots and a loadmaster."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Kawasaki Heavy Industries"
+    ],
+    [
+      "Maker",
+      "Kawasaki Heavy Industries"
+    ],
+    [
+      "Crew",
+      "3 (2 pilots, 1 loadmaster)"
+    ],
+    [
+      "Length",
+      "≈43.9 m"
+    ],
+    [
+      "Wingspan",
+      "≈44.4 m"
+    ],
+    [
+      "Height",
+      "≈14.2 m"
+    ],
+    [
+      "Weight",
+      "≈69 t empty; ≈141 t max take-off"
+    ],
+    [
+      "Engines",
+      "2 × GE CF6-80C2K1F turbofans, ≈266 kN each"
+    ],
+    [
+      "Cargo hold",
+      "≈15.7 × 4.0 × 4.0 m; max payload ≈36–37.6 t (sources vary)"
+    ],
+    [
+      "First flight",
+      "26 January 2010; in service 2016–2017"
+    ]
+  ],
+  "why": "The C-2 is one of the few clean-sheet jet airlifters of its generation, combining a C-17-style layout with airliner engines and Japanese composite structures. Its shared development with the P-1 is a notable example of building two very different military aircraft from one family of parts.",
+  "sources": [
+    {
+      "title": "Wikipedia: Kawasaki C-2",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_C-2"
+    },
+    {
+      "title": "Airforce Technology: C-2 (XC-2) military transport",
+      "url": "https://www.airforce-technology.com/?p=3884"
+    },
+    {
+      "title": "Kawasaki: C-2 Transport Aircraft",
+      "url": "https://global.kawasaki.com/en/mobility/air/aircrafts/xc_2.html"
+    },
+    {
+      "title": "ATLA (Japan MOD): C-2",
+      "url": "https://www.mod.go.jp/atla/en/research/C-2.html"
+    }
+  ],
+  "photos": {
+    "search": "Kawasaki C-2 JASDF transport aircraft"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "JASDF Photo Gallery: C-2 (32 official photos)",
+      "url": "https://www.mod.go.jp/asdf/en/gallery/C-2/"
+    },
+    {
+      "title": "Kawasaki: C-2 Transport Aircraft",
+      "url": "https://global.kawasaki.com/en/mobility/air/aircrafts/xc_2.html"
+    },
+    {
+      "title": "Airforce Technology: C-2 military transport",
+      "url": "https://www.airforce-technology.com/?p=3884"
+    }
+  ]
+}

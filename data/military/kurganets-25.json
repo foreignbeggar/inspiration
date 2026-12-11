@@ -1,0 +1,121 @@
+{
+  "id": "kurganets-25",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Kurganets-25",
+  "subtitle": "Kurganmashzavod · Moscow Victory Day parade, 2015",
+  "type": "Prototype",
+  "domain": "Ground",
+  "role": "IFV",
+  "studio": "Kurganmashzavod (Kurgan Machine-Building Plant)",
+  "designer": "Kurganmashzavod design team",
+  "year": 2015,
+  "tags": [
+    "IFV",
+    "Russia",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Kurganets-25 is a medium tracked platform from Kurganmashzavod, the plant behind the BMP-3, meant to succeed the BMP family and eventually other Soviet-era tracked carriers. The programme began in the early 2010s, linked to the Armata universal combat platform, as part of a broad modernisation of Russia's armoured fleet.",
+    "The vehicle was first shown behind closed doors at the Russia Arms Expo in Nizhny Tagil in 2013, then appeared in rehearsals for the 2015 Moscow Victory Day parade, at first with its turret wrapped, before its public debut on 9 May 2015. Two versions were seen: an IFV with an unmanned Bumerang-BM turret and an APC with a small remote machine-gun mount.",
+    "Series production was originally planned for 2016, but the programme slipped repeatedly. In 2023 the chassis was reported to have been reworked at the customer's request for reliability and ease of maintenance, and in 2025 the maker said preliminary trials were nearing completion; a few vehicles rolled through the 2025 Victory Day parade. As of the latest sources it had not entered mass production."
+  ],
+  "design": [
+    {
+      "title": "Front engine, rear ramp",
+      "text": "The diesel powerpack sits at the front right beside the driver, freeing the rear of the hull for a troop compartment reached through a large hydraulic ramp with a door set into it. That arrangement, borrowed from Western IFV practice, broke with the rear-engine BMP-3 and gives the hull a tall, boxy rear."
+    },
+    {
+      "title": "Raised hull",
+      "text": "Unlike traditional low-slung Russian designs, the hull floor sits higher to improve protection against mines and roadside bombs. The result is a taller, slab-sided silhouette roughly 7.2 m long and 3.2 m wide, with seven road wheels per side."
+    },
+    {
+      "title": "Unmanned central turret",
+      "text": "The IFV carries the remote Bumerang-BM module, combining a 30 mm 2A42 cannon, a coaxial PKT and paired Kornet-EM missile launchers on each side. With no crew in the turret, the module is compact and angular, and the missile boxes on its flanks become the strongest visual element."
+    },
+    {
+      "title": "Modular armour panels",
+      "text": "Basic armour is supplemented by bolt-on modules on the sides and optional reactive blocks, and the vehicle was designed around the Afganit active protection system with launcher tubes ringing the hull. Panel joints, sensor housings and launcher clusters give the surfaces a layered, technical look."
+    },
+    {
+      "title": "Amphibious by design",
+      "text": "At about 25 t the vehicle is light enough to swim, driven in water by two rear water jets with a fold-down trim vane on the nose. Cameras around the hull give crew and troops a 360-degree view, so the exterior carries several small sensor heads."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Kurganmashzavod"
+    ],
+    [
+      "Maker",
+      "Kurganmashzavod (High-Precision Systems, Rostec)"
+    ],
+    [
+      "Crew",
+      "3 + 6–8 troops (sources vary)"
+    ],
+    [
+      "Length",
+      "≈7.2 m"
+    ],
+    [
+      "Width",
+      "≈3.2 m"
+    ],
+    [
+      "Height",
+      "≈2.3 m"
+    ],
+    [
+      "Weight",
+      "≈25 t"
+    ],
+    [
+      "Engine",
+      "Front-mounted diesel, ≈800 hp"
+    ],
+    [
+      "Armament",
+      "Bumerang-BM module: 30 mm 2A42, 7.62 mm PKT, Kornet-EM missiles"
+    ],
+    [
+      "First shown",
+      "2013 (closed show); public debut May 2015"
+    ]
+  ],
+  "why": "The Kurganets-25 marked Russia's shift toward a modular tracked family with a front engine, rear ramp, raised hull and unmanned turret, ideas common in the West but new to Soviet-lineage IFVs. Even as a long-running prototype it shaped how Russian designers present their next-generation armour alongside the T-14 and T-15.",
+  "sources": [
+    {
+      "title": "Wikipedia: Kurganets-25",
+      "url": "https://en.wikipedia.org/wiki/Kurganets-25"
+    },
+    {
+      "title": "Army Recognition: Kurganets-25 technical data sheet",
+      "url": "https://armyrecognition.com/military-products/army/infantry-fighting-vehicles/tracked-vehicles/kurganets-25-kurganets-aifv-armoured-infantry-fighting-vehicle-technical-data-sheet-pictures-video"
+    },
+    {
+      "title": "Army Recognition: Russia reports successful Kurganets-25 trials (2025)",
+      "url": "https://armyrecognition.com/news/army-news/2025/russia-reports-successful-kurganets-25-trials-as-it-advances-toward-a-new-era-of-networked-ifv"
+    }
+  ],
+  "photos": {
+    "search": "Kurganets-25 infantry fighting vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Kurganets-25 IFV pictures and data sheet",
+      "url": "https://armyrecognition.com/military-products/army/infantry-fighting-vehicles/tracked-vehicles/kurganets-25-kurganets-aifv-armoured-infantry-fighting-vehicle-technical-data-sheet-pictures-video"
+    },
+    {
+      "title": "Army Recognition: Kurganets-25 at the 2015 parade rehearsal, Alabino",
+      "url": "https://armyrecognition.com/news/army-news/army-news-2015/russian-kurganets-25-armoured-infantry-fighting-vehicle-at-military-parade-rehearsal-at-alabino"
+    },
+    {
+      "title": "Army Recognition: Kurganets-25 at Army 2017",
+      "url": "https://www.armyrecognition.com/news/army-news/2017/kurganets-25-bmp-ifv-infantry-fighting-vehicle-at-army-2017-12208172"
+    }
+  ]
+}
