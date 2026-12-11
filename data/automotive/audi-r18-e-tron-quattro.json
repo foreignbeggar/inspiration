@@ -1,0 +1,115 @@
+{
+  "id": "audi-r18-e-tron-quattro",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Audi R18 e-tron quattro",
+  "subtitle": "Audi Sport · LMP1 hybrid, Le Mans, 2012",
+  "type": "Race car",
+  "studio": "Audi",
+  "designer": "Audi Sport",
+  "year": 2012,
+  "tags": [
+    "Audi",
+    "Germany",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "For 2012 Audi Sport paired its closed-cockpit diesel R18 with a hybrid system driving the front wheels, creating its first hybrid race car and its first prototype with two driven axles. The rules only allowed the front-axle boost above 120 km/h, so the system was tuned to help out of corners without breaking traction.",
+    "The carbon and aluminium-honeycomb monocoque came from Dallara, with a 3.7-litre V6 TDI behind the driver and a Williams-designed flywheel accumulator in the empty passenger space. Energy recovered at the front axle was stored in the spinning flywheel and fed back on acceleration.",
+    "At its first Le Mans the e-tron quattro finished first and second, with Marcel Fässler, André Lotterer and Benoît Tréluyer winning by a lap: the first hybrid victory in the race's history. Audi took the 2012 and 2013 WEC titles with the R18 family and left the series after 2016."
+  ],
+  "design": [
+    {
+      "title": "Closed cockpit, tight canopy",
+      "text": "The R18 abandoned Audi's open-roof R10 and R15 for a closed coupé, with a narrow canopy, enlarged windows and a roof dip that feeds cleaner air to the engine intake. The result is a slim fighter-like cabin sitting on a wide, flat floor."
+    },
+    {
+      "title": "Shark fin",
+      "text": "A tall stabilising fin runs down the engine cover to the rear wing, as the 2011 rules required. It turns the car's profile into one long line from canopy to tail."
+    },
+    {
+      "title": "Hybrid packaging",
+      "text": "The front-axle motor-generator sits inside the monocoque and the flywheel occupies the passenger-side space, with the V6 in a hot-vee layout and a carbon-cased gearbox. The empty seat of an LMP1 becomes a component bay, a neat packaging idea for any vehicle concept."
+    },
+    {
+      "title": "Light signature",
+      "text": "The car introduced LED headlights to Audi's racing cars, giving each car a distinctive light graphic for night stints. Later versions added laser rear lights."
+    },
+    {
+      "title": "Circuit-board livery",
+      "text": "The 2012 cars were gloss white with silver, black and red contrasts and graphics based on printed circuit boards. It is a clean example of livery telling the technical story of the car."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Audi Sport (monocoque by Dallara)"
+    ],
+    [
+      "Class",
+      "LMP1 hybrid"
+    ],
+    [
+      "Engine",
+      "3.7 L 120° V6 TDI, single turbo in hot-vee"
+    ],
+    [
+      "Power",
+      "≈540 hp diesel plus front-axle hybrid boost; sources vary"
+    ],
+    [
+      "Hybrid",
+      "Front-axle motor-generator and Williams flywheel accumulator (500 kJ)"
+    ],
+    [
+      "Chassis",
+      "Carbon fibre and aluminium-honeycomb monocoque, closed cockpit"
+    ],
+    [
+      "Weight",
+      "900 kg (class minimum)"
+    ],
+    [
+      "Length × width × height",
+      "≈4,650 × 2,000 × 1,030 mm"
+    ],
+    [
+      "Gearbox",
+      "Xtrac 6-speed sequential, carbon housing"
+    ]
+  ],
+  "why": "It won Le Mans at its first attempt as the first hybrid to do so and set the direction for the LMP1 hybrid era that followed. Its closed canopy, fin and light signature shaped the look of every top prototype of the 2010s.",
+  "sources": [
+    {
+      "title": "Wikipedia: Audi R18",
+      "url": "https://en.wikipedia.org/wiki/Audi_R18"
+    },
+    {
+      "title": "Audi: Flashback, Le Mans 2012 and the first hybrid victory",
+      "url": "https://www.audi.com/en/press-releases/flashback-le-mans-2012-and-the-first-hybrid-victory-3721"
+    },
+    {
+      "title": "24h-lemans.com: the R18 e-tron quattro under the magnifying glass",
+      "url": "https://www.24h-lemans.com/en/news/video-the-audi-r18-e-tron-quattro-under-the-magnifying-glass-10193"
+    }
+  ],
+  "photos": {
+    "search": "Audi R18 e-tron quattro 2012 Le Mans"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Motorsport.com: R18 e-tron quattro cutaway",
+      "url": "https://motorsport.com/lemans/event/audi-r18-e-tron-quattro-cutaway-2/"
+    },
+    {
+      "title": "Audi MediaCenter: Le Mans 2012 photos",
+      "url": "https://www.audi-mediacenter.com/en/photos/detail/24h-le-mans-2012-41287"
+    },
+    {
+      "title": "Audi: drive and aerodynamics animation",
+      "url": "https://www.audi.com/en/videos/video/audi-r18-e-tron-quattro-drive-and-aerodynamics-animation-2720"
+    }
+  ]
+}

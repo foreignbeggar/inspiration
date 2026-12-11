@@ -1,0 +1,123 @@
+{
+  "id": "jaguar-d-type",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Jaguar D-type",
+  "subtitle": "Malcolm Sayer for Jaguar · Le Mans long-nose, Ecurie Ecosse, 1954–57",
+  "type": "Race car",
+  "studio": "Jaguar",
+  "designer": "Malcolm Sayer",
+  "year": 1954,
+  "tags": [
+    "Jaguar",
+    "United Kingdom",
+    "1950s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Jaguar followed its Le Mans-winning C-type with a purpose-built successor for 1954, aimed squarely at the long straights of the Sarthe. The brief was simple: the smallest possible frontal area, an aircraft-style structure and the proven XK straight-six.",
+    "Malcolm Sayer, who had come to Jaguar from the Bristol Aeroplane Company, shaped the body by calculation rather than by eye, and borrowed aviation practice for the structure. For 1955 the works cars gained a longer nose and a fin blended into the headrest, and Mike Hawthorn and Ivor Bueb took the first of the car's Le Mans wins.",
+    "When Jaguar stepped back from racing, the Edinburgh privateers Ecurie Ecosse carried on in their metallic Flag Blue, winning Le Mans in 1956 and then finishing first and second in 1957 as D-types filled five of the top six places. Unsold chassis became the road-going XKSS, and the D-type remains the most successful Jaguar competition car at Le Mans."
+  ],
+  "design": [
+    {
+      "title": "Minimum frontal area",
+      "text": "Sayer wrapped the body tightly around the mechanicals, and the XK engine was canted about 8.5 degrees so the bonnet line could stay low. The result is a compact, rounded section with the wheels pulled close to the skin, the opposite of the slab-sided cars it raced."
+    },
+    {
+      "title": "Aircraft structure",
+      "text": "The cockpit is an elliptical aluminium-alloy tub chosen for torsional stiffness and a small cross-section, with a tubular subframe bolted to the front bulkhead to carry engine, steering and front suspension. It is one of the first monocoque ideas in sportscar racing and it is visible in the riveted panel seams."
+    },
+    {
+      "title": "The fin",
+      "text": "A fin behind the driver kept the car straight at speed on the Mulsanne. From 1955 it merged with the headrest fairing into one sweeping form, which became the D-type's signature silhouette."
+    },
+    {
+      "title": "Long nose",
+      "text": "The 1955 works cars added about 7.5 inches to the nose for better penetration. The stretched, drooping front and oval mouth give the long-nose cars a leaner, more predatory profile than the 1954 short-nose."
+    },
+    {
+      "title": "Ecosse blue",
+      "text": "Ecurie Ecosse raced its D-types in a metallic Flag Blue, a rare alternative to British Racing Green. For a livery study, the same body reads very differently in dark blue, green, Cunningham white with blue stripes and the yellow of the Belgian team."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Malcolm Sayer"
+    ],
+    [
+      "Maker",
+      "Jaguar Cars, Coventry"
+    ],
+    [
+      "Introduced",
+      "1954 (long nose 1955)"
+    ],
+    [
+      "Engine",
+      "XK straight-six, front-mounted, canted ≈8.5°; 3,442 cc, later 3,781 cc"
+    ],
+    [
+      "Power",
+      "≈250 hp (1954) to nearly 300 hp (3.8 L, 1957); sources vary"
+    ],
+    [
+      "Structure",
+      "Aluminium-alloy monocoque tub with bolted tubular front subframe"
+    ],
+    [
+      "Brakes",
+      "Dunlop discs on all four wheels"
+    ],
+    [
+      "Suspension",
+      "Double wishbones front, live axle rear"
+    ],
+    [
+      "Fuel",
+      "Deformable aviation-style bag tank in the tail"
+    ]
+  ],
+  "why": "It brought aircraft thinking, monocoque structure and aerodynamic calculation into sportscar racing and won Le Mans three years running. Its fin-and-headrest silhouette, carried on in the road-going XKSS, remains a key reference for 1950s racing design.",
+  "sources": [
+    {
+      "title": "Wikipedia: Jaguar D-Type",
+      "url": "https://en.wikipedia.org/wiki/Jaguar_D-Type"
+    },
+    {
+      "title": "Jaguar Heritage: 1956 D-type long nose",
+      "url": "https://jaguarheritage.com/car/1956-jaguar-d-type-long-nose"
+    },
+    {
+      "title": "Supercars.net: Jaguar D-Type guide",
+      "url": "https://www.supercars.net/blog/all-brands/jaguar/jaguar-d-type-guide"
+    },
+    {
+      "title": "Goodwood: Ecurie Ecosse's 1957 Le Mans double",
+      "url": "https://www.goodwood.com/grr/race/historic/2017/6/jaguar-d-type-1957-part-2-ecurie-ecosse-scoops-historic-le-mans-double/"
+    },
+    {
+      "title": "Racing Sports Cars: XKD 606",
+      "url": "https://www.racingsportscars.com/chassis/XKD%20606.html"
+    }
+  ],
+  "photos": {
+    "search": "Jaguar D-type long nose Ecurie Ecosse"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Jaguar Heritage: long-nose XKD 605 in detail",
+      "url": "https://jaguarheritage.com/car/1956-jaguar-d-type-long-nose"
+    },
+    {
+      "title": "Racing Sports Cars: XKD 606 Ecurie Ecosse race photos",
+      "url": "https://www.racingsportscars.com/chassis/XKD%20606.html"
+    },
+    {
+      "title": "Goodwood: the 1957 Le Mans D-types",
+      "url": "https://www.goodwood.com/grr/race/historic/2017/6/jaguar-d-type-1957-part-2-ecurie-ecosse-scoops-historic-le-mans-double/"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "porsche-935-78-moby-dick",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Porsche 935/78 'Moby Dick'",
+  "subtitle": "Norbert Singer for Porsche · Group 5, Martini livery, 1978",
+  "type": "Race car",
+  "studio": "Porsche",
+  "designer": "Norbert Singer",
+  "year": 1978,
+  "tags": [
+    "Porsche",
+    "Germany",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Group 5 silhouette rules let manufacturers rework production-based cars far beyond the showroom shape, and in autumn 1977 Norbert Singer set out to push them as far as they would go. The target was Le Mans, where top speed on the Hunaudières straight mattered most.",
+    "Singer's team cut away the 911 floor, dropped the body around it, flipped the gearbox upside down and moved the driver to the right. Hans Mezger's 3.2-litre flat-six gained water-cooled four-valve heads and twin turbos, and the car ran in the white and striped colours of the Martini-backed works team; its long, bulbous tail earned it the whale nickname.",
+    "It dominated the 1978 Silverstone 6 Hours with Jochen Mass and Jacky Ickx. At Le Mans it qualified third and was fastest on the straight, but engine trouble left Rolf Stommelen and Manfred Schurti eighth, and after one season it went to the Porsche Museum."
+  ],
+  "design": [
+    {
+      "title": "Silhouette stretched to the limit",
+      "text": "The roof and glasshouse still read as a 911, but everything around them is new: a longer nose, wide flat front wings and a tail that runs far past the rear wheels. The car is a lesson in how far a recognisable cabin can carry a radically different body."
+    },
+    {
+      "title": "Floor out, body down",
+      "text": "Removing the production floor let the whole body sit roughly 75 mm lower, which is why the 911 cabin looks sunk into the bodywork. The gearbox was mounted inverted to suit the lowered driveline (sources vary on the exact drop)."
+    },
+    {
+      "title": "Long-tail whale",
+      "text": "The huge rear overhang and enclosed tail smooth the wake for Le Mans speed and give the car its Moby Dick name. A broad adjustable wing sits over the engine, with radiators moved ahead of the rear wheels."
+    },
+    {
+      "title": "Door fairings and low lamps",
+      "text": "Fairings ran along the doors to clean up the side airflow, giving the flank the look of an oversized intake. The round 911 headlamps gave way to square units set low in the nose."
+    },
+    {
+      "title": "Martini stripes",
+      "text": "The car was entered by the Martini-sponsored works team on a white body, the colour that sealed the whale nickname. On such a long, plain surface the Martini stripes act as speed lines and make the proportions read even longer."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Norbert Singer"
+    ],
+    [
+      "Maker",
+      "Porsche, Weissach"
+    ],
+    [
+      "Class",
+      "Group 5 (silhouette)"
+    ],
+    [
+      "Engine",
+      "3.2 L twin-turbo flat-six, water-cooled 4-valve heads, air-cooled cylinders"
+    ],
+    [
+      "Power",
+      "≈750 hp at 1.5 bar, ≈845 hp at 1.7 bar boost"
+    ],
+    [
+      "Weight",
+      "≈1,030 kg (minimum)"
+    ],
+    [
+      "Length × width × height",
+      "≈4,890 × 1,990 × 1,200 mm"
+    ],
+    [
+      "Wheelbase",
+      "≈2,279 mm"
+    ],
+    [
+      "Layout",
+      "Floor removed, body lowered ≈75 mm, inverted gearbox, right-hand drive (sources vary)"
+    ]
+  ],
+  "why": "It showed how a loophole-driven aero body could transform a production silhouette, and its long-tail, sunk-cabin proportions became the template for late Group 5 and the wild 935 customer cars.",
+  "sources": [
+    {
+      "title": "Wikipedia: Porsche 935",
+      "url": "https://en.wikipedia.org/wiki/Porsche_935"
+    },
+    {
+      "title": "Porsche Newsroom: Porsche Heritage Moments, the 935",
+      "url": "https://newsroom.porsche.com/en/2026/history/porsche-heritage-moments-935-norbert-singer-timo-bernhard-42018.html"
+    },
+    {
+      "title": "Stuttcars: Porsche 935/78 Moby Dick",
+      "url": "https://www.stuttcars.com/porsche-935-78-moby-dick/"
+    },
+    {
+      "title": "Motorsport Retro: Moby Dick at the Porsche Museum",
+      "url": "https://www.motorsportretro.com/2022/03/legends-at-the-porsche-museum-the-controversial-porsche-935-78-moby-dick/"
+    },
+    {
+      "title": "Top Gear: Moby was a monster",
+      "url": "https://www.topgear.com/car-news/retro/moby-was-a-monster-time-meet-mighty-porsche-93578"
+    }
+  ],
+  "photos": {
+    "search": "Porsche 935/78 Moby Dick Martini"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Stuttcars: Moby Dick photo set",
+      "url": "https://www.stuttcars.com/porsche-935-78-moby-dick/"
+    },
+    {
+      "title": "Porsche Newsroom: five 935 variants together",
+      "url": "https://newsroom.porsche.com/en/2026/history/porsche-heritage-moments-935-norbert-singer-timo-bernhard-42018.html"
+    },
+    {
+      "title": "Motorsport Retro: the car at the Porsche Museum",
+      "url": "https://www.motorsportretro.com/2022/03/legends-at-the-porsche-museum-the-controversial-porsche-935-78-moby-dick/"
+    }
+  ]
+}

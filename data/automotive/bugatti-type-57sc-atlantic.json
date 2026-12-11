@@ -1,0 +1,119 @@
+{
+  "id": "bugatti-type-57sc-atlantic",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Bugatti Type 57SC Atlantic",
+  "subtitle": "Jean Bugatti for Bugatti · Molsheim, 1936",
+  "type": "Production",
+  "studio": "Bugatti",
+  "designer": "Jean Bugatti",
+  "year": 1936,
+  "tags": [
+    "Bugatti",
+    "France",
+    "1930s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Atlantic grew out of the 1935 Aérolithe, a coupé prototype Jean Bugatti built on the shortened Type 57 chassis that became the low 57S. Its body was made of Elektron, an aviation magnesium alloy that is light and strong but cannot be welded, so the panels were joined with external rivets along raised flanges.",
+    "For the customer cars Jean switched to aluminium but kept the riveted dorsal seam as pure styling. Only a handful were completed between 1936 and 1938: one for the banker Victor Rothschild, one for Jacques Holzschuh, one for R. B. Pope, and one Jean kept for himself.",
+    "Jean's own car, 'La Voiture Noire', vanished around the war and has never been found, inspiring Bugatti's 2019 one-off of the same name. The Rothschild car later passed through Peter Williamson's collection to Peter Mullin in 2010 for a sum reported at $30–38 million, and Ralph Lauren has owned the Pope car since 1988."
+  ],
+  "design": [
+    {
+      "title": "The riveted spine",
+      "text": "A raised fin of riveted flange runs from the split bonnet over the roof to the tail, and continues down the centre of the wings. What began as a fix for unweldable metal became the car's defining line: structure turned into ornament."
+    },
+    {
+      "title": "Teardrop body, low stance",
+      "text": "The lowered 57S chassis lets the coupé sit far lower than a standard Type 57, with a very long bonnet and a cabin pushed to the rear. The roof falls in one curve almost to the ground, closing in a tail with thin exhaust pipes."
+    },
+    {
+      "title": "Free-standing wings",
+      "text": "The front wheels stand in separate teardrop wings that flow back along the sides. Each volume reads clearly against the body, a classic 1930s way of expressing wheels and motion."
+    },
+    {
+      "title": "Doors into the roof",
+      "text": "The doors are cut into the roofline to ease entry into such a low cabin. The first two cars carry headlamps faired into the wings, the later two separate housings, so details differ chassis to chassis."
+    },
+    {
+      "title": "Aviation materials",
+      "text": "Elektron magnesium on the prototype and aluminium on the cars, with exposed rivets, link the Atlantic to contemporary aircraft. It is one of the earliest cases of a car wearing its construction method as a design feature."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Jean Bugatti"
+    ],
+    [
+      "Maker",
+      "Automobiles Ettore Bugatti, Molsheim"
+    ],
+    [
+      "Prototype",
+      "Aérolithe, 1935 (Elektron body)"
+    ],
+    [
+      "Engine",
+      "3,257 cc DOHC straight-eight, supercharged (SC)"
+    ],
+    [
+      "Power",
+      "≈200 PS (SC)"
+    ],
+    [
+      "Body",
+      "Aluminium with riveted dorsal seam"
+    ],
+    [
+      "Length",
+      "≈3.70 m"
+    ],
+    [
+      "Wheelbase",
+      "≈2,979 mm (57S chassis)"
+    ],
+    [
+      "Weight",
+      "≈950 kg (57S chassis; sources vary)"
+    ]
+  ],
+  "why": "Jean Bugatti's design manifesto is now among the most valuable cars in the world, with the lost Voiture Noire alone estimated at about $114 million. Its riveted spine became a Bugatti signature that the company quoted directly in La Voiture Noire of 2019.",
+  "sources": [
+    {
+      "title": "Wikipedia: Bugatti Type 57",
+      "url": "https://en.wikipedia.org/wiki/Bugatti_Type_57"
+    },
+    {
+      "title": "Bugatti Newsroom: the Type 57 SC Atlantic, a style icon",
+      "url": "https://newsroom.bugatti.com/press-releases/bugatti-type-57-sc-atlantic-a-style-icon"
+    },
+    {
+      "title": "Petrolicious: Peter Mullin's Bugatti Atlantic",
+      "url": "https://petrolicious.com/articles/peter-mullins-bugatti-atlantic-is-a-work-of-art"
+    },
+    {
+      "title": "Autoblog: the $38 million Atlantic",
+      "url": "https://www.autoblog.com/news/video-this-is-what-38-million-sounds-like"
+    }
+  ],
+  "photos": {
+    "search": "Bugatti Type 57SC Atlantic"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Bugatti Newsroom: Atlantic photo set",
+      "url": "https://newsroom.bugatti.com/press-releases/bugatti-type-57-sc-atlantic-a-style-icon"
+    },
+    {
+      "title": "Petrolicious: the Mullin Atlantic in detail",
+      "url": "https://petrolicious.com/articles/peter-mullins-bugatti-atlantic-is-a-work-of-art"
+    },
+    {
+      "title": "Supercars.net: Atlantic at Pebble Beach 2021",
+      "url": "https://www.supercars.net/blog/?p=333773"
+    }
+  ]
+}

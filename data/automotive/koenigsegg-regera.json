@@ -1,0 +1,125 @@
+{
+  "id": "koenigsegg-regera",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Koenigsegg Regera",
+  "subtitle": "Christian von Koenigsegg for Koenigsegg · Geneva, 2015",
+  "type": "Production",
+  "studio": "Koenigsegg",
+  "designer": "Christian von Koenigsegg",
+  "year": 2015,
+  "tags": [
+    "Koenigsegg",
+    "Sweden",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Koenigsegg showed the Regera at the Geneva Motor Show in March 2015 as a more comfortable grand-touring counterpart to its track-focused cars. The headline idea was to delete the gearbox altogether: a twin-turbo V8 driving the rear axle through a single fixed ratio, with electric motors filling the gaps.",
+    "Christian von Koenigsegg and designer Joachim Nordwall shaped the car around this Direct Drive system, in which a hydraulic coupling lets the engine slip at low speed while two wheel motors and a crank-mounted motor do the work. A Rimac-developed 800-volt battery feeds the three motors.",
+    "Production ran from 2016, and later special versions included the bare-carbon KNC car and the Ghost package with canards and winglets for more downforce. The Regera showed that a hypercar could be both a technical statement and a relaxed long-distance car."
+  ],
+  "design": [
+    {
+      "title": "Softer Koenigsegg silhouette",
+      "text": "The Regera keeps the brand's low, cab-forward shape but with smoother, more rounded surfaces than the Agera. It reads as a GT: fewer slots and edges, more continuous volume."
+    },
+    {
+      "title": "Autoskin",
+      "text": "Every closure, from doors to bonnet and engine cover, opens on hydraulic actuators at the press of a button, with proximity sensors to avoid kerbs and low ceilings. Koenigsegg billed it as the first fully robotised car, turning panel movement into part of the design show."
+    },
+    {
+      "title": "Active aero and the wing",
+      "text": "A rear wing and front flaps move independently to balance the car at speed. The Ghost package later added splitter extensions, front canards and rear winglets, adding visual aggression to the clean body."
+    },
+    {
+      "title": "Constellation lights",
+      "text": "The daytime running lights scatter small LEDs across polished carbon so the lamp cluster looks like a star field. It is a small detail that gives the car a jewel-like face."
+    },
+    {
+      "title": "Bare carbon",
+      "text": "The KNC version shows the whole body in naked carbon fibre, with optional carbon wheels. It turns the composite structure, carbon and aluminium honeycomb underneath, into the finish itself."
+    }
+  ],
+  "specs": [
+    [
+      "Designers",
+      "Christian von Koenigsegg, Joachim Nordwall"
+    ],
+    [
+      "Maker",
+      "Koenigsegg Automotive, Ängelholm"
+    ],
+    [
+      "First shown",
+      "Geneva Motor Show, March 2015"
+    ],
+    [
+      "Drivetrain",
+      "Koenigsegg Direct Drive, single fixed ratio (2.73:1) with hydraulic coupling"
+    ],
+    [
+      "Powertrain",
+      "5.0 L twin-turbo V8 plus three electric motors (Rimac 4.5 kWh, 800 V battery)"
+    ],
+    [
+      "Combined output",
+      "≈1,500 hp, ≈2,000 Nm; sources vary"
+    ],
+    [
+      "Weight",
+      "≈1,590 kg kerb (≈1,470 kg dry)"
+    ],
+    [
+      "Length × width × height",
+      "≈4,560 × 2,050 × 1,110 mm"
+    ],
+    [
+      "Body",
+      "Carbon fibre on carbon/aluminium-honeycomb chassis, hydraulic Autoskin panels"
+    ]
+  ],
+  "why": "Direct Drive proved a 1,500 hp hybrid hypercar could dispense with a multi-speed gearbox entirely. Autoskin and its GT proportions widened what a Koenigsegg could be, adding luxury and theatre to raw performance.",
+  "sources": [
+    {
+      "title": "Wikipedia: Koenigsegg Regera",
+      "url": "https://en.wikipedia.org/wiki/Koenigsegg_Regera"
+    },
+    {
+      "title": "Koenigsegg: Regera",
+      "url": "https://www.koenigsegg.com/model/regera"
+    },
+    {
+      "title": "Motor Authority: Christian von Koenigsegg on the Regera",
+      "url": "https://www.motorauthority.com/news/1101937_christian-von-koenigsegg-talks-about-the-regera-in-this-30-minute-video"
+    },
+    {
+      "title": "evo: Regera preview",
+      "url": "https://www.evo.co.uk/koenigsegg/15410/koenigsegg-regera-preview-video-walk-through-of-1500bhp-hypercar"
+    }
+  ],
+  "photos": {
+    "search": "Koenigsegg Regera"
+  },
+  "videos": [
+    {
+      "id": "glf_k4qGBAA",
+      "title": "248 MPH Without A Gearbox: Direct Drive -- /INSIDE KOENIGSEGG",
+      "channel": "Drive"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Koenigsegg: official Regera page",
+      "url": "https://www.koenigsegg.com/model/regera"
+    },
+    {
+      "title": "netcarshow: 2015 Regera photo set",
+      "url": "https://www.netcarshow.com/koenigsegg/2015-regera"
+    },
+    {
+      "title": "The Drive: Regera at Goodwood",
+      "url": "https://www.thedrive.com/news/29213/watch-and-listen-to-a-1500-hp-koenigsegg-regera-hypercar-shred-through-a-set-of-tires"
+    }
+  ]
+}
