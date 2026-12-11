@@ -1,0 +1,117 @@
+{
+  "id": "northrop-grumman-x-47b",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Northrop Grumman X-47B",
+  "subtitle": "Northrop Grumman for the US Navy UCAS-D programme · Edwards AFB, 2011",
+  "type": "Prototype",
+  "domain": "Air",
+  "role": "Drone",
+  "studio": "Northrop Grumman",
+  "designer": "Northrop Grumman design team",
+  "year": 2011,
+  "tags": [
+    "Drone",
+    "USA",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The X-47B grew out of Northrop Grumman's smaller X-47A Pegasus, which flew in 2003, and out of DARPA's joint J-UCAS effort for unmanned combat aircraft. When J-UCAS was cancelled in February 2006, the Navy picked the design as its own carrier demonstrator under the UCAS-D programme and signed a contract worth about $636 million in 2007.",
+    "Two airframes were built. AV-1 first flew at Edwards Air Force Base on 4 February 2011 and AV-2 followed in November; after a shore-based arrested landing at Patuxent River in May 2013, the aircraft made the first catapult launch of a drone from a carrier on 14 May 2013 from USS George H.W. Bush, and the first arrested landing of an unmanned aircraft at sea on 10 July 2013. In 2014 it worked the deck of USS Theodore Roosevelt alongside manned F/A-18s, and in April 2015 it took fuel from a tanker in the first fully autonomous aerial refuelling.",
+    "The Navy declared its main testing done in 2015 and never meant the X-47B to be operational; the follow-on effort shifted away from a stealthy strike drone toward a carrier tanker, which became the MQ-25 Stingray. Plans to put both airframes in museums were dropped, and by 2017 they had gone back to Northrop Grumman's Palmdale plant, where one was used for an engine run in 2019 and the other was stored."
+  ],
+  "design": [
+    {
+      "title": "Tailless blended body",
+      "text": "The aircraft is a tailless, blended-wing-body shape with no fins at all, so wing and fuselage read as one continuous plate. Northrop Grumman pitched it as a low-observable airframe, and the clean, edge-driven silhouette is a direct result of that goal."
+    },
+    {
+      "title": "Fighter-sized footprint",
+      "text": "With a length of about 11.6 m and a span near 19 m, it was built to the size of a carrier strike fighter rather than a small UAV. That scale is what makes the deck photos striking: a pilotless shape occupying the same space as a Hornet."
+    },
+    {
+      "title": "Folding outer wings",
+      "text": "The outer panels fold for carrier stowage, cutting the span from about 18.9 m to about 9.4 m. The fold line splits the planform into a broad centre body and two outer blades, a classic naval detail applied to a stealth form."
+    },
+    {
+      "title": "Carrier hardware on a smooth shape",
+      "text": "NAVAIR describes carrier-suitable landing gear and structure, and the aircraft caught arresting wires with a tailhook. Gear and hook both have to stow inside a smooth, low-observable underside, which shapes the deep lower body."
+    },
+    {
+      "title": "Internal bays, single engine",
+      "text": "Two internal weapons bays sized for about 2 t were part of the layout even on a test aircraft, keeping the outer surface free of pylons. A single Pratt & Whitney F100 turbofan is buried in the centre body, so there are no visible engine pods."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Northrop Grumman"
+    ],
+    [
+      "Crew",
+      "None (semi-autonomous)"
+    ],
+    [
+      "Length",
+      "≈11.6 m"
+    ],
+    [
+      "Wingspan",
+      "≈18.9 m; ≈9.4 m folded"
+    ],
+    [
+      "Height",
+      "≈3.1 m"
+    ],
+    [
+      "Weight",
+      "≈13.1 t empty, ≈20.2 t max takeoff"
+    ],
+    [
+      "Engine",
+      "1 × Pratt & Whitney F100-220U turbofan"
+    ],
+    [
+      "Payload",
+      "2 internal bays, ≈2 t (4,500 lb)"
+    ],
+    [
+      "First flight",
+      "4 February 2011"
+    ]
+  ],
+  "why": "The X-47B proved that a tailless, low-observable jet with no pilot could launch from and land on a moving carrier and refuel itself in flight. Its programme fed directly into the Navy's unmanned carrier plans, which ended up as the MQ-25 tanker, and its finless, fold-winged form remains a key reference for carrier drone design.",
+  "sources": [
+    {
+      "title": "Wikipedia: Northrop Grumman X-47B",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_X-47B"
+    },
+    {
+      "title": "NAVAIR: X-47B first shore-based arrested landing",
+      "url": "https://www.navair.navy.mil/node/20006"
+    },
+    {
+      "title": "Northrop Grumman: X-47B UCAS",
+      "url": "https://northropgrumman.com/what-we-do/air/x-47b-ucas"
+    }
+  ],
+  "photos": {
+    "search": "Northrop Grumman X-47B"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "NAVAIR: X-47B shore-based trap, with photos",
+      "url": "https://www.navair.navy.mil/node/20006"
+    },
+    {
+      "title": "Northrop Grumman: X-47B refuelling and takeoff photos",
+      "url": "https://northropgrumman.com/what-we-do/air/x-47b-ucas"
+    },
+    {
+      "title": "Military.com: X-47B from above",
+      "url": "https://www.military.com/defensetech/2012/01/25/pics-of-the-day-x-47b-from-above"
+    }
+  ]
+}

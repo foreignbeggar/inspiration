@@ -1,0 +1,123 @@
+{
+  "id": "airbus-a400m",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Airbus A400M Atlas",
+  "subtitle": "Airbus Military for seven European nations under OCCAR · Seville, 2009",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Transport",
+  "studio": "Airbus Military (now Airbus Defence and Space)",
+  "designer": "Airbus Military team (FIMA / Euroflag origins)",
+  "year": 2009,
+  "tags": [
+    "Transport",
+    "Europe",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The aircraft traces back to 1982, when Aérospatiale, British Aerospace, Lockheed and MBB formed the FIMA group to study a future military airlifter. Lockheed left in 1989 to build the C-130J, Alenia and CASA joined, and the group became Euroflag; the partner nations later handed the procurement to the joint armament agency OCCAR.",
+    "Airbus chose the Europrop TP400-D6 turboprop in 2003 after the first engine proposal proved inadequate, and the first A400M flew from Seville on 11 December 2009. Certification came in March 2013 and France took the first delivery that August, with Germany receiving its first in December 2014. The programme suffered cost overruns and delays, gearbox and airframe-cracking issues, and a 2015 test-aircraft crash at Seville that killed four crew.",
+    "Buyers include France, Germany, Spain, the UK, Belgium, Luxembourg and Turkey, plus Malaysia, Indonesia and Kazakhstan. Germany uses it to replace the Transall and was the first to use it as an air-to-air tanker, and Airbus now markets it as a transport, tanker, paratroop and even firefighting platform."
+  ],
+  "design": [
+    {
+      "title": "Four big propellers",
+      "text": "The TP400-D6 is described as the most powerful turboprop in Western service, and each drives an eight-bladed scimitar propeller about 5.3 m across. The blades are woven composite, and their curved tips give the nose-on view its dense, almost fan-like look."
+    },
+    {
+      "title": "Down between engines",
+      "text": "On each wing the two propellers turn in opposite directions, so the blades sweep down between the engines. This cuts torque and yaw, and it also gives the airframe a mirrored symmetry that is easy to miss until you notice the blade directions."
+    },
+    {
+      "title": "A box sized for vehicles",
+      "text": "The cargo hold is about 17.7 m long without the ramp, 4 m wide and about 3.85 m high, roughly 340 m³. That cross-section, sized for armoured vehicles and helicopters, is what sets the deep, rounded fuselage proportion."
+    },
+    {
+      "title": "T-tail and rear ramp",
+      "text": "A T-tail keeps the tailplane high above the rear loading ramp, so the whole aft fuselage can open for drive-on loading. The tall fin and upswept tail cone are the most recognisable parts of the side view."
+    },
+    {
+      "title": "Composite wing, airliner cockpit",
+      "text": "More than 30 percent of the airframe is composite, with a wing mainly in carbon-fibre plastic. Inside, the flight deck uses a full glass cockpit with fly-by-wire sidesticks, borrowing Airbus airliner practice for a military lifter."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Airbus Military (now Airbus Defence and Space)"
+    ],
+    [
+      "Crew",
+      "3–4 (2 pilots, optional third, loadmaster)"
+    ],
+    [
+      "Length",
+      "≈45.1 m"
+    ],
+    [
+      "Wingspan",
+      "≈42.4 m"
+    ],
+    [
+      "Height",
+      "≈14.7 m"
+    ],
+    [
+      "Weight",
+      "≈78.6 t empty, ≈141 t max takeoff"
+    ],
+    [
+      "Engines",
+      "4 × Europrop TP400-D6 turboprops, ≈8.2 MW each"
+    ],
+    [
+      "Cargo hold",
+      "≈17.7 × 4.0 × 3.85 m (≈340 m³), plus ramp"
+    ],
+    [
+      "First flight",
+      "11 December 2009, Seville"
+    ]
+  ],
+  "why": "The A400M gave Europe a turboprop airlifter that can carry vehicles and helicopters over strategic distances and still land on short, unpaved strips. Its counter-rotating eight-blade props and composite wing pushed turboprop design forward, and its troubled development became a case study in multinational procurement.",
+  "sources": [
+    {
+      "title": "Wikipedia: Airbus A400M Atlas",
+      "url": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas"
+    },
+    {
+      "title": "Bundeswehr: A400M transport aircraft",
+      "url": "https://bundeswehr.de/en/organization/german-air-force/a400m"
+    },
+    {
+      "title": "Airbus: A400M",
+      "url": "https://www.airbus.com/en/products-services/defence/military-aircraft/a400m"
+    }
+  ],
+  "photos": {
+    "search": "Airbus A400M Atlas"
+  },
+  "videos": [
+    {
+      "id": "t-HF0vKss4A",
+      "title": "Inside Airbus Atlas A400m - Full Tour Of The Mighty Military Airlifter",
+      "channel": "Wales Adventures"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Airbus: A400M photo galleries, loading and unpaved-runway tests",
+      "url": "https://www.airbus.com/en/products-services/defence/military-aircraft/a400m"
+    },
+    {
+      "title": "Bundeswehr: German Air Force A400M",
+      "url": "https://bundeswehr.de/en/organization/german-air-force/a400m"
+    },
+    {
+      "title": "Net-Maquettes: A400M walkaround photo set",
+      "url": "https://www.net-maquettes.com/pictures/airbus-military-a400m-grizzly"
+    }
+  ]
+}

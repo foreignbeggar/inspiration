@@ -1,0 +1,117 @@
+{
+  "id": "imi-namer",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Namer",
+  "subtitle": "Israeli Ordnance Corps and IMI, on the Merkava Mk 4 chassis · Israel, 2008",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "APC",
+  "studio": "Israel Military Industries / IDF Ordnance Corps",
+  "designer": "IDF Ordnance Corps (Merkava programme)",
+  "year": 2008,
+  "tags": [
+    "APC",
+    "Israel",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Israel had long converted old Centurion and Merkava Mk 1 tank hulls into heavily protected troop carriers, and fighting in Gaza in 2004 showed how exposed its M113s were. The answer was a purpose-built heavy APC using the running gear of the newest Merkava, first called Nemmera and then renamed Namer, Hebrew for leopard and also a contraction of the Hebrew words for APC and Merkava.",
+    "A prototype on a Merkava Mk 1 chassis was trialled by the Givati Brigade and shown at Eurosatory in 2005. The IDF presented an operational Namer on 1 March 2008 and limited service began at the end of that year; from 2010 General Dynamics Land Systems was brought in for hull work at the Lima, Ohio tank plant, and from 2016 new vehicles were fitted with the Trophy protection system.",
+    "Namers have served in Gaza operations since 2014, and by 2021 about 270 had been delivered. Variants include a medical evacuation version and a model with a 30 mm unmanned turret that moves it toward an infantry fighting vehicle."
+  ],
+  "design": [
+    {
+      "title": "Tank hull turned carrier",
+      "text": "The Namer uses Merkava Mk 4 running gear with its own hull, and analysts note it aims for nearly equal protection all round rather than just at the front. At about 60 t, the result is one of the heaviest APCs anywhere, with tank proportions and no turret."
+    },
+    {
+      "title": "Raised roof",
+      "text": "The roof sits higher than the Merkava's to give the troop compartment headroom, with two roof hatches. That raised, flat-topped slab is the clearest difference from the tank in profile."
+    },
+    {
+      "title": "Wide rear ramp",
+      "text": "The Merkava's rear door was redesigned into a wider hydraulic ramp for nine soldiers or stretchers. It turns the back of the hull into one broad opening, the main feature of the rear view."
+    },
+    {
+      "title": "Modular armour and blast belly",
+      "text": "Armour comes in modular sections, with a V-shaped belly pack and floating seats against mine blast. The bolt-on panels give the hull its blocky, layered surfaces."
+    },
+    {
+      "title": "Remote weapon station",
+      "text": "Instead of a turret it carries a Samson remote station with a heavy machine gun or grenade launcher, plus a 7.62 mm gun, a 60 mm mortar and smoke launchers. The small remote mount keeps the high, flat roof line largely uncluttered."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Israel Military Industries / IDF Ordnance Corps"
+    ],
+    [
+      "Maker",
+      "IDF Ordnance; hulls also by GDLS, Lima, Ohio"
+    ],
+    [
+      "Crew",
+      "3 + 9 troops"
+    ],
+    [
+      "Base",
+      "Merkava Mk 4 running gear"
+    ],
+    [
+      "Length",
+      "≈7.5 m (sources vary)"
+    ],
+    [
+      "Weight",
+      "≈60–62 t (sources vary)"
+    ],
+    [
+      "Engine",
+      "≈1,200 hp V12 diesel (as Merkava Mk 3)"
+    ],
+    [
+      "Armament",
+      "Samson RWS with 12.7 mm MG or 40 mm GL; 7.62 mm MG; 60 mm mortar"
+    ],
+    [
+      "Introduced",
+      "2008"
+    ]
+  ],
+  "why": "The Namer took the idea of tank-level protection for infantry, pioneered with Israel's improvised conversions, and built it into a dedicated vehicle. It has become the reference point for heavy APC and IFV thinking, showing how a main battle tank's running gear can become a well-protected troop carrier with a full rear ramp.",
+  "sources": [
+    {
+      "title": "Wikipedia: Namer",
+      "url": "https://en.wikipedia.org/wiki/Namer"
+    },
+    {
+      "title": "Army Recognition: Namer",
+      "url": "https://armyrecognition.com/military-products/army/armoured-personnel-carriers/tracked-vehicles/namer-israel-uk"
+    },
+    {
+      "title": "Forces News: Namer, one of the best protected APCs",
+      "url": "https://www.forcesnews.com/technology/land-vehicles/namer-one-best-protected-armoured-personnel-carriers-world"
+    }
+  ],
+  "photos": {
+    "search": "Namer armored personnel carrier"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Namer photos, front, rear and side views",
+      "url": "https://armyrecognition.com/military-products/army/armoured-personnel-carriers/tracked-vehicles/namer-israel-uk"
+    },
+    {
+      "title": "Army Recognition: Namer with 30 mm unmanned turret",
+      "url": "https://armyrecognition.com/archives/archives-land-defense/land-defense-2017/namer-ifv-30mm-cannon-unmanned-turret-israeli-army-mod-10208171"
+    },
+    {
+      "title": "Forces News: Namer feature",
+      "url": "https://www.forcesnews.com/technology/land-vehicles/namer-one-best-protected-armoured-personnel-carriers-world"
+    }
+  ]
+}

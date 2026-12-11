@@ -1,0 +1,123 @@
+{
+  "id": "uralvagonzavod-t-72",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "T-72",
+  "subtitle": "Leonid Kartsev and Valery Venediktov for Uralvagonzavod · Nizhny Tagil, 1973",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Tank",
+  "studio": "Uralvagonzavod (UKBTM design bureau)",
+  "designer": "Leonid Kartsev, Valery Venediktov",
+  "year": 1973,
+  "tags": [
+    "Tank",
+    "USSR",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The T-72 came out of a rivalry between two Soviet design bureaus. Morozov's team in Kharkiv produced the advanced T-64, and when its engine proved troublesome, Leonid Kartsev's bureau at Uralvagonzavod in Nizhny Tagil worked on a simpler 'mobilisation' alternative that could be built in large numbers.",
+    "Kartsev started the work on Object 172 before retiring in 1969, and Valery Venediktov's team carried it through. A decree cleared production from January 1972, series building began at Nizhny Tagil in 1973 and the tank entered service as the T-72, with sources dating service entry to 1973 or 1974. It was then refined into the T-72A of 1979 and the T-72B of 1985.",
+    "The T-72 was built in six countries, including Poland and Czechoslovakia, and spawned derivatives such as Yugoslavia's M-84. The Tank Museum calls it the most widely used main battle tank in the world, and versions up to the modern T-72B3 remain in service with dozens of armies."
+  ],
+  "design": [
+    {
+      "title": "Low, compact silhouette",
+      "text": "An autoloader replaced the human loader, so the crew dropped to three and could work seated in a lower turret. The result is a squat, small-hulled tank that sits visibly lower than its Western contemporaries."
+    },
+    {
+      "title": "Carousel under the turret",
+      "text": "The ready rounds sit in a ring of trays on the floor of the fighting compartment, a layout the Tank Museum likens to a slide-projector carousel. Putting ammunition below rather than in a turret bustle is why the turret stays round and compact with no overhanging rear."
+    },
+    {
+      "title": "Cast dome turret",
+      "text": "The original turret is a single cast steel shape with a rounded, low dome form, later fitted with composite inserts. From the late 1980s reactive armour tiles were added, turning the smooth casting into the boxy, tiled look of the T-72B and its successors."
+    },
+    {
+      "title": "Big wheels, flapping skirts",
+      "text": "The running gear uses large road wheels on narrow tracks, giving a clean, wheel-dominated side view. Early tanks carried spring-out flipper panels over the front of the track, which the T-72A replaced with full plastic side skirts."
+    },
+    {
+      "title": "Classic Soviet layout",
+      "text": "The driver sits front centre, the turret in the middle and the engine and transmission at the rear, with a dozer blade under the nose. A snorkel kit for deep river crossings adds the tall breathing tube seen on many preserved examples, including the Tank Museum's T-72M1."
+    }
+  ],
+  "specs": [
+    [
+      "Designers",
+      "Leonid Kartsev, Valery Venediktov"
+    ],
+    [
+      "Maker",
+      "Uralvagonzavod, Nizhny Tagil (also licence-built abroad)"
+    ],
+    [
+      "Crew",
+      "3 (commander, gunner, driver)"
+    ],
+    [
+      "Length",
+      "≈9.5–9.7 m gun forward; hull ≈6.7–6.9 m (sources vary)"
+    ],
+    [
+      "Width",
+      "≈3.4–3.6 m (by variant)"
+    ],
+    [
+      "Height",
+      "≈2.2 m"
+    ],
+    [
+      "Weight",
+      "≈41–44.5 t (by variant)"
+    ],
+    [
+      "Engine",
+      "V-46 V12 diesel, later V-84 and V-92 (by variant)"
+    ],
+    [
+      "Main gun",
+      "125 mm 2A46-series smoothbore, autoloaded"
+    ]
+  ],
+  "why": "The T-72 showed how a simpler, cheaper design could be built and exported on a massive scale, and its autoloader-driven low silhouette defined the look of Soviet and Russian tanks for decades. Its hull and turret were also the base for licence-built and national derivatives such as the M-84.",
+  "sources": [
+    {
+      "title": "Wikipedia: T-72",
+      "url": "https://en.wikipedia.org/wiki/T-72"
+    },
+    {
+      "title": "The Tank Museum: T-72",
+      "url": "https://tankmuseum.org/tank-nuts/tank-collection/t-72"
+    },
+    {
+      "title": "Army Recognition: T-72A",
+      "url": "https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/t-72a-russia-uk"
+    }
+  ],
+  "photos": {
+    "search": "T-72 tank"
+  },
+  "videos": [
+    {
+      "id": "UMmdozyPgpU",
+      "title": "Tank Chats #110 | T-72 | The Tank Museum",
+      "channel": "The Tank Museum"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "The Tank Museum: T-72M1 in the collection",
+      "url": "https://tankmuseum.org/tank-nuts/tank-collection/t-72"
+    },
+    {
+      "title": "Army Recognition: T-72A photos, side and turret views",
+      "url": "https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/t-72a-russia-uk"
+    },
+    {
+      "title": "Army Recognition: T-72B3 photos",
+      "url": "https://armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/t-72b3-russia-uk"
+    }
+  ]
+}

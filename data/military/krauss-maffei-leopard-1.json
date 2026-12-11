@@ -1,0 +1,123 @@
+{
+  "id": "krauss-maffei-leopard-1",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Leopard 1",
+  "subtitle": "Porsche design, built by Krauss-Maffei · West Germany, 1965",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Tank",
+  "studio": "Porsche (design), Krauss-Maffei (production)",
+  "designer": "Porsche",
+  "year": 1965,
+  "tags": [
+    "Tank",
+    "West Germany",
+    "1960s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In November 1956 West Germany started the Standard-Panzer project to replace its American M47 and M48 tanks. France joined a joint agreement in 1957 and Italy in 1958, but the partnership came apart and France went its own way.",
+    "Two German teams built prototypes from 1960: a Porsche-led group with its Model 734 and a rival team including Rheinmetall. Porsche's design won in 1963 after trials, Krauss-Maffei was chosen as prime contractor, and the first production tank left the line on 9 September 1965.",
+    "The tank was continually upgraded through the 1A1 to 1A5 versions, with the 1A3 introducing a new welded turret. It became an export success across NATO and beyond, replacing the Centurion in Australia and Canada, and decades later Germany, Denmark and the Netherlands pledged refurbished Leopard 1s to Ukraine."
+  ],
+  "design": [
+    {
+      "title": "Mobility over armour",
+      "text": "Its designers doubted any practical armour could stop shaped-charge warheads, so they put speed and firepower first and kept protection light. The Tank Museum stresses how small and light it is next to Germany's wartime heavies, and the lean proportions come straight from that choice."
+    },
+    {
+      "title": "Cast turret with rangefinder bumps",
+      "text": "Early tanks carry a rounded cast turret, made a little taller to fit an optical rangefinder whose windows bulge out on each side. Those side bumps are a key recognition detail of the early versions."
+    },
+    {
+      "title": "Welded wedge turret",
+      "text": "From the 1A3 a new welded turret with spaced armour and a wedge-shaped gun mantlet replaced the casting. It added about 1.5 m³ of internal volume and gave the later Leopards their angular, slab-sided look."
+    },
+    {
+      "title": "Seven-wheel running gear",
+      "text": "Seven pairs of road wheels on torsion bars make for a long, even side view, later partly hidden by metal-rubber skirts. A thermal sleeve wraps the long British-designed 105 mm L7 barrel, giving it a segmented look."
+    },
+    {
+      "title": "Swappable power pack",
+      "text": "The MTU MB 838 ten-cylinder diesel and transmission form one pack that can be replaced in the field in about 20 minutes. The rear deck layout follows that service-friendly packaging, and the same hull later carried the Gepard anti-aircraft gun and recovery and engineer vehicles."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Porsche"
+    ],
+    [
+      "Maker",
+      "Krauss-Maffei (also MaK, OTO Melara)"
+    ],
+    [
+      "Crew",
+      "4"
+    ],
+    [
+      "Length",
+      "≈9.5 m gun forward; ≈8.3 m gun rearward"
+    ],
+    [
+      "Height",
+      "≈2.4 m turret roof, ≈2.7 m overall"
+    ],
+    [
+      "Weight",
+      "≈40–42 t (by version)"
+    ],
+    [
+      "Engine",
+      "MTU MB 838 CaM 500, 10-cylinder diesel, ≈830 PS"
+    ],
+    [
+      "Main gun",
+      "105 mm L7 rifled gun"
+    ],
+    [
+      "Introduced",
+      "1965"
+    ]
+  ],
+  "why": "The Leopard 1 marked the German Army's postwar turn from heavy armour to mobility, and it became one of the most widely exported Western tanks of the Cold War. Its chassis grew a whole family of support vehicles, from the Gepard anti-aircraft tank to recovery and bridging vehicles, and it is still in service and being refurbished six decades on.",
+  "sources": [
+    {
+      "title": "Wikipedia: Leopard 1",
+      "url": "https://en.wikipedia.org/wiki/Leopard_1"
+    },
+    {
+      "title": "The Tank Museum: Leopard 1 Main Battle Tank",
+      "url": "https://tankmuseum.org/tank-nuts/tank-collection/leopard-1-main-battle-tank?tpage=2"
+    },
+    {
+      "title": "World of Tanks: Inside the Tanks, Leopard 1",
+      "url": "https://worldoftanks.eu/news/history/inside-the-tanks-leopard-1/"
+    }
+  ],
+  "photos": {
+    "search": "Leopard 1 tank"
+  },
+  "videos": [
+    {
+      "id": "9uMqBO5lrhI",
+      "title": "Tank Chats #64 Leopard 1",
+      "channel": "The Tank Museum"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "The Tank Museum: Leopard 1 prototype, AS1 and C1 in the collection",
+      "url": "https://tankmuseum.org/tank-nuts/tank-collection/leopard-1-main-battle-tank?tpage=2"
+    },
+    {
+      "title": "RAF Museum: Krauss-Maffei Leopard 1A5",
+      "url": "https://collections.rafmuseum.org.uk/collection/object/object-228939"
+    },
+    {
+      "title": "World of Tanks: Inside the Tanks, Leopard 1 at Bovington",
+      "url": "https://worldoftanks.eu/news/history/inside-the-tanks-leopard-1/"
+    }
+  ]
+}
