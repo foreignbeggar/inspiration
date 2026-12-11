@@ -1,0 +1,117 @@
+{
+  "id": "sikorsky-uh-60-black-hawk",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Sikorsky UH-60 Black Hawk",
+  "subtitle": "Sikorsky Aircraft · Stratford, Connecticut, 1974",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Helicopter",
+  "studio": "Sikorsky Aircraft",
+  "designer": "Sikorsky UTTAS engineering team",
+  "year": 1979,
+  "tags": [
+    "Helicopter",
+    "United States",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The US Army wanted a successor to the Bell UH-1 Huey that could lift more in hot, high conditions, survive damage and crashes, and be flown across the world inside transport aircraft. Its Utility Tactical Transport Aircraft System (UTTAS) request went out in January 1972, and in August that year Sikorsky's S-70 and Boeing Vertol's design were picked for a fly-off.",
+    "Sikorsky's YUH-60A prototype first flew at Stratford, Connecticut, on 17 October 1974, with chief pilot Dick Wright and UTTAS chief pilot John Dixson aboard. Testing reshaped it: the main rotor was raised by 15 inches to cut vibration, and a large fixed tailplane gave way to a variable-incidence stabilator. After more than 800 flight hours the Army chose it over the Boeing Vertol YUH-61 in December 1976.",
+    "Named after the Sauk leader Black Hawk, the UH-60A entered Army service in June 1979 and was followed by the UH-60L and today's UH-60M. The same airframe spawned the Navy's Seahawk family and the export S-70, and Lockheed Martin, which now owns Sikorsky, cites more than 15 million flight hours across the fleet."
+  ],
+  "design": [
+    {
+      "title": "Long and low",
+      "text": "The airframe is stretched and kept low because it had to fit inside a C-130 after only light disassembly. That requirement gives the Black Hawk its squat cabin, short rotor mast and long tail boom, a profile quite unlike the tall Huey it replaced."
+    },
+    {
+      "title": "Four blades, canted tail rotor",
+      "text": "A four-blade, fully articulated main rotor uses elastomeric bearings and titanium-spar blades, while the four-blade tail rotor is tilted at an angle on the fin. The tilted tail rotor on its tall fin is one of the type's signature details in side view."
+    },
+    {
+      "title": "Stabilator tail",
+      "text": "A large variable-incidence stabilator sits low on the tail. It replaced the prototype's fixed tailplane and gives the rear end its distinctive wide, flat plank."
+    },
+    {
+      "title": "Built to survive a crash",
+      "text": "Crashworthy structure and fuel system, armoured crew seats and redundant, damage-tolerant subsystems were part of the brief from the start. The fixed tailwheel landing gear and sturdy main gear are sized to absorb hard landings, adding to the rugged stance."
+    },
+    {
+      "title": "Big doors, flexible cabin",
+      "text": "Large sliding doors on each side open a cabin for 11 to 12 equipped troops or six stretchers, with door-mounted guns on assault versions. The boxy cabin volume framed by those doors sets the mid-body shape and makes it easy to adapt for rescue, medevac and VIP roles."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Sikorsky Aircraft (UTTAS team)"
+    ],
+    [
+      "Maker",
+      "Sikorsky (Lockheed Martin)"
+    ],
+    [
+      "Crew",
+      "2 pilots + 2 crew chiefs/gunners"
+    ],
+    [
+      "Length",
+      "≈19.76 m with rotors; ≈15.27 m fuselage"
+    ],
+    [
+      "Rotor diameter",
+      "≈16.36 m"
+    ],
+    [
+      "Height",
+      "≈5.13 m"
+    ],
+    [
+      "Weight",
+      "≈5.7 t empty; ≈9.98 t max takeoff (UH-60M)"
+    ],
+    [
+      "Engines",
+      "2 × GE T700-GE-701C/D turboshaft, ≈1,900 shp each (UH-60M)"
+    ],
+    [
+      "First flight / Introduced",
+      "17 October 1974 / June 1979"
+    ]
+  ],
+  "why": "The Black Hawk set the template for the modern medium utility helicopter: low, rugged, crashworthy and transportable by air. Its layout fed directly into the Navy's Seahawk and the export S-70 families and influenced rivals worldwide, and its silhouette became the default image of a military helicopter.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk"
+    },
+    {
+      "title": "Sikorsky Archives: YUH-60A UTTAS prototype",
+      "url": "https://sikorskyarchives.com/?p=5983"
+    },
+    {
+      "title": "Lockheed Martin: UH-60M Black Hawk",
+      "url": "https://lockheedmartin.com/en-us/products/sikorsky-uh-60m-black-hawk-helicopter.html"
+    }
+  ],
+  "photos": {
+    "search": "Sikorsky UH-60 Black Hawk helicopter"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "U.S. Army: UH-60 Black Hawk photo set",
+      "url": "https://www.army.mil/article/56270/uh_60_black_hawk_helicopter"
+    },
+    {
+      "title": "DVIDS: UH-60V Black Hawk tour with an Army pilot",
+      "url": "https://www.dvidshub.net/video/973119/uh-60v-black-hawk-tour"
+    },
+    {
+      "title": "Lockheed Martin: UH-60M Black Hawk product page",
+      "url": "https://lockheedmartin.com/en-us/products/sikorsky-uh-60m-black-hawk-helicopter.html"
+    }
+  ]
+}

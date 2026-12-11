@@ -1,0 +1,113 @@
+{
+  "id": "rheinmetall-lynx-kf41",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Rheinmetall Lynx KF41",
+  "subtitle": "Rheinmetall · Eurosatory, Paris, 2018",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "IFV",
+  "studio": "Rheinmetall",
+  "designer": "Rheinmetall Land Systems team",
+  "year": 2018,
+  "tags": [
+    "IFV",
+    "Germany",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Rheinmetall developed the Lynx as a family of tracked combat vehicles built around a common base that could take different mission kits. The lighter KF31 was unveiled at Eurosatory in June 2016, and the larger, heavier KF41 followed at the same show on 12 June 2018, where it was converted into a command variant the next day to prove the idea.",
+    "Hungary became the launch customer in 2020 with an order for 218 vehicles, part of them built locally at Zalaegerszeg, with first deliveries in October 2022. In Australia's Land 400 Phase 3 contest the KF41 lost to Hanwha's AS21 Redback in 2023, but the same year an American Rheinmetall derivative moved into the next phase of the US Army's XM30 competition.",
+    "Ukraine announced local production in 2024 and received a first KF41 for trials late that year, and Italy placed a first firm order for 21 vehicles in November 2025 through a Leonardo-Rheinmetall joint venture. Rheinmetall now offers it in many roles, from the Lynx 120 fire-support version to Skyranger air defence."
+  ],
+  "design": [
+    {
+      "title": "Drive module plus mission kit",
+      "text": "The hull is split into a common drive module and swappable mission kits: a turret for the IFV, or a roof with periscopes and a remote weapon station for the APC. Changing roles takes up to about eight hours, so the outer shape is designed to be reconfigured rather than fixed."
+    },
+    {
+      "title": "Front engine, rear troop box",
+      "text": "The Liebherr powerpack sits up front with the driver at front left, leaving the rear for a large troop compartment for eight soldiers. That gives the classic IFV wedge: a sloping nose, a long flat roof and a tall, square rear."
+    },
+    {
+      "title": "Big, flat armour panels",
+      "text": "Armour comes in bolt-on kits for different threats, so the sides and front are covered by large, flat, slightly angled panels. With add-on armour the width grows from about 3.6 to 3.78 m, giving the vehicle its slab-sided, heavy look."
+    },
+    {
+      "title": "Lance turret on top",
+      "text": "The two-person Lance turret carries a 30 or 35 mm cannon with optional missile pods on the side. Its crisp, faceted shape sits centrally on the hull and reads as a separate, lighter volume against the heavy body."
+    },
+    {
+      "title": "Six wheels and rubber tracks",
+      "text": "Six road wheels per side ride on torsion bars with SupaShock dampers, and segmented rubber tracks can replace steel ones. The long, even run of wheels emphasises the vehicle's length and calm, horizontal stance."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Rheinmetall"
+    ],
+    [
+      "Maker",
+      "Rheinmetall (also Hungary, Italy with Leonardo)"
+    ],
+    [
+      "Crew",
+      "3 + 8 dismounts"
+    ],
+    [
+      "Length",
+      "≈7.7–7.85 m hull (sources vary)"
+    ],
+    [
+      "Width",
+      "≈3.6 m; ≈3.78 m with add-on armour"
+    ],
+    [
+      "Height",
+      "≈3.3 m"
+    ],
+    [
+      "Weight",
+      "≈34 t base; ≈44 t typical; up to ≈50 t (sources vary)"
+    ],
+    [
+      "Engine",
+      "Liebherr D976 inline-6 diesel, ≈1,140 hp"
+    ],
+    [
+      "Armament",
+      "Lance turret: 30 mm or 35 mm cannon, 7.62 mm coaxial MG, optional Spike missiles"
+    ]
+  ],
+  "why": "The Lynx shows the modern idea of a combat vehicle as a platform: one drive module, many roofs and armour kits. Its slab-sided, modular form and large rear troop box set a recognisable look for the new wave of European IFVs and feed directly into the US XM30 effort.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lynx_(Rheinmetall_armoured_fighting_vehicle)"
+    },
+    {
+      "title": "Rheinmetall: Lynx infantry fighting vehicle",
+      "url": "https://www.rheinmetall.com/en/products/tracked-armoured-vehicles/lynx-infantry-fighting-vehicle"
+    },
+    {
+      "title": "Army Recognition: KF41 Lynx IFV",
+      "url": "https://armyrecognition.com/military-products/army/infantry-fighting-vehicles/tracked-vehicles/kf41-lynx-ifv"
+    }
+  ],
+  "photos": {
+    "search": "Rheinmetall Lynx KF41"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: KF41 Lynx photo gallery and four-view",
+      "url": "https://armyrecognition.com/military-products/army/infantry-fighting-vehicles/tracked-vehicles/kf41-lynx-ifv"
+    },
+    {
+      "title": "Rheinmetall: Lynx family and variants",
+      "url": "https://www.rheinmetall.com/en/products/tracked-armoured-vehicles/lynx-infantry-fighting-vehicle"
+    }
+  ]
+}

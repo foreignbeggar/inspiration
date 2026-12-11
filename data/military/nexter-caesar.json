@@ -1,0 +1,113 @@
+{
+  "id": "nexter-caesar",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "CAESAR self-propelled howitzer",
+  "subtitle": "GIAT Industries (now KNDS France) · Eurosatory, Paris, 1994",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Artillery",
+  "studio": "GIAT Industries / Nexter / KNDS France",
+  "designer": "GIAT Industries",
+  "year": 1994,
+  "tags": [
+    "Artillery",
+    "France",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "CAESAR (Camion Équipé d'un Système d'Artillerie) was a private venture: GIAT Industries designed it from 1992 to 1999 on its own money, at a time when the French defence ministry was not funding new artillery. The first prototype was built in under a year and shown at Eurosatory in June 1994, and a pre-production model was tested by the French and Malaysian armies in 1998–99.",
+    "In December 2004 France ordered 72 systems, and the first eight reached the army in July 2008. Thailand and Saudi Arabia had already become export customers in 2006, and the gun went on to serve in Afghanistan from 2009, in Mali, and in Iraq and Syria.",
+    "Since 2022 France and Denmark have supplied CAESARs to Ukraine, raising the type's profile sharply. The maker, now KNDS France (formerly Nexter), is delivering the CAESAR Mk II with a new armoured cab and chassis, and offers an 8×8 version on a Tatra truck."
+  ],
+  "design": [
+    {
+      "title": "Howitzer on a truck",
+      "text": "A full 155 mm, 52-calibre gun is mounted at the rear of a 6×6 truck instead of on a tracked, turreted hull. The result is a long, light vehicle of about 10 m and under 18 t in its first version, carried by a single C-130."
+    },
+    {
+      "title": "Gun over the cab",
+      "text": "For travel the long barrel lies forward over the cab, held by a clamp just behind it, with the double-baffle muzzle brake out front. That single long line from tail to nose defines the whole side view."
+    },
+    {
+      "title": "Recoil platform at the back",
+      "text": "A subframe and a rear platform take the firing loads, so the truck itself becomes the gun's foundation. The rear end is a dense cluster of mechanism, in contrast to the plain truck cab up front."
+    },
+    {
+      "title": "Open-air gun crew",
+      "text": "There is no turret: the crew works the gun in the open at the rear, with the cab offering protection from small-arms fire and splinters on the move. This keeps the vehicle light and low but makes the gun the visual focus."
+    },
+    {
+      "title": "Different trucks, same gun",
+      "text": "French guns use the Renault Sherpa 5 truck, exports have used Unimog and Tatra 8×8 chassis, and the Mk II gets a new, better-protected cab. The common gun module and changing truck give each version a different front end on the same long rear."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "GIAT Industries"
+    ],
+    [
+      "Maker",
+      "Nexter / KNDS France"
+    ],
+    [
+      "Crew",
+      "5 (3 if needed)"
+    ],
+    [
+      "Length",
+      "≈10 m"
+    ],
+    [
+      "Width",
+      "≈2.55 m (6×6); ≈2.8 m (8×8)"
+    ],
+    [
+      "Height",
+      "≈3.7 m (6×6); ≈3.1 m (8×8)"
+    ],
+    [
+      "Weight",
+      "≈17.7–18 t (6×6 Mk I); ≈29–30 t (8×8); under ≈26.7 t (Mk II) (sources vary)"
+    ],
+    [
+      "Chassis / engine",
+      "Renault Sherpa 5 6×6 diesel, ≈215–240 hp (Mk I); ≈460 hp (Mk II)"
+    ],
+    [
+      "Armament / first shown",
+      "155 mm L52 howitzer / Eurosatory 1994"
+    ]
+  ],
+  "why": "CAESAR made the truck-mounted 155 mm howitzer a serious alternative to heavy tracked guns, trading armour for lightness and air transportability. Its gun-over-cab layout has been widely imitated, and its use in Ukraine helped spark a wave of new wheeled howitzers in Europe and beyond.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CAESAR_self-propelled_howitzer"
+    },
+    {
+      "title": "Army Recognition: CAESAR Sherpa 5",
+      "url": "https://armyrecognition.com/military-products/army/artillery-vehicles-and-weapons/self-propelled-howitzers/caesar-sherpa-5-france-uk"
+    },
+    {
+      "title": "Army Recognition: CAESAR Mk2",
+      "url": "https://armyrecognition.com/military-products/army/artillery-vehicles-and-weapons/self-propelled-howitzers/caesar-mk2-france-uk"
+    }
+  ],
+  "photos": {
+    "search": "CAESAR self-propelled howitzer 155mm truck"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: CAESAR Sherpa 5 photos and data",
+      "url": "https://armyrecognition.com/military-products/army/artillery-vehicles-and-weapons/self-propelled-howitzers/caesar-sherpa-5-france-uk"
+    },
+    {
+      "title": "Army Recognition: CAESAR Mk2 photo gallery and detail views",
+      "url": "https://armyrecognition.com/military-products/army/artillery-vehicles-and-weapons/self-propelled-howitzers/caesar-mk2-france-uk"
+    }
+  ]
+}

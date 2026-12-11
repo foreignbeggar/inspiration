@@ -1,0 +1,113 @@
+{
+  "id": "uralvagonzavod-t-90m",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "T-90M Proryv",
+  "subtitle": "Uralvagonzavod (Kartsev-Venediktov bureau line) · Nizhny Tagil, Russia, 2017",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Tank",
+  "studio": "Uralvagonzavod",
+  "designer": "Kartsev-Venediktov Design Bureau (UKBTM), Nizhny Tagil",
+  "year": 2017,
+  "tags": [
+    "Tank",
+    "Russia",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The T-90 began as a direct development of the T-72B, drawn by the Kartsev-Venediktov design bureau in Nizhny Tagil. Of two proposals, the simpler Object 188 was recommended in 1991, and it entered Russian service in 1992, built by Uralvagonzavod. The 2004 T-90A is often nicknamed \"Vladimir\" after chief designer Vladimir Potkin.",
+    "The T-90M \"Proryv\" (Breakthrough) is the line's deep modernisation. It was shown and contracted around the Army-2017 forum and appeared during the Zapad-2017 exercises, combining a new turret, a new fire-control system, better armour and a stronger engine on the familiar hull.",
+    "Deliveries to the Guards Tank Army in the Western Military District began in April 2020, with further batches since. The type has been used heavily in the war in Ukraine, and later production tanks have shown revised reactive armour and extra screening."
+  ],
+  "design": [
+    {
+      "title": "Welded turret replaces the cast dome",
+      "text": "The rounded cast turret of earlier T-90s is replaced by an all-welded, more angular structure. This changes the silhouette from a soft dome to a flatter, harder-edged form."
+    },
+    {
+      "title": "Relikt reactive armour skin",
+      "text": "The turret front and sides wear Relikt explosive reactive armour, with the frontal tiles grouped into replaceable modules. These thick, regular blocks wrap the turret and create the tank's chunky, armoured-box look."
+    },
+    {
+      "title": "Mesh and slats around the edges",
+      "text": "A metal net hangs around the lower turret and slat armour covers the rear hull sides. These lightweight screens add an open, layered texture over the solid hull and turret volumes."
+    },
+    {
+      "title": "Compact three-man layout",
+      "text": "Like the T-72 line, it relies on an autoloader, so only a driver in the hull and a gunner and commander in the turret are needed. That keeps the hull low and short, about 9.6 m long including the gun, against much bigger Western tanks."
+    },
+    {
+      "title": "Upgraded gun and sights",
+      "text": "A 125 mm smoothbore with an improved autoloader handles longer projectiles, served by new commander and gunner sights. A remote-controlled heavy machine gun on the roof adds another distinctive bump to the turret top."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Kartsev-Venediktov Design Bureau (UKBTM)"
+    ],
+    [
+      "Maker",
+      "Uralvagonzavod"
+    ],
+    [
+      "Crew",
+      "3"
+    ],
+    [
+      "Length",
+      "≈9.63 m with gun (sources vary)"
+    ],
+    [
+      "Width",
+      "≈3.78 m"
+    ],
+    [
+      "Height",
+      "≈2.22 m"
+    ],
+    [
+      "Weight",
+      "≈46.5 t (sources vary)"
+    ],
+    [
+      "Engine",
+      "V-92S2F diesel, ≈1,130 hp (some sources give V-92S2, 1,000 hp)"
+    ],
+    [
+      "Armament",
+      "125 mm 2A46M-5 smoothbore (some sources: 2A46M-4), 7.62 mm coaxial MG, 12.7 mm roof MG"
+    ]
+  ],
+  "why": "The T-90M is the current peak of the long T-72 family, showing how far a 1970s layout can be pushed with a new turret and modular armour. Its welded, ERA-clad turret marked a visual break from the classic cast Soviet dome and is the face of Russian armour in the 2020s.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/T-90"
+    },
+    {
+      "title": "Army Recognition: T-90M Model 2017 data sheet",
+      "url": "https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/t-90m-model-2017-mbt-main-battle-tank-technical-data-sheet"
+    },
+    {
+      "title": "Shephard: Improved T-90M shown in detail",
+      "url": "https://www.shephardmedia.com/news/landwarfareintl/improved-t-90m-shown-in-detail-in-donetsk/"
+    }
+  ],
+  "photos": {
+    "search": "T-90M Proryv tank"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: T-90M technical data and photo views",
+      "url": "https://www.armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/t-90m-model-2017-mbt-main-battle-tank-technical-data-sheet"
+    },
+    {
+      "title": "Shephard: Improved T-90M with new ERA",
+      "url": "https://www.shephardmedia.com/news/landwarfareintl/improved-t-90m-shown-in-detail-in-donetsk/"
+    }
+  ]
+}

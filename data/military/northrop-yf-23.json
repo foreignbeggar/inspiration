@@ -1,0 +1,121 @@
+{
+  "id": "northrop-yf-23",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Northrop/McDonnell Douglas YF-23 Black Widow II",
+  "subtitle": "Northrop with McDonnell Douglas · Edwards AFB, California, 1990",
+  "type": "Prototype",
+  "domain": "Air",
+  "role": "Fighter",
+  "studio": "Northrop / McDonnell Douglas",
+  "designer": "Robert Sandusky (ATF chief engineer), with Yu Ping Liu as chief scientist",
+  "year": 1990,
+  "tags": [
+    "Fighter",
+    "United States",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In the early 1980s the US Air Force began looking for an F-15 successor, the Advanced Tactical Fighter, prompted by new Soviet fighters such as the Su-27 and MiG-29. A formal request for proposals followed in September 1985, and on 31 October 1986 Northrop and Lockheed were each chosen to build demonstrators, with Northrop partnering McDonnell Douglas.",
+    "Northrop drew on its B-2 stealth bomber work: Robert Sandusky came over from the B-2 side to lead ATF engineering, and stealth specialist Yu Ping Liu joined as chief scientist, with Walter Fellers on configuration and Merle Jager and William Moore on aerodynamics. The shape was frozen as DP117K in January 1988, and the first aircraft was rolled out at Edwards in June 1990. PAV-1 \"Gray Ghost\" flew on 27 August 1990 with Paul Metz, followed by PAV-2 \"Spider\" on 26 October with Jim Sandberg; the two carried rival Pratt & Whitney and General Electric engines.",
+    "On 23 April 1991 the Air Force picked the Lockheed YF-22, judged more agile, even though the YF-23 was regarded as the stealthier and faster design. A naval derivative studied for the Navy's NATF effort died with that programme. Both prototypes went to NASA in 1993 and are now museum pieces: PAV-1 in Dayton, Ohio, and PAV-2 at the Western Museum of Flight in Torrance, California."
+  ],
+  "design": [
+    {
+      "title": "Diamond planform",
+      "text": "The wing is a flat diamond, with leading and trailing edges both swept at 40 degrees, so the outline reads as a single sharp lozenge from above. Keeping edges parallel to a few shared angles is a core stealth idea and gives the aircraft its razor-cut silhouette."
+    },
+    {
+      "title": "Two V-tails, no fins",
+      "text": "Instead of four tail surfaces it carries two large all-moving ruddervators canted 50 degrees from vertical. They sit far aft on the engine nacelles and are the most recognisable feature of the side and rear views."
+    },
+    {
+      "title": "Exhaust troughs on the back",
+      "text": "The engines exhaust into shallow troughs on the upper rear fuselage, lined with heat-resistant tiles, rather than through round nozzles. This turns the tail into a long, sculpted ramp and hides the hot exhaust from below."
+    },
+    {
+      "title": "Blended body and nacelles",
+      "text": "The fuselage is a narrow, rounded spine with the cockpit set high near the nose, flanked by two wide, separated engine nacelles. Trapezoidal inlets under the wing feed S-shaped ducts, so the body looks like three blended forms rather than one tube."
+    },
+    {
+      "title": "Stealth over vectoring",
+      "text": "Northrop left out thrust vectoring to save weight and keep the shape clean, relying on fly-by-wire control of an unstable airframe. The result is an aircraft with very few bumps, joints or protrusions, a single internal weapons bay and a smooth, uninterrupted skin."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Robert Sandusky (chief engineer), Yu Ping Liu (chief scientist)"
+    ],
+    [
+      "Maker",
+      "Northrop with McDonnell Douglas"
+    ],
+    [
+      "Crew",
+      "1"
+    ],
+    [
+      "Length",
+      "≈20.55 m (67 ft 5 in)"
+    ],
+    [
+      "Wingspan",
+      "≈13.28 m (43 ft 7 in)"
+    ],
+    [
+      "Height",
+      "≈4.24 m"
+    ],
+    [
+      "Weight",
+      "≈29 t max takeoff; ≈13.2 t empty without engines (sources vary)"
+    ],
+    [
+      "Engines",
+      "2 × Pratt & Whitney YF119 (PAV-1) or General Electric YF120 (PAV-2)"
+    ],
+    [
+      "First flight",
+      "27 August 1990 (PAV-1)"
+    ]
+  ],
+  "why": "The YF-23 is the great might-have-been of the ATF contest: a purer stealth and supercruise shape that lost to the more agile YF-22. Its diamond wing, canted V-tails and trough exhausts still shape how designers imagine stealth fighters, and its lines echo through later Northrop and sixth-generation fighter concepts.",
+  "sources": [
+    {
+      "title": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_YF-23"
+    },
+    {
+      "title": "National Museum of the USAF: YF-23A fact sheet",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195766/"
+    },
+    {
+      "title": "AFSC: Flashback, Northrop YF-23 Black Widow II",
+      "url": "https://www.afsc.af.mil/News/Article/2919531/flashback-northrop-yf-23-black-widow-ii/"
+    },
+    {
+      "title": "Western Museum of Flight: YF-23",
+      "url": "https://wmof.com/?p=3246"
+    }
+  ],
+  "photos": {
+    "search": "Northrop YF-23 Black Widow II"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "National Museum of the USAF: YF-23A fact sheet and photos",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195766/"
+    },
+    {
+      "title": "Western Museum of Flight: PAV-2 nose and tail views",
+      "url": "https://wmof.com/?p=3246"
+    },
+    {
+      "title": "IPMS Netherlands: YF-23 PAV-2 walkaround, Torrance",
+      "url": "https://ipms.nl/walkarounds/walkaround-jets/walkaround-yf23"
+    }
+  ]
+}
