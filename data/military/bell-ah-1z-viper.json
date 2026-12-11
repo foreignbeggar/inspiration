@@ -1,0 +1,121 @@
+{
+  "id": "bell-ah-1z-viper",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Bell AH-1Z Viper",
+  "subtitle": "Bell Helicopter for the US Marine Corps · USA, 2000",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Helicopter",
+  "studio": "Bell Helicopter",
+  "designer": "Bell H-1 upgrade team (Cobra line from Bell Model 209)",
+  "year": 2000,
+  "tags": [
+    "Helicopter",
+    "USA",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Viper is the latest branch of the Cobra family. Bell's first Cobra, the Model 209, flew on 7 September 1965 as a quick-reaction gunship for the US Army: it reused the Huey's engine, transmission and rotor but wrapped them in a narrow tandem-seat body, and it reached Vietnam in August 1967. The Marines then took twin-engined versions, the AH-1J, the stretched AH-1T and the AH-1W SuperCobra.",
+    "In 1996 the Marine Corps launched the H-1 upgrade programme, which rebuilt AH-1Ws into AH-1Zs and paired them with the new UH-1Y utility helicopter. The first AH-1Z flew on 8 December 2000; low-rate production started in 2003 and the type was declared combat ready in 2010.",
+    "The 189th and last Marine Corps Viper was delivered in November 2022. Export customers include Bahrain, the Czech Republic and Nigeria, while a Pakistani order was put on hold. Marine Viper squadrons have also painted aircraft in throwback SeaCobra schemes, a nod to the line's long history."
+  ],
+  "design": [
+    {
+      "title": "The Cobra blade",
+      "text": "The narrow tandem body, with the gunner in front and pilot behind, has been the Cobra's defining shape since 1965. On the Viper it is longer and fuller, but the knife-edge frontal view is still the core of the design."
+    },
+    {
+      "title": "Four composite blades",
+      "text": "The old two-bladed rotor gave way to a four-blade, hingeless, bearingless composite rotor with far fewer parts, and the blades fold semi-automatically for ship stowage. The busier rotor head and broader disc change the profile noticeably from earlier Cobras."
+    },
+    {
+      "title": "Longer stub wings",
+      "text": "Redesigned, longer stub wings carry six stations, including wingtip rails. They broaden the helicopter's front view and give it a more aggressive, winged stance than the SuperCobra."
+    },
+    {
+      "title": "Twin with the Venom",
+      "text": "About 84 to 85 percent of the parts, including tailboom, engines, rotor, drivetrain and cockpit systems, are shared with the UH-1Y Venom. It is a strong case study in designing two very different-looking machines on one kit of parts."
+    },
+    {
+      "title": "Nose sensor and chin gun",
+      "text": "The target sight system with its infrared sensor and a three-barrel 20 mm gun in a turret under the nose define the front end. A digital flat-panel cockpit, crashworthy seats and energy-absorbing landing gear complete a modernised airframe inside the classic outline."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Bell Helicopter (H-1 upgrade programme)"
+    ],
+    [
+      "Maker",
+      "Bell"
+    ],
+    [
+      "Crew",
+      "2 in tandem: co-pilot/gunner front, pilot rear"
+    ],
+    [
+      "Length",
+      "≈17.75 m overall; ≈13.7 m fuselage"
+    ],
+    [
+      "Rotor diameter",
+      "≈14.6 m (48 ft), four blades"
+    ],
+    [
+      "Height",
+      "≈4.37 m"
+    ],
+    [
+      "Weight",
+      "≈5.6 t empty, ≈8.4 t max"
+    ],
+    [
+      "Engines",
+      "2 × GE T700-GE-401C turboshafts"
+    ],
+    [
+      "Armament",
+      "M197 20 mm rotary cannon; guided missiles incl. Sidewinder on wingtips"
+    ],
+    [
+      "First flight",
+      "8 December 2000 (first Cobra, Model 209: 7 September 1965)"
+    ]
+  ],
+  "why": "The AH-1Z shows how far a 1960s silhouette can be developed: the slim tandem gunship that Bell invented for Vietnam is still recognisable under a new rotor, wings and sensors. The Cobra layout defined the attack helicopter type worldwide, and the Viper's shared design with the UH-1Y is a model of family-based vehicle design.",
+  "sources": [
+    {
+      "title": "Wikipedia: Bell AH-1Z Viper",
+      "url": "https://en.wikipedia.org/wiki/Bell_AH-1Z_Viper"
+    },
+    {
+      "title": "Wikipedia: Bell AH-1 Cobra",
+      "url": "https://en.wikipedia.org/wiki/Bell_AH-1_Cobra"
+    },
+    {
+      "title": "NAVAIR: AH-1Z Viper",
+      "url": "https://www.navair.navy.mil/product/AH-1Z-Viper"
+    }
+  ],
+  "photos": {
+    "search": "Bell AH-1Z Viper helicopter"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Net-Maquettes: AH-1Z walkaround at Beale AFB (175 photos)",
+      "url": "https://www.net-maquettes.com/pictures/bell-ah-1z-viper"
+    },
+    {
+      "title": "NAVAIR: AH-1Z Viper programme page and photos",
+      "url": "https://www.navair.navy.mil/product/AH-1Z-Viper"
+    },
+    {
+      "title": "The War Zone: AH-1Z in throwback SeaCobra paint",
+      "url": "https://www.twz.com/43232/this-marine-ah-1z-viper-looks-amazing-in-a-throwback-sea-cobra-paint-scheme"
+    }
+  ]
+}

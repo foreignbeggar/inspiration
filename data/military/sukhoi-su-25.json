@@ -1,0 +1,117 @@
+{
+  "id": "sukhoi-su-25",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Sukhoi Su-25",
+  "subtitle": "Sukhoi Design Bureau · Soviet Union, 1975",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Attack",
+  "studio": "Sukhoi Design Bureau",
+  "designer": "Pavel Sukhoi and the Sukhoi bureau team",
+  "year": 1975,
+  "tags": [
+    "Attack",
+    "Soviet Union",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In early 1968 the Soviet defence ministry decided it wanted a dedicated armoured attack aircraft, a modern shturmovik, to support ground troops directly. Pavel Sukhoi and a group of his bureau's specialists started on it as a preliminary project, and the 'T-8' layout was fixed by the end of that year.",
+    "The design beat the Ilyushin Il-102 in an Air Force competition in March 1969, and the first T-8 prototype flew on 22 February 1975, with Vladimir Ilyushin doing much of the test flying. Series production started in 1978 at Tbilisi in Georgia, which also built the Su-25K export model.",
+    "The type entered service in 1981, the same year the first unit moved to Shindand in Afghanistan, where the aircraft earned its reputation. Known in Russia as 'Grach' (rook) and to NATO as 'Frogfoot', it was spun off into a two-seat trainer, the anti-armour Su-25T and Su-25TM (Su-39) and the Su-25SM upgrade, and it has served with well over a dozen air forces."
+  ],
+  "design": [
+    {
+      "title": "Straight-ish shoulder wing",
+      "text": "A shoulder-mounted, trapezoidal wing with only moderate sweep and a high aspect ratio gives the Su-25 a long, flat span. It reads more like a heavy trainer or light bomber than a fighter, which suits a low, slow role."
+    },
+    {
+      "title": "Split tip airbrakes",
+      "text": "Each wingtip ends in a slim fairing that splits open into airbrakes. These elongated pods are one of the most distinctive details of the aircraft and give the planform a hammerhead finish."
+    },
+    {
+      "title": "Engines in side pods",
+      "text": "Two turbojets sit in separate nacelles along the sides of the rear fuselage. The long intake ducts and twin pods produce a bulky, muscular midsection compared with the narrow nose."
+    },
+    {
+      "title": "The welded tub",
+      "text": "The pilot sits in a bathtub-shaped enclosure built from welded titanium sheet, which helps explain the slab-sided look of the forward fuselage. A small mirror-periscope on the canopy roof compensates for the poor rearward view, and the canopy hinges sideways to the right."
+    },
+    {
+      "title": "Pointed nose, dense details",
+      "text": "The slender nose carries twin pitot probes, with the cannon housed in a bay under the cockpit. Eleven hardpoints under the long wing give the Su-25 a busy, utilitarian underside that is a rich reference for hardpoint detailing."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Sukhoi Design Bureau, led by Pavel Sukhoi"
+    ],
+    [
+      "Maker",
+      "Tbilisi aircraft plant, Georgia"
+    ],
+    [
+      "Crew",
+      "1 (2 in Su-25UB trainer)"
+    ],
+    [
+      "Length",
+      "≈15.5 m including nose probe"
+    ],
+    [
+      "Wingspan",
+      "≈14.4 m"
+    ],
+    [
+      "Height",
+      "≈4.8 m"
+    ],
+    [
+      "Weight",
+      "≈9.8 t empty, ≈19.3 t max (sources vary by version)"
+    ],
+    [
+      "Engines",
+      "2 × Tumansky R-95Sh, later R-195 turbojets"
+    ],
+    [
+      "Armament",
+      "30 mm GSh-30-2 cannon; rockets, bombs and Kh-25 missiles"
+    ],
+    [
+      "First flight",
+      "22 February 1975; introduced 1981"
+    ]
+  ],
+  "why": "The Su-25 is the Soviet answer to the purpose-built ground-attack aircraft and the closest counterpart to the A-10, though very different in layout. Its straightforward, rugged forms and long, still-continuing service make it a key reference for 'workhorse' aircraft design.",
+  "sources": [
+    {
+      "title": "Wikipedia: Sukhoi Su-25",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-25"
+    },
+    {
+      "title": "Net-Maquettes: Su-25 Frogfoot walkaround",
+      "url": "https://www.net-maquettes.com/pictures/sukhoi-su-25-frogfoot"
+    },
+    {
+      "title": "The War Zone: Su-25 photo feature",
+      "url": "https://www.twz.com/4500/the-utilitarian-su-25-frogfoot-actually-looks-sexy-in-these-amazing-photos"
+    }
+  ],
+  "photos": {
+    "search": "Sukhoi Su-25 Frogfoot"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Net-Maquettes: Su-25 Frogfoot photo walkaround",
+      "url": "https://www.net-maquettes.com/pictures/sukhoi-su-25-frogfoot"
+    },
+    {
+      "title": "The War Zone: Bulgarian Su-25s at Bezmer, atmospheric photos",
+      "url": "https://www.twz.com/4500/the-utilitarian-su-25-frogfoot-actually-looks-sexy-in-these-amazing-photos"
+    }
+  ]
+}

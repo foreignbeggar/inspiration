@@ -1,0 +1,121 @@
+{
+  "id": "dassault-mirage-2000",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Dassault Mirage 2000",
+  "subtitle": "Dassault Aviation · France, 1978",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Fighter",
+  "studio": "Dassault Aviation",
+  "designer": "Dassault Aviation design team",
+  "year": 1978,
+  "tags": [
+    "Fighter",
+    "France",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Dassault began a low-priority study called 'Delta 1000' in 1972, while its main effort went into the larger Super Mirage G8A. When the French government cancelled that aircraft in December 1975, Dassault offered the smaller delta, now named Mirage 2000, in its place, and the Air Force's March 1976 requirement matched what the company had already estimated.",
+    "Jean Coureau flew the first prototype on 10 March 1978, just 27 months after go-ahead, and went supersonic on that first sortie. Deliveries began in 1983 and the first unit was operational in 1984, with the single-seat 2000C followed by the 2000B trainer, the nuclear 2000N, the conventional strike 2000D and the export 2000-5 and 2000-9.",
+    "The aircraft sold widely, to the UAE, Taiwan, India, Greece, Egypt, Peru, Qatar and Brazil, and later went to Ukraine. It flew over the Gulf in 1991, the Balkans and Afghanistan, and with India in 1999 and 2019; the nuclear 2000N was withdrawn in 2018 while other versions remain in service."
+  ],
+  "design": [
+    {
+      "title": "Return of the pure delta",
+      "text": "Dassault went back to the tailless delta of the Mirage III, but with fly-by-wire controls and relaxed stability that removed the old delta's handling penalties. The planform is therefore familiar, yet the aircraft behaves very differently, and the clean, tail-free silhouette is its signature."
+    },
+    {
+      "title": "Slats and elevons",
+      "text": "Each wing carries two elevons at the trailing edge and two slats at the leading edge, so the wing changes shape in flight. On the ground the slat lines and elevon breaks add fine panel detail to an otherwise simple triangle."
+    },
+    {
+      "title": "Strakes at the intakes",
+      "text": "Small fixed strakes sit along each air intake, and the fin was made taller, both to keep control at high angles of attack. They are subtle, but they give the forward fuselage a sharper, more technical look than earlier Mirages."
+    },
+    {
+      "title": "Removable probe",
+      "text": "A detachable refuelling probe sits ahead of the windscreen. It is a strong graphic element in profile and one of the quickest cues to tell the 2000 apart from older deltas."
+    },
+    {
+      "title": "Family of noses and seats",
+      "text": "Single- and two-seat versions share the wing but differ in cockpit, equipment and role fit, from the 2000C fighter and 2000B trainer to the strike 2000N and 2000D. The range shows how one compact airframe was stretched across fighter, trainer and strike roles."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Dassault Aviation"
+    ],
+    [
+      "Maker",
+      "Dassault Aviation"
+    ],
+    [
+      "Crew",
+      "1 (2 in B, N and D versions)"
+    ],
+    [
+      "Length",
+      "≈14.4 m"
+    ],
+    [
+      "Wingspan",
+      "≈9.1 m"
+    ],
+    [
+      "Height",
+      "≈5.2 m"
+    ],
+    [
+      "Weight",
+      "≈7.5 t empty, ≈17 t max"
+    ],
+    [
+      "Engine",
+      "1 × SNECMA M53-P2 afterburning turbofan"
+    ],
+    [
+      "Armament",
+      "2 × 30 mm DEFA 554 cannon; MICA and other missiles"
+    ],
+    [
+      "First flight",
+      "10 March 1978 (Jean Coureau); in service 1984"
+    ]
+  ],
+  "why": "The Mirage 2000 showed that fly-by-wire could rescue the classic tailless delta, giving Dassault a compact fighter that stayed in production and service for decades. It bridges the Mirage III and the Rafale, and is a clean study of how much refinement a single simple planform can absorb.",
+  "sources": [
+    {
+      "title": "Wikipedia: Dassault Mirage 2000",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000"
+    },
+    {
+      "title": "IPMS Netherlands: Mirage 2000 walkaround",
+      "url": "https://ipms.nl/walkarounds/walkaround-jets/walkaround-mirage-2000"
+    },
+    {
+      "title": "Aerospaceweb: Mirage 2000",
+      "url": "https://aerospaceweb.org/aircraft/fighter/mirage2000/"
+    }
+  ],
+  "photos": {
+    "search": "Dassault Mirage 2000"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "IPMS Netherlands: Mirage 2000D and prototype 2000-01 at Le Bourget (≈90 photos)",
+      "url": "https://ipms.nl/walkarounds/walkaround-jets/walkaround-mirage-2000"
+    },
+    {
+      "title": "Net-Maquettes: Mirage 2000 walkaround by Meindert de Vreeze (43 photos)",
+      "url": "https://www.net-maquettes.com/pictures/mirage-2000d-walk"
+    },
+    {
+      "title": "Aerospaceweb: Mirage 2000 data, three-view and image gallery",
+      "url": "https://aerospaceweb.org/aircraft/fighter/mirage2000/"
+    }
+  ]
+}

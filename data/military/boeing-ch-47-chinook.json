@@ -1,0 +1,121 @@
+{
+  "id": "boeing-ch-47-chinook",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Boeing CH-47 Chinook",
+  "subtitle": "Vertol / Boeing Vertol for the US Army · USA, 1961",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Transport",
+  "studio": "Boeing Vertol (now Boeing)",
+  "designer": "Vertol design team",
+  "year": 1961,
+  "tags": [
+    "Transport",
+    "USA",
+    "1960s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Vertol, already known for tandem-rotor helicopters, started its Model 107 in 1957; the Army bought a few, and the Marines later took the line as the CH-46 Sea Knight. The Army then wanted something bigger, and Vertol enlarged the design into the Model 114, first known as the YHC-1B, which flew on 21 September 1961.",
+    "Boeing had bought Vertol in 1960, so the type went into production as the Boeing Vertol CH-47A, named Chinook in 1962 after the Pacific Northwest people. More powerful B and C models followed, then the extensively rebuilt CH-47D around 1980 with composite blades and a new cockpit, and the digital CH-47F, first flown in 2006.",
+    "Special operations MH-47s, the RAF's Chinook HC series and Japan's Kawasaki-built CH-47J extend the family, and Boeing says the type serves the US Army and some 20 other operators. More than six decades after first flight it remains in production, with the Block II update adding a strengthened fuselage and redesigned fuel tanks."
+  ],
+  "design": [
+    {
+      "title": "Two rotors, no tail rotor",
+      "text": "Two three-blade rotors turn in opposite directions at each end of the fuselage, cancelling torque so no tail rotor is needed. This gives the Chinook its unmistakable twin-disc silhouette and lets the whole fuselage be used as a cargo box."
+    },
+    {
+      "title": "The rear pylon",
+      "text": "The aft rotor sits on a tall pylon, with the two turboshaft engines hung on either side of it. The raised rear hump and the external engine pods are the Chinook's strongest profile features."
+    },
+    {
+      "title": "Box with a ramp",
+      "text": "The fuselage is essentially a long, square-section tube with a wide rear ramp and several side doors. With no tail rotor to clear, the ramp opens straight onto the ground, which defines the clean, blunt rear end."
+    },
+    {
+      "title": "Sponsons along the sides",
+      "text": "Long side fairings run along the lower fuselage and carry the fuel cells, giving the body a wider, flatter base. They also break up the boxy shape of the body."
+    },
+    {
+      "title": "Hooks underneath",
+      "text": "Three external cargo hooks under the belly let it carry loads slung beneath, and the special operations MH-47 models add in-flight refuelling. These details give each variant a distinct face while the basic shape has barely changed since 1961."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Vertol (Model 114), developed by Boeing Vertol"
+    ],
+    [
+      "Maker",
+      "Boeing; licence-built by Kawasaki in Japan"
+    ],
+    [
+      "Crew",
+      "3 (pilot, co-pilot, flight engineer or loadmaster)"
+    ],
+    [
+      "Length",
+      "≈30.1 m rotors turning; ≈15.6 m fuselage"
+    ],
+    [
+      "Width",
+      "≈3.78 m fuselage"
+    ],
+    [
+      "Rotor diameter",
+      "2 × ≈18.3 m, three blades each"
+    ],
+    [
+      "Height",
+      "≈5.7 m"
+    ],
+    [
+      "Weight",
+      "≈11.1 t empty, ≈24.5 t max (CH-47F)"
+    ],
+    [
+      "Engines",
+      "2 × Honeywell (Lycoming) T55-GA-714A turboshafts"
+    ],
+    [
+      "First flight",
+      "21 September 1961 (YHC-1B)"
+    ]
+  ],
+  "why": "The Chinook is the defining tandem-rotor helicopter, and its twin-disc, rear-ramp layout has hardly been bettered for heavy lift in over sixty years. It shows how a strong functional layout can outlast generations of engines and avionics, and it remains the visual shorthand for the military heavy-lift helicopter.",
+  "sources": [
+    {
+      "title": "Wikipedia: Boeing CH-47 Chinook",
+      "url": "https://en.wikipedia.org/wiki/Boeing_CH-47_Chinook"
+    },
+    {
+      "title": "Boeing: CH-47 Chinook",
+      "url": "https://www.boeing.com/defense/ch-47-chinook"
+    },
+    {
+      "title": "Net-Maquettes: CH-47 Chinook walkarounds",
+      "url": "https://www.net-maquettes.com/pictures/boeing-ch-47-chinook-walk"
+    }
+  ],
+  "photos": {
+    "search": "Boeing CH-47 Chinook helicopter"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Net-Maquettes: CH-47D and CH-47F walkarounds (four sets, ≈480 photos)",
+      "url": "https://www.net-maquettes.com/pictures/boeing-ch-47-chinook-walk"
+    },
+    {
+      "title": "FineScale Modeler: MH-47G walkaround at AirVenture",
+      "url": "https://finescale.com/online-extras/2024/08/mh-47g-chinook-walkaround/"
+    },
+    {
+      "title": "Boeing: H-47 Chinook product page",
+      "url": "https://www.boeing.com/defense/ch-47-chinook"
+    }
+  ]
+}

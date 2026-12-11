@@ -1,0 +1,117 @@
+{
+  "id": "saab-35-draken",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Saab 35 Draken",
+  "subtitle": "Erik Bratt for Saab · Sweden, 1955",
+  "type": "Production",
+  "domain": "Air",
+  "role": "Fighter",
+  "studio": "Saab",
+  "designer": "Erik Bratt",
+  "year": 1955,
+  "tags": [
+    "Fighter",
+    "Sweden",
+    "1950s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Saab started thinking about a successor to the Tunnan and Lansen in 1948, and in September 1949 the Swedish Air Force asked for a supersonic interceptor able to catch bombers flying near the speed of sound. The brief went beyond speed: the aircraft had to work from strengthened stretches of public road and be refuelled and rearmed in about ten minutes by conscripts with little training.",
+    "Saab's design office under Erik Bratt, a team that grew past 500 engineers and technicians, settled on an untried double-delta wing. To prove it they built the Saab 210 'Lilldraken', a small test aircraft that first flew on 21 January 1952, before three full-size prototypes followed; the first flew on 25 October 1955, still without afterburner. Bratt, who spent 1945 to 1981 at Saab, went on to lead the Viggen as well.",
+    "The Draken joined Swedish frontline units in March 1960 (sources give the 6th or the 8th), and a prototype of the J 35B had already reached Mach 2 that January. Denmark, Finland and Austria flew it too, Austria being the last military user when it retired its J 35Ö fleet in 2005; Sweden's own aircraft left service at the end of the 1990s (sources vary between 1998 and 1999). A few ex-Danish two-seaters still fly with a US test pilot school at Mojave."
+  ],
+  "design": [
+    {
+      "title": "The double delta",
+      "text": "The inner wing is swept at 80 degrees and the outer panels at 60, giving a crisp kink in the leading edge that reads instantly in plan view. The sharp inner section serves high speed while the gentler outer section helps at low speed, and together they make the whole aircraft look like one flat arrowhead."
+    },
+    {
+      "title": "Tailless and tubular",
+      "text": "There is no horizontal tail at all: a round-section fuselage runs through the wing like a spine, topped by a single tall fin. The result is a very pure, almost diagrammatic silhouette that set it apart from every swept-wing fighter of its day."
+    },
+    {
+      "title": "Wing that swallows the intakes",
+      "text": "The thick inner wing root extends forward almost to the cockpit and carries the engine intakes within it. Wing and body blend into one volume, so the Draken looks closer to a flying wing with a cockpit pod than a conventional fuselage with wings attached."
+    },
+    {
+      "title": "Built for the roadside",
+      "text": "Quick turnaround by conscripts and dispersed road bases shaped access panels, the drag parachute and the general ruggedness of the airframe. The later J 35A2 tail cone grew longer and needed a small retractable tail wheel, a quirky detail under the rear fuselage."
+    },
+    {
+      "title": "Kite with a temper",
+      "text": "At very high angles of attack the double delta could fall into a deep 'super stall', and Swedish pilots trained a sharp pitch-up recovery they called 'kort parad'. It is an example of how a radical planform carried handling traits that pilots had to learn around."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Erik Bratt and the Saab design team"
+    ],
+    [
+      "Maker",
+      "Saab (Finnish 35XS assembled by Valmet)"
+    ],
+    [
+      "Crew",
+      "1 (2 in trainer versions)"
+    ],
+    [
+      "Length",
+      "≈15.35 m"
+    ],
+    [
+      "Wingspan",
+      "≈9.42 m; wing area ≈49.2 m²"
+    ],
+    [
+      "Height",
+      "≈3.89 m"
+    ],
+    [
+      "Weight",
+      "≈7.9 t empty, ≈11.9 t max"
+    ],
+    [
+      "Engine",
+      "1 × Svenska Flygmotor RM6 afterburning turbojet"
+    ],
+    [
+      "Armament",
+      "30 mm ADEN cannon (one or two); Sidewinder and Falcon missiles"
+    ],
+    [
+      "First flight",
+      "25 October 1955 (Saab 210 test aircraft: 21 January 1952)"
+    ]
+  ],
+  "why": "The Draken proved that a small country could field a Mach 2 fighter with a radical planform of its own, and its double delta remains one of the most recognisable shapes in aviation. It fed directly into Saab's later thinking, from the canard-delta Viggen to the Gripen, and is a lesson in how one bold plan-view idea can carry an entire design.",
+  "sources": [
+    {
+      "title": "Wikipedia: Saab 35 Draken",
+      "url": "https://en.wikipedia.org/wiki/Saab_35_Draken"
+    },
+    {
+      "title": "Wikipedia: Erik Bratt",
+      "url": "https://en.wikipedia.org/wiki/Erik_Bratt"
+    },
+    {
+      "title": "Ängelholms Flygmuseum: J35 Draken",
+      "url": "https://flygmuseum.engelholm.se/se-och-gora/utstallningen/texter-till-qr-koder/aircraft-j35-draken.html"
+    }
+  ],
+  "photos": {
+    "search": "Saab 35 Draken"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "IPMS Netherlands: Draken walkarounds at Le Bourget, Duxford, Egeskov and Mojave (≈260 photos)",
+      "url": "https://ipms.nl/walkarounds/walkaround-jets/walkaround-saab-draken"
+    },
+    {
+      "title": "Ängelholms Flygmuseum: J35 Draken museum display",
+      "url": "https://flygmuseum.engelholm.se/se-och-gora/utstallningen/texter-till-qr-koder/aircraft-j35-draken.html"
+    }
+  ]
+}
