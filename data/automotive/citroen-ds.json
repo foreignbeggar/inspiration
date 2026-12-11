@@ -1,0 +1,117 @@
+{
+  "id": "citroen-ds",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Citroën DS",
+  "subtitle": "Flaminio Bertoni and André Lefèbvre for Citroën · Paris Salon, 1955",
+  "type": "Production",
+  "studio": "Citroën",
+  "designer": "Flaminio Bertoni (styling); André Lefèbvre (engineering)",
+  "year": 1955,
+  "tags": [
+    "Citroën",
+    "France",
+    "1950s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The DS was the result of almost two decades of secret work on a successor to the Traction Avant. In 1942 engineer Paul Magès proposed running the suspension, brakes, steering and gearchange on hydraulic power, and by 1950 the programme was known internally as Projet D.",
+    "Chief engineer André Lefèbvre set the technical brief, and the Italian-born Flaminio Bertoni, who had already shaped the Traction Avant and the 2CV, gave it its body, fusing form and function in one envelope. When it was unveiled at the Paris Salon in October 1955, Citroën took more than 12,000 orders on the first day.",
+    "Roland Barthes wrote in 1957 that the 'goddess' seemed to come from another universe, and the car won the Milan Triennale prize the same year. In August 1962 a DS carried General de Gaulle through an assassination attempt at Le Petit-Clamart, escaping on punctured tyres; Robert Opron's 1967 facelift added swivelling headlamps, and production ended in April 1975."
+  ],
+  "design": [
+    {
+      "title": "A teardrop on a long wheelbase",
+      "text": "A 3.1 m wheelbase under a 4.8 m body gives the DS a long, low, tapering profile with very little chrome. The body reads as one smooth object rather than a box on four wheels, which is what Barthes meant by a car that seemed to fall from the sky."
+    },
+    {
+      "title": "Suspension as a design feature",
+      "text": "Magès' hydropneumatic suspension let the driver raise or lower the car, and at start-up it visibly rises on its haunches. The changing ride height turned a technical system into a piece of theatre that nobody else could copy."
+    },
+    {
+      "title": "Light roof, slim pillars",
+      "text": "A fibreglass roof lowered the centre of gravity, and thin pillars with frameless door glass make the cabin feel like a light canopy sitting on the body. That separation of heavy lower body and airy glasshouse is a key part of its silhouette."
+    },
+    {
+      "title": "Swivelling eyes",
+      "text": "Robert Opron's 1967 Series 3 facelift introduced directional headlights whose inner high beams turn with the steering. It changed the car's face while keeping the smooth original form."
+    },
+    {
+      "title": "Plastic dashboard, one-spoke wheel",
+      "text": "Inside, a one-piece moulded plastic dashboard and a single-spoke steering wheel broke with the wood and chrome of rivals. The interior was designed with the same sculptural logic as the exterior."
+    }
+  ],
+  "specs": [
+    [
+      "Styling",
+      "Flaminio Bertoni"
+    ],
+    [
+      "Engineering",
+      "André Lefèbvre; hydropneumatics by Paul Magès"
+    ],
+    [
+      "Layout",
+      "Front-engine, front-wheel drive; hydraulic suspension, brakes, steering and gearchange"
+    ],
+    [
+      "Engine",
+      "Inline-four, 1,911 cc (DS 19) up to 2,347 cc (DS 23)"
+    ],
+    [
+      "Materials",
+      "Steel body; fibreglass roof; one-piece plastic dashboard"
+    ],
+    [
+      "Dimensions",
+      "≈4,826 mm long (saloon), 1,791 mm wide, ≈1,464 mm high, 3,124 mm wheelbase"
+    ],
+    [
+      "Weight",
+      "≈1,270 kg (saloon)"
+    ],
+    [
+      "First shown",
+      "Paris Salon, October 1955 (5 or 6 October, sources vary)"
+    ]
+  ],
+  "why": "The DS proved that a mass-produced family car could be radical in both engineering and form. Its hydropneumatic engineering and smooth sculpture remain a reference whenever designers talk about cars as objects rather than assemblies.",
+  "sources": [
+    {
+      "title": "Wikipedia: Citroën DS",
+      "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS"
+    },
+    {
+      "title": "History Today: 60 years of the Citroën DS",
+      "url": "https://www.historytoday.com/node/55146"
+    },
+    {
+      "title": "INA: Flaminio Bertoni, designer of the Citroën DS",
+      "url": "https://fresques.ina.fr/europe-des-cultures-en/fiche-media/Europe00337/flaminio-bertoni-designer-of-the-citroen-ds.html"
+    }
+  ],
+  "photos": {
+    "search": "Citroën DS 19 saloon"
+  },
+  "videos": [
+    {
+      "id": "kzW_ERSgFRY",
+      "title": "1971 Citroën DS - Jay Leno's Garage",
+      "channel": "Jay Leno's Garage"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "RM Sotheby's: 1967 Citroën DS 19 Pallas (lot photos)",
+      "url": "https://rmsothebys.com/auctions/lf22/lots/r0050-1967-citroen-ds-19-pallas/"
+    },
+    {
+      "title": "RM Sotheby's: 1964 Citroën DS 19 (lot photos)",
+      "url": "https://rmsothebys.com/auctions/mc16/lots/r177-1964-citroen-ds-19/"
+    },
+    {
+      "title": "conceptcarz: 1957 Citroën DS19",
+      "url": "https://www.conceptcarz.com/profile/29521,29039/1957-Citroen-DS19.aspx"
+    }
+  ]
+}

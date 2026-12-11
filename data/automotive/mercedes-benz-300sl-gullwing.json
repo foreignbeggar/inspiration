@@ -1,0 +1,117 @@
+{
+  "id": "mercedes-benz-300sl-gullwing",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Mercedes-Benz 300 SL Gullwing",
+  "subtitle": "Rudolf Uhlenhaut and Friedrich Geiger for Mercedes-Benz · New York, 1954",
+  "type": "Production",
+  "studio": "Mercedes-Benz",
+  "designer": "Friedrich Geiger (styling); Rudolf Uhlenhaut (spaceframe)",
+  "year": 1954,
+  "tags": [
+    "Mercedes-Benz",
+    "Germany",
+    "1950s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The road-going 300 SL grew out of the W194 racing coupé of 1952. Max Hoffman, Mercedes' importer in the United States, argued at a 1953 meeting in Stuttgart that a civilised version would sell to wealthy American buyers, and the board approved a series car in September 1953.",
+    "Rudolf Uhlenhaut's engineers kept the racer's tubular spaceframe, and Friedrich Geiger, a stylist who had worked on the pre-war 500K and 540K, shaped the body; the job helped make him head of Mercedes styling. Bosch mechanical direct injection replaced the racer's carburettors, making it the first four-stroke production car with direct fuel injection.",
+    "Unusually, the car debuted in February 1954 at the International Motor Sports Show in New York rather than at a European salon, a nod to its target market. The coupé gave way to the 300 SL Roadster in 1957; in 1999 a jury of journalists named it Sports Car of the Century, and the 2009 SLS AMG was conceived as its spiritual successor."
+  ],
+  "design": [
+    {
+      "title": "Doors dictated by the frame",
+      "text": "The spaceframe's upper rails run high and deep along the sills, at about elbow height, which left no room for conventional hinged doors. Roof-hinged doors that swing upward were the engineering answer, and they became the car's identity."
+    },
+    {
+      "title": "Engine laid on its side",
+      "text": "The M198 straight-six is tilted steeply, about 50 degrees, toward one side of the car. That let the bonnet sit low over a tall engine, a packaging trick that shaped the whole front of the car."
+    },
+    {
+      "title": "Eyebrows over the wheels",
+      "text": "Chrome-trimmed brows arch over the wheel openings. The front pair are said to throw road spray away from the windscreen, while the rear pair are there mainly to balance the side view."
+    },
+    {
+      "title": "Race shape, road finish",
+      "text": "The long bonnet, short tail and low glasshouse stay close to the W194 racer, dressed with bumpers, chrome trim and the brand's star in the grille. It is a lesson in turning a functional competition shape into a luxury product without losing its tension."
+    },
+    {
+      "title": "Light structure, optional aluminium",
+      "text": "The chrome-molybdenum tube frame itself weighs well under 100 kg (≈50–82 kg, sources vary). A rare all-aluminium body option saved about another 80 kg, and only 29 were made."
+    }
+  ],
+  "specs": [
+    [
+      "Styling",
+      "Friedrich Geiger"
+    ],
+    [
+      "Engineering",
+      "Rudolf Uhlenhaut (tubular spaceframe)"
+    ],
+    [
+      "Engine",
+      "3.0 L M198 straight-six, Bosch mechanical direct injection, tilted ≈50°"
+    ],
+    [
+      "Power",
+      "≈215 hp (Mercedes-Benz) to ≈240 hp SAE gross (sources vary)"
+    ],
+    [
+      "Construction",
+      "Chrome-molybdenum tubular spaceframe; rare all-aluminium body option (≈80 kg lighter)"
+    ],
+    [
+      "Dimensions",
+      "4,520 mm long, 1,790 mm wide, 1,300 mm high, 2,400 mm wheelbase"
+    ],
+    [
+      "Weight",
+      "≈1,295 kg"
+    ],
+    [
+      "First shown",
+      "International Motor Sports Show, New York, February 1954"
+    ]
+  ],
+  "why": "The Gullwing turned a racing structure into a road car and gave the industry its most famous door. Mercedes calls it the fastest production car of its day, it began the SL line that continues today, and its doors returned on the SLS AMG.",
+  "sources": [
+    {
+      "title": "Wikipedia: Mercedes-Benz 300 SL",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+    },
+    {
+      "title": "Mercedes-Benz: 300 SL Gullwing (W 198) milestone",
+      "url": "https://mercedes-benz.com/en/innovation/milestones/mercedes-benz-300-sl-gullwing-w-198"
+    },
+    {
+      "title": "Wikipedia: Friedrich Geiger",
+      "url": "https://en.wikipedia.org/wiki/Friedrich_Geiger"
+    }
+  ],
+  "photos": {
+    "search": "Mercedes-Benz 300 SL W198 Gullwing coupe"
+  },
+  "videos": [
+    {
+      "id": "I4uEk3AcY84",
+      "title": "1955 Mercedes-Benz 300SL Gullwing Coupe",
+      "channel": "Jay Leno's Garage"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "RM Sotheby's: 1954 Mercedes-Benz 300 SL Gullwing (lot photos)",
+      "url": "https://rmsothebys.com/auctions/mo18/lots/r0045-1954-mercedesbenz-300-sl-gullwing"
+    },
+    {
+      "title": "RM Sotheby's: 1955 Mercedes-Benz 300 SL Gullwing (lot photos)",
+      "url": "https://rmsothebys.com/auctions/mo26/lots/r0017-1955-mercedesbenz-300-sl-gullwing/"
+    },
+    {
+      "title": "Mercedes-Benz: 300 SL Gullwing milestone page",
+      "url": "https://mercedes-benz.com/en/innovation/milestones/mercedes-benz-300-sl-gullwing-w-198"
+    }
+  ]
+}

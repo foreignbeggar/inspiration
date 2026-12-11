@@ -1,0 +1,117 @@
+{
+  "id": "lancia-stratos-hf",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Lancia Stratos HF",
+  "subtitle": "Marcello Gandini for Bertone · Turin, 1971 (Stradale 1973–74)",
+  "type": "Production",
+  "studio": "Bertone",
+  "designer": "Marcello Gandini",
+  "year": 1973,
+  "tags": [
+    "Bertone",
+    "Italy",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Lancia's competition manager Cesare Fiorio wanted a mid-engined replacement for the ageing Fulvia HF in rallying. Bertone's wild Stratos Zero concept of 1970 opened the conversation, and general manager Pier Ugo Gobbato approved a real car based on the idea.",
+    "Marcello Gandini drew an entirely new, more practical body, shown as an orange prototype at the 1971 Turin show, and Enzo Ferrari, after some reluctance, agreed to supply the 2.4-litre Dino V6. Road-going Stradale versions were built for Group 4 homologation, granted on 1 October 1974, making the Stratos one of the first cars designed from the start to win the World Rally Championship.",
+    "Sandro Munari, Björn Waldegård and others took the works cars to manufacturers' titles in 1974, 1975 and 1976 and to three Monte Carlo wins in a row. The cars ran first in red-and-white Marlboro colours, then in Alitalia's livery from 1975, later redrawn in the Italian tricolour, and in Pirelli colours in 1978; privateers such as Chardonnet kept winning, and the car bowed out with a 1-2-3 at the 1982 Monza Rally."
+  ],
+  "design": [
+    {
+      "title": "Short, wide, almost round",
+      "text": "A wheelbase of only about 2.18 m against a width of about 1.75 m makes the Stratos nearly as wide as it is long between the wheels. The stubby, wedge-shaped mass is the whole design idea: agility first, drawn as a shape."
+    },
+    {
+      "title": "A visor for a windscreen",
+      "text": "The crescent-shaped wraparound windscreen curves around the cabin like a helmet visor, giving the driver a huge forward view and almost no view back. It is the defining graphic of the car from the front three-quarter."
+    },
+    {
+      "title": "Clamshells for the service crew",
+      "text": "Front and rear bodywork are large lightweight shells that open forward and rearward, in the manner of the Miura. That split lets mechanics reach everything quickly and gives the body its few, decisive panel lines."
+    },
+    {
+      "title": "Helmet bins in the doors",
+      "text": "The doors are hollowed out into compartments sized for crash helmets, a purely functional detail that shapes the interior. It shows how far rally use drove the design, down to the door cards."
+    },
+    {
+      "title": "Livery as identity",
+      "text": "Marlboro red and white, Alitalia colours and Pirelli's black, red and white each gave the same compact body a very different personality. The Alitalia cars in particular became the image most people picture when they think of the Stratos."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Marcello Gandini (Bertone)"
+    ],
+    [
+      "Maker",
+      "Lancia; bodies by Bertone"
+    ],
+    [
+      "Layout",
+      "Transverse mid-mounted V6, rear-wheel drive, two seats"
+    ],
+    [
+      "Engine",
+      "2,418 cc Ferrari Dino 65° V6; ≈190 hp Stradale, ≈280–320 hp rally (12 or 24 valves)"
+    ],
+    [
+      "Dimensions",
+      "≈3,710 mm long, 1,750 mm wide, ≈1,110 mm high, 2,180 mm wheelbase (Stradale)"
+    ],
+    [
+      "Weight",
+      "≈880 kg Group 4 to ≈980 kg Stradale (sources vary)"
+    ],
+    [
+      "First shown",
+      "Stratos HF prototype, Turin, 1971; Group 4 homologation 1 October 1974"
+    ],
+    [
+      "Titles",
+      "World Rally Championship for manufacturers 1974, 1975, 1976"
+    ]
+  ],
+  "why": "The Stratos was among the first cars built from a clean sheet to win rallies, and its tiny wheelbase, visor screen and wedge body made it one of Gandini's most compact masterpieces. It pointed the way to later purpose-built rally specials, Lancia's own 037 included, and inspired the Pininfarina-designed New Stratos of 2010.",
+  "sources": [
+    {
+      "title": "Wikipedia: Lancia Stratos",
+      "url": "https://en.wikipedia.org/wiki/Lancia_Stratos"
+    },
+    {
+      "title": "Stellantis Heritage: Lancia Stratos",
+      "url": "https://www.heritagehubitaly.com/en-uk/heritage/stories/lancia-stratos"
+    },
+    {
+      "title": "RM Sotheby's: 1974 Lancia Stratos HF Stradale by Bertone",
+      "url": "https://rmsothebys.com/auctions/mo14/lots/r227-1974-lancia-stratos-hf-stradale-by-bertone"
+    }
+  ],
+  "photos": {
+    "search": "Lancia Stratos HF Alitalia"
+  },
+  "videos": [
+    {
+      "id": "KG3Eqp6dfZo",
+      "title": "The Uncompromising Legendary Lancia Stratos",
+      "channel": "Petrolicious"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "RM Sotheby's: 1974 Stratos HF Stradale (≈38 photos)",
+      "url": "https://rmsothebys.com/auctions/mo14/lots/r227-1974-lancia-stratos-hf-stradale-by-bertone"
+    },
+    {
+      "title": "RM Sotheby's: 1975 Stratos HF Stradale (lot photos)",
+      "url": "https://rmsothebys.com/auctions/mc24/lots/r0081-1975-lancia-stratos-hf-stradale-by-bertone"
+    },
+    {
+      "title": "Stellantis Heritage: Lancia Stratos (works rally photos)",
+      "url": "https://www.heritagehubitaly.com/en-uk/heritage/stories/lancia-stratos"
+    }
+  ]
+}

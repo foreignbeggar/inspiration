@@ -1,0 +1,117 @@
+{
+  "id": "lamborghini-miura",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "Lamborghini Miura",
+  "subtitle": "Marcello Gandini for Bertone; Gian Paolo Dallara chassis · Geneva, 1966",
+  "type": "Production",
+  "studio": "Bertone",
+  "designer": "Marcello Gandini (body); Gian Paolo Dallara, Paolo Stanzani, Bob Wallace (chassis)",
+  "year": 1966,
+  "tags": [
+    "Bertone",
+    "Italy",
+    "1960s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Miura began as an after-hours project by three young Lamborghini engineers, Gian Paolo Dallara, Paolo Stanzani and test driver Bob Wallace, all still in their twenties, who wanted a road car built like a mid-engined racer. Ferruccio Lamborghini was lukewarm, but the bare rolling chassis drew orders when it was shown at the Turin show in November 1965, before any body existed.",
+    "Bertone took on the body, and Marcello Gandini, then 27, carried it from first sketch to finished design in roughly three months; the car was completed only days before its debut at Geneva in March 1966 as the P400. The engineers reportedly asked for no changes to his proposal, and the name came from the Spanish fighting-bull breeder Eduardo Miura.",
+    "At Geneva many visitors took it for a race car, and the journalist L.J.K. Setright is credited with first calling it a supercar. It evolved through the P400 S and the wider-hipped SV until the Countach, again by Gandini, replaced it in 1973; the prototype later won a trophy at Pebble Beach, and Lamborghini has marked its anniversaries with homage models."
+  ],
+  "design": [
+    {
+      "title": "Transverse V12, tiny footprint",
+      "text": "Mounting the V12 sideways behind the seats, with gearbox and differential sharing one casting, kept the wheelbase to about 2.5 m. That packaging is what let Gandini wrap a long, low envelope around a short cabin pushed well forward."
+    },
+    {
+      "title": "Barely over a metre tall",
+      "text": "At roughly 1,055 mm high, the Miura was one of the lowest production cars of its time. The roof sits almost at the height of the rear haunches, so the profile reads as one continuous arc from nose to tail."
+    },
+    {
+      "title": "Lashes and horns",
+      "text": "The pop-up headlamps are ringed by slatted 'eyelashes' that give the face a creature-like look, and the doors open upward and outward in a way often likened to a bull's horns. The SV later dropped the lashes, which shows how strongly they defined the early cars' character."
+    },
+    {
+      "title": "Clamshells and louvres",
+      "text": "The tub, roof and door frames are steel, while the whole front and rear sections are aluminium clamshells that lift away to expose the mechanicals. A slatted louvre cover over the engine bay replaces a rear window, turning cooling into a graphic element."
+    },
+    {
+      "title": "Wheels and hips",
+      "text": "Campagnolo magnesium centre-lock wheels fill the arches, and the SV's widened rear fenders housed 9-inch rear rims. The growth in rear track across the variants is a useful study in how a design absorbs extra width without losing its line."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Marcello Gandini (Bertone)"
+    ],
+    [
+      "Chassis engineering",
+      "Gian Paolo Dallara, Paolo Stanzani, Bob Wallace"
+    ],
+    [
+      "Layout",
+      "Transverse mid-mounted V12, rear-wheel drive; gearbox and differential in one casting"
+    ],
+    [
+      "Engine",
+      "3,929 cc L406 V12; ≈350 PS (P400) to ≈385 PS (SV)"
+    ],
+    [
+      "Construction",
+      "Steel tub, roof and door frames; aluminium front and rear clamshells"
+    ],
+    [
+      "Dimensions",
+      "≈4,360 mm long, 1,760 mm wide (SV 1,780 mm), ≈1,055–1,060 mm high (sources vary), 2,500 mm wheelbase"
+    ],
+    [
+      "Weight",
+      "≈1,125 kg dry (P400) to ≈1,290 kg (sources vary)"
+    ],
+    [
+      "First shown",
+      "Rolling chassis Turin, November 1965; complete car Geneva, March 1966"
+    ]
+  ],
+  "why": "The Miura fixed the template for the modern supercar: a low, mid-engined two-seater with a big multi-cylinder engine behind the cabin. Mid-engined road cars were rare before it, rivals such as Ferrari's Berlinetta Boxer followed within a few years, and it launched Gandini's run of landmark designs, from the Countach onward.",
+  "sources": [
+    {
+      "title": "Wikipedia: Lamborghini Miura",
+      "url": "https://en.wikipedia.org/wiki/Lamborghini_Miura"
+    },
+    {
+      "title": "evo: how the original supercar was willed into existence",
+      "url": "https://www.evo.co.uk/features/208782/lamborghini-miura-how-the-original-supercar-was-willed-into-existence"
+    },
+    {
+      "title": "Petersen Automotive Museum: 1968 Lamborghini Miura P400",
+      "url": "https://www.petersen.org/vehicle-spotlights/1968-lamborghini-miura-p400"
+    }
+  ],
+  "photos": {
+    "search": "Lamborghini Miura P400"
+  },
+  "videos": [
+    {
+      "id": "pXHXlI9yU0w",
+      "title": "The Lamborghini Miura Is Still Untamed",
+      "channel": "Petrolicious"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "conceptcarz: Lamborghini Miura P400 photo gallery",
+      "url": "https://www.conceptcarz.com/gallery/15952/lamborghini-miura-p400.aspx"
+    },
+    {
+      "title": "Petersen Automotive Museum: 1968 Miura P400 gallery",
+      "url": "https://www.petersen.org/vehicle-spotlights/1968-lamborghini-miura-p400"
+    },
+    {
+      "title": "Supercars.net: 1966 Miura P400 prototipo gallery",
+      "url": "https://www.supercars.net/blog/1966-lamborghini-miura-p400-prototipo-gallery"
+    }
+  ]
+}

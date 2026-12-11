@@ -1,0 +1,121 @@
+{
+  "id": "bmw-m1",
+  "library": "automotive",
+  "date": "2026-12-11",
+  "title": "BMW M1",
+  "subtitle": "Giorgetto Giugiaro for Italdesign · BMW Motorsport, 1978",
+  "type": "Production",
+  "studio": "Italdesign",
+  "designer": "Giorgetto Giugiaro",
+  "year": 1978,
+  "tags": [
+    "Italdesign",
+    "Germany",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "BMW Motorsport, under Jochen Neerpasch, wanted a purpose-built car to take on Porsche in Group 4 and Group 5 sports-car racing, which meant building road cars for homologation. BMW contracted Lamborghini to help build it, but Lamborghini's finances collapsed and BMW took the project back in April 1978 after seven prototypes.",
+    "Giorgetto Giugiaro at Italdesign styled the body, taking cues from BMW's 1972 Turbo concept by Paul Bracq, while Paul Rosche developed the M88 straight-six. Production was spread across Italy and Germany: Marchesi built the tube chassis, TIR moulded the fibreglass body, Italdesign trimmed it in Turin and Baur assembled the cars.",
+    "Delays left the M1 unable to race in Group 5 as planned, so BMW created the Procar Championship, a one-make series run on European Formula One weekends in 1979 and 1980, where the fastest F1 drivers from practice raced works M1s against sports-car and touring-car regulars. Niki Lauda won in 1979 and Nelson Piquet in 1980; an Andy Warhol art car finished sixth at Le Mans in 1979, and the M1 remained BMW's only mid-engined production car for decades."
+  ],
+  "design": [
+    {
+      "title": "A clean Giugiaro wedge",
+      "text": "The M1 is a low, crisp wedge with flat planes and sharp creases, typical of Giugiaro's late-1970s work. It looks more restrained than its Italian rivals, which made it read as a precision instrument rather than an exotic sculpture."
+    },
+    {
+      "title": "Twin kidneys in a wedge nose",
+      "text": "The small BMW kidney grille is set into a very low, sharp nose, the main brand cue on the car. It showed how a heritage element could be shrunk and adapted to a completely new form."
+    },
+    {
+      "title": "Badges as graphics",
+      "text": "BMW roundels on the tail repeat the badge as a graphic, and the 2008 M1 Homage concept reused the idea when BMW revisited the car for its 30th anniversary. The original remains the main reference for how BMW draws a mid-engined shape."
+    },
+    {
+      "title": "Fibreglass over tubes",
+      "text": "The body is fibreglass over a steel tube-frame chassis, a race-car construction that kept the road car close to its competition twin. It also allowed the Procar versions to add wide fender flares, a deeper front apron and a large rear wing."
+    },
+    {
+      "title": "Procar look",
+      "text": "The Procar cars ran around 470 hp with flared arches and big spoilers, and their sponsor liveries on identical bodies made the series a rolling colour study. The same shape works as a clean road car and as a broad-shouldered racer, a useful lesson in designing for variants."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Giorgetto Giugiaro (Italdesign)"
+    ],
+    [
+      "Engine development",
+      "Paul Rosche (BMW Motorsport)"
+    ],
+    [
+      "Layout",
+      "Mid-mounted longitudinal straight-six, rear-wheel drive, 5-speed ZF manual"
+    ],
+    [
+      "Engine",
+      "3,453 cc M88/1 straight-six; ≈277 PS road, ≈470 hp Procar"
+    ],
+    [
+      "Construction",
+      "Steel tube-frame chassis (Marchesi); fibreglass body (TIR); assembly by Baur"
+    ],
+    [
+      "Dimensions",
+      "4,361 mm long, 1,824 mm wide, 1,140 mm high, 2,600 mm wheelbase"
+    ],
+    [
+      "Weight",
+      "≈1,300 kg"
+    ],
+    [
+      "Racing",
+      "Procar Championship 1979–80 (Lauda, Piquet champions); Le Mans and IMSA"
+    ]
+  ],
+  "why": "The M1 was BMW's first and, for decades, only mid-engined production car, and the car that put the Motorsport division's M on the road. Its Giugiaro wedge and Procar image fed directly into the 2008 M1 Homage concept, and the Procar series remains a model for brand-led one-make racing.",
+  "sources": [
+    {
+      "title": "Wikipedia: BMW M1",
+      "url": "https://en.wikipedia.org/wiki/BMW_M1"
+    },
+    {
+      "title": "BMW M: The BMW M1 Procar",
+      "url": "https://www.bmw-m.com/en/topics/magazine-article-pool/the-bmw-m1-procar.html"
+    },
+    {
+      "title": "Goodwood: The BMW M1 Procar Championship",
+      "url": "https://www.goodwood.com/grr/race/historic/the-bmw-m1-procar-championship-saw-the-birth-of-an-icon-new-page/"
+    },
+    {
+      "title": "Hagerty: 1978–1981 BMW M1, dawn of the M",
+      "url": "https://www.hagerty.com/media/?p=627"
+    }
+  ],
+  "photos": {
+    "search": "BMW M1 E26"
+  },
+  "videos": [
+    {
+      "id": "WdzKJ1DwG20",
+      "title": "The M1 Is BMW's Solitary Supercar",
+      "channel": "Petrolicious"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Goodwood: BMW M1 Procar Championship (period race photos)",
+      "url": "https://www.goodwood.com/grr/race/historic/the-bmw-m1-procar-championship-saw-the-birth-of-an-icon-new-page/"
+    },
+    {
+      "title": "BMW M: The BMW M1 Procar (photos)",
+      "url": "https://www.bmw-m.com/en/topics/magazine-article-pool/the-bmw-m1-procar.html"
+    },
+    {
+      "title": "conceptcarz: BMW E26 M1",
+      "url": "https://www.conceptcarz.com/w1008/bmw-e26-m1.aspx"
+    }
+  ]
+}
