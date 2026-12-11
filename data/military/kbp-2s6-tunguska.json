@@ -1,0 +1,105 @@
+{
+  "id": "kbp-2s6-tunguska",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "2K22 Tunguska (2S6)",
+  "subtitle": "A. G. Shipunov for KBP Instrument Design Bureau, Tula · USSR, 1982",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Air defence",
+  "studio": "KBP Instrument Design Bureau",
+  "designer": "Arkady G. Shipunov",
+  "year": 1982,
+  "tags": [
+    "Air defence",
+    "USSR",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Development of the Tunguska began on 8 June 1970 at the KBP Instrument Design Bureau in Tula, under chief designer A. G. Shipunov, as a 30 mm replacement for the ZSU-23-4 Shilka. From the start it was meant to combine guns and missiles on one tracked vehicle.",
+    "The project slowed in 1975–77 after the Osa missile system appeared, but resumed because guns react faster at very short range. The GM-352 chassis came from the Minsk Tractor Plant, with partners such as LOMO for optics; trials ran from 1980 to 1981, and the system was accepted into service on 8 September 1982.",
+    "The 2K22M of 1990 doubled the ready missiles to eight, and the Tunguska-M1, accepted in 2003, moved to a new chassis from Metrowagonmash. The type serves in Russia, Belarus, India and elsewhere, and has been used by both sides in the war in Ukraine."
+  ],
+  "design": [
+    {
+      "title": "Guns and missiles on one turret",
+      "text": "A large, wide turret carries two twin-barrel 30 mm cannons and racks of missile tubes on its flanks. This symmetrical gun-and-missile arrangement gives the Tunguska its bristling, insect-like front view."
+    },
+    {
+      "title": "Radar at both ends",
+      "text": "A dish-like search antenna sits on the rear top of the turret and folds down for travel, while a separate radar sits on the turret front. Raised, the rear antenna lifts overall height from about 3.35 m to about 4 m."
+    },
+    {
+      "title": "Purpose-built chassis",
+      "text": "The GM-352 tracked chassis was made for the system, with hydropneumatic suspension and six road wheels a side. The long, low hull is dwarfed by the turret, making the vehicle look top-heavy and technical."
+    },
+    {
+      "title": "Four-person crew",
+      "text": "Commander, gunner and radar operator work in the turret, with the driver in the hull front. The crowded turret explains its size and the many hatches and sights on the roof."
+    },
+    {
+      "title": "Light armour, dense detail",
+      "text": "Armour is light, meant for small-arms fire and splinters, so surfaces are mostly thin flat plates. The visual interest comes from the gun mounts, missile containers, antennas and sensors rather than heavy armour shaping."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "A. G. Shipunov, KBP Instrument Design Bureau, Tula"
+    ],
+    [
+      "Chassis",
+      "GM-352 (Minsk Tractor Plant); GM-5975 (Metrowagonmash) on M1"
+    ],
+    [
+      "Crew",
+      "4 (commander, driver, gunner, radar operator)"
+    ],
+    [
+      "Length",
+      "≈7.9 m"
+    ],
+    [
+      "Width",
+      "≈3.25–3.4 m (sources vary)"
+    ],
+    [
+      "Height",
+      "≈3.35 m radar stowed; ≈4 m raised"
+    ],
+    [
+      "Weight",
+      "≈34–35 t"
+    ],
+    [
+      "Engine",
+      "V-46 family V12 diesel, ≈710 hp (rated 780 hp; sources vary)"
+    ],
+    [
+      "Armament / introduced",
+      "2 × twin 30 mm 2A38 cannons, 9M311 missiles / 1982"
+    ]
+  ],
+  "why": "Tunguska combined a heavy twin-cannon gun system with missiles on one tracked chassis, a gun-and-missile idea KBP carried into its later systems. Its crowded turret, folding rear radar and flanking missile racks set the visual vocabulary for Soviet and Russian short-range air defence vehicles.",
+  "sources": [
+    {
+      "title": "Wikipedia: 2K22 Tunguska",
+      "url": "https://en.wikipedia.org/wiki/2K22_Tunguska"
+    },
+    {
+      "title": "Weapon Systems: 2S6 Tunguska",
+      "url": "https://weaponsystems.net/system/60-2S6%20Tunguska"
+    }
+  ],
+  "photos": {
+    "search": "2S6 Tunguska anti-aircraft"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Weapon Systems: 2S6 Tunguska photo carousel (parades, radar raised, firing)",
+      "url": "https://weaponsystems.net/system/60-2S6%20Tunguska"
+    }
+  ]
+}

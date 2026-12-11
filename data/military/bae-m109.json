@@ -1,0 +1,113 @@
+{
+  "id": "bae-m109",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "M109 self-propelled howitzer",
+  "subtitle": "US Army program · Cadillac / General Motors, later United Defense and BAE Systems, 1963",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Artillery",
+  "studio": "Cadillac / GM, United Defense, BAE Systems",
+  "designer": "US Army common-chassis program",
+  "year": 1963,
+  "tags": [
+    "Artillery",
+    "USA",
+    "1960s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The M109 began as the medium member of a 1950s US Army effort to give its self-propelled guns a shared chassis, replacing the open-topped M44 and M52. Design work ran from 1952 to 1962, and the first version, with a short 23-calibre 155 mm gun, entered service in 1963 alongside the lighter M108.",
+    "Its debut in Vietnam in 1966–67 exposed mechanical problems, which led to the M109A1 of 1973 with a much longer 39-calibre barrel. From there the type passed through a long line of makers, from Cadillac and Chrysler to BMY, Harsco, United Defense and finally BAE Systems, with South Korea's Samsung and Hanwha building their own K55 family.",
+    "The M109A6 Paladin of 1994 added more armour, digital fire control and navigation, and the M109A7 (once called Paladin Integrated Management) moved to a new hull sharing parts with the Bradley, entering low-rate production in 2014. Attempts to replace it, such as the XM2001 Crusader and later ERCA, were cancelled, and the M109 has served from Israel and Iran to Ukraine for more than six decades."
+  ],
+  "design": [
+    {
+      "title": "Big box turret, low hull",
+      "text": "A large, nearly slab-sided turret sits toward the rear of a fairly low tracked hull, with the driver and engine up front. That front-engine, rear-turret layout gives the M109 its unmistakable shape and leaves a big rear door for ammunition loading."
+    },
+    {
+      "title": "Aluminium armour",
+      "text": "Both the hull and turret are welded aluminium alloy, which keeps weight down and lets the panels stay broad and flat. The result is a clean, boxy form with few bolt-on details on the early versions."
+    },
+    {
+      "title": "The barrel sets the era",
+      "text": "The original stubby 23-calibre gun gave way to the long 39-calibre tube on the A1, and that barrel with its double-baffle muzzle brake now defines the silhouette. A travel lock at the front of the hull holds it when moving, stretching overall length to about 9–10 m."
+    },
+    {
+      "title": "Growing armour and kit",
+      "text": "Paladin versions added extra armour, bustle stowage and antennas, so the turret gained a busier, more layered surface. Crew went from six on the first model to four, as automation took over tasks."
+    },
+    {
+      "title": "New hull for the A7",
+      "text": "The M109A7 keeps a Paladin-style turret but rides on a new chassis using Bradley components, with six road-wheel pairs, a 600-volt electric system and electric turret drives. It is a heavier, more muscular vehicle, with combat weight rising from about 25 t on early versions to around 38 t."
+    }
+  ],
+  "specs": [
+    [
+      "Developer",
+      "US Army program; Cadillac / GM, later United Defense and BAE Systems"
+    ],
+    [
+      "Crew",
+      "6 (original); 4 (M109A6–A7)"
+    ],
+    [
+      "Length",
+      "≈6.2 m hull; ≈9.1–9.8 m with gun forward (sources vary)"
+    ],
+    [
+      "Width",
+      "≈3.15 m (M109A7 ≈3.9 m, sources vary)"
+    ],
+    [
+      "Height",
+      "≈3.25 m"
+    ],
+    [
+      "Weight",
+      "≈25 t combat (A1–A5); ≈38 t combat (A7)"
+    ],
+    [
+      "Hull material",
+      "Welded aluminium alloy"
+    ],
+    [
+      "Engine",
+      "Detroit Diesel 8V71T, ≈390–440 hp; ≈675 hp on A7"
+    ],
+    [
+      "Armament / introduced",
+      "155 mm M126, M185 or M284 howitzer; M2 .50 machine gun / 1963"
+    ]
+  ],
+  "why": "The M109 fixed a lasting template for the turreted self-propelled howitzer: front engine, big rear turret and full 360° traverse under armour. Its long run of upgrades, licence builds and spin-offs such as South Korea's K55 kept it in service with armies across the world for more than sixty years.",
+  "sources": [
+    {
+      "title": "Wikipedia: M109 howitzer",
+      "url": "https://en.wikipedia.org/wiki/M109_howitzer"
+    },
+    {
+      "title": "Army Technology: Paladin M109A7",
+      "url": "https://www.army-technology.com/projects/paladin-m109a7-155mm-artillery-system/"
+    },
+    {
+      "title": "BAE Systems: M109A7",
+      "url": "https://www.baesystems.com/en-us/product/m109a7"
+    }
+  ],
+  "photos": {
+    "search": "M109 howitzer Paladin self-propelled"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "BAE Systems: M109A7 photo carousel (close-up, side view, driving)",
+      "url": "https://www.baesystems.com/en-us/product/m109a7"
+    },
+    {
+      "title": "Army Technology: Paladin M109A7 project page with photos",
+      "url": "https://www.army-technology.com/projects/paladin-m109a7-155mm-artillery-system/"
+    }
+  ]
+}

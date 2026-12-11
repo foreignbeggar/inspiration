@@ -1,0 +1,113 @@
+{
+  "id": "iveco-lmv",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Iveco LMV (Lince)",
+  "subtitle": "Iveco Defence Vehicles · Italy, 2001",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Light armoured",
+  "studio": "Iveco Defence Vehicles",
+  "designer": "Iveco Defence Vehicles",
+  "year": 2001,
+  "tags": [
+    "Light armoured",
+    "Italy",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Iveco designed the Light Multirole Vehicle in the 1990s as a small 4×4 that could carry a crew in a protected cell rather than a converted jeep body. The first production vehicles were built in 2001, and the Italian Army took it as the VTLM Lince (Lynx).",
+    "In Britain it won the Future Command and Liaison Vehicle competition and was built under licence by BAE Systems in Newcastle as the Panther. Many other armies followed, from Spain, Belgium, Austria, Norway and Brazil to Russia, which built its own version, the Rys.",
+    "It became one of the most widely exported light armoured vehicles in Europe, serving in peacekeeping and combat deployments with many armies. The LMV2, shown at Eurosatory in 2016, added a taller cab, a stronger engine and an eight-speed automatic."
+  ],
+  "design": [
+    {
+      "title": "Protected cell, not a body",
+      "text": "The crew sits in an armoured survival cell mounted on the chassis, with the engine bay in front and a small load area behind. The tall cabin on short overhangs gives the LMV a compact, almost cubic look."
+    },
+    {
+      "title": "V-shaped underside",
+      "text": "The underbody is shaped as a V with a collapsible sandwich floor and suspended, aircraft-style seats. Those choices raise the hull high off the ground, at nearly half a metre of clearance, and give the vehicle its tall stance."
+    },
+    {
+      "title": "Modular armour packs",
+      "text": "Armour comes as bolt-on modular packs, so the same body can be fitted to different protection levels. The flat panels and thick, narrow windows read clearly as armour without the bulk of an MRAP."
+    },
+    {
+      "title": "Hidden heat",
+      "text": "Exhaust runs up through the C-pillars and the turbocharger sits under the engine to reduce heat signature. It is a functional decision that also keeps the body sides clean."
+    },
+    {
+      "title": "Car-like proportions",
+      "text": "With a 3.2 m or 3.5 m wheelbase, independent double-wishbone suspension and run-flat tyres, it stays close to an SUV in footprint. A roof ring or remote weapon station tops the cab, and the related Fiat Oltre concept of 2005 showed how civilian its shape could look."
+    }
+  ],
+  "specs": [
+    [
+      "Maker",
+      "Iveco Defence Vehicles (Panther built by BAE Systems, UK)"
+    ],
+    [
+      "Crew",
+      "1 + 4 (standard); 1 + 3 (Panther)"
+    ],
+    [
+      "Wheelbase",
+      "≈3.2 m or ≈3.5 m"
+    ],
+    [
+      "Width",
+      "≈2.05–2.2 m (sources vary)"
+    ],
+    [
+      "Height",
+      "≈2.05 m (LMV); ≈2.17 m (LMV2)"
+    ],
+    [
+      "Weight",
+      "≈7.1–8.5 t depending on version"
+    ],
+    [
+      "Engine",
+      "FPT F1C 3.0 L inline-4 diesel, ≈190 hp (LMV); ≈217–220 hp (LMV2)"
+    ],
+    [
+      "Armament",
+      "Pintle mount or remote weapon station: 7.62 mm or 12.7 mm MG, or 40 mm grenade launcher"
+    ],
+    [
+      "Introduced",
+      "2001 (first production); LMV2 shown 2016"
+    ]
+  ],
+  "why": "The LMV showed that a vehicle the size of a large SUV could offer serious crew protection by building around a shaped armoured cell. Its wide export success, including the British Panther and Russian Rys, made the Lince silhouette one of the defining light vehicle shapes of the 2000s.",
+  "sources": [
+    {
+      "title": "Wikipedia: Iveco LMV",
+      "url": "https://en.wikipedia.org/wiki/Iveco_LMV"
+    },
+    {
+      "title": "Army Recognition: LMV 2",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2023/lmv-2-light-multirole-4x4-tactical-armoured-vehicle-technical-data-sheet-specifications-pictures-video-10707164"
+    },
+    {
+      "title": "Army Recognition: LMV SF",
+      "url": "https://armyrecognition.com/military-products/army/armoured-personnel-carriers/wheeled-vehicles/lmv-sf-italy-uk"
+    }
+  ],
+  "photos": {
+    "search": "Iveco LMV Lince armoured vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: LMV 2 views and photo gallery",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2023/lmv-2-light-multirole-4x4-tactical-armoured-vehicle-technical-data-sheet-specifications-pictures-video-10707164"
+    },
+    {
+      "title": "Army Recognition: LMV SF open special forces variant, four views and gallery",
+      "url": "https://armyrecognition.com/military-products/army/armoured-personnel-carriers/wheeled-vehicles/lmv-sf-italy-uk"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "nexter-vbci",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "VBCI (Nexter / Renault Trucks Defense)",
+  "subtitle": "GIAT Industries (Nexter) and Renault Trucks Defense · France, 2008",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "IFV",
+  "studio": "GIAT Industries / Nexter and Renault Trucks Defense",
+  "designer": "GIAT Industries and Renault Trucks Defense",
+  "year": 2008,
+  "tags": [
+    "IFV",
+    "France",
+    "2000s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The VBCI (Véhicule Blindé de Combat d'Infanterie) grew out of the early-1990s VBM modular armoured vehicle programme, which France first shared with Germany and the UK. Renault showed the X8A eight-wheeled prototype at Eurosatory in 1996, and when the joint effort stalled in 1999 France went on alone, ordering 700 vehicles in November 2000.",
+    "Work was split: GIAT (later Nexter) handled the armoured hull, turret and weapons, while Renault Trucks Defense supplied engine, gearbox, axles and suspension. Trials in 2004–05 revealed flaws in the Dragar turret that cost around two years, and the first vehicles reached the 35th Infantry Regiment in 2008.",
+    "Meant to replace the tracked AMX-10P, the VBCI served in Afghanistan and in Mali during Operation Serval. A heavier 32-tonne standard followed in 2014, and the export VBCI 2 adds a Volvo engine and larger turret options, though France remains its only confirmed operator."
+  ],
+  "design": [
+    {
+      "title": "Wheeled IFV at tank-like height",
+      "text": "The VBCI is a large 8×8 with a tall, slab-sided hull of about 7.6–7.8 m length and nearly 3 m width. Its four evenly spaced axles and flat flanks give it a long, rail-car-like side view."
+    },
+    {
+      "title": "Engine front right",
+      "text": "The diesel sits at the front right, with the driver beside it, leaving the rear for the infantry compartment and a large rear ramp door. That arrangement sets the sloped glacis and the bluff, high nose."
+    },
+    {
+      "title": "Aluminium hull, titanium plates",
+      "text": "The basic hull is aluminium alloy (with welded steel parts per some sources), with replaceable modular steel and titanium armour bolted on. The added panels give its sides a gridded, tiled look that can change in the field."
+    },
+    {
+      "title": "One-man Dragar turret",
+      "text": "A compact single-seat turret with a 25 mm cannon sits well forward, keeping the roof low and leaving space for the dismounts. The small turret against the big hull is a key part of the VBCI's proportions."
+    },
+    {
+      "title": "Room for growth",
+      "text": "The 32-tonne version, steerable rear wheels and export turrets up to 40 mm show the platform was planned for growth. Weight rose to 32 t without changing the core shape."
+    }
+  ],
+  "specs": [
+    [
+      "Makers",
+      "GIAT Industries / Nexter (hull, turret) and Renault Trucks Defense (mobility)"
+    ],
+    [
+      "Crew",
+      "2 + 9 infantry, or 3 + 8 (sources vary)"
+    ],
+    [
+      "Length",
+      "≈7.6–7.8 m (sources vary)"
+    ],
+    [
+      "Width",
+      "≈2.98 m"
+    ],
+    [
+      "Height",
+      "≈3 m with turret; ≈2.26 m hull (sources vary)"
+    ],
+    [
+      "Weight",
+      "≈28–32 t (32 t standard from 2014)"
+    ],
+    [
+      "Hull",
+      "Aluminium alloy with modular steel and titanium armour"
+    ],
+    [
+      "Engine",
+      "Renault diesel inline-6, ≈550 hp (VBCI 2: Volvo D13, ≈600 hp)"
+    ],
+    [
+      "Armament / introduced",
+      "Dragar turret, M811 25 mm cannon, coaxial 7.62 mm MG / 2008"
+    ]
+  ],
+  "why": "The VBCI was built as a wheeled vehicle to do the job of a tracked IFV, taking over the AMX-10P's role with an 8×8 layout. It stands among the heavy European wheeled combat vehicles of the 2000s that made big 8×8s a mainstream alternative to tracks.",
+  "sources": [
+    {
+      "title": "Wikipedia: VBCI",
+      "url": "https://en.wikipedia.org/wiki/VBCI"
+    },
+    {
+      "title": "Army Recognition: VBCI",
+      "url": "https://armyrecognition.com/military-products/army/infantry-fighting-vehicles/wheeled-vehicles/vbci-nexter-france-uk"
+    }
+  ],
+  "photos": {
+    "search": "VBCI 8x8 French army infantry fighting vehicle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: VBCI gallery, turret close-up, line drawings and four views",
+      "url": "https://armyrecognition.com/military-products/army/infantry-fighting-vehicles/wheeled-vehicles/vbci-nexter-france-uk"
+    },
+    {
+      "title": "Army Recognition: VBCI 2 four views, CTA 40 turret close-up and troop compartment interior",
+      "url": "https://armyrecognition.com/military-products/army/infantry-fighting-vehicles/wheeled-vehicles/vbci-2-ifv-8x8-armored-infantry-fighting-vehicle-data"
+    }
+  ]
+}

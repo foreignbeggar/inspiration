@@ -1,0 +1,109 @@
+{
+  "id": "norinco-type-99",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Type 99 / ZTZ-99",
+  "subtitle": "201st Research Institute and Baotou Tank Plant · National Day parade, Beijing, 1999",
+  "type": "Production",
+  "domain": "Ground",
+  "role": "Tank",
+  "studio": "201st Research Institute / Baotou Tank Plant",
+  "designer": "201st Research Institute",
+  "year": 1999,
+  "tags": [
+    "Tank",
+    "China",
+    "1990s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "China began work on a home-grown third-generation tank in 1989. Its first step was the Type 90-II prototype, which took the T-72 hull and added a 125 mm autoloaded gun and modular composite armour; the PLA passed on it, but it lived on in Pakistan as the Al-Khalid.",
+    "A domestic derivative, the Type 98, was spotted in rehearsals and then shown officially at the National Day parade on 1 October 1999. The refined Type 99 (Type 98G) entered PLA service in 2001, designed by the 201st Research Institute and built at the Baotou Tank Plant.",
+    "The much-revised Type 99A was developed from 2003, tested as a prototype by 2007 and publicly shown at the 2015 Victory Day parade in Beijing. A further Type 99B appeared at the 2025 parade."
+  ],
+  "design": [
+    {
+      "title": "T-72 roots, new scale",
+      "text": "The hull layout and six-road-wheel running gear trace back to the T-72, but the Type 99 is longer and heavier, at about 51–55 t. It keeps the low Soviet-school stance while looking broader and more planted."
+    },
+    {
+      "title": "Wedge armour on the turret",
+      "text": "An angular welded turret is wrapped in spaced modular armour, with pointed wedge-shaped packs on the front. On the 99A these grow into a larger arrow-shaped turret front, the feature that most sets it apart from Russian tanks."
+    },
+    {
+      "title": "Three-man crew and autoloader",
+      "text": "A carousel autoloader under the turret feeds the 125 mm smoothbore, so the crew is just commander, gunner and driver. This keeps the turret low and compact behind its big armour packs."
+    },
+    {
+      "title": "Layered surfaces",
+      "text": "Reactive armour tiles, track skirts and ERA-covered stowage baskets on the turret sides and rear give the 99A a dense, armoured-plate texture. Twelve smoke launchers in banks add to the busy turret flanks."
+    },
+    {
+      "title": "Sensors on top",
+      "text": "A commander's panoramic sight, thermal sights and a laser device on a rotating mount behind the commander's hatch crowd the roof. The 99A also moved the driver's hatch from centre-left to centre-right, a quick recognition cue."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "201st Research Institute"
+    ],
+    [
+      "Maker",
+      "Baotou Tank Plant"
+    ],
+    [
+      "Crew",
+      "3 (commander, gunner, driver)"
+    ],
+    [
+      "Length",
+      "≈7.6 m hull; ≈11 m with gun forward (sources vary)"
+    ],
+    [
+      "Width",
+      "≈3.7 m"
+    ],
+    [
+      "Height",
+      "≈2.35 m (hull roof)"
+    ],
+    [
+      "Weight",
+      "≈51 t (Type 98); ≈55–58 t (Type 99A) (sources vary)"
+    ],
+    [
+      "Engine",
+      "V12 twin-turbo diesel, ≈1,500 hp"
+    ],
+    [
+      "Armament / first shown",
+      "ZPT-98 125 mm smoothbore, QJC-88 12.7 mm MG, coaxial 7.62 mm MG / 1999 parade"
+    ]
+  ],
+  "why": "The Type 99 was China's step from T-72-derived designs to its own heavy main battle tank, and the wedge-armoured 99A gave PLA armour a visual identity of its own. Its mix of Soviet-school layout and angular modular armour remains the signature look of Chinese heavy tanks.",
+  "sources": [
+    {
+      "title": "Wikipedia: Type 99 tank",
+      "url": "https://en.wikipedia.org/wiki/Type_99_tank"
+    },
+    {
+      "title": "Army Recognition: Type 99A ZTZ-99A",
+      "url": "https://armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/type-99a-99-a2-ztz-99a-main-battle-tank-china-11408171"
+    }
+  ],
+  "photos": {
+    "search": "Type 99 tank ZTZ-99 PLA"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "Army Recognition: Type 99A with front, rear and side views plus photo gallery",
+      "url": "https://armyrecognition.com/military-products/army/main-battle-tanks/main-battle-tanks/type-99a-99-a2-ztz-99a-main-battle-tank-china-11408171"
+    },
+    {
+      "title": "Army Recognition: Type 99 WZ-123 data and pictures",
+      "url": "https://armyrecognition.com/china_chinese_heavy_armoured_vehicle_tank_uk/ztz99_type_99_wz123_main_battle_tank_technical_data_pictures.html"
+    }
+  ]
+}
