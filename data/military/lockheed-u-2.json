@@ -1,0 +1,119 @@
+{
+  "id": "lockheed-u-2",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Lockheed U-2 Dragon Lady",
+  "subtitle": "Kelly Johnson for Lockheed Skunk Works · Groom Lake, 1955",
+  "type": "Production",
+  "studio": "Lockheed Skunk Works",
+  "designer": "Clarence \"Kelly\" Johnson",
+  "year": 1955,
+  "domain": "Air",
+  "role": "Reconnaissance",
+  "tags": [
+    "Reconnaissance",
+    "United States",
+    "1950s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "In the early Cold War the United States had no aircraft able to photograph the Soviet interior safely, and Lockheed proposed one in 1953 without being asked. Kelly Johnson's CL-282 grafted very long wings onto an F-104-style fuselage, and although the Air Force first preferred the Bell X-16, the CIA and Air Force jointly backed Lockheed under the codename AQUATONE, ordering 20 aircraft in March 1955.",
+    "Johnson's small Skunk Works team built the first aircraft in about eight months, and it flew from Groom Lake on 1 August 1955, entering operational use the next year. The programme became world news when Francis Gary Powers was shot down over Sverdlovsk on 1 May 1960, and again when Major Rudolf Anderson was lost over Cuba during the 1962 missile crisis. The redesigned U-2R, roughly 30 percent larger, flew in 1967 and became the basis for the TR-1 and today's U-2S.",
+    "Its nickname, Dragon Lady, reflects how hard it is to fly: at altitude only a sliver of airspeed separates stall from overspeed, and landing needs a chase car calling out height. Repeated retirement plans since 2006 have been postponed, and the U-2S, re-engined with the GE F118 and given a glass cockpit, has outlived several intended replacements."
+  ],
+  "design": [
+    {
+      "title": "Glider wing",
+      "text": "The high-aspect-ratio wing, around 31 to 32 m across on the U-2S, is far longer than the fuselage and gives the aircraft its sailplane look. Everything else in the design is subordinate to that span, which buys the lift needed in very thin air."
+    },
+    {
+      "title": "Bicycle gear and pogos",
+      "text": "To save weight the U-2 rolls on a centreline main gear and tailwheel, with detachable outrigger wheels, the pogos, holding the wings level until they drop away on takeoff. Titanium skids at the wingtips take the scrape on landing and are a distinctive detail."
+    },
+    {
+      "title": "Fighter-derived fuselage",
+      "text": "The original layout borrowed its slender, single-engine fuselage from F-104 thinking, and very little else. The result is a narrow body with a single jet buried inside and a small canopy sitting well forward of the wing."
+    },
+    {
+      "title": "Modular payload body",
+      "text": "Sensor bays in the nose, behind the cockpit and in later underwing pods swap camera, radar and signals equipment by mission. The U-2R's bigger airframe made those pods and nose sections part of its visual identity, from the bulbous ASARS radar nose to the long wing pods."
+    },
+    {
+      "title": "Pressure-suit cockpit",
+      "text": "The cockpit is only partly pressurised, so pilots fly in a full pressure suit, which shapes the confined space, the controls and the whole pilot ritual. The 1990s upgrade added an all-glass cockpit inside the same tight canopy."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Clarence \"Kelly\" Johnson"
+    ],
+    [
+      "Maker",
+      "Lockheed Skunk Works (now Lockheed Martin)"
+    ],
+    [
+      "Crew",
+      "1 (two-seat trainers exist)"
+    ],
+    [
+      "Length",
+      "≈19.2 m (U-2S)"
+    ],
+    [
+      "Wingspan",
+      "≈31–32 m (U-2S; sources give 103–105 ft)"
+    ],
+    [
+      "Height",
+      "≈4.9 m"
+    ],
+    [
+      "Weight",
+      "≈7.3 t empty, ≈18.1 t max takeoff (U-2S)"
+    ],
+    [
+      "Engine",
+      "1 × turbojet/turbofan: P&W J57, then J75, now GE F118 (U-2S)"
+    ],
+    [
+      "First flight",
+      "1 August 1955; U-2R in 1967"
+    ]
+  ],
+  "why": "The U-2 is the purest example of a military aircraft shaped by a single environment, the edge of the stratosphere, and its sailplane proportions, bicycle gear and pogos remain unique among jet aircraft. It also founded the Skunk Works approach of small teams building secret aircraft fast, which led straight to the A-12 and SR-71.",
+  "sources": [
+    {
+      "title": "Wikipedia: Lockheed U-2",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_U-2"
+    },
+    {
+      "title": "Airman Magazine: Airframe: The U-2 Dragon Lady",
+      "url": "https://airmanmagazine.af.mil/Features/Display/Article/2594126"
+    }
+  ],
+  "photos": {
+    "search": "Lockheed U-2 Dragon Lady"
+  },
+  "videos": [
+    {
+      "id": "XBK0CP509UY",
+      "title": "Lockheed U-2S \"Dragon Lady\" Cockpit Tour",
+      "channel": "AVweb"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "Airman Magazine: Airframe: the U-2 Dragon Lady",
+      "url": "https://airmanmagazine.af.mil/Features/Display/Article/2594126"
+    },
+    {
+      "title": "The War Zone: the U-2 Dragon Lady as you have never seen it before",
+      "url": "https://twz.com/the-u-2-dragon-lady-as-you-have-never-seen-it-before"
+    },
+    {
+      "title": "AVweb: U-2S cockpit tour",
+      "url": "https://avweb.com/multimedia/votw/exclusive-video-lockheed-u-2s-dragon-lady-cockpit-tour/"
+    }
+  ]
+}

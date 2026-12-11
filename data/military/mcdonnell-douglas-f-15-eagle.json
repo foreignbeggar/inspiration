@@ -1,0 +1,125 @@
+{
+  "id": "mcdonnell-douglas-f-15-eagle",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "McDonnell Douglas F-15 Eagle",
+  "subtitle": "George Graff's team for McDonnell Douglas · St. Louis, 1972",
+  "type": "Production",
+  "studio": "McDonnell Douglas (now Boeing)",
+  "designer": "George Graff (design team lead); Don Malvern (programme manager)",
+  "year": 1972,
+  "domain": "Air",
+  "role": "Fighter",
+  "tags": [
+    "Fighter",
+    "United States",
+    "1970s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Air combat over Vietnam showed that missile-armed fighters built for interception were poor dogfighters, and the US Air Force began working on a dedicated air-superiority aircraft under the name F-X. Its requirements settled in 1965, proposals were requested in September 1968, and McDonnell Douglas won the contract on 23 December 1969.",
+    "At St. Louis, George Graff led the design team, building on early work by F-4 designer Herman Barkey, while Don Malvern ran the programme and a group under Eugene Adams shaped the cockpit. John Boyd's energy-manoeuvrability ideas pushed the brief toward low wing loading and high thrust. Chief test pilot Irving Burrows flew the first aircraft at Edwards AFB on 27 July 1972, and the type joined its first USAF squadron in January 1976.",
+    "The Eagle built a reputation as the most successful air-to-air fighter of its era, with Israeli and US pilots credited with over a hundred kills and no air-to-air losses for the A to D models. Japan built its own F-15Js, the two-seat F-15E Strike Eagle turned it into a heavy strike jet, and the F-15EX carries the line forward even as USAF active-duty F-15C flying ended in January 2025."
+  ],
+  "design": [
+    {
+      "title": "Big wing, no slats",
+      "text": "The fixed, shoulder-mounted wing has a 45° leading-edge sweep, clipped tips and a large area for low wing loading. Leaving out leading-edge slats kept the wing simple and gave it a clean, broad planform that dominates the top view."
+    },
+    {
+      "title": "Flat lifting fuselage",
+      "text": "Between the widely spaced engines the fuselage is broad and flat, so the body itself contributes lift. Seen from the front this produces the Eagle's wide, slab-like stance with the cockpit perched on top."
+    },
+    {
+      "title": "Nodding box intakes",
+      "text": "Rectangular intakes with variable ramps sit on either side of the cockpit, and the whole intake face pivots up and down to suit the angle of attack. They frame the nose and give the F-15 its unmistakable square-shouldered front."
+    },
+    {
+      "title": "Twin fins and dogtooth tailplanes",
+      "text": "Engineers considered a single fin late on but kept twin vertical tails for agility and survivability. The all-moving tailplanes gained a notched dogtooth leading edge to cure flutter, a small detail that is now a signature of the silhouette."
+    },
+    {
+      "title": "High canopy and barn door",
+      "text": "The pilot sits high under a large blown canopy with a one-piece windscreen, chosen for all-round view in a dogfight. Behind it a large hydraulic airbrake on the spine, nicknamed the barn door, breaks up the long dorsal line when deployed."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "George Graff's team; Don Malvern, programme manager"
+    ],
+    [
+      "Maker",
+      "McDonnell Douglas, St. Louis (now Boeing)"
+    ],
+    [
+      "Crew",
+      "1 (F-15A/C); 2 in B, D and E"
+    ],
+    [
+      "Length",
+      "≈19.4 m"
+    ],
+    [
+      "Wingspan",
+      "≈13.1 m"
+    ],
+    [
+      "Height",
+      "≈5.6 m"
+    ],
+    [
+      "Weight",
+      "≈13.2 t empty, ≈30.8 t max takeoff (F-15C)"
+    ],
+    [
+      "Engine",
+      "2 × Pratt & Whitney F100 afterburning turbofans"
+    ],
+    [
+      "Armament",
+      "M61A1 Vulcan 20 mm cannon; AIM-7, AIM-9, AIM-120 missiles"
+    ],
+    [
+      "Structure",
+      "≈37% aluminium, ≈26% titanium, ≈29% honeycomb by weight"
+    ],
+    [
+      "First flight",
+      "27 July 1972; in service January 1976"
+    ]
+  ],
+  "why": "The F-15 set the template for the big twin-engine, twin-tail air-superiority fighter, and its blocky intakes, broad flat body and high bubble cockpit echo through the Su-27, MiG-29 and later Western designs. It is a clear study in letting one clear requirement, manoeuvring air combat, drive every major proportion.",
+  "sources": [
+    {
+      "title": "Wikipedia: McDonnell Douglas F-15 Eagle",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle"
+    },
+    {
+      "title": "Air Vectors: F-15 Eagle origins",
+      "url": "https://airvectors.net/avf15_1.html"
+    },
+    {
+      "title": "National Museum of the USAF: F-15A Eagle",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/579650/mcdonnell-douglas-f-15a-eagle"
+    }
+  ],
+  "photos": {
+    "search": "McDonnell Douglas F-15 Eagle"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "National Museum of the USAF: F-15A Eagle exhibit",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/579650/mcdonnell-douglas-f-15a-eagle"
+    },
+    {
+      "title": "Airman Magazine: Airframe: The F-15 Eagle",
+      "url": "https://airmanmagazine.af.mil/Features/Display/Article/2594165"
+    },
+    {
+      "title": "Pima Air & Space Museum: McDonnell Douglas F-15A",
+      "url": "https://pimaair.org/museum-aircraft/mcdonnell-douglas-f-15a/"
+    }
+  ]
+}

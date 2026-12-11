@@ -1,0 +1,127 @@
+{
+  "id": "sikorsky-boeing-sb1-defiant",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Sikorsky–Boeing SB-1 Defiant",
+  "subtitle": "Sikorsky and Boeing for the US Army JMR-TD · West Palm Beach, 2019",
+  "type": "Prototype",
+  "studio": "Sikorsky (Lockheed Martin) and Boeing",
+  "designer": "Sikorsky–Boeing joint team (Team DEFIANT)",
+  "year": 2019,
+  "domain": "Air",
+  "role": "Helicopter",
+  "tags": [
+    "Helicopter",
+    "United States",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The SB-1 Defiant was Sikorsky and Boeing's answer to the US Army's search for a much faster successor to the UH-60 Black Hawk, first through the Joint Multi-Role technology demonstration and then the Future Long-Range Assault Aircraft competition. The two firms teamed in 2014, with Sikorsky leading the flying demonstrator and Boeing the later mission-systems work, and built it around Sikorsky's X2 compound-helicopter technology.",
+    "Swift Engineering built a large part of the composite airframe, and difficulties producing the rotor blades pushed the first flight from 2017 into 2019. The aircraft was unveiled in December 2018 and first flew at West Palm Beach, Florida on 21 March 2019; a rotor bearing issue paused testing that summer, but by October 2021 it had reached 247 knots in level flight. An enlarged Defiant X was offered for FLRAA.",
+    "In December 2022 the Army chose Bell's V-280 Valor tiltrotor instead, ending the Defiant's path to production. The single prototype now sits in the US Army Aviation Museum, while the X2 coaxial-pusher formula lives on in Sikorsky's other designs."
+  ],
+  "design": [
+    {
+      "title": "Stacked rigid rotors",
+      "text": "Two rigid, counter-rotating rotors are stacked on one mast, cancelling torque so there is no tail rotor. The tall double hub with its gap between discs is the defining element of the side view."
+    },
+    {
+      "title": "Pusher propeller tail",
+      "text": "A clutched pusher propeller at the very end of the tail boom provides forward thrust at speed. Framed by horizontal and vertical tail surfaces, it gives the rear of the aircraft an almost fixed-wing character."
+    },
+    {
+      "title": "Utility-sized body",
+      "text": "Defiant X was drawn to fit the same footprint as a Black Hawk while carrying a crew of four and 12 troops. The result is a deep, boxy cabin section that reads as a conventional transport under an unconventional rotor system."
+    },
+    {
+      "title": "Composite construction",
+      "text": "The fuselage and rotor blades are composite, allowing smooth, rounded forms and clean blending around the transmission fairing. Retractable landing gear keeps the underside clean for high-speed flight."
+    },
+    {
+      "title": "Fly-by-wire integration",
+      "text": "Fly-by-wire controls manage the rotors, pusher prop, rudders and elevators as one system, and active vibration control quietens the cabin. The tail surfaces therefore act like an aircraft's, which shows in their relatively large size."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Sikorsky–Boeing joint team"
+    ],
+    [
+      "Maker",
+      "Sikorsky (Lockheed Martin) and Boeing; airframe work by Swift Engineering"
+    ],
+    [
+      "Type",
+      "Compound helicopter demonstrator, one built"
+    ],
+    [
+      "Crew",
+      "4 (Defiant X: plus 12 troops)"
+    ],
+    [
+      "Rotor",
+      "X2 rigid coaxial rotors with composite blades, plus clutched pusher propeller"
+    ],
+    [
+      "Engine",
+      "2 × Honeywell T55 turboshafts"
+    ],
+    [
+      "Airframe",
+      "Composite fuselage, retractable landing gear"
+    ],
+    [
+      "First flight",
+      "21 March 2019, West Palm Beach, Florida"
+    ]
+  ],
+  "why": "The Defiant was the largest and most complete test of the coaxial rigid-rotor-plus-pusher formula, and the clearest visual alternative to the tiltrotor for future fast rotorcraft. For designers it shows how a rotor system can transform a familiar utility-helicopter body into something with an aircraft-like tail and a far more technical silhouette.",
+  "sources": [
+    {
+      "title": "Wikipedia: Sikorsky–Boeing SB-1 Defiant",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky%E2%80%93Boeing_SB-1_Defiant"
+    },
+    {
+      "title": "Army Technology: SB>1 Defiant",
+      "url": "https://www.army-technology.com/projects/boeing-sikorsky-sb1-defiant/"
+    },
+    {
+      "title": "Boeing: Defiant slaloms, lifts external loads (2022)",
+      "url": "https://www.boeing.com/features/2022/02/triple-threat-defiant-helicopter-slaloms--lifts-external-loads-a"
+    },
+    {
+      "title": "The War Zone: first look at the Defiant prototype",
+      "url": "https://www.twz.com/25668/heres-our-first-look-at-sikorsky-and-boeings-defiant-compound-helicopter-prototype"
+    },
+    {
+      "title": "Popular Science: Defiant's dual rotors",
+      "url": "https://www.popsci.com/dual-rotors-defiant-helicopter-boeing-sikorsky/"
+    }
+  ],
+  "photos": {
+    "search": "SB-1 Defiant helicopter"
+  },
+  "videos": [
+    {
+      "id": "Sm-N7trI0sw",
+      "title": "Sikorsky-Boeing #SB1 Defiant Completes First Flight",
+      "channel": "Team DEFIANT"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "The War Zone: first look at the Defiant prototype",
+      "url": "https://www.twz.com/25668/heres-our-first-look-at-sikorsky-and-boeings-defiant-compound-helicopter-prototype"
+    },
+    {
+      "title": "Army Technology: SB>1 Defiant photos",
+      "url": "https://www.army-technology.com/projects/boeing-sikorsky-sb1-defiant/"
+    },
+    {
+      "title": "Boeing: Defiant flight test photos (2022)",
+      "url": "https://www.boeing.com/features/2022/02/triple-threat-defiant-helicopter-slaloms--lifts-external-loads-a"
+    }
+  ]
+}

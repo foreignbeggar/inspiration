@@ -1,0 +1,129 @@
+{
+  "id": "bae-archer",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Archer self-propelled howitzer (BAE Systems Bofors)",
+  "subtitle": "Bofors (BAE Systems) for FMV · Karlskoga, Sweden, 2016",
+  "type": "Production",
+  "studio": "BAE Systems Bofors",
+  "designer": "Bofors / BAE Systems Bofors design team",
+  "year": 2016,
+  "domain": "Ground",
+  "role": "Artillery",
+  "tags": [
+    "Artillery",
+    "Sweden",
+    "2010s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "Late-1980s Swedish studies found that the towed FH77 howitzers then forming the backbone of the artillery were too slow to deploy and move, and in the 1990s Bofors began exploring a self-propelled version based on the same gun. The Swedish procurement agency FMV ordered two demonstrators in 2003, which fired in 2005 and 2006, and detailed design followed from 2006.",
+    "Sweden and Norway signed a joint programme in 2008 for 48 systems, but technical problems delayed service entry from 2011, and Norway withdrew in December 2013. BAE delivered the first serial unit in September 2015, and the Archer entered Swedish service on 1 February 2016; BAE project manager Mikael Take has described its automatic magazine as adapted from a naval version of the FH77.",
+    "The United Kingdom bought 14 Swedish Archers in 2023 as a stopgap, Ukraine has received the system, and the US Army trialled it in 2021. In 2019 BAE revealed a modular version on the Rheinmetall MAN HX2 8×8 truck, which Sweden ordered in 2023 and Latvia has also chosen."
+  ],
+  "design": [
+    {
+      "title": "Gun on an articulated hauler",
+      "text": "The original Archer sits on a modified Volvo A30 6×6 articulated dump-truck chassis, so the vehicle bends in the middle like a construction machine. That civilian bloodline gives it big off-road tyres and a split, two-part proportion very different from a tank-like howitzer."
+    },
+    {
+      "title": "Armoured cab up front",
+      "text": "An armoured cab with protected windows carries the crew, who operate everything from inside and never need to step out to fire. The boxy cab with its roof-mounted remote weapon station is the vehicle's face."
+    },
+    {
+      "title": "Long gun, rear mount",
+      "text": "The 155 mm L52 barrel is mounted on the rear module and, at about 14 m overall, the vehicle's length comes largely from that gun. The long, thin barrel against the chunky cab and hauler body is what dominates the profile."
+    },
+    {
+      "title": "Automated magazine",
+      "text": "A fully automatic magazine holds 21 projectiles plus charges, letting the crew stay small and enclosed. The gun cradle and recoil system descend from the towed FH77B, so the rear mount still carries visible traces of that ancestry."
+    },
+    {
+      "title": "Chassis-agnostic module",
+      "text": "The 2019 Archer treats the gun and magazine as a module that can sit on different chassis, starting with an 8×8 truck. That shift changes its look from rugged articulated machine to a long, conventional military truck with a gun on its back."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Bofors / BAE Systems Bofors"
+    ],
+    [
+      "Maker",
+      "BAE Systems Bofors, Karlskoga"
+    ],
+    [
+      "Crew",
+      "3–4 (one person can operate it)"
+    ],
+    [
+      "Length",
+      "≈14.1 m"
+    ],
+    [
+      "Width",
+      "≈3.0 m"
+    ],
+    [
+      "Height",
+      "≈3.3–4.0 m (sources vary)"
+    ],
+    [
+      "Weight",
+      "≈30–33.5 t (sources vary)"
+    ],
+    [
+      "Chassis / engine",
+      "Volvo A30 6×6 articulated hauler (sources say A30D or A30E), ≈340 hp; later Rheinmetall MAN HX2 8×8"
+    ],
+    [
+      "Armament",
+      "155 mm L52 gun-howitzer (FH77BW L52); roof remote weapon station with 7.62 mm machine gun"
+    ],
+    [
+      "Introduced",
+      "Swedish service 1 February 2016"
+    ]
+  ],
+  "why": "The Archer made the fully automated, crew-in-cab wheeled howitzer a mainstream idea and helped shift artillery from tracked chassis to trucks. Visually it is a striking hybrid of construction machinery and heavy gun, and its modular follow-on shows how a weapon system can move between vehicle architectures.",
+  "sources": [
+    {
+      "title": "Wikipedia: Archer Artillery System",
+      "url": "https://en.wikipedia.org/wiki/Archer_Artillery_System"
+    },
+    {
+      "title": "Army Technology: Archer FH77 BW L52",
+      "url": "https://www.army-technology.com/projects/archerhowitzer/"
+    },
+    {
+      "title": "Army Recognition: Archer",
+      "url": "https://armyrecognition.com/military-products/army/artillery-vehicles-and-weapons/self-propelled-howitzers/archer-sweden-uk"
+    },
+    {
+      "title": "BAE Systems: ARCHER Mobile Howitzer",
+      "url": "https://www.baesystems.com/en/product/archer"
+    },
+    {
+      "title": "BAE Systems: ARCHER, the development of wheeled artillery",
+      "url": "https://www.baesystems.com/en/feature/archer--the-development-of-wheeled-artillery-with-a-new-purpose"
+    }
+  ],
+  "photos": {
+    "search": "Archer artillery system FH77BW"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "BAE Systems: ARCHER Mobile Howitzer photos and videos",
+      "url": "https://www.baesystems.com/en/product/archer"
+    },
+    {
+      "title": "Army Recognition: Archer technical data and photos",
+      "url": "https://armyrecognition.com/military-products/army/artillery-vehicles-and-weapons/self-propelled-howitzers/archer-sweden-uk"
+    },
+    {
+      "title": "Army Technology: Archer FH77 BW L52",
+      "url": "https://www.army-technology.com/projects/archerhowitzer/"
+    }
+  ]
+}

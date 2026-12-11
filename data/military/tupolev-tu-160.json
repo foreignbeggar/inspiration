@@ -1,0 +1,117 @@
+{
+  "id": "tupolev-tu-160",
+  "library": "military",
+  "date": "2026-12-11",
+  "title": "Tupolev Tu-160",
+  "subtitle": "Valentin Bliznyuk for Tupolev · Zhukovsky, 1981",
+  "type": "Production",
+  "studio": "Tupolev Design Bureau",
+  "designer": "Valentin Bliznyuk (chief designer from 1975)",
+  "year": 1981,
+  "domain": "Air",
+  "role": "Bomber",
+  "tags": [
+    "Bomber",
+    "Soviet Union / Russia",
+    "1980s"
+  ],
+  "readMinutes": 7,
+  "story": [
+    "The Soviet search for a supersonic strategic bomber began with a competition in November 1967, and a second round in 1972 asked for a Mach 2.3 swing-wing aircraft, partly as an answer to the American B-1. Tupolev's early 160M was a flying wing derived from the Tu-144 airliner, but the air force preferred the variable-geometry layout of Myasishchev's M-18, and from 1973 Tupolev developed its design along those lines.",
+    "Aleksei Tupolev led the early work and Valentin Bliznyuk became chief designer in 1975. The first prototype, 70-01, flew from Zhukovsky on 18 December 1981, and the West got its first look a few weeks earlier from a photo taken by an airline passenger at a nearby airfield. Production began at Kazan, and the type entered service in April 1987 with a regiment at Pryluky in Soviet Ukraine.",
+    "After 1991 most of the fleet sat in Ukraine; Russia bought back eight and the rest were scrapped. Known to its crews as the White Swan and to NATO as Blackjack, the Tu-160 was first shown publicly in 1989, flew its combat debut over Syria in 2015, and returned to production as the modernised Tu-160M, with new-build aircraft flying from 2022."
+  ],
+  "design": [
+    {
+      "title": "Swing wing on a blended body",
+      "text": "The outer wings sweep from 20° to 65°, while the inboard sections blend smoothly into the fuselage so wing and body read as one shape. Fully spread it is a long-span cruiser; fully swept it becomes a slim dart."
+    },
+    {
+      "title": "Paired engine nacelles",
+      "text": "Four NK-32 afterburning turbofans sit in two paired nacelles slung under the fixed wing roots, each with variable intake ramps. The deep, long nacelles give the underside a heavy, purposeful mass beneath the slender upper body."
+    },
+    {
+      "title": "Anti-flash white",
+      "text": "The airframe is finished in anti-flash white, a nuclear-era choice that gave the bomber its White Swan nickname. On such a large, smooth shape the white finish makes the curvature and panel lines unusually legible."
+    },
+    {
+      "title": "Cruciform tail",
+      "text": "An all-moving tailplane is set partway up a large swept fin, forming a cruciform tail at the end of the long fuselage. It balances the low blended wing visually and keeps the tailplane clear of the engine exhausts."
+    },
+    {
+      "title": "Crew of four, no guns",
+      "text": "Pilot, co-pilot, navigator-bombardier and defensive-systems operator sit on K-36 ejection seats, and the aircraft flies with fly-by-wire controls. A planned tail turret was dropped for an electronic defence suite, so the tail ends cleanly with no gun position."
+    }
+  ],
+  "specs": [
+    [
+      "Designer",
+      "Valentin Bliznyuk (chief designer); Aleksei Tupolev led early work"
+    ],
+    [
+      "Maker",
+      "Tupolev; built at Kazan (KAPO)"
+    ],
+    [
+      "Crew",
+      "4"
+    ],
+    [
+      "Length",
+      "≈54.1 m"
+    ],
+    [
+      "Wingspan",
+      "≈55.7 m spread (20°), ≈35.6 m swept (65°)"
+    ],
+    [
+      "Height",
+      "≈13.1 m"
+    ],
+    [
+      "Weight",
+      "≈110 t empty, ≈275 t max takeoff"
+    ],
+    [
+      "Engine",
+      "4 × Kuznetsov NK-32 afterburning turbofans"
+    ],
+    [
+      "Armament",
+      "Two internal bays with rotary launchers for cruise missiles; no guns"
+    ],
+    [
+      "First flight",
+      "18 December 1981; in service April 1987"
+    ]
+  ],
+  "why": "The Tu-160 is a giant of the variable-sweep era, with a 275-tonne takeoff weight, and its blended swing-wing body is one of the most elegant large military shapes ever built. Compared with the B-1 it shows how a similar brief can produce a visibly different, smoother design language.",
+  "sources": [
+    {
+      "title": "Wikipedia: Tupolev Tu-160",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-160"
+    },
+    {
+      "title": "MILAVIA: Tu-160 history",
+      "url": "https://www.milavia.net/aircraft/tu-160/tu-160_history.htm"
+    }
+  ],
+  "photos": {
+    "search": "Tupolev Tu-160 bomber"
+  },
+  "videos": [],
+  "gallery": [
+    {
+      "title": "MILAVIA: Tu-160 history and photos",
+      "url": "https://www.milavia.net/aircraft/tu-160/tu-160_history.htm"
+    },
+    {
+      "title": "Tactical Air Network: the Tu-160 in high definition",
+      "url": "https://tacairnet.com/2016/05/14/this-is-the-tu-160-blackjack-in-glorious-high-definition"
+    },
+    {
+      "title": "The Aviationist: upgraded Tu-160M in flight",
+      "url": "https://theaviationist.com/2020/02/27/cool-video-of-russias-newly-upgraded-tu-160m-supersonic-bomber-that-flew-earlier-this-month"
+    }
+  ]
+}
